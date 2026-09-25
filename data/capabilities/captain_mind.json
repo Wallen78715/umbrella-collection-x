@@ -1,0 +1,57 @@
+{
+ "_about": "Dated capability probes: what the admitted CAPTAIN_MIND DID on synthetic input in a disposable workspace. 'Exercised' means it ran and behaved as it says; quality is not judged.",
+ "probes": [
+  {
+   "at": "2026-09-25T17:54:11Z",
+   "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+   "candidateId": "captain-mind@3018537",
+   "discrepancies": [],
+   "exercised": "5/5",
+   "fixture": "disposable Captain root; one synthetic Founder statement ('launch in spring')",
+   "kind": "CAPABILITY_PROBE",
+   "limitations": {},
+   "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
+   "observedIdentity": {
+    "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+   },
+   "ops": {
+    "audit": {
+     "entries": 34,
+     "ok": true
+    },
+    "founder_promotion": {
+     "ok": true
+    },
+    "identity_persistence": {
+     "bootCounts": [
+      1,
+      2
+     ],
+     "ok": true
+    },
+    "memory_core": {
+     "ok": true
+    },
+    "planning": {
+     "namesUnconnectedDependency": true,
+     "ok": true,
+     "steps": 5
+    }
+   },
+   "pin": {
+    "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "ref": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+   },
+   "refusals": {
+    "founderSpeechNotStoredAsFact": true,
+    "onlyFounderPromotesToFact": true,
+    "tamperedAuditDetected": true
+   },
+   "state": "EXERCISED",
+   "summary": "Captain Mind did its job in a disposable workspace: 5/5 behaviours held (identity survived a restart, plans named the unconnected Hollywood Zero they need), and 3 of 3 refusals held (a tampered audit trail was detected; your words were not stored as fact; only you can promote a memory to fact).",
+   "system": "CAPTAIN_MIND"
+  }
+ ]
+}

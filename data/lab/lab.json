@@ -4,9 +4,10 @@
   {
    "id": "EXP-CUS-02",
    "family": "TRUSTED INTELLIGENCE",
-   "title": "Capability probe: watch what an admitted system DOES, and check its declared limitations are real",
+   "title": "Capability probes: watch what admitted systems DO, and check their declared limits and refusals are real",
    "systems": [
-    "MIND"
+    "MIND",
+    "CAPTAIN_MIND"
    ],
    "maturity": "X4_TESTED",
    "layer": "FRONTIER",
@@ -14,10 +15,12 @@
     "tests/test_capability_probe.py::test_honest_mind_is_exercised",
     "tests/test_capability_probe.py::test_a_vanished_declared_limitation_is_a_discrepancy_not_a_failure",
     "tests/test_capability_probe.py::test_capability_probes_never_change_admission",
-    "data/capabilities/mind.json"
+    "data/capabilities/mind.json",
+    "tests/test_capability_probe.py::test_each_broken_behaviour_or_refusal_fails_the_probe",
+    "data/capabilities/captain_mind.json"
    ],
    "truthCard": {
-    "works": "MIND (admitted d54de94) ingested a synthetic screenplay and answered all 7 operations with truth labels; refused a PDF; 2/2 declared limitations observed exactly as documented",
+    "works": "MIND (admitted d54de94) ingested a synthetic screenplay and answered all 7 operations with truth labels; refused a PDF; 2/2 declared limitations observed exactly as documented; Captain Mind 5/5 behaviours (identity survives restart, audit chain, planning names unconnected HZ, memory, Founder promotion) and 3/3 refusals (tampered audit detected, Founder speech not stored as fact, only the Founder promotes to fact)",
     "simulated": "the screenplay (synthetic, non-canon)",
     "missing": "real production screenplays; a quality judgement (not attempted)",
     "tested": "broken, unlabelled, lax-format and limitation-changed stub MINDs; separation from admission",
@@ -364,6 +367,20 @@
    "value": "Declared limitations become testable claims; a limitation that silently disappears is reported as a discrepancy.",
    "risk": "synthetic input is not production input",
    "cheapestNext": "When Hollywood Zero arrives, run the same probe on a real, approved screenplay through MIND's HZ output validators."
+  },
+  {
+   "id": "SER-007",
+   "systems": [
+    "CAPTAIN_MIND"
+   ],
+   "capabilities": [
+    "captain_mind.self.memory_core"
+   ],
+   "observed": "Captain Mind already enforces 'AI recommendation != human decision' inside its own memory: it will not store the Founder's words as FACT, and only the Founder can promote a memory to FACT.",
+   "evidence": "data/capabilities/captain_mind.json",
+   "value": "The Empire's authority law is not only an Empire rule; the product enforces it itself, and that is now checked behaviourally.",
+   "risk": "the Founder identity is a name string inside Captain, not a signed credential",
+   "cheapestNext": "When the real Captain relay arrives, require the Founder authority to come from the Empire's decision register, not a string."
   }
  ],
  "failures": [

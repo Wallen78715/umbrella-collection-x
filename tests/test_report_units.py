@@ -44,7 +44,7 @@ class CustomsDetailTests(unittest.TestCase):
     def test_capability_probe_line_and_discrepancies_in_customs(self):
         line = next(o["capabilityProbe"] for o in R["MIND"]["observed"] if "capabilityProbe" in o)
         self.assertIn("EXERCISED 7/7", line)
-        self.assertIn("unknown format refused: True", line)
+        self.assertIn("refusals held: 1/1", line)
         self.assertIn("declared limitations observed: 2/2", line)
         s = copy.deepcopy(S)
         s["capabilityProbes"]["MIND"]["discrepancies"] = ["declared limitation no longer observed: x"]

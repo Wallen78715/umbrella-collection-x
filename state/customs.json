@@ -52,6 +52,10 @@
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED_BY_PIN",
     "passport": "VERIFIED at 2026-09-25T12:57:05Z, 9/9 laws held"
+   },
+   {
+    "candidate": "captain-mind@3018537",
+    "capabilityProbe": "EXERCISED 5/5 at 2026-09-25T17:54:11Z; refusals held: 3/3"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",
@@ -724,7 +728,7 @@
    },
    {
     "candidate": "mind-d54de94-review-candidate",
-    "capabilityProbe": "EXERCISED 7/7 at 2026-09-25T17:31:54Z; unknown format refused: True; declared limitations observed: 2/2"
+    "capabilityProbe": "EXERCISED 7/7 at 2026-09-25T17:54:10Z; refusals held: 1/1; declared limitations observed: 2/2"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",

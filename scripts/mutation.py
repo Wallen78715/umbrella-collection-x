@@ -202,6 +202,10 @@ MUTANTS = [
     ("M92", "empire/census.py", '    ok = [p for p in inp.get("capabilityProbes", []) if p.get("system") == system and p.get("state") == "EXERCISED"]',
      '    ok = [p for p in inp.get("capabilityProbes", []) if p.get("system") == system]', "tests.test_capability_probe",
      "a failed capability probe still adds 'exercised' evidence"),
+    ("M93", "empire/capability_probe.py",
+     '    failed = sorted(k for k, v in ops.items() if not v.get("ok")) + sorted(k for k, v in refusals.items() if not v)',
+     '    failed = sorted(k for k, v in ops.items() if not v.get("ok"))', "tests.test_capability_probe",
+     "Captain passes although a refusal (tamper, fact, promotion) did not hold"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

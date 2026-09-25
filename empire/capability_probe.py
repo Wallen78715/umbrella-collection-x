@@ -97,7 +97,8 @@ def probe(bundle, pin, workdir=None, timeout=300, now=None):
         return rec
     ops = out["ops"]
     failed = sorted(k for k, v in ops.items() if not v.get("ok") or not v.get("truth"))
-    rec.update(ops=ops, refusesUnknownFormat=out["refusesUnknownFormat"], limitations=out["limitations"])
+    rec.update(ops=ops, refusesUnknownFormat=out["refusesUnknownFormat"], limitations=out["limitations"],
+               refusals={"unknownFormat": bool(out["refusesUnknownFormat"])})
     rec["exercised"] = "%d/%d" % (len(ops) - len(failed), len(ops))
     if ops.get("ingest", {}).get("scenes") != 3:
         failed.append("ingest.sceneCount")
@@ -108,4 +109,82 @@ def probe(bundle, pin, workdir=None, timeout=300, now=None):
     rec["state"] = "CAPABILITY_FAILURE" if failed else "EXERCISED"
     if failed:
         rec["why"] = "operations failed or answered without a truth label: %s" % failed
+    rec["summary"] = ("MIND did its job on a synthetic screenplay: %s operations answered with truth labels, an unknown "
+                      "format was refused, and %d of %d of its declared limitations showed exactly as documented. "
+                      "Synthetic input; quality not judged." % (rec["exercised"], sum(bool(v) for v in out["limitations"].values()),
+                                                                len(out["limitations"])))
+    return rec
+
+
+CAPTAIN_CHILD = r'''
+import json, os, sys, tempfile, shutil
+sys.path.insert(0, os.getcwd())
+from captain_mind.kernel import CaptainMind
+from captain_mind.audit import AuditLedger
+from captain_mind import memory as M
+out = {"ops": {}, "refusals": {}}
+root = tempfile.mkdtemp(prefix="empire-captain-capability-")
+try:
+    c1 = CaptainMind(root)
+    a = (c1.identity.captain_id, c1.identity.boot_count)
+    c2 = CaptainMind(root)                                      # a restart on the same root
+    b = (c2.identity.captain_id, c2.identity.boot_count)
+    out["ops"]["identity_persistence"] = {"ok": a[0] == b[0] and b[1] == a[1] + 1, "bootCounts": [a[1], b[1]]}
+    n, entries = c2.audit.verify_chain(), len(c2.audit.entries())
+    out["ops"]["audit"] = {"ok": n == entries > 0, "entries": entries}
+    path = os.path.join(root, "var", "audit.jsonl")
+    lines = open(path, encoding="utf-8").read().splitlines()
+    lines[0] = lines[0].replace("CAPTAIN_BOOT", "CAPTAIN_B00T")
+    tampered = os.path.join(root, "tampered.jsonl")
+    open(tampered, "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    try:
+        AuditLedger(tampered).verify_chain()
+        out["refusals"]["tamperedAuditDetected"] = False
+    except Exception as e:
+        out["refusals"]["tamperedAuditDetected"] = type(e).__name__
+    pr = c2.brain.provider_for("reasoning")
+    plan = pr.plan("Make a 20 second trailer for the launch")
+    need = pr.interpret("make a short trailer film")["needed_capabilities"]
+    out["ops"]["planning"] = {"ok": bool(plan) and "hollywood_zero.production" in need
+                              and any(s["capability"] == "hollywood_zero.production" for s in plan),
+                              "steps": len(plan), "namesUnconnectedDependency": "hollywood_zero.production" in need}
+    m = c2.memory.create("launch date", "The Founder said the launch is in spring.", "FOUNDER_STATEMENT", "COMPANY")
+    out["ops"]["memory_core"] = {"ok": m.get("memory_type") == "FOUNDER_STATEMENT"}
+    try:
+        c2.memory.create("launch date", "The launch is in spring.", "FACT", "COMPANY")
+        out["refusals"]["founderSpeechNotStoredAsFact"] = False
+    except Exception as e:
+        out["refusals"]["founderSpeechNotStoredAsFact"] = type(e).__name__
+    try:
+        c2.memory.promote_to_fact(m["memory_id"], actor="CAPTAIN")
+        out["refusals"]["onlyFounderPromotesToFact"] = False
+    except Exception as e:
+        out["refusals"]["onlyFounderPromotesToFact"] = type(e).__name__
+    f = c2.memory.promote_to_fact(m["memory_id"], actor="EBRAHIM", verification_reference="capability probe")
+    out["ops"]["founder_promotion"] = {"ok": f.get("memory_type") == "FACT"}
+finally:
+    shutil.rmtree(root, ignore_errors=True)
+print("EMPIRE_PROBE_JSON=" + json.dumps(out, sort_keys=True))
+'''
+
+
+def probe_captain(bundle, pin, workdir=None, timeout=300, now=None):
+    """Captain Mind's own behaviours: identity survives a restart, the audit chain detects tampering, plans name the
+    systems they need even when unconnected, and memory keeps Founder authority (no silent FACT, no promotion by Captain)."""
+    rec, out = run_pinned("CAPTAIN_MIND", bundle, pin, CAPTAIN_CHILD, workdir, timeout, now)
+    rec["kind"] = "CAPABILITY_PROBE"
+    rec["fixture"] = "disposable Captain root; one synthetic Founder statement ('launch in spring')"
+    if out is None:
+        return rec
+    ops, refusals = out["ops"], out["refusals"]
+    failed = sorted(k for k, v in ops.items() if not v.get("ok")) + sorted(k for k, v in refusals.items() if not v)
+    rec.update(ops=ops, refusals={k: bool(v) for k, v in refusals.items()}, limitations={}, discrepancies=[])
+    rec["exercised"] = "%d/%d" % (sum(1 for v in ops.values() if v.get("ok")), len(ops))
+    rec["state"] = "CAPABILITY_FAILURE" if failed else "EXERCISED"
+    if failed:
+        rec["why"] = "behaviours failed or refusals did not hold: %s" % failed
+    rec["summary"] = ("Captain Mind did its job in a disposable workspace: %s behaviours held (identity survived a restart, "
+                      "plans named the unconnected Hollywood Zero they need), and %d of %d refusals held (a tampered audit "
+                      "trail was detected; your words were not stored as fact; only you can promote a memory to fact)."
+                      % (rec["exercised"], sum(1 for v in refusals.values() if v), len(refusals)))
     return rec

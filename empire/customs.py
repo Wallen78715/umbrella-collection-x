@@ -46,11 +46,10 @@ def report(state, sid):
             for i in state["incidents"] if sid in i["systems"] and i["kind"] not in ("DUPLICATE_UPLOAD",)]
     cp = (state.get("capabilityProbes") or {}).get(sid)
     if cp:
-        observed.append({"candidate": cp.get("candidateId"), "capabilityProbe": "%s %s at %s; unknown format refused: %s; "
-                         "declared limitations observed: %d/%d" % (cp["state"], cp.get("exercised"), cp["at"],
-                                                                 bool(cp.get("refusesUnknownFormat")),
-                                                                 sum(bool(v) for v in (cp.get("limitations") or {}).values()),
-                                                                 len(cp.get("limitations") or {}))})
+        refusals, lims = cp.get("refusals") or {}, cp.get("limitations") or {}
+        observed.append({"candidate": cp.get("candidateId"), "capabilityProbe": "%s %s at %s; refusals held: %d/%d%s" % (
+            cp["state"], cp.get("exercised"), cp["at"], sum(bool(v) for v in refusals.values()), len(refusals),
+            "; declared limitations observed: %d/%d" % (sum(bool(v) for v in lims.values()), len(lims)) if lims else "")})
         disc += [{"incident": "capability-probe", "key": "CAPABILITY_DISCREPANCY:%s" % sid, "summary": d, "answeredBy": None}
                  for d in cp.get("discrepancies", [])]
     if not cands:

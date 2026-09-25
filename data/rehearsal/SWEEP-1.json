@@ -7,7 +7,7 @@
    "KILLED": 47
   },
   "empire/census.py": {
-   "KILLED": 74
+   "KILLED": 78
   },
   "empire/edgegate.py": {
    "KILLED": 62
@@ -80,10 +80,10 @@
    "KILLED": 19
   },
   "empire/capability_probe.py": {
-   "KILLED": 7
+   "KILLED": 10
   }
  },
- "totalSites": 761,
+ "totalSites": 768,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,

@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — MIND: MIND capabilities 7/7: EXERCISED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND capabilities 5/5: EXERCISED"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -312,6 +312,11 @@
    {
     "source": "data/capabilities",
     "state": "OBSERVED",
+    "text": "Captain Mind did its job in a disposable workspace: 5/5 behaviours held (identity survived a restart, plans named the unconnected Hollywood Zero they need), and 3 of 3 refusals held (a tampered audit trail was detected; your words were not stored as fact; only you can promote a memory to fact)."
+   },
+   {
+    "source": "data/capabilities",
+    "state": "OBSERVED",
     "text": "MIND did its job on a synthetic screenplay: 7/7 operations answered with truth labels, an unknown format was refused, and 2 of 2 of its declared limitations showed exactly as documented. Synthetic input; quality not judged."
    }
   ],
@@ -383,7 +388,7 @@
  "snapshot": {
   "evidenceDigest": "1d10884183169e6e65099a0cd93d7bedbe3ff62da6ebafaf4b6be08f8777072d",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T17:31:54Z",
+  "latestEvent": "2026-09-25T17:54:11Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

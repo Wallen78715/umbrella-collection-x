@@ -65,12 +65,8 @@ def founder_brief(state, available=None):
                     "OBSERVED", "data/probes"))
     for sid, cp in sorted((state.get("capabilityProbes") or {}).items()):
         if cp.get("state") == "EXERCISED":
-            answers["WHAT WORKS?"].append(_line(
-                "%s did its job on a synthetic screenplay: %s operations answered with truth labels, an unknown format was "
-                "refused, and %d of %d of its declared limitations showed exactly as documented. Synthetic input; quality "
-                "not judged." % (state["systems"][sid]["name"], cp["exercised"],
-                                 sum(bool(v) for v in cp["limitations"].values()), len(cp["limitations"])),
-                "OBSERVED", "data/capabilities"))
+            answers["WHAT WORKS?"].append(_line(cp.get("summary") or "%s exercised %s." % (sid, cp.get("exercised")),
+                                                "OBSERVED", "data/capabilities"))
     sim = [c for c in caps if c["state"] == "SIMULATED"]
     answers["WHAT IS STILL FAKE / SIMULATED?"] = [
         _line("No live connection exists between any two systems. Every Edge Gate is a contract only; requests it would "

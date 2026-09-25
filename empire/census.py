@@ -278,15 +278,7 @@ def build_capabilities(inp, systems):
                              privacy="PROJECT_CONTENT", freshness=fresh, degraded=unplug, evidence=ev, maturity="BUILDER_TESTED"))
         else:
             caps.append(_cap("mind." + op, "MIND", "unclassified platform operation", "UNKNOWN", evidence=ev))
-    cp = exercised_by(inp, "MIND")
-    if cp:
-        for c in caps:
-            op = c["capabilityId"][len("mind."):]
-            ran = [k for k in cp["ops"] if k == op or k.startswith(op + ".")]
-            if ran and all(cp["ops"][k].get("ok") and cp["ops"][k].get("truth") for k in ran):
-                c["exercised"] = {"state": "EXERCISED", "at": cp["at"], "ops": ran}
-                c["evidence"].append("exercised by Track 1 at %s on a synthetic, non-canon screenplay: %s answered with truth "
-                                     "labels (capability probe; quality not judged)" % (cp["at"], ", ".join(ran)))
+    _mark_exercised(caps, exercised_by(inp, "MIND"), "mind.", needs_truth=True)
     caps.append(_cap("mind.hz_exchange", "MIND", "exchange cinematic analyses with Hollywood Zero (%s)"
                      % ", ".join(p.get("public_callable_surfaces", {}).get("hz_output_kinds", [])), "BLOCKED_EXTERNAL",
                      deps=["HOLLYWOOD_ZERO"], evidence=["passport external_state.hollywood_zero = %s"
@@ -311,6 +303,7 @@ def build_capabilities(inp, systems):
                          evidence=["Track-2 manifest (REPORTED)", "own battery at 3018537 reproduced by Track 1: %s, %s tests"
                                    % (cr.get("result"), cr.get("ran"))], maturity="BUILDER_TESTED"))
     caps.extend(_captain_self_census(inp, cr))
+    _mark_exercised(caps, exercised_by(inp, "CAPTAIN_MIND"), "captain_mind.self.", needs_truth=False)
     wm = inp["facts"].get("UMBRELLA@universal-01", {}).get("manifests", {}).get("WHITEBOXX_MANIFEST", {})
     for cid, spec in (wm.get("capabilities") or {}).items():
         caps.append(_cap(cid, "WHITEBOXX", "%s — %s" % (spec.get("surface"), spec.get("limits", "")), "ARTIFACT_MISSING",
@@ -323,6 +316,22 @@ def build_capabilities(inp, systems):
     ids = [c["capabilityId"] for c in caps]
     assert len(ids) == len(set(ids)), "duplicate capability ids"
     return caps
+
+
+def _mark_exercised(caps, cp, prefix, needs_truth):
+    """Attach 'exercised' evidence to the capabilities whose operations the probe ran successfully. MIND's operations
+    must also answer with truth labels; Captain's behaviours are checked by the probe itself."""
+    if not cp:
+        return
+    for c in caps:
+        if not c["capabilityId"].startswith(prefix):
+            continue
+        op = c["capabilityId"][len(prefix):]
+        ran = [k for k in cp["ops"] if k == op or k.startswith(op + ".")]
+        if ran and all(cp["ops"][k].get("ok") and (cp["ops"][k].get("truth") or not needs_truth) for k in ran):
+            c["exercised"] = {"state": "EXERCISED", "at": cp["at"], "ops": ran}
+            c["evidence"].append("exercised by Track 1 at %s in a disposable workspace on synthetic input: %s behaved as "
+                                 "declared (capability probe; quality not judged)" % (cp["at"], ", ".join(ran)))
 
 
 def exercised_by(inp, system):

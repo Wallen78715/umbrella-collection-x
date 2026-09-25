@@ -1,8 +1,8 @@
 {
- "_about": "Dated capability probes: what the admitted MIND DID on a synthetic, non-canon screenplay. 'Exercised' means it ran and answered with truth labels; quality is not judged.",
+ "_about": "Dated capability probes: what the admitted MIND DID on synthetic input in a disposable workspace. 'Exercised' means it ran and behaved as it says; quality is not judged.",
  "probes": [
   {
-   "at": "2026-09-25T17:31:54Z",
+   "at": "2026-09-25T17:54:10Z",
    "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
    "candidateId": "mind-d54de94-review-candidate",
    "discrepancies": [],
@@ -65,8 +65,12 @@
     "ref": "mind-d54de94-review-candidate",
     "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
    },
+   "refusals": {
+    "unknownFormat": true
+   },
    "refusesUnknownFormat": "SourceFormatNotRegistered",
    "state": "EXERCISED",
+   "summary": "MIND did its job on a synthetic screenplay: 7/7 operations answered with truth labels, an unknown format was refused, and 2 of 2 of its declared limitations showed exactly as documented. Synthetic input; quality not judged.",
    "system": "MIND"
   }
  ]
