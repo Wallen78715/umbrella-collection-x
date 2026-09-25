@@ -1,0 +1,126 @@
+{
+ "battery": {
+  "command": "python3 scripts/battery.py --strict",
+  "derivedStateCheck": "MATCHES",
+  "result": "GREEN",
+  "sourceUnchanged": true,
+  "tests": 170,
+  "worktreeCleanAtStart": true
+ },
+ "campaigns": {
+  "degradeHeld": "11/11",
+  "directiveHostileItemsCovered": "10/10",
+  "hostileRefused": "16/16",
+  "sovereignty": {
+   "CAPTAIN_MIND": "FINDING",
+   "MIND": "HELD",
+   "UMBRELLA_TRACK2": "NOT_ADMITTED"
+  }
+ },
+ "cleanRoom": {
+  "method": "bundle --all -> fresh clone -> tested commit -> tree check -> battery --strict",
+  "result": "TRACK-1 BATTERY: GREEN"
+ },
+ "customs": {
+  "CAPTAIN_MIND": "ADMITTED_CONTRACT_ONLY",
+  "CYBERKIDZ": "AWAITING_ARTIFACT",
+  "HEALTHKIDZ": "AWAITING_ARTIFACT",
+  "HOLLYWOOD_ZERO": "AWAITING_ARTIFACT",
+  "LION_BEAT": "AWAITING_ARTIFACT",
+  "LION_EMPIRE_HQ": "AWAITING_ARTIFACT",
+  "LION_LAND": "AWAITING_ARTIFACT",
+  "LION_PAWS": "AWAITING_ARTIFACT",
+  "MIND": "ADMITTED_CONTRACT_ONLY",
+  "UMBRELLA_TRACK2": "TRACK2_LANE",
+  "WHITEBOXX": "AWAITING_ARTIFACT"
+ },
+ "environment": {
+  "git": "git version 2.43.0",
+  "python": "3.12.3"
+ },
+ "findingsDuringThisCandidate": [
+  "Track 2 suite: 75 of 132 ran tests pass; every failure record attributed to WHITEBOXX absence; nothing points at Track-2 code",
+  "Track 2 owning-system findings: worker stderr discarded; builder-machine default paths"
+ ],
+ "independentAssurance": "NONE: builder-verified only (FR-T1-016)",
+ "mutation": {
+  "command": "python3 scripts/mutation.py",
+  "lines": [
+   "M01 KILLED      tests.test_journeys    relays may strengthen claims",
+   "M02 KILLED      tests.test_journeys    MIND may originate decisions",
+   "M03 KILLED      tests.test_intake      sidecar mismatch ignored",
+   "M04 KILLED      tests.test_intake      unanchored artifacts become eligible",
+   "M05 KILLED      tests.test_intake      path traversal accepted",
+   "M06 KILLED      tests.test_intake      duplicate claims believed without hash",
+   "M07 KILLED      tests.test_intake      Track-2 material onboarded as a product",
+   "M08 KILLED      tests.test_gates       spoofed or stale identity accepted",
+   "M09 KILLED      tests.test_gates       a decision for one capability authorises another",
+   "M10 KILLED      tests.test_gates       newer-minor callers accepted",
+   "M11 KILLED      tests.test_gates       MIND can be asked for evidence",
+   "M12 KILLED      tests.test_gates       child data to non-child-facing systems",
+   "M13 KILLED      tests.test_gates       Track-2 line acts inside the Empire",
+   "M14 KILLED      tests.test_gates       contract acceptance reported as delivery",
+   "M15 KILLED      tests.test_census      passing tests become launch readiness",
+   "M16 KILLED      tests.test_census      MIND claimed as a general reasoner",
+   "M17 KILLED      tests.test_census      observed identity promoted to confirmed",
+   "M18 KILLED      tests.test_journeys    brief fakes MIND synthesis",
+   "M19 KILLED      tests.test_journeys    one broken record breaks the whole brief",
+   "M20 KILLED      tests.test_journeys    Captain relays without provenance",
+   "M21 KILLED      tests.test_universe    forged progression claims accepted",
+   "M22 KILLED      tests.test_universe    replayed claims accepted",
+   "M23 KILLED      tests.test_universe    raw progress data crosses products",
+   "M24 KILLED      tests.test_universe    counterfeit Captain as My Lion",
+   "M25 KILLED      tests.test_lock        evidence credited against moving source",
+   "M26 KILLED      tests.test_lock        corrupt locks broken as stale",
+   "M27 KILLED      tests.test_lock        exit status 0 counted as green",
+   "M28 KILLED      tests.test_census      unanchored artifacts raise no incident",
+   "M29 KILLED      tests.test_query       WHITEBOXX evidence widened beyond its scope",
+   "M30 KILLED      tests.test_query       evidence accepted from a system with no artifact",
+   "M31 KILLED      tests.test_query       superseded ruling revived",
+   "M32 KILLED      tests.test_query       missing asset shown ready",
+   "M33 KILLED      tests.test_mind_live   a MIND that accepts FACT demands is verified",
+   "M34 KILLED      tests.test_mind_live   broken self-laws still VERIFIED",
+   "M35 KILLED      tests.test_mind_live   probe runs an unpinned MIND",
+   "M36 KILLED      tests.test_mind_live   incompatible MIND API verified",
+   "M37 KILLED      tests.test_query       what-if mutates the twin",
+   "M38 KILLED      tests.test_census      federation readiness without a verified probe",
+   "M39 KILLED      tests.test_state       state derivation leaks file handles (FAIL-003)",
+   "M40 KILLED      tests.test_captain_live Captain may fabricate body sensing",
+   "M41 KILLED      tests.test_captain_live hidden model brain passes",
+   "M42 KILLED      tests.test_captain_live Captain internals exported through its gate",
+   "M43 KILLED      tests.test_gates       trust without a passport probe (FR-T1-017)",
+   "M44 KILLED      tests.test_journeys    answered questions keep nagging the Founder",
+   "M45 KILLED      tests.test_journeys    harness relay passed off as Captain (FR-T1-015)",
+   "M46 KILLED      tests.test_synthesis   uncited synthesis accepted (manufactured evidence)",
+   "M47 KILLED      tests.test_synthesis   citations to sources never supplied accepted",
+   "M48 KILLED      tests.test_synthesis   conflict resolved as fact",
+   "M49 KILLED      tests.test_synthesis   source truth silently altered",
+   "M50 KILLED      tests.test_synthesis   synthesis not labelled advisory",
+   "M51 KILLED      tests.test_synthesis   synthesis claims evidence strength",
+   "M52 KILLED      tests.test_gates       checksum-pending candidate admitted (FR-T1-014)",
+   "M53 KILLED      tests.test_gates       unadmitted system acts in the Empire",
+   "M54 KILLED      tests.test_intake      an estate that CONTAINS a package collapsed as its duplicate",
+   "M55 KILLED      tests.test_intake      a checksum keyed by NAME anchors bytes (FR-T1-020)",
+   "M56 KILLED      tests.test_census      labels, not lineage, decide which candidate is newest",
+   "M57 KILLED      tests.test_state       prose-only governance counted as a present file",
+   "M58 KILLED      tests.test_intake      archive-bomb member limit ignored",
+   "M59 KILLED      tests.test_track2      a real Track-2 failure excused as a missing dependency",
+   "MUTATION: 59/59 KILLED"
+  ],
+  "result": "59/59 KILLED"
+ },
+ "testedCommit": "c6b5819225368a81255024789dbfee0393f32e79",
+ "testedTree": "bb98b12be6416f581091662395281e25855fbde2",
+ "track2Suite": {
+  "causes": {
+   "WHITEBOXX_ABSENT_DIRECT": 28,
+   "WHITEBOXX_ABSENT_SESSION_AUTHORITY": 7,
+   "WHITEBOXX_ABSENT_WORKER_IMPORT": 23
+  },
+  "final": "FAILED (failures=27, errors=31)",
+  "nature": "verification evidence about Track 2, not a reproduction of Track 2's gate and not adoption",
+  "passed": 75,
+  "ran": 132,
+  "result": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES"
+ }
+}
