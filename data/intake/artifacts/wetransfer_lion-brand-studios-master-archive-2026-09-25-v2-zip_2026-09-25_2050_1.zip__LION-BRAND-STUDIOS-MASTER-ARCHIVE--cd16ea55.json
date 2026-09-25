@@ -1,0 +1,606 @@
+{
+ "artifact": "fcd8c73bb3d34abdfc23de2b4de0b083ed9ed081cc3f4adc9da594da54d25079.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "BASELINE-UX.json",
+    "sha256": "7d846658d80a4d65eac1eca47b634fd8ca2dffaccaafee933a637392c2a40aad",
+    "size": 3728
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COVERAGE-MATRIX-BRAIN.json",
+    "sha256": "18939f98b4d4f94da72118bc3432244d9705450019743f6562be0b22f6ff0c4c",
+    "size": 8938
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COVERAGE-MATRIX-UX.json",
+    "sha256": "8488218470dab4eaf35df80606015e639136c3b2cef0df8013f63081a15d04be",
+    "size": 3712
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COVERAGE-MATRIX.json",
+    "sha256": "f8fdc72e0154b414d19cea39dc177a218dcfd62c95c7bba3f4e96fec080b3271",
+    "size": 5503
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-ASSURANCE.json",
+    "sha256": "1c191167ee1e70e9bcd0a8d0720db12f7d252b9e96e06cc5627f7e3afa4c8276",
+    "size": 137513
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-AUTHORIZATION.txt",
+    "sha256": "a1f33fd2f75a62e56485ccb2d19701d6e88742240c01b7cfdcb96658c965fe7f",
+    "size": 2606
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-DIRECTIVE.txt",
+    "sha256": "34b5b9fa061f78e4bfe1e1a0782dc7c2e1d6c1f71698c97ea19c82705b92c801",
+    "size": 11221
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-FINAL-GATE-AND-FREEZE.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PROGRAMME-REGISTER.json",
+    "sha256": "e2e2b70b76b35ac168c3c86ccac74a7b2c2500892934c9ec4eb0caca1caa8c77",
+    "size": 100798
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "REVIEW-MANIFEST.json",
+    "sha256": "bea1188748512147a9afdf6d3d5a5615d145711ef74c5c6457ffa1ae337abc08",
+    "size": 37352
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-OWNERSHIP.json",
+    "sha256": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "size": 4766
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "PROGRAMME-REGISTER.json",
+    "sha256": "e2e2b70b76b35ac168c3c86ccac74a7b2c2500892934c9ec4eb0caca1caa8c77",
+    "size": 100798
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-DIRECTIVE.txt",
+    "sha256": "34b5b9fa061f78e4bfe1e1a0782dc7c2e1d6c1f71698c97ea19c82705b92c801",
+    "size": 11221
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-ASSURANCE.json",
+    "sha256": "1c191167ee1e70e9bcd0a8d0720db12f7d252b9e96e06cc5627f7e3afa4c8276",
+    "size": 137513
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "REVIEW-MANIFEST.json",
+    "sha256": "bea1188748512147a9afdf6d3d5a5615d145711ef74c5c6457ffa1ae337abc08",
+    "size": 37352
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-FINAL-GATE-AND-FREEZE.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "whiteboxx-b4d69a5c73f1.bundle",
+    "sha256": "a91a5af4b510f23e4f1f0392169864242ebd5a1f47953c3020ce33dc046ab4d5",
+    "size": 2158588
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COVERAGE-MATRIX.json",
+    "sha256": "f8fdc72e0154b414d19cea39dc177a218dcfd62c95c7bba3f4e96fec080b3271",
+    "size": 5503
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COVERAGE-MATRIX-BRAIN.json",
+    "sha256": "18939f98b4d4f94da72118bc3432244d9705450019743f6562be0b22f6ff0c4c",
+    "size": 8938
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-OWNERSHIP.json",
+    "sha256": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "size": 4766
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "BASELINE-UX.json",
+    "sha256": "7d846658d80a4d65eac1eca47b634fd8ca2dffaccaafee933a637392c2a40aad",
+    "size": 3728
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "CHECKSUMS.sha256",
+    "sha256": "a768332b8b02e9f47b294c5652d901afb4945989be082d086ad5440e88a2921c",
+    "size": 1139
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PRODUCT-FOUNDATION-01-AUTHORIZATION.txt",
+    "sha256": "a1f33fd2f75a62e56485ccb2d19701d6e88742240c01b7cfdcb96658c965fe7f",
+    "size": 2606
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COVERAGE-MATRIX-UX.json",
+    "sha256": "8488218470dab4eaf35df80606015e639136c3b2cef0df8013f63081a15d04be",
+    "size": 3712
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {
+   "whiteboxx-b4d69a5c73f1.bundle": {
+    "branches": {
+     "heads/pf-hermetic": {
+      "commit": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+      "committerDate": "2026-09-19T18:08:14+00:00",
+      "tree": "05cf2eb3e2f89f62a148c6ced361b4a3cf715054"
+     },
+     "heads/product-01-gate-clean": {
+      "commit": "21c9e5277c9a61dafdff757ac20a037717fe4533",
+      "committerDate": "2026-09-19T15:57:03+00:00",
+      "tree": "4820af4aa8c0cfed6b8bb5b0595d57f77838aadc"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "21c9e5277c9a61dafdff757ac20a037717fe4533",
+      "committerDate": "2026-09-19T15:57:03+00:00",
+      "tree": "4820af4aa8c0cfed6b8bb5b0595d57f77838aadc"
+     },
+     "remotes/origin/brain-01": {
+      "commit": "0839910b020d272088edcd1dd1b8c86b7d71d821",
+      "committerDate": "2026-09-18T20:36:56+00:00",
+      "tree": "030f2991884f04d2ab94d5780a4234ad3f1fc3ec"
+     },
+     "remotes/origin/founder-cockpit-ultra": {
+      "commit": "370ec2e923c0ecfcc480bafe4513b65c12da10a6",
+      "committerDate": "2026-09-18T15:42:57+00:00",
+      "tree": "3eaa7e56fd0a02e4e55a630f15283eb3cb56ae09"
+     },
+     "remotes/origin/head-dragon-01": {
+      "commit": "f907b5b94db892a95dc5cdf3db63bf2a28be2b1e",
+      "committerDate": "2026-09-18T01:45:51+00:00",
+      "tree": "4244e1ed174b567caf68275a9f0b0b574c97e162"
+     },
+     "remotes/origin/head-dragon-02": {
+      "commit": "4f04722c82123b408e04bf5b4a4e97b486681040",
+      "committerDate": "2026-09-18T04:40:29+00:00",
+      "tree": "1e4b382458062b6774a00f4c9a9191ce3c869235"
+     },
+     "remotes/origin/head-dragon-03": {
+      "commit": "17f78e6ac3354ef43f9935eabe15b0f3aa861444",
+      "committerDate": "2026-09-18T12:16:28+00:00",
+      "tree": "1ea26969a607965a59c88d4f3e2409de05743c8d"
+     },
+     "remotes/origin/head-dragon-04": {
+      "commit": "9fc08c7a945ab2cb23faa765e2f8ee00b415cfea",
+      "committerDate": "2026-09-18T13:47:56+00:00",
+      "tree": "6bed6363ccef0303eb3cc90a2a7503e41be51893"
+     },
+     "remotes/origin/product-01": {
+      "commit": "05ccf85390483d29371130ea4c0b41e530fe9d65",
+      "committerDate": "2026-09-19T11:08:37+00:00",
+      "tree": "91320e9ca1a5780060da6f52a9142a1fde9f451e"
+     },
+     "remotes/origin/product-01-gate-clean": {
+      "commit": "21c9e5277c9a61dafdff757ac20a037717fe4533",
+      "committerDate": "2026-09-19T15:57:03+00:00",
+      "tree": "4820af4aa8c0cfed6b8bb5b0595d57f77838aadc"
+     },
+     "remotes/origin/product-01-sole": {
+      "commit": "7f1f11ed724eebab109691434eb066f84ed5efa1",
+      "committerDate": "2026-09-19T13:01:55+00:00",
+      "tree": "596207a09db94c127f8e03e14a1ada9efcefbfb2"
+     },
+     "remotes/origin/product-01-sole-2": {
+      "commit": "38998b8ca9579714bf1d816ccd611e303b7f322c",
+      "committerDate": "2026-09-19T14:22:45+00:00",
+      "tree": "53d7d58dbe2573179a51bce8c6e130830358c7a7"
+     },
+     "remotes/origin/sv-repair-01": {
+      "commit": "e875fc9e496fc2f16922537b106fe07c5d12094c",
+      "committerDate": "2026-09-18T00:13:32+00:00",
+      "tree": "586a0a6986e852ea0ff1ab2e049b228029712c9b"
+     },
+     "remotes/origin/wbc-h1-forward": {
+      "commit": "c5da192e7bd3dcdd4602a9bb4cc6b847456bd6b2",
+      "committerDate": "2026-09-14T13:46:18+00:00",
+      "tree": "fa82e85fcd29a71abc0d946cc32bb0abef0d1fe0"
+     },
+     "remotes/origin/wbc-mega-001": {
+      "commit": "a35cd4fa9df3c2ed28e60436e6c006e94f472d9f",
+      "committerDate": "2026-09-14T10:22:56+00:00",
+      "tree": "8fe9fc07e6f225833e4602d575b61b625ee6fc77"
+     },
+     "remotes/origin/wbc-mega-002": {
+      "commit": "d791a94b7a517526e408241f22556934e17f0f28",
+      "committerDate": "2026-09-14T20:15:06+00:00",
+      "tree": "7d4582adde9438edcb6348f5334784fcdd9971b7"
+     },
+     "remotes/origin/wbc-mega-003-repair": {
+      "commit": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
+      "committerDate": "2026-09-17T00:57:48+00:00",
+      "tree": "332fc62ec6a101aa99060c9b3da65b0c8f59c828"
+     },
+     "remotes/origin/wbc-mega-004-first-signal": {
+      "commit": "143554859697150fa39fe6bcf6c302303df61735",
+      "committerDate": "2026-09-17T04:23:05+00:00",
+      "tree": "28c5b27046998c536110b6a62a8d3d495833a986"
+     },
+     "remotes/origin/whitebox-command-expansion": {
+      "commit": "99ef8b3f7608682056705c8e8c98f426dfa6cab5",
+      "committerDate": "2026-09-17T10:24:06+00:00",
+      "tree": "253e4bcc55306acad3dd7c5f399f78698656f0ef"
+     },
+     "remotes/origin/whitebox-kernel-foundation": {
+      "commit": "c300310ed1b95b98d2c0495c1da629523d900218",
+      "committerDate": "2026-09-17T10:07:00+00:00",
+      "tree": "59d650fbeab9cd30642b6a20b4b027842848eb31"
+     },
+     "remotes/origin/whitebox-master-01-step1-ownership-spine": {
+      "commit": "fc778f8ad0330fb780ea52cb3e20e2b83c87258e",
+      "committerDate": "2026-09-17T10:30:59+00:00",
+      "tree": "20299fa14f2df96b92e5e901976df826c1d81be8"
+     },
+     "remotes/origin/whitebox-mega-phase-d": {
+      "commit": "6c9aa4abc2f086c65af05d4ecbc366f3e16692bf",
+      "committerDate": "2026-09-17T11:26:49+00:00",
+      "tree": "55d9866745d5066ea05741012eca570a063eb49e"
+     },
+     "remotes/origin/whitebox-mega-phases-a-c": {
+      "commit": "d87f86aa9270ecf4a6006f0018ba1b9521d2e40d",
+      "committerDate": "2026-09-17T10:48:30+00:00",
+      "tree": "387722c8fd6d23fb47d4aa49e497753ede2fd86a"
+     },
+     "remotes/origin/whitebox-next-01": {
+      "commit": "7569ecfc870dc862e1cfcc6acbfc6c83bda57d35",
+      "committerDate": "2026-09-17T19:55:57+00:00",
+      "tree": "365c26d818934a6c86027a95be7ffd992168d28a"
+     }
+    },
+    "bundleHead": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+     "refs/heads/pf-hermetic": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+     "refs/heads/product-01-gate-clean": "21c9e5277c9a61dafdff757ac20a037717fe4533",
+     "refs/remotes/origin/HEAD": "21c9e5277c9a61dafdff757ac20a037717fe4533",
+     "refs/remotes/origin/brain-01": "0839910b020d272088edcd1dd1b8c86b7d71d821",
+     "refs/remotes/origin/founder-cockpit-ultra": "370ec2e923c0ecfcc480bafe4513b65c12da10a6",
+     "refs/remotes/origin/head-dragon-01": "f907b5b94db892a95dc5cdf3db63bf2a28be2b1e",
+     "refs/remotes/origin/head-dragon-02": "4f04722c82123b408e04bf5b4a4e97b486681040",
+     "refs/remotes/origin/head-dragon-03": "17f78e6ac3354ef43f9935eabe15b0f3aa861444",
+     "refs/remotes/origin/head-dragon-04": "9fc08c7a945ab2cb23faa765e2f8ee00b415cfea",
+     "refs/remotes/origin/product-01": "05ccf85390483d29371130ea4c0b41e530fe9d65",
+     "refs/remotes/origin/product-01-gate-clean": "21c9e5277c9a61dafdff757ac20a037717fe4533",
+     "refs/remotes/origin/product-01-sole": "7f1f11ed724eebab109691434eb066f84ed5efa1",
+     "refs/remotes/origin/product-01-sole-2": "38998b8ca9579714bf1d816ccd611e303b7f322c",
+     "refs/remotes/origin/sv-repair-01": "e875fc9e496fc2f16922537b106fe07c5d12094c",
+     "refs/remotes/origin/wbc-h1-forward": "c5da192e7bd3dcdd4602a9bb4cc6b847456bd6b2",
+     "refs/remotes/origin/wbc-mega-001": "a35cd4fa9df3c2ed28e60436e6c006e94f472d9f",
+     "refs/remotes/origin/wbc-mega-002": "d791a94b7a517526e408241f22556934e17f0f28",
+     "refs/remotes/origin/wbc-mega-003-repair": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
+     "refs/remotes/origin/wbc-mega-004-first-signal": "143554859697150fa39fe6bcf6c302303df61735",
+     "refs/remotes/origin/whitebox-command-expansion": "99ef8b3f7608682056705c8e8c98f426dfa6cab5",
+     "refs/remotes/origin/whitebox-kernel-foundation": "c300310ed1b95b98d2c0495c1da629523d900218",
+     "refs/remotes/origin/whitebox-master-01-step1-ownership-spine": "fc778f8ad0330fb780ea52cb3e20e2b83c87258e",
+     "refs/remotes/origin/whitebox-mega-phase-d": "6c9aa4abc2f086c65af05d4ecbc366f3e16692bf",
+     "refs/remotes/origin/whitebox-mega-phases-a-c": "d87f86aa9270ecf4a6006f0018ba1b9521d2e40d",
+     "refs/remotes/origin/whitebox-next-01": "7569ecfc870dc862e1cfcc6acbfc6c83bda57d35",
+     "refs/tags/brain-01-review-candidate": "3c29abc8c029a7f993488ac5bb31834cba523c2e",
+     "refs/tags/brain-01-tip": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+     "refs/tags/founder-cockpit-ultra-review-candidate": "930ea7dee3f54fa6e2ddf2d03443565009b08953",
+     "refs/tags/founder-cockpit-ultra-tip": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+     "refs/tags/head-dragon-01-review-candidate": "04b9af83daa571d4bcac88c929d264ab9c49763d",
+     "refs/tags/head-dragon-01-tip": "f907b5b94db892a95dc5cdf3db63bf2a28be2b1e",
+     "refs/tags/head-dragon-02-review-candidate": "9d4ea91a5900369cab19915f1207f95b7dfe7bac",
+     "refs/tags/head-dragon-02-tip": "4f04722c82123b408e04bf5b4a4e97b486681040",
+     "refs/tags/head-dragon-03-review-candidate": "8a37d704fed241d127e05c3aa2aa2c306bd49a39",
+     "refs/tags/head-dragon-03-tip": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+     "refs/tags/head-dragon-04-review-candidate": "d7e545d48c3a5c6ace90d8563fd9b3cf5c9b0d21",
+     "refs/tags/head-dragon-04-tip": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+     "refs/tags/pf-p6-contaminated-adoption": "329be56c1a24833d93892f69c54628523aa28e9b",
+     "refs/tags/pf-p8-unattributed-in-staged-path": "c1b4d5e88f7c534bf4513f3356e7c038a7a5728c",
+     "refs/tags/sovereign-vault-review-candidate": "1fca44f4aa5f45b05545533c66eeebc5484e8e2c",
+     "refs/tags/sv-repair-01-review-candidate": "687cf8dbccb0bff632619500524dcf3083e35c17",
+     "refs/tags/sv-repair-01-tip": "e875fc9e496fc2f16922537b106fe07c5d12094c",
+     "refs/tags/wbc-mega-002-builder-candidate": "9c3503ff0c2dba46acdd47fcedf4dc700330a8ca",
+     "refs/tags/wbc-mega-002-evidence": "e3b7c76c383dbe9a20b531d00e5fc2775818b849",
+     "refs/tags/wbc-mega-002-frozen-tip": "d791a94b7a517526e408241f22556934e17f0f28",
+     "refs/tags/whitebox-empire-02-builder-candidate": "dad2a43273d613387493b571883698a81a33116d",
+     "refs/tags/whitebox-mega-phase-d-builder-candidate": "aeaaf8d9c600ae995c185e29403d95098e23b57b"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 47,
+    "sha256": "a91a5af4b510f23e4f1f0392169864242ebd5a1f47953c3020ce33dc046ab4d5",
+    "size": 2158588,
+    "tags": {
+     "brain-01-review-candidate": {
+      "commit": "0839910b020d272088edcd1dd1b8c86b7d71d821",
+      "objectType": "tag",
+      "subject": "WHITEBOXX INTELLIGENCE -- BRAIN 01 / DRAGON LAB review candidate. BUILDER-TESTED / FROZEN FOR INDEPENDENT REVIEW. Independent assurance 0 / PENDING. MIND and Captain NOT CONFIGURED; nothing external c",
+      "tagObject": "3c29abc8c029a7f993488ac5bb31834cba523c2e",
+      "taggerDate": "2026-09-18T21:03:41+00:00",
+      "tree": "030f2991884f04d2ab94d5780a4234ad3f1fc3ec"
+     },
+     "brain-01-tip": {
+      "commit": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+      "objectType": "commit",
+      "tree": "05cf2eb3e2f89f62a148c6ced361b4a3cf715054"
+     },
+     "founder-cockpit-ultra-review-candidate": {
+      "commit": "370ec2e923c0ecfcc480bafe4513b65c12da10a6",
+      "objectType": "tag",
+      "subject": "FOUNDER COCKPIT ULTRA review candidate. BUILDER-TESTED / FROZEN FOR INDEPENDENT REVIEW. Independent assurance 0 / PENDING. Frozen by Founder authorization; never move.",
+      "tagObject": "930ea7dee3f54fa6e2ddf2d03443565009b08953",
+      "taggerDate": "2026-09-18T16:26:30+00:00",
+      "tree": "3eaa7e56fd0a02e4e55a630f15283eb3cb56ae09"
+     },
+     "founder-cockpit-ultra-tip": {
+      "commit": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+      "objectType": "commit",
+      "tree": "05cf2eb3e2f89f62a148c6ced361b4a3cf715054"
+     },
+     "head-dragon-01-review-candidate": {
+      "commit": "f907b5b94db892a95dc5cdf3db63bf2a28be2b1e",
+      "objectType": "tag",
+      "subject": "HEAD DRAGON 01 review candidate. BUILDER-TESTED / FROZEN FOR INDEPENDENT REVIEW. Independent assurance 0 / PENDING. Frozen by Founder authorization; never move.",
+      "tagObject": "04b9af83daa571d4bcac88c929d264ab9c49763d",
+      "taggerDate": "2026-09-18T02:01:29+00:00",
+      "tree": "4244e1ed174b567caf68275a9f0b0b574c97e162"
+     },
+     "head-dragon-01-tip": {
+      "commit": "f907b5b94db892a95dc5cdf3db63bf2a28be2b1e",
+      "objectType": "commit",
+      "tree": "4244e1ed174b567caf68275a9f0b0b574c97e162"
+     },
+     "head-dragon-02-review-candidate": {
+      "commit": "4f04722c82123b408e04bf5b4a4e97b486681040",
+      "objectType": "tag",
+      "subject": "HEAD DRAGON 02 review candidate. BUILDER-TESTED / FROZEN FOR INDEPENDENT REVIEW. Independent assurance 0 / PENDING. Candidate resolved from the head-dragon-02 branch head (the register's candidate_if_",
+      "tagObject": "9d4ea91a5900369cab19915f1207f95b7dfe7bac",
+      "taggerDate": "2026-09-18T21:50:37+00:00",
+      "tree": "1e4b382458062b6774a00f4c9a9191ce3c869235"
+     },
+     "head-dragon-02-tip": {
+      "commit": "4f04722c82123b408e04bf5b4a4e97b486681040",
+      "objectType": "commit",
+      "tree": "1e4b382458062b6774a00f4c9a9191ce3c869235"
+     },
+     "head-dragon-03-review-candidate": {
+      "commit": "17f78e6ac3354ef43f9935eabe15b0f3aa861444",
+      "objectType": "tag",
+      "subject": "HEAD DRAGON 03 review candidate. BUILDER-TESTED / FROZEN FOR INDEPENDENT REVIEW. Independent assurance 0 / PENDING. Frozen by Founder authorization; never move.",
+      "tagObject": "8a37d704fed241d127e05c3aa2aa2c306bd49a39",
+      "taggerDate": "2026-09-18T12:20:58+00:00",
+      "tree": "1ea26969a607965a59c88d4f3e2409de05743c8d"
+     },
+     "head-dragon-03-tip": {
+      "commit": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+      "objectType": "commit",
+      "tree": "05cf2eb3e2f89f62a148c6ced361b4a3cf715054"
+     },
+     "head-dragon-04-review-candidate": {
+      "commit": "9fc08c7a945ab2cb23faa765e2f8ee00b415cfea",
+      "objectType": "tag",
+      "subject": "HEAD DRAGON 04 review candidate. BUILDER-TESTED / FROZEN FOR INDEPENDENT REVIEW. Independent assurance 0 / PENDING. Frozen by Founder authorization; never move.",
+      "tagObject": "d7e545d48c3a5c6ace90d8563fd9b3cf5c9b0d21",
+      "taggerDate": "2026-09-18T13:53:25+00:00",
+      "tree": "6bed6363ccef0303eb3cc90a2a7503e41be51893"
+     },
+     "head-dragon-04-tip": {
+      "commit": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
+      "objectType": "commit",
+      "tree": "05cf2eb3e2f89f62a148c6ced361b4a3cf715054"
+     },
+     "pf-p6-contaminated-adoption": {
+      "commit": "c512ab1f25076c3e598920af0a3a5ff4ccaaf2cd",
+      "objectType": "tag",
+      "subject": "PF-P6 specimen: the commit in which the builder's blanket 'git add -A' adopted three unattributed implementation files on the controlled line while declaring it clean. Preserved as evidence; never the",
+      "tagObject": "329be56c1a24833d93892f69c54628523aa28e9b",
+      "taggerDate": "2026-09-19T13:01:37+00:00",
+      "tree": "5b7f8242a64a8a2d3b7089cdb45701f976e6625d"
+     },
+     "pf-p8-unattributed-in-staged-path": {
+      "commit": "38998b8ca9579714bf1d816ccd611e303b7f322c",
+      "objectType": "tag",
+      "subject": "PF-P8 specimen: a gate-preparation commit whose intended path (headdragon/assurance.py) carried unattributed hunks. Explicit-path staging was insufficient because the intended path already contained u",
+      "tagObject": "c1b4d5e88f7c534bf4513f3356e7c038a7a5728c",
+      "taggerDate": "2026-09-19T14:52:14+00:00",
+      "tree": "53d7d58dbe2573179a51bce8c6e130830358c7a7"
+     },
+     "sovereign-vault-review-candidate": {
+      "commit": "1fca44f4aa5f45b05545533c66eeebc5484e8e2c",
+      "objectType": "commit",
+      "tree": "51a7e27dfb523973894a02d55881c716c417cc82"
+     },
+     "sv-repair-01-review-candidate": {
+      "commit": "e875fc9e496fc2f16922537b106fe07c5d12094c",
+      "objectType": "tag",
+      "subject": "SV-REPAIR-01 repaired review candidate. REPAIRED / BUILDER-VERIFIED / FROZEN FOR INDEPENDENT REVIEW. Independent assurance 0 / PENDING. Frozen by adjudication; never move.",
+      "tagObject": "687cf8dbccb0bff632619500524dcf3083e35c17",
+      "taggerDate": "2026-09-18T00:27:37+00:00",
+      "tree": "586a0a6986e852ea0ff1ab2e049b228029712c9b"
+     },
+     "sv-repair-01-tip": {
+      "commit": "e875fc9e496fc2f16922537b106fe07c5d12094c",
+      "objectType": "commit",
+      "tree": "586a0a6986e852ea0ff1ab2e049b228029712c9b"
+     },
+     "wbc-mega-002-builder-candidate": {
+      "commit": "29e364a1a973be6ee2699116fba98c012841251a",
+      "objectType": "tag",
+      "subject": "WBC-MEGA-002 BUILDER CANDIDATE",
+      "tagObject": "9c3503ff0c2dba46acdd47fcedf4dc700330a8ca",
+      "taggerDate": "2026-09-14T19:13:27+00:00",
+      "tree": "b720cf53895f8c42150bf72ed6c3cc4a41c7e4a0"
+     },
+     "wbc-mega-002-evidence": {
+      "commit": "ea2a24dca6ae478e75bd34ae95af209f8e40121e",
+      "objectType": "tag",
+      "subject": "Evidence for candidate 29e364a. Not the candidate.",
+      "tagObject": "e3b7c76c383dbe9a20b531d00e5fc2775818b849",
+      "taggerDate": "2026-09-14T19:14:50+00:00",
+      "tree": "ce8019493176345f0662e7f808c950c97fbfd083"
+     },
+     "wbc-mega-002-frozen-tip": {
+      "commit": "d791a94b7a517526e408241f22556934e17f0f28",
+      "objectType": "commit",
+      "tree": "7d4582adde9438edcb6348f5334784fcdd9971b7"
+     },
+     "whitebox-empire-02-builder-candidate": {
+      "commit": "5ae875b27811b6ba31b56dcf278c9a2442237681",
+      "objectType": "tag",
+      "subject": "WHITEBOX EMPIRE-02 builder candidate: hardened founder authority + CEO Cockpit. Not final assurance.",
+      "tagObject": "dad2a43273d613387493b571883698a81a33116d",
+      "taggerDate": "2026-09-17T12:27:56+00:00",
+      "tree": "91631175d892f4b06f1142a16e2cfdcda692f8e1"
+     },
+     "whitebox-mega-phase-d-builder-candidate": {
+      "commit": "6c9aa4abc2f086c65af05d4ecbc366f3e16692bf",
+      "objectType": "tag",
+      "subject": "WHITEBOX MEGA PHASE D builder candidate. Not final assurance. See handoff.",
+      "tagObject": "aeaaf8d9c600ae995c185e29403d95098e23b57b",
+      "taggerDate": "2026-09-17T11:27:05+00:00",
+      "tree": "55d9866745d5066ea05741012eca570a063eb49e"
+     }
+    }
+   }
+  },
+  "sha256": "fcd8c73bb3d34abdfc23de2b4de0b083ed9ed081cc3f4adc9da594da54d25079",
+  "sidecars": [
+   {
+    "claimed": "7d846658d80a4d65eac1eca47b634fd8ca2dffaccaafee933a637392c2a40aad",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BASELINE-UX.json"
+   },
+   {
+    "claimed": "18939f98b4d4f94da72118bc3432244d9705450019743f6562be0b22f6ff0c4c",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "COVERAGE-MATRIX-BRAIN.json"
+   },
+   {
+    "claimed": "8488218470dab4eaf35df80606015e639136c3b2cef0df8013f63081a15d04be",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "COVERAGE-MATRIX-UX.json"
+   },
+   {
+    "claimed": "f8fdc72e0154b414d19cea39dc177a218dcfd62c95c7bba3f4e96fec080b3271",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "COVERAGE-MATRIX.json"
+   },
+   {
+    "claimed": "1c191167ee1e70e9bcd0a8d0720db12f7d252b9e96e06cc5627f7e3afa4c8276",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PRODUCT-FOUNDATION-01-ASSURANCE.json"
+   },
+   {
+    "claimed": "a1f33fd2f75a62e56485ccb2d19701d6e88742240c01b7cfdcb96658c965fe7f",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PRODUCT-FOUNDATION-01-AUTHORIZATION.txt"
+   },
+   {
+    "claimed": "34b5b9fa061f78e4bfe1e1a0782dc7c2e1d6c1f71698c97ea19c82705b92c801",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PRODUCT-FOUNDATION-01-DIRECTIVE.txt"
+   },
+   {
+    "claimed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PRODUCT-FOUNDATION-01-FINAL-GATE-AND-FREEZE.txt"
+   },
+   {
+    "claimed": "e2e2b70b76b35ac168c3c86ccac74a7b2c2500892934c9ec4eb0caca1caa8c77",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PROGRAMME-REGISTER.json"
+   },
+   {
+    "claimed": "bea1188748512147a9afdf6d3d5a5615d145711ef74c5c6457ffa1ae337abc08",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "REVIEW-MANIFEST.json"
+   },
+   {
+    "claimed": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "WRITER-OWNERSHIP.json"
+   },
+   {
+    "claimed": "a91a5af4b510f23e4f1f0392169864242ebd5a1f47953c3020ce33dc046ab4d5",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "whiteboxx-b4d69a5c73f1.bundle"
+   }
+  ],
+  "size": 2242649,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-PRODUCT-FOUNDATION-01-REVIEW-HANDOFF.zip",
+ "sha256": "fcd8c73bb3d34abdfc23de2b4de0b083ed9ed081cc3f4adc9da594da54d25079",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

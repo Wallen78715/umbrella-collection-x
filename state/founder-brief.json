@@ -68,11 +68,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: 10 uploads, 4 checksum files, 7 duplicates collapsed by content"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — *: 52 uploads, 4 checksum files, 11 duplicates collapsed by content"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -391,9 +391,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "caa294a8f0ac64e3ec283dc629be2c873c8cf1450e739aa5834c2ff7fd77ee39",
+  "evidenceDigest": "39edab84df2b1688d42bf0e0420fd38cfb78e6085fffdf35b8de77be2e86b481",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T20:04:14Z",
+  "latestEvent": "2026-09-25T21:21:54Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

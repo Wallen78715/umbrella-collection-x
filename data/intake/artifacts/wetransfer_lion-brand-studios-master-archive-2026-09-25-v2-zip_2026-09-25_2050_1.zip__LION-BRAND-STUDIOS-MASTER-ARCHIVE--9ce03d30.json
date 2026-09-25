@@ -1,0 +1,64 @@
+{
+ "artifact": "2c0f20ee97a9a1716adafab219b9ff6e6a4171d8f819f247cd8bd0f2b2e31876.bundle",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "branches": {
+   "heads/lbx-complete-02": {
+    "commit": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
+    "committerDate": "2026-09-23T16:30:50+00:00",
+    "tree": "6f391e776f592bea8e5b9b9bd78f9579ee7bf01d"
+   },
+   "heads/master": {
+    "commit": "60b4eaa41eb08058bdc881caab846d7a16e3e444",
+    "committerDate": "2026-09-23T16:04:32+00:00",
+    "tree": "fcb93fb2bb7fb5ca68cd64d25abb6a7c484144e2"
+   }
+  },
+  "bundleHead": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
+  "fsck": {
+   "ok": true,
+   "output": ""
+  },
+  "heads": {
+   "HEAD": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
+   "refs/heads/lbx-complete-02": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
+   "refs/heads/master": "60b4eaa41eb08058bdc881caab846d7a16e3e444",
+   "refs/tags/lion-beat-core-candidate-1": "efa695b29e7442d8f978e2e8656afc87be895fe9"
+  },
+  "kind": "GIT_BUNDLE",
+  "refsMissingAfterRestore": [],
+  "refsRestored": 3,
+  "sha256": "2c0f20ee97a9a1716adafab219b9ff6e6a4171d8f819f247cd8bd0f2b2e31876",
+  "size": 7176999,
+  "tags": {
+   "lion-beat-core-candidate-1": {
+    "commit": "60b4eaa41eb08058bdc881caab846d7a16e3e444",
+    "objectType": "tag",
+    "subject": "LION BEAT CORE \u2014 FINAL CANDIDATE 1 (builder freeze). commit 60b4eaa41eb08058bdc881caab846d7a16e3e444 tree fcb93fb2bb7fb5ca68cd64d25abb6a7c484144e2. Gate GREEN 265/265 in 34 batteries; endgame 35/35; f",
+    "tagObject": "efa695b29e7442d8f978e2e8656afc87be895fe9",
+    "taggerDate": "2026-09-23T16:04:32+00:00",
+    "tree": "fcb93fb2bb7fb5ca68cd64d25abb6a7c484144e2"
+   }
+  }
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/historical/lionbeat-complete02-wip-9a5f2df.bundle",
+ "sha256": "2c0f20ee97a9a1716adafab219b9ff6e6a4171d8f819f247cd8bd0f2b2e31876",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

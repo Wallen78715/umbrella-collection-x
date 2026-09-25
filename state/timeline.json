@@ -312,12 +312,6 @@
   "what": "captain-mind@3018537: GREEN (707 tests)"
  },
  {
-  "at": "2026-09-25T20:04:06Z",
-  "event": "INTAKE_RUN",
-  "system": "*",
-  "what": "10 uploads, 4 checksum files, 7 duplicates collapsed by content"
- },
- {
   "at": "2026-09-25T20:04:10Z",
   "event": "PASSPORT_PROBE",
   "system": "MIND",
@@ -352,5 +346,11 @@
   "event": "TRACK2_SUITE_VERIFIED",
   "system": "UMBRELLA_TRACK2",
   "what": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
+ },
+ {
+  "at": "2026-09-25T21:21:54Z",
+  "event": "INTAKE_RUN",
+  "system": "*",
+  "what": "52 uploads, 4 checksum files, 11 duplicates collapsed by content"
  }
 ]

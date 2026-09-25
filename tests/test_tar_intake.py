@@ -83,6 +83,23 @@ class TarIntakeTests(unittest.TestCase):
         self.assertEqual(r["nested"]["inner.tar.gz"]["kind"], "TAR")
         self.assertEqual(r["nested"]["inner.tar.gz"]["nested"]["x.bundle"]["kind"], "GIT_BUNDLE")
 
+    def test_a_manifest_naming_absent_files_is_a_finding_but_a_mismatch_still_fails(self):
+        z = os.path.join(self.d, "pkg.zip")
+        with zipfile.ZipFile(z, "w") as zf:
+            zf.writestr("x.bundle", self.bb)
+            zf.writestr("x.bundle.sha256", "%s  x.bundle\n" % sha(self.bundle))
+            zf.writestr("evidence/session.sha256", "%s  delivered-elsewhere.pdf\n" % ("a" * 64))
+        r = run_intake(z, self.d, classification={"class": "VERIFIED"}, register=True)
+        self.assertEqual(r["hashState"], "VERIFIED_AGAINST_ANCHOR")
+        self.assertEqual(r["inspection"]["absentReferences"][0]["names"], "delivered-elsewhere.pdf")
+        bad = os.path.join(self.d, "bad.zip")
+        with zipfile.ZipFile(bad, "w") as zf:
+            zf.writestr("x.bundle", self.bb)
+            zf.writestr("x.bundle.sha256", "%s  x.bundle\n" % ("b" * 64))            # claims different bytes
+        rb = run_intake(bad, self.d, classification={"class": "VERIFIED"}, register=True)
+        self.assertNotEqual(rb.get("hashState"), "VERIFIED_AGAINST_ANCHOR")
+        self.assertTrue(any(p.startswith("CHECKSUM MISMATCH") for p in rb["problems"]))    # a mismatch still stops
+
     def test_sha256sums_lists_anchor_what_they_cover(self):
         z = os.path.join(self.d, "estate.zip")
         with zipfile.ZipFile(z, "w") as zf:

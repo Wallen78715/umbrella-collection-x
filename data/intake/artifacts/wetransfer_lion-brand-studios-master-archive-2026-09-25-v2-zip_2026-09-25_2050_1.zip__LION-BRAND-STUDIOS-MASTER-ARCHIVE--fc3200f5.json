@@ -1,0 +1,427 @@
+{
+ "artifact": "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "A/CAPABILITY-CENSUS.json",
+    "sha256": "cef8d5933354b009e94493c536bf275b9275c6d0fb156ab3df3d1082d1d51c30",
+    "size": 34632
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/KNOWN-LIMITATIONS-AND-EXTERNAL-BLOCKERS.md",
+    "sha256": "755dcf63ca68170940ad308cc2bda473b70726ae005841bfd85a246f400e4c5d",
+    "size": 8422
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/LION-BEAT-FINGERPRINT.json",
+    "sha256": "c92eec05c9e6f4829f8f704285cd0a28ec6cdb95d1c4682aa8507da6a52b31de",
+    "size": 5717
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/README-PACKAGE-A-BLIND.md",
+    "sha256": "4b2665871b23aa93dd9c3f63713434d23ce539adaeb8a381c6d795dbeae22a4d",
+    "size": 5261
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/RECOVERY.md",
+    "sha256": "cf069fbbcc87675cd2d3d217cfe72ef17234af2f010c4917c3da3b923b475f4f",
+    "size": 1603
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "A/LION-BEAT-FINGERPRINT.json",
+    "sha256": "c92eec05c9e6f4829f8f704285cd0a28ec6cdb95d1c4682aa8507da6a52b31de",
+    "size": 5717
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/README-PACKAGE-A-BLIND.md",
+    "sha256": "4b2665871b23aa93dd9c3f63713434d23ce539adaeb8a381c6d795dbeae22a4d",
+    "size": 5261
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/RECOVERY.md",
+    "sha256": "cf069fbbcc87675cd2d3d217cfe72ef17234af2f010c4917c3da3b923b475f4f",
+    "size": 1603
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/KNOWN-LIMITATIONS-AND-EXTERNAL-BLOCKERS.md",
+    "sha256": "755dcf63ca68170940ad308cc2bda473b70726ae005841bfd85a246f400e4c5d",
+    "size": 8422
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "A/lionbeat-candidate-18.bundle",
+    "sha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724",
+    "size": 22961977
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "A/CAPABILITY-CENSUS.json",
+    "sha256": "cef8d5933354b009e94493c536bf275b9275c6d0fb156ab3df3d1082d1d51c30",
+    "size": 34632
+   }
+  ],
+  "kind": "TAR",
+  "nested": {
+   "A/lionbeat-candidate-18.bundle": {
+    "branches": {
+     "heads/lbx-candidate-8-promotion": {
+      "commit": "bd2ac28766135539f8defc9c59b8bfc71080c122",
+      "committerDate": "2026-09-24T12:43:09+00:00",
+      "tree": "bf94224e5f4d09be319aa464222ded698f2e357b"
+     },
+     "heads/lbx-fullgame-01": {
+      "commit": "681dd4d1e53f7968efc4ef143df6a87b9224e1ed",
+      "committerDate": "2026-09-24T08:29:01+00:00",
+      "tree": "109ae2beb3b93b0658ced705db25e09bcda3c4e1"
+     },
+     "heads/lbx-nextgen-01": {
+      "commit": "070305e6d558cdcec6e3ce4f574e82479928f8f5",
+      "committerDate": "2026-09-24T03:56:31+00:00",
+      "tree": "aa2048d5b361a184504a6272e84753c3e929a0c0"
+     },
+     "heads/lbx-production-01": {
+      "commit": "87806961bb32542bfc1b2ab3def9b40239a47926",
+      "committerDate": "2026-09-24T08:45:04+00:00",
+      "tree": "1d82184147ba6c72645b3fab6e4f37cded91e8a0"
+     },
+     "heads/lbx-production-02": {
+      "commit": "e147f89980e60f3d0ddb8671b7678e3668a529c5",
+      "committerDate": "2026-09-24T13:08:19+00:00",
+      "tree": "c03ea328b67c3c1bfc47ba51e2e386b9e73e333b"
+     },
+     "heads/lbx-production-03": {
+      "commit": "43e9b6cb2a91654eaaa50a7eb472e8917bf5737e",
+      "committerDate": "2026-09-24T16:43:13+00:00",
+      "tree": "aa78dc48048cd1aa05d283bd5432cb655c550855"
+     },
+     "heads/lbx-production-04": {
+      "commit": "92598dbeed84f443698ba51686680ef5e719e0aa",
+      "committerDate": "2026-09-24T17:11:27+00:00",
+      "tree": "784b1a1850c1399f8907aeea22f6391ec82eb026"
+     },
+     "heads/lbx-production-05": {
+      "commit": "173f9c0629bb75cf51ca7264806693d7c3db2124",
+      "committerDate": "2026-09-24T18:02:04+00:00",
+      "tree": "094b20f13b1ae966c9fa5623eda1d10d7c91f0dd"
+     },
+     "heads/lbx-production-06": {
+      "commit": "5196bdfe75cc436eea829f6df84cb7c0df4b0b05",
+      "committerDate": "2026-09-24T18:32:48+00:00",
+      "tree": "a4e41baf609c3c34bfd299887bf838c9d34c3f6a"
+     },
+     "heads/lbx-production-07": {
+      "commit": "785a890746d98cec6211c17204a3fec638c4351e",
+      "committerDate": "2026-09-24T19:22:32+00:00",
+      "tree": "e6adca1d61770de0d44206d1c9d66fa2b55ad3cc"
+     },
+     "heads/lbx-production-08": {
+      "commit": "5780b556a033ec19e975d2bf95b6c38bd4faf735",
+      "committerDate": "2026-09-24T19:41:58+00:00",
+      "tree": "aaec4c28d5d20e844d8f3e90411a774b75d814be"
+     },
+     "heads/lbx-production-09": {
+      "commit": "2095fdff0b70f595c2551fec84430568ebb15495",
+      "committerDate": "2026-09-24T19:57:10+00:00",
+      "tree": "66d4b856e1774c829768d257574b720e30af2049"
+     },
+     "heads/lbx-production-10": {
+      "commit": "3c4b02392a9b6bfd11aafe7bed450daf7dbc6fd7",
+      "committerDate": "2026-09-24T20:57:45+00:00",
+      "tree": "aa3e808045ec027a6a2598be0513d330bfa6875f"
+     },
+     "heads/lbx-production-11": {
+      "commit": "d26484606928fbbb62a7be9a83c123996c5a04e6",
+      "committerDate": "2026-09-24T21:32:30+00:00",
+      "tree": "9cbc548f47b5605d84b818b460d2bc2c129c8488"
+     },
+     "heads/lbx-production-12": {
+      "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+      "committerDate": "2026-09-24T21:52:14+00:00",
+      "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236"
+     },
+     "heads/lbx-x-lab": {
+      "commit": "ee3e9256c012ffcd2ec93303d965dadc52ea6ca5",
+      "committerDate": "2026-09-24T04:47:45+00:00",
+      "tree": "5750d4c721fcebf9f7fc34fccd35312c74a94a7b"
+     },
+     "heads/lbx-x-lab-02": {
+      "commit": "648debbbf0050720dbcc394e5d53b905716b1200",
+      "committerDate": "2026-09-24T11:42:40+00:00",
+      "tree": "23a719ea7b701cecea18434a97adaede0c2f011e"
+     },
+     "heads/lbx-x1-promotion-01": {
+      "commit": "264486e9583a95168e681a289717da8e6430904b",
+      "committerDate": "2026-09-24T05:19:38+00:00",
+      "tree": "1465f59f56f5831b9d27b4cb58e55d469495d482"
+     }
+    },
+    "fsck": {
+     "ok": true,
+     "output": "notice: HEAD points to an unborn branch (master)"
+    },
+    "heads": {
+     "refs/heads/lbx-candidate-8-promotion": "bd2ac28766135539f8defc9c59b8bfc71080c122",
+     "refs/heads/lbx-fullgame-01": "681dd4d1e53f7968efc4ef143df6a87b9224e1ed",
+     "refs/heads/lbx-nextgen-01": "070305e6d558cdcec6e3ce4f574e82479928f8f5",
+     "refs/heads/lbx-production-01": "87806961bb32542bfc1b2ab3def9b40239a47926",
+     "refs/heads/lbx-production-02": "e147f89980e60f3d0ddb8671b7678e3668a529c5",
+     "refs/heads/lbx-production-03": "43e9b6cb2a91654eaaa50a7eb472e8917bf5737e",
+     "refs/heads/lbx-production-04": "92598dbeed84f443698ba51686680ef5e719e0aa",
+     "refs/heads/lbx-production-05": "173f9c0629bb75cf51ca7264806693d7c3db2124",
+     "refs/heads/lbx-production-06": "5196bdfe75cc436eea829f6df84cb7c0df4b0b05",
+     "refs/heads/lbx-production-07": "785a890746d98cec6211c17204a3fec638c4351e",
+     "refs/heads/lbx-production-08": "5780b556a033ec19e975d2bf95b6c38bd4faf735",
+     "refs/heads/lbx-production-09": "2095fdff0b70f595c2551fec84430568ebb15495",
+     "refs/heads/lbx-production-10": "3c4b02392a9b6bfd11aafe7bed450daf7dbc6fd7",
+     "refs/heads/lbx-production-11": "d26484606928fbbb62a7be9a83c123996c5a04e6",
+     "refs/heads/lbx-production-12": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+     "refs/heads/lbx-x-lab": "ee3e9256c012ffcd2ec93303d965dadc52ea6ca5",
+     "refs/heads/lbx-x-lab-02": "648debbbf0050720dbcc394e5d53b905716b1200",
+     "refs/heads/lbx-x1-promotion-01": "264486e9583a95168e681a289717da8e6430904b",
+     "refs/tags/lion-beat-candidate-10": "0e5017970cc079bf50feece82e7c2afcd0a8c41b",
+     "refs/tags/lion-beat-candidate-11": "a89bcdba1c9a02032d2afdba4dc3ac241f3b01ac",
+     "refs/tags/lion-beat-candidate-12": "4263f7330eef127a2785bad6011fff06852525d9",
+     "refs/tags/lion-beat-candidate-13": "7990ae1b159f6fc749c895e25f7196472da72ce6",
+     "refs/tags/lion-beat-candidate-14": "bf7e8d4dc71c7a78706c2c6fed6045ab967a52be",
+     "refs/tags/lion-beat-candidate-15": "07ad796ac757c47314ccb7223077372f06588810",
+     "refs/tags/lion-beat-candidate-16": "10f4e9da473bcc37937e3d8fee8e53256a82c75f",
+     "refs/tags/lion-beat-candidate-17": "cab6cbe0b6722cb4abd12d60867814b017b0473e",
+     "refs/tags/lion-beat-candidate-18": "a3c08039b6d34ba7d822a8bf75203fe8da59a2d3",
+     "refs/tags/lion-beat-candidate-8": "f68148f5bc1aca88fba407f266daf45dd92860cd",
+     "refs/tags/lion-beat-candidate-9": "e527a68335d9f97958972ee2acbb79996a94099a",
+     "refs/tags/lion-beat-complete-candidate-3": "d241c43800a71001a9cc83fa3e65952eda0ab6a4",
+     "refs/tags/lion-beat-complete-corebase-candidate-1": "e65a8640f627c2eaca1f38a2b4a782ced21beb2f",
+     "refs/tags/lion-beat-complete-corebase-candidate-2": "8d2bb71e5501b7c35e8b935aa3cf7f0d75318deb",
+     "refs/tags/lion-beat-core-candidate-1": "efa695b29e7442d8f978e2e8656afc87be895fe9",
+     "refs/tags/lion-beat-fullgame-candidate-7": "02ecb842d14be735f68515e2b53358b3d0725382",
+     "refs/tags/lion-beat-nextgen-candidate-1": "8fdd375c1dd5b3478d28941a11deb8d0e0b1fd1f",
+     "refs/tags/lion-beat-nextgen-candidate-2": "6ff8c39a576a00e431daab38123505146832796c",
+     "refs/tags/lion-beat-nextgen-candidate-3": "a564be2a094df7d1ea64eba8cd46712aab1c0401",
+     "refs/tags/lion-beat-nextgen-candidate-4": "34e86dab88aad60389336f4641e6234a463b3124",
+     "refs/tags/lion-beat-nextgen-candidate-5": "2022495355648e673a7cccc76debe5545b121beb",
+     "refs/tags/lion-beat-nextgen-candidate-6": "c455eb7e5ebd15442c3f3c4abd819f7369276b7f"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 40,
+    "sha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724",
+    "size": 22961977,
+    "tags": {
+     "lion-beat-candidate-10": {
+      "commit": "4154ad48d64fb8513144bfd0de1f8d3bd01c2734",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 10 \u2014 autonomous production wave 2: mission mechanics on the provisional Parts, Captain's entrance on onboarding, forged-Part-save hardening, TV-distance visual pass; builder self-a",
+      "tagObject": "0e5017970cc079bf50feece82e7c2afcd0a8c41b",
+      "taggerDate": "2026-09-24T17:10:56+00:00",
+      "tree": "83d7c3cc4ea51732616396259b5bb88419e95752"
+     },
+     "lion-beat-candidate-11": {
+      "commit": "d1bcab006d3265f077160a07aecc3931a50055f9",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 11 \u2014 production wave 3: rhythm/power on the product, Family hosting every beat, round save/recovery, replay visual, controller mapping, nine provisional missions; builder self-audi",
+      "tagObject": "a89bcdba1c9a02032d2afdba4dc3ac241f3b01ac",
+      "taggerDate": "2026-09-24T18:01:29+00:00",
+      "tree": "7999cc7379ab679f57b7690f0fbb664b2f52e144"
+     },
+     "lion-beat-candidate-12": {
+      "commit": "e0df00736a7de536357da46423711528550b55de",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 12 \u2014 production wave 4: whole trilogy playable, portable Part/round saves, offline by construction, Captain-led mission briefings; builder self-audit; independent assurance deferre",
+      "tagObject": "4263f7330eef127a2785bad6011fff06852525d9",
+      "taggerDate": "2026-09-24T18:32:17+00:00",
+      "tree": "f2c7d63d2842dbb4ab8d581748e2f0ee4654151a"
+     },
+     "lion-beat-candidate-13": {
+      "commit": "ccf3ba5e4db3b48fd7804c394d5b96b9c1fc3e43",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 13 \u2014 production wave 5: one-switch through the story, replay continuity, Tour and story pointing at each other, grown-ups' story progress; builder self-audit; independent assurance",
+      "tagObject": "7990ae1b159f6fc749c895e25f7196472da72ce6",
+      "taggerDate": "2026-09-24T19:22:01+00:00",
+      "tree": "cc104ab7b5ccd18cb00e72eab7d85d0e18c763f4"
+     },
+     "lion-beat-candidate-14": {
+      "commit": "81b39b3a8c4f064fd71754c5843419682bd33f2f",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 14 \u2014 production wave 6: write fence for progression truth under two screens, whole-family portable round trip, TV pass; builder self-audit; independent assurance deferred",
+      "tagObject": "bf7e8d4dc71c7a78706c2c6fed6045ab967a52be",
+      "taggerDate": "2026-09-24T19:41:30+00:00",
+      "tree": "b2971e46b15499fcef6a821bd20efa91a3c01ceb"
+     },
+     "lion-beat-candidate-15": {
+      "commit": "8b5bc53b6ddeac16c9ee095263b973c2de9ea65f",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 15 \u2014 production wave 7: private-mode honesty, clock-skew resilience, remove a dancer, mutator rebuild fix; builder self-audit; independent assurance deferred",
+      "tagObject": "07ad796ac757c47314ccb7223077372f06588810",
+      "taggerDate": "2026-09-24T19:56:41+00:00",
+      "tree": "ada98775ecf20989f54db302e5cffb891934a134"
+     },
+     "lion-beat-candidate-16": {
+      "commit": "8165187e6fdf4ef86ac393b5f16cbd78396e033a",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 16 \u2014 production wave 8: the Done floor (a held key can no longer dance a routine); builder self-audit; independent assurance deferred",
+      "tagObject": "10f4e9da473bcc37937e3d8fee8e53256a82c75f",
+      "taggerDate": "2026-09-24T20:57:15+00:00",
+      "tree": "01cab7ffd68b2e57a84ee1f05572158c42b86783"
+     },
+     "lion-beat-candidate-17": {
+      "commit": "eaf3e8083e1efb731c5fe6be55f3669f2bb4b833",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 17 \u2014 production wave 9: save growth measured, restore cost flat, visible save failure; builder self-audit; independent assurance deferred",
+      "tagObject": "cab6cbe0b6722cb4abd12d60867814b017b0473e",
+      "taggerDate": "2026-09-24T21:31:57+00:00",
+      "tree": "61c7c38f4226a9db0108117a6615713d576e02df"
+     },
+     "lion-beat-candidate-18": {
+      "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 18 \u2014 production wave 10: damaged saves told, kept and resolved truthfully; forged save codes refused; builder self-audit; independent assurance deferred",
+      "tagObject": "a3c08039b6d34ba7d822a8bf75203fe8da59a2d3",
+      "taggerDate": "2026-09-24T21:52:14+00:00",
+      "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236"
+     },
+     "lion-beat-candidate-8": {
+      "commit": "cc60a985f1f8e533e012803ec10daebd21f321ea",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 8 \u2014 LBX-C8: sixteen LAB systems promoted surgically from LBX-X LAB 02 by Founder authorization, integrated into the product; the 28 accessibility texts FOUNDER_REVIEW_PENDING and r",
+      "tagObject": "f68148f5bc1aca88fba407f266daf45dd92860cd",
+      "taggerDate": "2026-09-24T12:42:39+00:00",
+      "tree": "0036d1a75154815b2db4acb8665b26534c5b10ef"
+     },
+     "lion-beat-candidate-9": {
+      "commit": "f8161dbd417149ba2d03854d9608bd6730cb2670",
+      "objectType": "tag",
+      "subject": "Lion Beat Candidate 9 \u2014 autonomous production wave under the Founder's execution directive: 28 accessibility alternatives reviewed by delegation and enabled; PROVISIONAL_GAME_CANON Parts (labelled, re",
+      "tagObject": "e527a68335d9f97958972ee2acbb79996a94099a",
+      "taggerDate": "2026-09-24T16:42:37+00:00",
+      "tree": "a55cc3477eee5dec157022c1a4fcec18b091b623"
+     },
+     "lion-beat-complete-candidate-3": {
+      "commit": "68ee95f81d76bd9af4bf084ccd6821f44a581596",
+      "objectType": "tag",
+      "subject": "LION BEAT \u2014 COMPLETE CANDIDATE 3 (builder freeze; LBX-COMPLETE-02 final build closure). commit 68ee95f81d76bd9af4bf084ccd6821f44a581596 tree ffc8ddad383d9420b002637045a6bb0bb8568018 files 121. The fir",
+      "tagObject": "d241c43800a71001a9cc83fa3e65952eda0ab6a4",
+      "taggerDate": "2026-09-23T17:50:17+00:00",
+      "tree": "ffc8ddad383d9420b002637045a6bb0bb8568018"
+     },
+     "lion-beat-complete-corebase-candidate-1": {
+      "commit": "60267084a82383a228705d8d5ce4a20ea11e7532",
+      "objectType": "tag",
+      "subject": "LION BEAT \u2014 COMPLETE (CORE-BASE) CANDIDATE 1 (builder freeze). commit 60267084a82383a228705d8d5ce4a20ea11e7532 tree 5d492c1c180c9e08134ccc4a93ed2e31cf40a911 files 119. Line lbx-complete-02-from-core, ",
+      "tagObject": "e65a8640f627c2eaca1f38a2b4a782ced21beb2f",
+      "taggerDate": "2026-09-23T17:30:05+00:00",
+      "tree": "5d492c1c180c9e08134ccc4a93ed2e31cf40a911"
+     },
+     "lion-beat-complete-corebase-candidate-2": {
+      "commit": "aea82294701925e51bd5b191e08e064ab51f21e3",
+      "objectType": "tag",
+      "subject": "LION BEAT \u2014 COMPLETE (CORE-BASE) CANDIDATE 2 (builder freeze). commit aea82294701925e51bd5b191e08e064ab51f21e3 tree 1d43769418cac7b800ea7ba25e36470018f6d4ef files 119. Supersedes lion-beat-complete-co",
+      "tagObject": "8d2bb71e5501b7c35e8b935aa3cf7f0d75318deb",
+      "taggerDate": "2026-09-23T17:33:09+00:00",
+      "tree": "1d43769418cac7b800ea7ba25e36470018f6d4ef"
+     },
+     "lion-beat-core-candidate-1": {
+      "commit": "60b4eaa41eb08058bdc881caab846d7a16e3e444",
+      "objectType": "tag",
+      "subject": "LION BEAT CORE \u2014 FINAL CANDIDATE 1 (builder freeze). commit 60b4eaa41eb08058bdc881caab846d7a16e3e444 tree fcb93fb2bb7fb5ca68cd64d25abb6a7c484144e2. Gate GREEN 265/265 in 34 batteries; endgame 35/35; f",
+      "tagObject": "efa695b29e7442d8f978e2e8656afc87be895fe9",
+      "taggerDate": "2026-09-23T16:04:32+00:00",
+      "tree": "fcb93fb2bb7fb5ca68cd64d25abb6a7c484144e2"
+     },
+     "lion-beat-fullgame-candidate-7": {
+      "commit": "ecc67c3973cfb0d33771b6022ad9d4a5e169db9f",
+      "objectType": "tag",
+      "subject": "Lion Beat full-game Candidate 7 \u2014 LBX-FULLGAME-01: everything locally buildable implemented, integrated, tested and packaged; external items truthfully unconnected; builder self-audit; independent ass",
+      "tagObject": "02ecb842d14be735f68515e2b53358b3d0725382",
+      "taggerDate": "2026-09-24T08:28:32+00:00",
+      "tree": "1bd0fba3472399a1c40c554006477bc2fa378924"
+     },
+     "lion-beat-nextgen-candidate-1": {
+      "commit": "6c058d6a1853f354aee96e8f3d22970886e5879d",
+      "objectType": "tag",
+      "subject": "LBX-NEXTGEN-01 Candidate 1 \u2014 software candidate. Evidence commit 6da16b2; this tag is its documents-only child. Independent assurance: DEFERRED BY FOUNDER \u2014 NOT YET PERFORMED.",
+      "tagObject": "8fdd375c1dd5b3478d28941a11deb8d0e0b1fd1f",
+      "taggerDate": "2026-09-24T00:57:18+00:00",
+      "tree": "352d439cee82256efe2fd337f0c8f96ae0f3b217"
+     },
+     "lion-beat-nextgen-candidate-2": {
+      "commit": "8a331d907a79ceda0f0863560b4014c481efb91b",
+      "objectType": "tag",
+      "subject": "Lion Beat NEXTGEN Candidate 2 \u2014 localization closure, truthful scaffolds (rewards schema, shared-universe spec, Paws safety notes, console checklist), decision brief with the architect's rulings PROPO",
+      "tagObject": "6ff8c39a576a00e431daab38123505146832796c",
+      "taggerDate": "2026-09-24T02:22:16+00:00",
+      "tree": "b34b6d1c298e3eff57460b677f79590cf986ef7b"
+     },
+     "lion-beat-nextgen-candidate-3": {
+      "commit": "e8d07b393cb73b3b970557e95b62f5f04183a795",
+      "objectType": "tag",
+      "subject": "Lion Beat NEXTGEN Candidate 3 \u2014 single-writer guard; localization closed on the page (attributes, engine surface, leak detector); builder self-audit, independent assurance deferred by Founder",
+      "tagObject": "a564be2a094df7d1ea64eba8cd46712aab1c0401",
+      "taggerDate": "2026-09-24T03:17:33+00:00",
+      "tree": "81b24431aa312a5ab39ef912ae4cd134a2a7a95b"
+     },
+     "lion-beat-nextgen-candidate-4": {
+      "commit": "4ad0395c7a93ff0216f0f2043d204cf20cf4fa35",
+      "objectType": "tag",
+      "subject": "Lion Beat NEXTGEN Candidate 4 \u2014 guard wiring covered by pure verdicts; legacy page raised as D12; internally executable queue empty; builder self-audit, independent assurance deferred by Founder",
+      "tagObject": "34e86dab88aad60389336f4641e6234a463b3124",
+      "taggerDate": "2026-09-24T03:43:26+00:00",
+      "tree": "86fe2d67e9f93f7c7ea9e93c6535e424bb8b2e8b"
+     },
+     "lion-beat-nextgen-candidate-5": {
+      "commit": "392f7e6f97585620cc8230b6683e6aff6679a042",
+      "objectType": "tag",
+      "subject": "Lion Beat NEXTGEN Candidate 5 \u2014 controlled descendant of Candidate 4: X1-F01 repaired; one-switch play promoted from LAB X1 (Founder decision); builder self-audit, independent assurance not yet perfor",
+      "tagObject": "2022495355648e673a7cccc76debe5545b121beb",
+      "taggerDate": "2026-09-24T05:00:59+00:00",
+      "tree": "7c29e33fc944c5fbe0b14021440d2b2c4cd20f10"
+     },
+     "lion-beat-nextgen-candidate-6": {
+      "commit": "2252afb78265e9b7e22b27c8a4313902fd34cd25",
+      "objectType": "tag",
+      "subject": "Lion Beat NEXTGEN Candidate 6 \u2014 decision closure (D2 sequential progression, D13 split grown-ups surface; D5\u2013D12 recorded); descendant of Candidate 5; the object for independent assurance (D7); builde",
+      "tagObject": "c455eb7e5ebd15442c3f3c4abd819f7369276b7f",
+      "taggerDate": "2026-09-24T05:19:13+00:00",
+      "tree": "52ba4639b11b521d08df94a728aa9918c1d8dd84"
+     }
+    }
+   }
+  },
+  "sha256": "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0",
+  "sidecars": [],
+  "size": 22925578,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/recovered-from-incomplete-transport/candidate-18-intake/LION-BEAT-C18-PACKAGE-A-BLIND.tar.gz",
+ "sha256": "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

@@ -1,0 +1,216 @@
+{
+ "artifact": "668402e2d65737beafbde64b13d0a66fcf6da11374a9930b9a2de8947f336df8.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "00-portfolio-overview.docx",
+    "sha256": "280e2a2f8b7b8def58a8c72dd84b2456208351d6707dc28b845bb7a673034bec",
+    "size": 11464
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "01-hollywood-zero.docx",
+    "sha256": "ee5add2c26d6bdf23360fbe11c2c85185030a383fa9caabfe5291e00aa3bbf5e",
+    "size": 11492
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "02-umbrella.docx",
+    "sha256": "aba03d128b413145c72595299befd4cc7db2183573b3244f1f62e8409c9c2207",
+    "size": 10320
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "03-whiteboxx.docx",
+    "sha256": "d99200c52b106e2217afa97a67852d3790995a833a879218cf919b409b455c33",
+    "size": 11571
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "04-captain-mind.docx",
+    "sha256": "ecbb72233cae9dfda18b603f5acf1d9318107d14c7ad7bd78e88b12b419e6af3",
+    "size": 10406
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "05-captain-hq-ops.docx",
+    "sha256": "09df75addc6acb14157a8f495533d9b890d8c46a8bd9ff2095eaf67dc21228ec",
+    "size": 9779
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "06-commander-vault.docx",
+    "sha256": "50551062bc4e2a0c81955fe5b2088a564682c533976e8493591d2df7f5832763",
+    "size": 9891
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "07-lion-empire.docx",
+    "sha256": "94e40a8c1dbcaecb464a8eb3c772062a6e8d2455820259b456b9f096893925c5",
+    "size": 9821
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "08-lion-land.docx",
+    "sha256": "8eda76dbfb2e5bf623bbf72b086fbbe742d016e0885efd4bfc83b793a4358945",
+    "size": 10978
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "09-lion-beat.docx",
+    "sha256": "6a52d9e46bf11af1c698bf7e1f804c30fe7595797298dd9eae79c256a3518c31",
+    "size": 10960
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "10-cyberkidz.docx",
+    "sha256": "e4ca0f40ff744c8023b730307286def7d867aebd810886933b50530d236484ad",
+    "size": 10812
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "11-healthkidz.docx",
+    "sha256": "a493c29bc5d6ea99b07d125b2ce519feb457f10f331a62d60cb34c24bc492d94",
+    "size": 11238
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "12-heartaid.docx",
+    "sha256": "29055342673c96ae42056ec3973e7b618128961866b746f2e2101a78dd4c6bb9",
+    "size": 10693
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "13-brightlight.docx",
+    "sha256": "53552ab38110db266b221ea627afb32644dad210edb12a4992f4bff27f0558e2",
+    "size": 10153
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "14-work-bible.docx",
+    "sha256": "cef07e27578812c148674cab5943f8e60612d60be773713191d7563957ca42fe",
+    "size": 10923
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "00-portfolio-overview.docx",
+    "sha256": "280e2a2f8b7b8def58a8c72dd84b2456208351d6707dc28b845bb7a673034bec",
+    "size": 11464
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "01-hollywood-zero.docx",
+    "sha256": "ee5add2c26d6bdf23360fbe11c2c85185030a383fa9caabfe5291e00aa3bbf5e",
+    "size": 11492
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "02-umbrella.docx",
+    "sha256": "aba03d128b413145c72595299befd4cc7db2183573b3244f1f62e8409c9c2207",
+    "size": 10320
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "03-whiteboxx.docx",
+    "sha256": "d99200c52b106e2217afa97a67852d3790995a833a879218cf919b409b455c33",
+    "size": 11571
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "04-captain-mind.docx",
+    "sha256": "ecbb72233cae9dfda18b603f5acf1d9318107d14c7ad7bd78e88b12b419e6af3",
+    "size": 10406
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "05-captain-hq-ops.docx",
+    "sha256": "09df75addc6acb14157a8f495533d9b890d8c46a8bd9ff2095eaf67dc21228ec",
+    "size": 9779
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "06-commander-vault.docx",
+    "sha256": "50551062bc4e2a0c81955fe5b2088a564682c533976e8493591d2df7f5832763",
+    "size": 9891
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "07-lion-empire.docx",
+    "sha256": "94e40a8c1dbcaecb464a8eb3c772062a6e8d2455820259b456b9f096893925c5",
+    "size": 9821
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "08-lion-land.docx",
+    "sha256": "8eda76dbfb2e5bf623bbf72b086fbbe742d016e0885efd4bfc83b793a4358945",
+    "size": 10978
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "09-lion-beat.docx",
+    "sha256": "6a52d9e46bf11af1c698bf7e1f804c30fe7595797298dd9eae79c256a3518c31",
+    "size": 10960
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "10-cyberkidz.docx",
+    "sha256": "e4ca0f40ff744c8023b730307286def7d867aebd810886933b50530d236484ad",
+    "size": 10812
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "11-healthkidz.docx",
+    "sha256": "a493c29bc5d6ea99b07d125b2ce519feb457f10f331a62d60cb34c24bc492d94",
+    "size": 11238
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "12-heartaid.docx",
+    "sha256": "29055342673c96ae42056ec3973e7b618128961866b746f2e2101a78dd4c6bb9",
+    "size": 10693
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "13-brightlight.docx",
+    "sha256": "53552ab38110db266b221ea627afb32644dad210edb12a4992f4bff27f0558e2",
+    "size": 10153
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "14-work-bible.docx",
+    "sha256": "cef07e27578812c148674cab5943f8e60612d60be773713191d7563957ca42fe",
+    "size": 10923
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {},
+  "sha256": "668402e2d65737beafbde64b13d0a66fcf6da11374a9930b9a2de8947f336df8",
+  "sidecars": [],
+  "size": 131833,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/LION-BRAND-PORTFOLIO-DOSSIER.zip",
+ "sha256": "668402e2d65737beafbde64b13d0a66fcf6da11374a9930b9a2de8947f336df8",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

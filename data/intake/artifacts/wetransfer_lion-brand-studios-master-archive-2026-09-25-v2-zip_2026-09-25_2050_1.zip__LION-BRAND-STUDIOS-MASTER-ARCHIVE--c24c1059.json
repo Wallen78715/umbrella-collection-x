@@ -1,0 +1,1070 @@
+{
+ "artifact": "17ffd2a4f5451f2b0b321887e7c1f4d8d7bd44d725a200b9ec36f1acc92acb2f.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/MASTER-CAPABILITY-CENSUS.json",
+    "sha256": "49eef99f5ece0a70ee5de9a208e512da75596931d3dcb331d57c03838e322673",
+    "size": 21866
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/MASTER-CAPABILITY-CENSUS.md",
+    "sha256": "571b1aee46b49c6c81df01b7b32ce8596b0bb14dfcd7441f4779e5f17753333f",
+    "size": 5696
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/MASTER-POST-FREEZE-QUEUES.md",
+    "sha256": "6c20597cfd01cbf4bcebf10dabc676e7c8b6137fa03288a80791db228bde8040",
+    "size": 19368
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/PORTFOLIO-CENSUS-MAP.html",
+    "sha256": "1a0baba6b005f26d62fc80ae886d48fa2316ea606d69edafe7b377c12949dc79",
+    "size": 14397
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/README.md",
+    "sha256": "595ec71fae9958805e9b9cb8c90f5f77e120b9fcfab53dc9737f8c626adf6ce9",
+    "size": 1592
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/BLOCKED-EXTERNAL.md",
+    "sha256": "4626c603ee5dfc327ab9847f865b0cdbe336f1d9d3fa578bbacfa8181dc56d74",
+    "size": 2250
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/CONNECTIVITY-ENVIRONMENT-REALITY.md",
+    "sha256": "ebd7e25c834ba75feca68c543dff94b2211f60371903eed3d51fb225a1de2375",
+    "size": 2650
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/DISPROVE-REPORT.md",
+    "sha256": "6cffafd13cdcec3dc9429b3045a2a2508aa123b886df562106ce7bbb0fb7e928",
+    "size": 12556
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/EVIDENCE-INDEX.md",
+    "sha256": "119c1445b11995c2f17073a65d345e9b753da03d8cd6ab78ce565a1d9d6dc682",
+    "size": 3303
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CK-DEFECT-LOG.md",
+    "sha256": "0fc82df0e484f8a6abeaff7706bc8fc1e188f7a4eac6763c723b0ddf544688fd",
+    "size": 41324
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CK-HARDEN-02-KNOWN-LIMITATIONS.md",
+    "sha256": "6977db02307f2cab2481cdc12eea3e5b6d0fd39174f217c0920f4cb875157c4a",
+    "size": 2032
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-DATA-INVENTORY.json",
+    "sha256": "98d0d3c5eeab5d93927c961869ffa0ef04d17ee7ab4483b5b8698e34e006d0fd",
+    "size": 3013
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-V1-ACTIVATION-CHECKLIST.md",
+    "sha256": "3151c68696328fba2cb274ece13e47914e13dab022fe35ce4a628708106cdc6e",
+    "size": 1744
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-V1-DEPLOYMENT-PACK.md",
+    "sha256": "0710313d7a065501818ba10b547a836c98d1a3f957d70ab47dda59938151d369",
+    "size": 1708
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-V1-KNOWN-GAPS.md",
+    "sha256": "aca3d4813d1a93996276df3619aa0decd6ea046f5c981a05e166132354d31ff5",
+    "size": 3239
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/REVIEW-PACKAGE.md",
+    "sha256": "d2507fe383df37fd704fce8f5e1b1c0d11adde0fbef9358e26eebde61c897829",
+    "size": 5748
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/RECOVERY-MANIFEST.json",
+    "sha256": "e16ee4927cc860cb3a94425167c500efa63003dd70317195749f37169410085a",
+    "size": 8985
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/RECOVERY-SUPERSESSION.md",
+    "sha256": "60eabf8b85c43eac1534cd87c4ceb2650fe6c78f2f6cc7709179bd5167d6e850",
+    "size": 3392
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/START-HERE.md",
+    "sha256": "ecb6c861808f3195c038130841de5d111012f1d3ef3c2bdd2e169b48142f5056",
+    "size": 3648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/handoff-manifest.txt",
+    "sha256": "63e98388a0fec5ee57db1c21382a0b08b9acbb18279cbab64c6e1ede400fddf2",
+    "size": 2483
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/HZ-ADJ-bc4c5a3-REPORT.md",
+    "sha256": "597317b6520a29c0eeb3185d8dc635769603808e513bd73410c5fda3241ac34a",
+    "size": 9676
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/MANIFEST-93876c0.md",
+    "sha256": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+    "size": 4106
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/PROVENANCE-1d37b89.md",
+    "sha256": "48e95af40e77d6e55b23bfbba70733c7cd399031509e7dd4027eafebcbfd512f",
+    "size": 2395
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/RELEASE-TRUTH-84f4541.md",
+    "sha256": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+    "size": 2602
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/RELEASE-TRUTH-93876c0.md",
+    "sha256": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+    "size": 3754
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/FREEZE-DECLARATION.txt",
+    "sha256": "d6f27caa5b3b6f1ef445f8f227b2913ba345c16ba13c176893379dbdc4bc02ca",
+    "size": 2045
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/HZ-FRONTIER-001-CONTINUATION.md",
+    "sha256": "ce8072e0c1532ebaad282d61f39d41c625c60fe19f8c771ec4db7c9351625c1f",
+    "size": 5656
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/POST-FREEZE-QUEUE.md",
+    "sha256": "5e4178c3c5af112bb1d1b3ff109a27af331e95d4bcc01fa19bb88e94f882441c",
+    "size": 2621
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/PRESERVATION-GUIDE.md",
+    "sha256": "f3910335959ea8b9c7bc34b9048ca49c78068672d0b7ff9ceb4eb7e0fbc2e88c",
+    "size": 2159
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/REVIEW-INSTRUCTIONS.md",
+    "sha256": "62670d2842f824106cfed282645d0cb94cfe7e02cc984430a19a02760466919f",
+    "size": 5888
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/CAPABILITY-CENSUS.json",
+    "sha256": "cef8d5933354b009e94493c536bf275b9275c6d0fb156ab3df3d1082d1d51c30",
+    "size": 34632
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/KNOWN-LIMITATIONS-AND-EXTERNAL-BLOCKERS.md",
+    "sha256": "755dcf63ca68170940ad308cc2bda473b70726ae005841bfd85a246f400e4c5d",
+    "size": 8422
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/README-PACKAGE-A-BLIND.md",
+    "sha256": "4b2665871b23aa93dd9c3f63713434d23ce539adaeb8a381c6d795dbeae22a4d",
+    "size": 5261
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/RECOVERY.md",
+    "sha256": "cf069fbbcc87675cd2d3d217cfe72ef17234af2f010c4917c3da3b923b475f4f",
+    "size": 1603
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/ASSET-ESTATE-INDEX.md",
+    "sha256": "e809fe9e08ad5a07568ed9a93f5a0f60081c243a8384649465d44269dd018974",
+    "size": 3411
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/CLAIM-REGISTER.md",
+    "sha256": "6d85070009904d32541ff013c7421526e49ea20391660dfdaf0c8202ac5d5aff",
+    "size": 1587
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/COMPOSITION-MANIFEST.json",
+    "sha256": "c04f5a9b4b697a700a909bbb7c8d5cef0f5fe93e40cbdb41baa9c30a58a714db",
+    "size": 3867
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/EXTERNAL-DEPENDENCY-REGISTER.md",
+    "sha256": "343d0b112011054c0f9b5bf0c8cd205d65e22a47d8c1829f3539d6bd12705594",
+    "size": 2779
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/FOUNDER-MASTER-BOOK.md",
+    "sha256": "a3cace1bf73ff2edbf6a913b46918924adfa0ea4880af86946b1aa03f36e897d",
+    "size": 4013
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/INDEPENDENT-REVIEW-PACKAGE.md",
+    "sha256": "a48a8c7b557ba9887dc9020cceebff0f14273ac70beacbad1fe93511d5cb33fa",
+    "size": 1367
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/POST-FREEZE-QUEUE.md",
+    "sha256": "cbbfd46428c5f06cd99e3003aeded253e20b0603bb7b99938e5c4c34456d0c9c",
+    "size": 1557
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/CAPABILITY-REGISTRY.md",
+    "sha256": "b6673ec50e11ca4075fdb5d46c37ae23b724720d97760cc3eff2c4192bcdd599",
+    "size": 6310
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/DEPLOYMENT-TRUTH-MATRIX.md",
+    "sha256": "1314b2aa3320c1d78b5bbe9e42495dd6243f672e5e4ea7813db5d7385061b3dd",
+    "size": 2360
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/FUTURE-CONTRACTS.md",
+    "sha256": "52bf2a8f658c7e4051bd4344d0ef7bd3bad67bd6721a8c0c7de4d47eae0f59d3",
+    "size": 1945
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/LIMITATIONS.md",
+    "sha256": "3cd56532ade48ea491a6ade11e36ddb9057345852d0bdece923db3bf10ac6a1a",
+    "size": 18514
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/PRIVACY-CENSUS.md",
+    "sha256": "75f5918ab8bcda730aa940bad4a540e234339e43da58e9a959606013864ead58",
+    "size": 2791
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/manifest-capabilities.json",
+    "sha256": "b3c987234c681c01866271dad196960e0a43f7928f35fed04d2374284451a0d0",
+    "size": 2792
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/manifest-dependencies.json",
+    "sha256": "22dda6eed16627cab2954365c3cdc9f73ae0089c86935df0738ac2fe9eeec9e3",
+    "size": 990
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/00_INDEX.json",
+    "sha256": "dab7bc900ba36052e0a9bd803f74092aaf21c9f7da68e02c124b4dfa0fd9ffae",
+    "size": 5555
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/CLAIM-REGISTER.json",
+    "sha256": "83b4c340ad76f80cab09fbbb14fbfa98f973167f00c7c6ba38515cde7b66c37a",
+    "size": 4325
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/COMPLETION-CENSUS.json",
+    "sha256": "70450866d1c59c52958d45385e7e68df358a0ef347fcf86ad3217c02307081e0",
+    "size": 7511
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/EXTERNAL-DEPENDENCY-REGISTER.json",
+    "sha256": "486709cac35a306053e96a0f53986c49e19ffa1815a99df3d928c7b7838361dd",
+    "size": 3393
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/PRODUCT-CANON.json",
+    "sha256": "3dc58e55fc5e5857d75c2e1576ee3431a4383211c99626c05dd5bd6fc82f8e5d",
+    "size": 2909
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/WHITEBOXX-CANONICAL-INDEX.json",
+    "sha256": "14d8281f8268a9ba5e07a0ca8f30f296b0a4e906672322b04c11ef99dbd395c8",
+    "size": 18126
+   }
+  ],
+  "entries": [
+   {
+    "kind": "CHECKSUM",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "sha256": "6f4d559d42e7e29fccc8914b19a79110893d0aeb3b268f75b20b967970bf2200",
+    "size": 6004
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/README.md",
+    "sha256": "595ec71fae9958805e9b9cb8c90f5f77e120b9fcfab53dc9737f8c626adf6ce9",
+    "size": 1592
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/MASTER-POST-FREEZE-QUEUES.md",
+    "sha256": "6c20597cfd01cbf4bcebf10dabc676e7c8b6137fa03288a80791db228bde8040",
+    "size": 19368
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/MASTER-CAPABILITY-CENSUS.json",
+    "sha256": "49eef99f5ece0a70ee5de9a208e512da75596931d3dcb331d57c03838e322673",
+    "size": 21866
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/00_INDEX.json",
+    "sha256": "dab7bc900ba36052e0a9bd803f74092aaf21c9f7da68e02c124b4dfa0fd9ffae",
+    "size": 5555
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/COMPLETION-CENSUS.json",
+    "sha256": "70450866d1c59c52958d45385e7e68df358a0ef347fcf86ad3217c02307081e0",
+    "size": 7511
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/CLAIM-REGISTER.json",
+    "sha256": "83b4c340ad76f80cab09fbbb14fbfa98f973167f00c7c6ba38515cde7b66c37a",
+    "size": 4325
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/PRODUCT-CANON.json",
+    "sha256": "3dc58e55fc5e5857d75c2e1576ee3431a4383211c99626c05dd5bd6fc82f8e5d",
+    "size": 2909
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/EXTERNAL-DEPENDENCY-REGISTER.json",
+    "sha256": "486709cac35a306053e96a0f53986c49e19ffa1815a99df3d928c7b7838361dd",
+    "size": 3393
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/whiteboxx/WHITEBOXX-CANONICAL-INDEX.json",
+    "sha256": "14d8281f8268a9ba5e07a0ca8f30f296b0a4e906672322b04c11ef99dbd395c8",
+    "size": 18126
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-V1-KNOWN-GAPS.md",
+    "sha256": "aca3d4813d1a93996276df3619aa0decd6ea046f5c981a05e166132354d31ff5",
+    "size": 3239
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/REVIEW-PACKAGE.md",
+    "sha256": "d2507fe383df37fd704fce8f5e1b1c0d11adde0fbef9358e26eebde61c897829",
+    "size": 5748
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CK-DEFECT-LOG.md",
+    "sha256": "0fc82df0e484f8a6abeaff7706bc8fc1e188f7a4eac6763c723b0ddf544688fd",
+    "size": 41324
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CK-HARDEN-02-KNOWN-LIMITATIONS.md",
+    "sha256": "6977db02307f2cab2481cdc12eea3e5b6d0fd39174f217c0920f4cb875157c4a",
+    "size": 2032
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-V1-ACTIVATION-CHECKLIST.md",
+    "sha256": "3151c68696328fba2cb274ece13e47914e13dab022fe35ce4a628708106cdc6e",
+    "size": 1744
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-V1-DEPLOYMENT-PACK.md",
+    "sha256": "0710313d7a065501818ba10b547a836c98d1a3f957d70ab47dda59938151d369",
+    "size": 1708
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/cyberkidz/CYBERKIDZ-DATA-INVENTORY.json",
+    "sha256": "98d0d3c5eeab5d93927c961869ffa0ef04d17ee7ab4483b5b8698e34e006d0fd",
+    "size": 3013
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/CONNECTIVITY-ENVIRONMENT-REALITY.md",
+    "sha256": "ebd7e25c834ba75feca68c543dff94b2211f60371903eed3d51fb225a1de2375",
+    "size": 2650
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/DISPROVE-REPORT.md",
+    "sha256": "6cffafd13cdcec3dc9429b3045a2a2508aa123b886df562106ce7bbb0fb7e928",
+    "size": 12556
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/BLOCKED-EXTERNAL.md",
+    "sha256": "4626c603ee5dfc327ab9847f865b0cdbe336f1d9d3fa578bbacfa8181dc56d74",
+    "size": 2250
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/captain-universe-monorepo/EVIDENCE-INDEX.md",
+    "sha256": "119c1445b11995c2f17073a65d345e9b753da03d8cd6ab78ce565a1d9d6dc682",
+    "size": 3303
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/manifest-dependencies.json",
+    "sha256": "22dda6eed16627cab2954365c3cdc9f73ae0089c86935df0738ac2fe9eeec9e3",
+    "size": 990
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/FUTURE-CONTRACTS.md",
+    "sha256": "52bf2a8f658c7e4051bd4344d0ef7bd3bad67bd6721a8c0c7de4d47eae0f59d3",
+    "size": 1945
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/DEPLOYMENT-TRUTH-MATRIX.md",
+    "sha256": "1314b2aa3320c1d78b5bbe9e42495dd6243f672e5e4ea7813db5d7385061b3dd",
+    "size": 2360
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/PRIVACY-CENSUS.md",
+    "sha256": "75f5918ab8bcda730aa940bad4a540e234339e43da58e9a959606013864ead58",
+    "size": 2791
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/manifest-capabilities.json",
+    "sha256": "b3c987234c681c01866271dad196960e0a43f7928f35fed04d2374284451a0d0",
+    "size": 2792
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/LIMITATIONS.md",
+    "sha256": "3cd56532ade48ea491a6ade11e36ddb9057345852d0bdece923db3bf10ac6a1a",
+    "size": 18514
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-land/CAPABILITY-REGISTRY.md",
+    "sha256": "b6673ec50e11ca4075fdb5d46c37ae23b724720d97760cc3eff2c4192bcdd599",
+    "size": 6310
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/handoff-manifest.txt",
+    "sha256": "63e98388a0fec5ee57db1c21382a0b08b9acbb18279cbab64c6e1ede400fddf2",
+    "size": 2483
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/START-HERE.md",
+    "sha256": "ecb6c861808f3195c038130841de5d111012f1d3ef3c2bdd2e169b48142f5056",
+    "size": 3648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/RECOVERY-MANIFEST.json",
+    "sha256": "e16ee4927cc860cb3a94425167c500efa63003dd70317195749f37169410085a",
+    "size": 8985
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/healthkidz/RECOVERY-SUPERSESSION.md",
+    "sha256": "60eabf8b85c43eac1534cd87c4ceb2650fe6c78f2f6cc7709179bd5167d6e850",
+    "size": 3392
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/FOUNDER-MASTER-BOOK.md",
+    "sha256": "a3cace1bf73ff2edbf6a913b46918924adfa0ea4880af86946b1aa03f36e897d",
+    "size": 4013
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/ASSET-ESTATE-INDEX.md",
+    "sha256": "e809fe9e08ad5a07568ed9a93f5a0f60081c243a8384649465d44269dd018974",
+    "size": 3411
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/EXTERNAL-DEPENDENCY-REGISTER.md",
+    "sha256": "343d0b112011054c0f9b5bf0c8cd205d65e22a47d8c1829f3539d6bd12705594",
+    "size": 2779
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/COMPOSITION-MANIFEST.json",
+    "sha256": "c04f5a9b4b697a700a909bbb7c8d5cef0f5fe93e40cbdb41baa9c30a58a714db",
+    "size": 3867
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/INDEPENDENT-REVIEW-PACKAGE.md",
+    "sha256": "a48a8c7b557ba9887dc9020cceebff0f14273ac70beacbad1fe93511d5cb33fa",
+    "size": 1367
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/CLAIM-REGISTER.md",
+    "sha256": "6d85070009904d32541ff013c7421526e49ea20391660dfdaf0c8202ac5d5aff",
+    "size": 1587
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-empire-core/POST-FREEZE-QUEUE.md",
+    "sha256": "cbbfd46428c5f06cd99e3003aeded253e20b0603bb7b99938e5c4c34456d0c9c",
+    "size": 1557
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/HZ-FRONTIER-001-CONTINUATION.md",
+    "sha256": "ce8072e0c1532ebaad282d61f39d41c625c60fe19f8c771ec4db7c9351625c1f",
+    "size": 5656
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/PRESERVATION-GUIDE.md",
+    "sha256": "f3910335959ea8b9c7bc34b9048ca49c78068672d0b7ff9ceb4eb7e0fbc2e88c",
+    "size": 2159
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/FREEZE-DECLARATION.txt",
+    "sha256": "d6f27caa5b3b6f1ef445f8f227b2913ba345c16ba13c176893379dbdc4bc02ca",
+    "size": 2045
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/POST-FREEZE-QUEUE.md",
+    "sha256": "5e4178c3c5af112bb1d1b3ff109a27af331e95d4bcc01fa19bb88e94f882441c",
+    "size": 2621
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-v1/REVIEW-INSTRUCTIONS.md",
+    "sha256": "62670d2842f824106cfed282645d0cb94cfe7e02cc984430a19a02760466919f",
+    "size": 5888
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/README-PACKAGE-A-BLIND.md",
+    "sha256": "4b2665871b23aa93dd9c3f63713434d23ce539adaeb8a381c6d795dbeae22a4d",
+    "size": 5261
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/RECOVERY.md",
+    "sha256": "cf069fbbcc87675cd2d3d217cfe72ef17234af2f010c4917c3da3b923b475f4f",
+    "size": 1603
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/KNOWN-LIMITATIONS-AND-EXTERNAL-BLOCKERS.md",
+    "sha256": "755dcf63ca68170940ad308cc2bda473b70726ae005841bfd85a246f400e4c5d",
+    "size": 8422
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/lion-beat/CAPABILITY-CENSUS.json",
+    "sha256": "cef8d5933354b009e94493c536bf275b9275c6d0fb156ab3df3d1082d1d51c30",
+    "size": 34632
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/RELEASE-TRUTH-84f4541.md",
+    "sha256": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+    "size": 2602
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/RELEASE-TRUTH-93876c0.md",
+    "sha256": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+    "size": 3754
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/MANIFEST-93876c0.md",
+    "sha256": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+    "size": 4106
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/HZ-ADJ-bc4c5a3-REPORT.md",
+    "sha256": "597317b6520a29c0eeb3185d8dc635769603808e513bd73410c5fda3241ac34a",
+    "size": 9676
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/sources/hollywood-zero-mega-020-line/PROVENANCE-1d37b89.md",
+    "sha256": "48e95af40e77d6e55b23bfbba70733c7cd399031509e7dd4027eafebcbfd512f",
+    "size": 2395
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/PORTFOLIO-CENSUS-MAP.html",
+    "sha256": "1a0baba6b005f26d62fc80ae886d48fa2316ea606d69edafe7b377c12949dc79",
+    "size": 14397
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/MASTER-CAPABILITY-CENSUS.md",
+    "sha256": "571b1aee46b49c6c81df01b7b32ce8596b0bb14dfcd7441f4779e5f17753333f",
+    "size": 5696
+   }
+  ],
+  "kind": "TAR",
+  "nested": {},
+  "sha256": "17ffd2a4f5451f2b0b321887e7c1f4d8d7bd44d725a200b9ec36f1acc92acb2f",
+  "sidecars": [
+   {
+    "claimed": "49eef99f5ece0a70ee5de9a208e512da75596931d3dcb331d57c03838e322673",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-CAPABILITY-CENSUS.json"
+   },
+   {
+    "claimed": "571b1aee46b49c6c81df01b7b32ce8596b0bb14dfcd7441f4779e5f17753333f",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-CAPABILITY-CENSUS.md"
+   },
+   {
+    "claimed": "6c20597cfd01cbf4bcebf10dabc676e7c8b6137fa03288a80791db228bde8040",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-POST-FREEZE-QUEUES.md"
+   },
+   {
+    "claimed": "1a0baba6b005f26d62fc80ae886d48fa2316ea606d69edafe7b377c12949dc79",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-CENSUS-MAP.html"
+   },
+   {
+    "claimed": "595ec71fae9958805e9b9cb8c90f5f77e120b9fcfab53dc9737f8c626adf6ce9",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "README.md"
+   },
+   {
+    "claimed": "4626c603ee5dfc327ab9847f865b0cdbe336f1d9d3fa578bbacfa8181dc56d74",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "BLOCKED-EXTERNAL.md"
+   },
+   {
+    "claimed": "ebd7e25c834ba75feca68c543dff94b2211f60371903eed3d51fb225a1de2375",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CONNECTIVITY-ENVIRONMENT-REALITY.md"
+   },
+   {
+    "claimed": "6cffafd13cdcec3dc9429b3045a2a2508aa123b886df562106ce7bbb0fb7e928",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "DISPROVE-REPORT.md"
+   },
+   {
+    "claimed": "119c1445b11995c2f17073a65d345e9b753da03d8cd6ab78ce565a1d9d6dc682",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "EVIDENCE-INDEX.md"
+   },
+   {
+    "claimed": "0fc82df0e484f8a6abeaff7706bc8fc1e188f7a4eac6763c723b0ddf544688fd",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CK-DEFECT-LOG.md"
+   },
+   {
+    "claimed": "6977db02307f2cab2481cdc12eea3e5b6d0fd39174f217c0920f4cb875157c4a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CK-HARDEN-02-KNOWN-LIMITATIONS.md"
+   },
+   {
+    "claimed": "98d0d3c5eeab5d93927c961869ffa0ef04d17ee7ab4483b5b8698e34e006d0fd",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CYBERKIDZ-DATA-INVENTORY.json"
+   },
+   {
+    "claimed": "3151c68696328fba2cb274ece13e47914e13dab022fe35ce4a628708106cdc6e",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CYBERKIDZ-V1-ACTIVATION-CHECKLIST.md"
+   },
+   {
+    "claimed": "0710313d7a065501818ba10b547a836c98d1a3f957d70ab47dda59938151d369",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CYBERKIDZ-V1-DEPLOYMENT-PACK.md"
+   },
+   {
+    "claimed": "aca3d4813d1a93996276df3619aa0decd6ea046f5c981a05e166132354d31ff5",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CYBERKIDZ-V1-KNOWN-GAPS.md"
+   },
+   {
+    "claimed": "d2507fe383df37fd704fce8f5e1b1c0d11adde0fbef9358e26eebde61c897829",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "REVIEW-PACKAGE.md"
+   },
+   {
+    "claimed": "e16ee4927cc860cb3a94425167c500efa63003dd70317195749f37169410085a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "RECOVERY-MANIFEST.json"
+   },
+   {
+    "claimed": "60eabf8b85c43eac1534cd87c4ceb2650fe6c78f2f6cc7709179bd5167d6e850",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "RECOVERY-SUPERSESSION.md"
+   },
+   {
+    "claimed": "ecb6c861808f3195c038130841de5d111012f1d3ef3c2bdd2e169b48142f5056",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "START-HERE.md"
+   },
+   {
+    "claimed": "63e98388a0fec5ee57db1c21382a0b08b9acbb18279cbab64c6e1ede400fddf2",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "handoff-manifest.txt"
+   },
+   {
+    "claimed": "597317b6520a29c0eeb3185d8dc635769603808e513bd73410c5fda3241ac34a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "HZ-ADJ-bc4c5a3-REPORT.md"
+   },
+   {
+    "claimed": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "MANIFEST-93876c0.md"
+   },
+   {
+    "claimed": "48e95af40e77d6e55b23bfbba70733c7cd399031509e7dd4027eafebcbfd512f",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "PROVENANCE-1d37b89.md"
+   },
+   {
+    "claimed": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "RELEASE-TRUTH-84f4541.md"
+   },
+   {
+    "claimed": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "RELEASE-TRUTH-93876c0.md"
+   },
+   {
+    "claimed": "d6f27caa5b3b6f1ef445f8f227b2913ba345c16ba13c176893379dbdc4bc02ca",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "FREEZE-DECLARATION.txt"
+   },
+   {
+    "claimed": "ce8072e0c1532ebaad282d61f39d41c625c60fe19f8c771ec4db7c9351625c1f",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "HZ-FRONTIER-001-CONTINUATION.md"
+   },
+   {
+    "claimed": "5e4178c3c5af112bb1d1b3ff109a27af331e95d4bcc01fa19bb88e94f882441c",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "POST-FREEZE-QUEUE.md"
+   },
+   {
+    "claimed": "f3910335959ea8b9c7bc34b9048ca49c78068672d0b7ff9ceb4eb7e0fbc2e88c",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "PRESERVATION-GUIDE.md"
+   },
+   {
+    "claimed": "62670d2842f824106cfed282645d0cb94cfe7e02cc984430a19a02760466919f",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "REVIEW-INSTRUCTIONS.md"
+   },
+   {
+    "claimed": "cef8d5933354b009e94493c536bf275b9275c6d0fb156ab3df3d1082d1d51c30",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CAPABILITY-CENSUS.json"
+   },
+   {
+    "claimed": "755dcf63ca68170940ad308cc2bda473b70726ae005841bfd85a246f400e4c5d",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "KNOWN-LIMITATIONS-AND-EXTERNAL-BLOCKERS.md"
+   },
+   {
+    "claimed": "4b2665871b23aa93dd9c3f63713434d23ce539adaeb8a381c6d795dbeae22a4d",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "README-PACKAGE-A-BLIND.md"
+   },
+   {
+    "claimed": "cf069fbbcc87675cd2d3d217cfe72ef17234af2f010c4917c3da3b923b475f4f",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "RECOVERY.md"
+   },
+   {
+    "claimed": "e809fe9e08ad5a07568ed9a93f5a0f60081c243a8384649465d44269dd018974",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "ASSET-ESTATE-INDEX.md"
+   },
+   {
+    "claimed": "6d85070009904d32541ff013c7421526e49ea20391660dfdaf0c8202ac5d5aff",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CLAIM-REGISTER.md"
+   },
+   {
+    "claimed": "c04f5a9b4b697a700a909bbb7c8d5cef0f5fe93e40cbdb41baa9c30a58a714db",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "COMPOSITION-MANIFEST.json"
+   },
+   {
+    "claimed": "343d0b112011054c0f9b5bf0c8cd205d65e22a47d8c1829f3539d6bd12705594",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "EXTERNAL-DEPENDENCY-REGISTER.md"
+   },
+   {
+    "claimed": "a3cace1bf73ff2edbf6a913b46918924adfa0ea4880af86946b1aa03f36e897d",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "FOUNDER-MASTER-BOOK.md"
+   },
+   {
+    "claimed": "a48a8c7b557ba9887dc9020cceebff0f14273ac70beacbad1fe93511d5cb33fa",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "INDEPENDENT-REVIEW-PACKAGE.md"
+   },
+   {
+    "claimed": "cbbfd46428c5f06cd99e3003aeded253e20b0603bb7b99938e5c4c34456d0c9c",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "POST-FREEZE-QUEUE.md"
+   },
+   {
+    "claimed": "b6673ec50e11ca4075fdb5d46c37ae23b724720d97760cc3eff2c4192bcdd599",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CAPABILITY-REGISTRY.md"
+   },
+   {
+    "claimed": "1314b2aa3320c1d78b5bbe9e42495dd6243f672e5e4ea7813db5d7385061b3dd",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "DEPLOYMENT-TRUTH-MATRIX.md"
+   },
+   {
+    "claimed": "52bf2a8f658c7e4051bd4344d0ef7bd3bad67bd6721a8c0c7de4d47eae0f59d3",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "FUTURE-CONTRACTS.md"
+   },
+   {
+    "claimed": "3cd56532ade48ea491a6ade11e36ddb9057345852d0bdece923db3bf10ac6a1a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "LIMITATIONS.md"
+   },
+   {
+    "claimed": "75f5918ab8bcda730aa940bad4a540e234339e43da58e9a959606013864ead58",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "PRIVACY-CENSUS.md"
+   },
+   {
+    "claimed": "b3c987234c681c01866271dad196960e0a43f7928f35fed04d2374284451a0d0",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "manifest-capabilities.json"
+   },
+   {
+    "claimed": "22dda6eed16627cab2954365c3cdc9f73ae0089c86935df0738ac2fe9eeec9e3",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "manifest-dependencies.json"
+   },
+   {
+    "claimed": "dab7bc900ba36052e0a9bd803f74092aaf21c9f7da68e02c124b4dfa0fd9ffae",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "00_INDEX.json"
+   },
+   {
+    "claimed": "83b4c340ad76f80cab09fbbb14fbfa98f973167f00c7c6ba38515cde7b66c37a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "CLAIM-REGISTER.json"
+   },
+   {
+    "claimed": "70450866d1c59c52958d45385e7e68df358a0ef347fcf86ad3217c02307081e0",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "COMPLETION-CENSUS.json"
+   },
+   {
+    "claimed": "486709cac35a306053e96a0f53986c49e19ffa1815a99df3d928c7b7838361dd",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "EXTERNAL-DEPENDENCY-REGISTER.json"
+   },
+   {
+    "claimed": "3dc58e55fc5e5857d75c2e1576ee3431a4383211c99626c05dd5bd6fc82f8e5d",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "PRODUCT-CANON.json"
+   },
+   {
+    "claimed": "14d8281f8268a9ba5e07a0ca8f30f296b0a4e906672322b04c11ef99dbd395c8",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25/SHA256SUMS.txt",
+    "target": "WHITEBOXX-CANONICAL-INDEX.json"
+   }
+  ],
+  "size": 127391,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25.tar.gz",
+ "sha256": "17ffd2a4f5451f2b0b321887e7c1f4d8d7bd44d725a200b9ec36f1acc92acb2f",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

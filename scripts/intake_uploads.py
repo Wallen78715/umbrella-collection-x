@@ -174,7 +174,12 @@ def lineage(records, commits, workdir):
     carries both. Newer means DESCENDANT, never 'labelled current' and never 'later file name'."""
     pairs = {}
     for r in _bundles(records):
-        m = mirror(r["_path"], workdir)
+        if r.get("structureError"):
+            continue                                   # a thin or unreadable bundle proves no lineage (recorded as such)
+        try:
+            m = mirror(r["_path"], workdir)
+        except IntakeError:
+            continue
         try:
             present = [c for c in commits if subprocess.run(["git", "cat-file", "-e", c + "^{commit}"], cwd=m,
                                                             stderr=subprocess.DEVNULL).returncode == 0]
@@ -252,6 +257,13 @@ def main():
         seed = json.load(f)["artifacts"]          # keyed by sha256 of the uploaded bytes (FR-T1-020)
     workdir = tempfile.mkdtemp(prefix="track1-intake-")
     records, index = {}, {}
+    # ALL-OR-NOTHING (after the first Master Archive run crashed midway): the run writes into a staging copy of the
+    # evidence directory, which replaces the real one only when the whole run has succeeded
+    final_out, staged = OUT, OUT.rstrip("/") + ".staging-%d" % os.getpid()
+    if os.path.isdir(final_out):
+        shutil.copytree(final_out, staged)
+    OUT = staged
+    ok = False
     try:
         uploads, reassembly = prepare_uploads(a.uploads, workdir)
         # every standalone checksum file is read FIRST: its claims anchor bytes wherever they are found (by content)
@@ -340,7 +352,17 @@ def main():
                                         "; ".join(i["problems"] + i["blockers"])))
         for ref, r in repro.items():
             print("reproduce %s: %s ran=%s" % (ref, r["result"], r.get("ran")))
+        ok = True
     finally:
+        OUT = final_out
+        if ok:
+            old = final_out.rstrip("/") + ".old-%d" % os.getpid()
+            if os.path.isdir(final_out):
+                os.replace(final_out, old)
+            os.replace(staged, final_out)
+            shutil.rmtree(old, ignore_errors=True)
+        else:
+            shutil.rmtree(staged, ignore_errors=True)          # a failed run leaves the evidence exactly as it was
         shutil.rmtree(workdir, ignore_errors=True)
         lock.release()
 

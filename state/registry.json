@@ -466,7 +466,7 @@
   "authorityCeiling": "ADVISORY",
   "candidates": [
    {
-    "artifact": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
+    "artifact": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE.zip",
     "artifactSha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
     "candidateId": "mind-v31-closure-candidate-2",
     "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
@@ -648,7 +648,7 @@
   "admittedCandidate": null,
   "candidates": [
    {
-    "artifact": "UMBRELLA-BUNDLE__1_.zip",
+    "artifact": "UMBRELLA-BUNDLE.zip",
     "artifactSha256": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
     "candidateId": "umbrella-universal-01",
     "commit": "cadab704cfca20e859eae868d47119f38de72895",

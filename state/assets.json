@@ -6,7 +6,7 @@
   "PRODUCTION": 0,
   "REFERENCE": 0,
   "SUPERSEDED": 0,
-  "UNKNOWN_PROVENANCE": 0
+  "UNKNOWN_PROVENANCE": 578
  },
  "canonNames": [
   "Captain Commander",
@@ -56,7 +56,7 @@
    "why": "no approved asset"
   }
  },
- "mediaFound": 0,
+ "mediaFound": 578,
  "note": "asset estate not supplied; every media file found stays UNKNOWN_PROVENANCE until a Founder decision names its bytes",
  "rightsRecords": 0
 }

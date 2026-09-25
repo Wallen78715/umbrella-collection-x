@@ -1,0 +1,274 @@
+{
+ "artifact": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b.zip",
+ "classification": {
+  "class": "DUPLICATE",
+  "duplicateOf": "UMBRELLA-BUNDLE.zip",
+  "relation": "IDENTICAL",
+  "why": "content-hash collapse: IDENTICAL of a8b2b50d9d83\u2026"
+ },
+ "collapse": {
+  "canonical": "UMBRELLA-BUNDLE.zip",
+  "canonicalSha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+  "class": "DUPLICATE",
+  "relation": "IDENTICAL"
+ },
+ "duplicateCheck": {
+  "by": "sha256",
+  "confirmed": true,
+  "original": "UMBRELLA-BUNDLE.zip"
+ },
+ "eligibilityBlockers": [
+  "class DUPLICATE is preserved, not onboarded"
+ ],
+ "externalAnchors": [
+  {
+   "anchorFile": "UMBRELLA-BUNDLE_zip.sha256",
+   "claimedName": "UMBRELLA-BUNDLE.zip"
+  }
+ ],
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [
+  {
+   "commit": "cadab704cfca20e859eae868d47119f38de72895",
+   "ref": "umbrella-universal-01",
+   "source": "UMBRELLA-BUNDLE/RESTORE.txt",
+   "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8"
+  },
+  {
+   "commit": "f61c8430f8a4c2bfb75f2150c4bf1144390e9fa3",
+   "ref": "umbrella-08-federation-candidate-1",
+   "source": "UMBRELLA-BUNDLE/RESTORE.txt",
+   "tree": "1631ca36faa76b03a0aab1cf4b2a76da8d9a3ec1"
+  }
+ ],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "UMBRELLA-BUNDLE/RESTORE.txt",
+    "sha256": "6f5b95905cc6dc7938ba52e391b4b065a93e0ade4454f795d7e690fd3e8bf8ce",
+    "size": 864
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "UMBRELLA-BUNDLE/RESTORE.txt",
+    "sha256": "6f5b95905cc6dc7938ba52e391b4b065a93e0ade4454f795d7e690fd3e8bf8ce",
+    "size": 864
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle.sha256",
+    "sha256": "9aeb111b7e176b444160f020630ea075fae51635e37012b8b093696dada2ffbc",
+    "size": 95
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle",
+    "sha256": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
+    "size": 833871
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {
+   "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle": {
+    "branches": {
+     "heads/job/JOB-0001": {
+      "commit": "309962c4ac3cfe5b841a5431cc4eace8573b56de",
+      "committerDate": "2026-09-24T12:56:35+00:00",
+      "tree": "56d45b94606c888ced802139ca64c8dbb4ffb224"
+     },
+     "heads/job/JOB-0002": {
+      "commit": "e5ca0d79cb31169f62188167135a9d367e992cad",
+      "committerDate": "2026-09-24T17:31:48+00:00",
+      "tree": "459f0726e94edbc8284860647272aeeb859fb87d"
+     },
+     "heads/job/JOB-0003": {
+      "commit": "25ebe88782b5e5f0edd4e1f15d570711756a764f",
+      "committerDate": "2026-09-24T18:10:14+00:00",
+      "tree": "6d3f9a74d365c14e0babfcd267addb515e03e3c0"
+     },
+     "heads/job/JOB-0004": {
+      "commit": "e328fb096c44c5a938b9a1592a804987757c5ceb",
+      "committerDate": "2026-09-24T20:01:32+00:00",
+      "tree": "73bf6b13085ff36f84a99b025e97556482420077"
+     },
+     "heads/job/JOB-0006": {
+      "commit": "dd9260f038d4404cad3842fdc8140a8ebba092e3",
+      "committerDate": "2026-09-24T20:06:19+00:00",
+      "tree": "2569bc0e907baf1dbbc091b52126733377df11ff"
+     },
+     "heads/job/JOB-0007": {
+      "commit": "3f41388c67698f94bcb5ec0bbbdec451277e6400",
+      "committerDate": "2026-09-24T22:31:59+00:00",
+      "tree": "40a4805238a3df0e2667172f4852ce141ef5a678"
+     },
+     "heads/main": {
+      "commit": "95b24880c523eef03b8b7fe508df9e6866eab8d5",
+      "committerDate": "2026-09-24T11:06:17+00:00",
+      "tree": "5c4e31a99c8f4c718c24a6bf36a2f8670806ffa3"
+     },
+     "heads/umbrella-phase-c-federation": {
+      "commit": "ecd972b8ee036833292c090bbd8dd371dca798ae",
+      "committerDate": "2026-09-24T12:02:43+00:00",
+      "tree": "f8cf9737792aeeba6c48753207cdf9b9ea6f11ac"
+     },
+     "heads/umbrella-universal-01": {
+      "commit": "cadab704cfca20e859eae868d47119f38de72895",
+      "committerDate": "2026-09-25T02:05:28+00:00",
+      "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8"
+     },
+     "heads/umbrella-universal-federation": {
+      "commit": "9dcf9a183284f5b3805042b9b02f4038928978ce",
+      "committerDate": "2026-09-24T19:22:51+00:00",
+      "tree": "b67721da0d294f7964256026c0f88c8694600b8f"
+     }
+    },
+    "bundleHead": "cadab704cfca20e859eae868d47119f38de72895",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "cadab704cfca20e859eae868d47119f38de72895",
+     "refs/heads/job/JOB-0001": "309962c4ac3cfe5b841a5431cc4eace8573b56de",
+     "refs/heads/job/JOB-0002": "e5ca0d79cb31169f62188167135a9d367e992cad",
+     "refs/heads/job/JOB-0003": "25ebe88782b5e5f0edd4e1f15d570711756a764f",
+     "refs/heads/job/JOB-0004": "e328fb096c44c5a938b9a1592a804987757c5ceb",
+     "refs/heads/job/JOB-0006": "dd9260f038d4404cad3842fdc8140a8ebba092e3",
+     "refs/heads/job/JOB-0007": "3f41388c67698f94bcb5ec0bbbdec451277e6400",
+     "refs/heads/main": "95b24880c523eef03b8b7fe508df9e6866eab8d5",
+     "refs/heads/umbrella-phase-c-federation": "ecd972b8ee036833292c090bbd8dd371dca798ae",
+     "refs/heads/umbrella-universal-01": "cadab704cfca20e859eae868d47119f38de72895",
+     "refs/heads/umbrella-universal-federation": "9dcf9a183284f5b3805042b9b02f4038928978ce",
+     "refs/tags/umbrella-01-phase1-candidate": "416452a854a0af0bc3494fac4a2deb6a9629deed",
+     "refs/tags/umbrella-01-phase1a-hardening-candidate": "c4c376bd3e39eaf7478d620d22b777a9dcebd490",
+     "refs/tags/umbrella-01-phase1b-candidate": "d70528d979d26a4d0867f5cc16e2fd5aa2d83cce",
+     "refs/tags/umbrella-02-trust-mesh-candidate": "da3020a7a667c44ccd4bcf9210bccc8e3ac21c95",
+     "refs/tags/umbrella-03-mesh-resilience-candidate": "5571a0b0b6113579a7072b2f3ba585cf6ceb1801",
+     "refs/tags/umbrella-04-observatory-candidate": "e5e670389a7df53db4f13cef3af2db6ed43edaeb",
+     "refs/tags/umbrella-05-reachability-candidate": "5c2dc002eb7a3c6a96ca99fd8b8a8a7145bbb396",
+     "refs/tags/umbrella-06-pre-product-trust-mesh-candidate": "ca30c666c075924d65d16d36ed38efa523c17c66",
+     "refs/tags/umbrella-07-two-brain-synergy-candidate": "cf035f650dfabfd33c17b62839b50460d24af324",
+     "refs/tags/umbrella-08-federation-candidate-1": "241d7bcb91ce58eec3749c57cc5038f16174ec50"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 20,
+    "sha256": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
+    "size": 833871,
+    "tags": {
+     "umbrella-01-phase1-candidate": {
+      "commit": "98636abcf96eef1a282fb00db6cf0931ba3288f5",
+      "objectType": "tag",
+      "subject": "UMBRELLA-01 Phase 1 candidate. Tested code: 530037a. Builder-tested by Claude Opus 5.5; not independently assured.",
+      "tagObject": "416452a854a0af0bc3494fac4a2deb6a9629deed",
+      "taggerDate": "2026-09-24T04:19:06+00:00",
+      "tree": "b8f38bf9da5734acf43bad7b2f6b2bd7a6bf873a"
+     },
+     "umbrella-01-phase1a-hardening-candidate": {
+      "commit": "eddb5dac9331446c5789f0d96eb5c5e88457300f",
+      "objectType": "tag",
+      "subject": "UMBRELLA-01 Phase 1A bridge-hardening candidate. Founder rulings F-U7/F-U8 implemented. Tested code: 4d549ad, clean room. Builder-tested by Claude Opus 5.5; not independently assured.",
+      "tagObject": "c4c376bd3e39eaf7478d620d22b777a9dcebd490",
+      "taggerDate": "2026-09-24T04:49:30+00:00",
+      "tree": "d535d31e3139ac14eacbad0f58274dc099ef5386"
+     },
+     "umbrella-01-phase1b-candidate": {
+      "commit": "db38ce4389643093d6ceeb9e1a9d2da5cb889e78",
+      "objectType": "tag",
+      "subject": "UMBRELLA-01 Phase 1b candidate. Tested code: 3840e00. Builder-tested by Claude Opus 5.5; not independently assured.",
+      "tagObject": "d70528d979d26a4d0867f5cc16e2fd5aa2d83cce",
+      "taggerDate": "2026-09-24T04:25:19+00:00",
+      "tree": "e2c022a06d02b36152d79b5807b48233ddf47692"
+     },
+     "umbrella-02-trust-mesh-candidate": {
+      "commit": "d58cafcce0b66fb97950a68a923da4ba2f32ee12",
+      "objectType": "tag",
+      "subject": "UMBRELLA-02 Trust Mesh candidate: UMBRELLA TRUST CORE, UMBRELLA EDGE GATES powered by WHITEBOXX backbone 469293d, UMBRELLA TRUST FABRIC, UMBRELLA-owned federated evidence. MIND is the first real node;",
+      "tagObject": "da3020a7a667c44ccd4bcf9210bccc8e3ac21c95",
+      "taggerDate": "2026-09-24T05:34:41+00:00",
+      "tree": "d9d2b1c6bf2b5cb212064890a779dff7f15ec9cc"
+     },
+     "umbrella-03-mesh-resilience-candidate": {
+      "commit": "d9efb17eccc423d7988d631f0eff2f96889e10fc",
+      "objectType": "tag",
+      "subject": "UMBRELLA-03: Trust Mesh with the Core off the data path (corrects F-U33 in umbrella-02), Founder-confirmed Edge re-bind, discovery without trust, read-only Observatory, measured latency. Tested code 5",
+      "tagObject": "5571a0b0b6113579a7072b2f3ba585cf6ceb1801",
+      "taggerDate": "2026-09-24T07:31:34+00:00",
+      "tree": "edf076567b36dfcf2fbfc9959431e84e76190c24"
+     },
+     "umbrella-04-observatory-candidate": {
+      "commit": "394a2baee0a5fdf957a3642d0082a113f0bff2e0",
+      "objectType": "tag",
+      "subject": "UMBRELLA-04: Phase G slice 1 -- read-only Observatory export and a cockpit page drawn only from a recorded run; every presented envelope evidenced (F-U37). Tested code 0446861 in a clean room. Builder",
+      "tagObject": "e5e670389a7df53db4f13cef3af2db6ed43edaeb",
+      "taggerDate": "2026-09-24T07:46:52+00:00",
+      "tree": "66d9f8ab013be0b037b60b28e9d44d07cfc31379"
+     },
+     "umbrella-05-reachability-candidate": {
+      "commit": "278ae78d8927f115e592fe83123eacefbb14ce9e",
+      "objectType": "tag",
+      "subject": "UMBRELLA-05: every mutant's guard proven reachable by its owning test across all processes (F-U41, F-U42). Tested code c943a1b in a clean room: gate, mutation and reachability. Builder-tested by Claud",
+      "tagObject": "5c2dc002eb7a3c6a96ca99fd8b8a8a7145bbb396",
+      "taggerDate": "2026-09-24T08:00:26+00:00",
+      "tree": "11624101c59b41e2b05e5e13e3e14a4ad4c82a14"
+     },
+     "umbrella-06-pre-product-trust-mesh-candidate": {
+      "commit": "f630b1fc1223f49ff8f1e635d2d8e99d3139a45f",
+      "objectType": "tag",
+      "subject": "UMBRELLA-06: generic pre-product Trust Mesh -- Trust Core as its own process, Edge Gates powered by WHITEBOXX backbone 469293d, opt-in capped degraded reads, writes fail closed without a current Core.",
+      "tagObject": "ca30c666c075924d65d16d36ed38efa523c17c66",
+      "taggerDate": "2026-09-24T08:48:43+00:00",
+      "tree": "7367e2c58e3d92eef51f5aff399389dc5fec570c"
+     },
+     "umbrella-07-two-brain-synergy-candidate": {
+      "commit": "95b24880c523eef03b8b7fe508df9e6866eab8d5",
+      "objectType": "tag",
+      "subject": "UMBRELLA-07: first cross-brain synergy -- MIND reasons, UMBRELLA carries a signed claim, WHITEBOXX's re-qualified kernel adjudicates provenance and currentness (never truth), the Founder decides. Capt",
+      "tagObject": "cf035f650dfabfd33c17b62839b50460d24af324",
+      "taggerDate": "2026-09-24T11:06:17+00:00",
+      "tree": "5c4e31a99c8f4c718c24a6bf36a2f8670806ffa3"
+     },
+     "umbrella-08-federation-candidate-1": {
+      "commit": "f61c8430f8a4c2bfb75f2150c4bf1144390e9fa3",
+      "objectType": "tag",
+      "subject": "UMBRELLA FEDERATION CANDIDATE 1: three-brain federation law and synergy journeys, Captain Mind read-only, portfolio registry, work engine, safety controls, lab experiments. Tested code fd9cdb6 in a cl",
+      "tagObject": "241d7bcb91ce58eec3749c57cc5038f16174ec50",
+      "taggerDate": "2026-09-24T17:46:38+00:00",
+      "tree": "1631ca36faa76b03a0aab1cf4b2a76da8d9a3ec1"
+     }
+    }
+   }
+  },
+  "sha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+  "sidecars": [
+   {
+    "claimed": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
+    "ok": true,
+    "present": true,
+    "sidecar": "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle.sha256",
+    "target": "umbrella-orchestrator.bundle"
+   }
+  ],
+  "size": 824289,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [],
+ "problems": [],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/02-UMBRELLA/UMBRELLA-BUNDLE.zip",
+ "sha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_VERIFIED",
+  "CLASSIFIED",
+  "REGISTERED"
+ ],
+ "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+}

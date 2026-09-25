@@ -1,12 +1,24 @@
 {
  "artifact": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
  "classification": {
-  "class": "MIXED",
-  "role": "MIND_CURRENT_CANDIDATE",
-  "why": "Newest MIND candidate (tag mind-v31-closure-candidate-2). Builder-verified only; Review 02 pending. Its own identity is OBSERVED from the bundle, not confirmed by any independent document, and the bundle has no checksum sidecar: MIXED until the Founder anchors the sha256."
+  "class": "DUPLICATE",
+  "duplicateOf": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE.zip",
+  "relation": "IDENTICAL",
+  "why": "content-hash collapse: IDENTICAL of d93ca9b9d06c\u2026"
+ },
+ "collapse": {
+  "canonical": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE.zip",
+  "canonicalSha256": "d93ca9b9d06ccbffb93f4beb745df87aae028693ef17ec3c229a49e367a25d59",
+  "class": "DUPLICATE",
+  "relation": "IDENTICAL"
+ },
+ "duplicateCheck": {
+  "by": "sha256",
+  "confirmed": true,
+  "original": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE.zip"
  },
  "eligibilityBlockers": [
-  "no independent checksum anchor"
+  "class DUPLICATE is preserved, not onboarded"
  ],
  "hashState": "RECORDED_UNANCHORED",
  "identityConfirmed": [

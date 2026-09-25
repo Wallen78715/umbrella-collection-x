@@ -1,0 +1,2380 @@
+{
+ "artifact": "c4f851c784660f9d8aef42f3167490c205b718cabf3842ebbd8da585cfa600a7.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-ADJ-bc4c5a3-REPORT.json",
+    "sha256": "7b1e15dbb2ed64fd1a272cf7ae51aed99ed5b60a510812f1101a1c4d3ecda5b2",
+    "size": 79381
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-ADJ-bc4c5a3-REPORT.md",
+    "sha256": "597317b6520a29c0eeb3185d8dc635769603808e513bd73410c5fda3241ac34a",
+    "size": 9676
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-VERIFY-3ffba16-EVIDENCE.json",
+    "sha256": "4596d5d78413e16799c690f5bac3f257a80b7322f89e8dbc017868f31e23d864",
+    "size": 7589
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/MANIFEST-93876c0.md",
+    "sha256": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+    "size": 4106
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/PROVENANCE-1d37b89.md",
+    "sha256": "48e95af40e77d6e55b23bfbba70733c7cd399031509e7dd4027eafebcbfd512f",
+    "size": 2395
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/RELEASE-TRUTH-84f4541.md",
+    "sha256": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+    "size": 2602
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/RELEASE-TRUTH-93876c0.md",
+    "sha256": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+    "size": 3754
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-12cd2b2.txt",
+    "sha256": "af6729f7a5da4371cf3c4cc5555d1187c991780de66d4dfec5719f357f7537b6",
+    "size": 218
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-1d37b89.txt",
+    "sha256": "a2ed6f734b6c26e084275d4c8dce2a731e09caf4917f5cecfbbc3e39f788c12f",
+    "size": 105
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-365c755.txt",
+    "sha256": "d1f5e63a1b6592f8b099b1a5d3bf454649e0e7ffefdbb2e6ec0b34053e34ad4c",
+    "size": 218
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-5b3d3ba.txt",
+    "sha256": "bd25a2ab52a888de065cb8e02fc60cca11df3e4a16b89aba4d7e87dd2307a178",
+    "size": 218
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-aa7c4ac.txt",
+    "sha256": "2976976c8c16c737c925f9de162fa0623cc02e8aecf5a1fedad9913ef8f976de",
+    "size": 110
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/VERIFICATION-aa7c4ac.md",
+    "sha256": "83e5bd00a98be2c481d009e6eafb8bcdba5b76206c77b1039ab82be1384fc16c",
+    "size": 2489
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/six-mutant-evidence-1d37b89.json",
+    "sha256": "9cf887cc2ac6b341caf520b0f219437a53525316e0feb28c41a47db188fb8798",
+    "size": 1410
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-12cd2b2.txt",
+    "sha256": "af6729f7a5da4371cf3c4cc5555d1187c991780de66d4dfec5719f357f7537b6",
+    "size": 218
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-12cd2b2.bundle",
+    "sha256": "59bb708b166fd048b8b436d094a2242587665710a230b09e04688712d1ef6514",
+    "size": 2468317
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "HOLLYWOOD-ZERO-ALLT/hollywood-zero-017-candidate-aa7c4ac.bundle",
+    "sha256": "05319354279a72a9f8d65d8741e3ecbf7895b6c2f32d6ec0e95a53d08496586a",
+    "size": 2564431
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-ADJ-bc4c5a3-REPORT.json",
+    "sha256": "7b1e15dbb2ed64fd1a272cf7ae51aed99ed5b60a510812f1101a1c4d3ecda5b2",
+    "size": 79381
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-aa7c4ac.txt",
+    "sha256": "2976976c8c16c737c925f9de162fa0623cc02e8aecf5a1fedad9913ef8f976de",
+    "size": 110
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-365c755.bundle",
+    "sha256": "205bcee5bec489857058d219c1d1b8bef4845505be551aeb943b93d5df2518f6",
+    "size": 2374476
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-1d37b89.bundle",
+    "sha256": "4e164a362043f93e4427645f475b5e6537fff6b33e909d43d4bdcd4115bb0331",
+    "size": 2536679
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/RELEASE-TRUTH-84f4541.md",
+    "sha256": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+    "size": 2602
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-VERIFY-3ffba16-EVIDENCE.json",
+    "sha256": "4596d5d78413e16799c690f5bac3f257a80b7322f89e8dbc017868f31e23d864",
+    "size": 7589
+   },
+   {
+    "kind": "ARCHIVE",
+    "name": "HOLLYWOOD-ZERO-ALLT/HOLLYWOOD-ZERO-SESSION-TRANSFER-5b3d3ba.tar.gz",
+    "sha256": "37be2912374d490e01a9c1230c9076288ae2495fbd6e72dda8fdc28eb4a9604e",
+    "size": 2422230
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/RELEASE-TRUTH-93876c0.md",
+    "sha256": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+    "size": 3754
+   },
+   {
+    "kind": "ARCHIVE",
+    "name": "HOLLYWOOD-ZERO-ALLT/HOLLYWOOD-ZERO-SESSION-TRANSFER-365c755.tar.gz",
+    "sha256": "b1a96dc08b998d65f36a0feb963e978ce31226c7db370ef24d0c9bf07d9ca5b2",
+    "size": 2382926
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-365c755.txt",
+    "sha256": "d1f5e63a1b6592f8b099b1a5d3bf454649e0e7ffefdbb2e6ec0b34053e34ad4c",
+    "size": 218
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/six-mutant-evidence-1d37b89.json",
+    "sha256": "9cf887cc2ac6b341caf520b0f219437a53525316e0feb28c41a47db188fb8798",
+    "size": 1410
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-5b3d3ba.txt",
+    "sha256": "bd25a2ab52a888de065cb8e02fc60cca11df3e4a16b89aba4d7e87dd2307a178",
+    "size": 218
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/SHA256SUMS-1d37b89.txt",
+    "sha256": "a2ed6f734b6c26e084275d4c8dce2a731e09caf4917f5cecfbbc3e39f788c12f",
+    "size": 105
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/MANIFEST-93876c0.md",
+    "sha256": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+    "size": 4106
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-5b3d3ba.bundle",
+    "sha256": "73b32e843c6d92795226c6745900fefc9af05210d5843de32b2bd8c2f486a615",
+    "size": 2414499
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-ADJ-bc4c5a3-REPORT.md",
+    "sha256": "597317b6520a29c0eeb3185d8dc635769603808e513bd73410c5fda3241ac34a",
+    "size": 9676
+   },
+   {
+    "kind": "ARCHIVE",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-017-VERIFIER-EVIDENCE-aa7c4ac.tar.gz",
+    "sha256": "dc213bd4e6e531f0f833bad03efc3777af818f29a418da13074ecac3a9171e72",
+    "size": 6382
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/PROVENANCE-1d37b89.md",
+    "sha256": "48e95af40e77d6e55b23bfbba70733c7cd399031509e7dd4027eafebcbfd512f",
+    "size": 2395
+   },
+   {
+    "kind": "ARCHIVE",
+    "name": "HOLLYWOOD-ZERO-ALLT/HOLLYWOOD-ZERO-SESSION-TRANSFER-12cd2b2.tar.gz",
+    "sha256": "8c90f72035547ce73a9903dac7879cc17f3ef8e77ec9e983bbc25240a92c9145",
+    "size": 2479325
+   },
+   {
+    "kind": "ARCHIVE",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-020-HANDOFF-93876c0.tar.gz",
+    "sha256": "48afd763ed4e945dc894b83cf4e4e4d519c81ae4c0953b02a99b0de01ddcaddc",
+    "size": 2660359
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HOLLYWOOD-ZERO-ALLT/VERIFICATION-aa7c4ac.md",
+    "sha256": "83e5bd00a98be2c481d009e6eafb8bcdba5b76206c77b1039ab82be1384fc16c",
+    "size": 2489
+   },
+   {
+    "kind": "ARCHIVE",
+    "name": "HOLLYWOOD-ZERO-ALLT/HZ-018-HANDOFF-84f4541.tar.gz",
+    "sha256": "4f44ceb764949cc777e031b375480781d45b532f02dc35c1607d4d3328f56e11",
+    "size": 2588349
+   }
+  ],
+  "kind": "TAR",
+  "nested": {
+   "HOLLYWOOD-ZERO-ALLT/HOLLYWOOD-ZERO-SESSION-TRANSFER-12cd2b2.tar.gz": {
+    "documents": [
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.json",
+      "sha256": "8bf6640a49b14d4a0f195b172638b1a26b8d962803a6589a8c5733d7eb9250c7",
+      "size": 13483
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.md",
+      "sha256": "8c50dafceb93cd31147202cbb171b3e7043fb721f8f7378fb96936739ff2c0f6",
+      "size": 20971
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-master03-paper-green-e302ef4.log",
+      "sha256": "525e500464a00d9d40f21b2d3d731bf1320aa9bbcff1616b21753864e6c85903",
+      "size": 1253
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-zx-sprint01h-d44ddb4.log",
+      "sha256": "1e7fbf903517a9ee6495c728b8d3d65ec6edeebf9357744318edac202cd192af",
+      "size": 4658
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown-mutants.json",
+      "sha256": "0503e71cbfd9bec43ae519a9cad91dcd969c9e912094aecc23174803191271df",
+      "size": 2097
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown.json",
+      "sha256": "347cff49fdb23612ad04e61e1ba0deae855eed6e36ebca516f7492f22026efc8",
+      "size": 2267
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-mutants.json",
+      "sha256": "eb0cf0554e69d5f7cf500667e76049034c662f14c927ffc9804b557cc0b278ae",
+      "size": 2369
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02.json",
+      "sha256": "cafb63aaecc5777ba08f880146bcafea48af2650c960a06ee0b33c93b5097c42",
+      "size": 2764
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master03-shots-mutants.json",
+      "sha256": "63353594d58b704e1bd3150c4ac22f7d97cfd77683fd47d2c2c37440ac738276",
+      "size": 2288
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master03-shots.json",
+      "sha256": "32d9e09ee88aaa861ac36ce9fcb4c7f1aa151378e7ce842f83179b9c5da4bf38",
+      "size": 2355
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master04-assets-mutants.json",
+      "sha256": "c5da690b9c4b00c7493347f463535d573659e3aa1572a9e7e7c6de01278b0372",
+      "size": 1208
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master04-assets.json",
+      "sha256": "2fc16693bdd993a2a3212a74808197aeab6447d2cc41c2bff85e624c3d74a9cd",
+      "size": 765
+     }
+    ],
+    "entries": [
+     {
+      "kind": "GIT_BUNDLE",
+      "name": "home/claude/hollywood-zero-transfer-12cd2b2.bundle",
+      "sha256": "59bb708b166fd048b8b436d094a2242587665710a230b09e04688712d1ef6514",
+      "size": 2468317
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02.json",
+      "sha256": "cafb63aaecc5777ba08f880146bcafea48af2650c960a06ee0b33c93b5097c42",
+      "size": 2764
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown.json",
+      "sha256": "347cff49fdb23612ad04e61e1ba0deae855eed6e36ebca516f7492f22026efc8",
+      "size": 2267
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown-mutants.json",
+      "sha256": "0503e71cbfd9bec43ae519a9cad91dcd969c9e912094aecc23174803191271df",
+      "size": 2097
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master04-assets-mutants.json",
+      "sha256": "c5da690b9c4b00c7493347f463535d573659e3aa1572a9e7e7c6de01278b0372",
+      "size": 1208
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master03-shots-mutants.json",
+      "sha256": "63353594d58b704e1bd3150c4ac22f7d97cfd77683fd47d2c2c37440ac738276",
+      "size": 2288
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-mutants.json",
+      "sha256": "eb0cf0554e69d5f7cf500667e76049034c662f14c927ffc9804b557cc0b278ae",
+      "size": 2369
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master03-shots.json",
+      "sha256": "32d9e09ee88aaa861ac36ce9fcb4c7f1aa151378e7ce842f83179b9c5da4bf38",
+      "size": 2355
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.md",
+      "sha256": "8c50dafceb93cd31147202cbb171b3e7043fb721f8f7378fb96936739ff2c0f6",
+      "size": 20971
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.json",
+      "sha256": "8bf6640a49b14d4a0f195b172638b1a26b8d962803a6589a8c5733d7eb9250c7",
+      "size": 13483
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-zx-sprint01h-d44ddb4.log",
+      "sha256": "1e7fbf903517a9ee6495c728b8d3d65ec6edeebf9357744318edac202cd192af",
+      "size": 4658
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-master03-paper-green-e302ef4.log",
+      "sha256": "525e500464a00d9d40f21b2d3d731bf1320aa9bbcff1616b21753864e6c85903",
+      "size": 1253
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master04-assets.json",
+      "sha256": "2fc16693bdd993a2a3212a74808197aeab6447d2cc41c2bff85e624c3d74a9cd",
+      "size": 765
+     }
+    ],
+    "kind": "TAR",
+    "nested": {
+     "home/claude/hollywood-zero-transfer-12cd2b2.bundle": {
+      "branches": {
+       "heads/master": {
+        "commit": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+        "committerDate": "2026-09-12T01:50:49+00:00",
+        "tree": "abb3e5adfa25087a87b16a1a7b339a940d51d5b6"
+       },
+       "remotes/origin/HEAD": {
+        "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+        "committerDate": "2026-09-11T21:50:25+00:00",
+        "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+       },
+       "remotes/origin/master": {
+        "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+        "committerDate": "2026-09-11T21:50:25+00:00",
+        "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+       }
+      },
+      "bundleHead": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+      "fsck": {
+       "ok": true,
+       "output": ""
+      },
+      "heads": {
+       "HEAD": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+       "refs/heads/master": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+       "refs/remotes/origin/HEAD": "3ffba1627c798667e13ac3cb837eb218231667a8",
+       "refs/remotes/origin/master": "3ffba1627c798667e13ac3cb837eb218231667a8",
+       "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+       "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+       "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+       "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+       "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+       "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+       "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+       "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+       "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+      },
+      "kind": "GIT_BUNDLE",
+      "refsMissingAfterRestore": [],
+      "refsRestored": 12,
+      "sha256": "59bb708b166fd048b8b436d094a2242587665710a230b09e04688712d1ef6514",
+      "size": 2468317,
+      "tags": {
+       "hz-master-01": {
+        "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+        "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+        "taggerDate": "2026-09-11T20:43:40+00:00",
+        "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+       },
+       "hz-master-01-complete": {
+        "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+        "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+        "taggerDate": "2026-09-11T20:57:10+00:00",
+        "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+       },
+       "hz-phase-2": {
+        "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+        "objectType": "tag",
+        "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+        "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+        "taggerDate": "2026-09-04T22:24:00+00:00",
+        "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+       },
+       "hz-phase-3-stage1": {
+        "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+        "objectType": "commit",
+        "tree": "8e396856912e72926afd70641891beda115fa8ab"
+       },
+       "hz-phase-3-stage2-ready": {
+        "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+        "objectType": "commit",
+        "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+       },
+       "hz-sprint-01": {
+        "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+        "objectType": "commit",
+        "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+       },
+       "hz-sprint-01.1": {
+        "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+        "objectType": "commit",
+        "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+       },
+       "hz-sprint-01.2": {
+        "commit": "7004829165399ff722564884044f9db6aa89c467",
+        "objectType": "commit",
+        "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+       },
+       "hz-zero-x-sprint-01": {
+        "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+        "objectType": "tag",
+        "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+        "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+        "taggerDate": "2026-09-05T22:43:47+00:00",
+        "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+       }
+      }
+     }
+    },
+    "sha256": "8c90f72035547ce73a9903dac7879cc17f3ef8e77ec9e983bbc25240a92c9145",
+    "sidecars": [],
+    "size": 2479325,
+    "specialMembers": [],
+    "unsafeMembers": []
+   },
+   "HOLLYWOOD-ZERO-ALLT/HOLLYWOOD-ZERO-SESSION-TRANSFER-365c755.tar.gz": {
+    "documents": [
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.json",
+      "sha256": "a4546a5691b3849e30c2da531572a2a8ef49bcc3e124f2f1eebf81b3e00165c9",
+      "size": 8092
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.md",
+      "sha256": "fa47b8412a26b48861ed6d9550a711d73427e994ea4e01a969aa9e2522513d41",
+      "size": 16540
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-VERIFY-3ffba16-EVIDENCE.json",
+      "sha256": "4596d5d78413e16799c690f5bac3f257a80b7322f89e8dbc017868f31e23d864",
+      "size": 7589
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-zx-sprint01h-6837a1c.log",
+      "sha256": "e64d47c2f92c6a6895ff6622ca974e1d124fa7a66c451596232319c92b1da76a",
+      "size": 4658
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-mutants.json",
+      "sha256": "eb0cf0554e69d5f7cf500667e76049034c662f14c927ffc9804b557cc0b278ae",
+      "size": 2369
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02.json",
+      "sha256": "cafb63aaecc5777ba08f880146bcafea48af2650c960a06ee0b33c93b5097c42",
+      "size": 2764
+     }
+    ],
+    "entries": [
+     {
+      "kind": "GIT_BUNDLE",
+      "name": "home/claude/hollywood-zero-transfer-365c755.bundle",
+      "sha256": "205bcee5bec489857058d219c1d1b8bef4845505be551aeb943b93d5df2518f6",
+      "size": 2374476
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02.json",
+      "sha256": "cafb63aaecc5777ba08f880146bcafea48af2650c960a06ee0b33c93b5097c42",
+      "size": 2764
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-mutants.json",
+      "sha256": "eb0cf0554e69d5f7cf500667e76049034c662f14c927ffc9804b557cc0b278ae",
+      "size": 2369
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.md",
+      "sha256": "fa47b8412a26b48861ed6d9550a711d73427e994ea4e01a969aa9e2522513d41",
+      "size": 16540
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.json",
+      "sha256": "a4546a5691b3849e30c2da531572a2a8ef49bcc3e124f2f1eebf81b3e00165c9",
+      "size": 8092
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-VERIFY-3ffba16-EVIDENCE.json",
+      "sha256": "4596d5d78413e16799c690f5bac3f257a80b7322f89e8dbc017868f31e23d864",
+      "size": 7589
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-zx-sprint01h-6837a1c.log",
+      "sha256": "e64d47c2f92c6a6895ff6622ca974e1d124fa7a66c451596232319c92b1da76a",
+      "size": 4658
+     }
+    ],
+    "kind": "TAR",
+    "nested": {
+     "home/claude/hollywood-zero-transfer-365c755.bundle": {
+      "branches": {
+       "heads/master": {
+        "commit": "365c7550be2c347e52d96c7c348b47105c060a31",
+        "committerDate": "2026-09-12T00:44:29+00:00",
+        "tree": "6437f20d272137134c5a4ee3732e34fae4375042"
+       },
+       "remotes/origin/HEAD": {
+        "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+        "committerDate": "2026-09-11T21:50:25+00:00",
+        "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+       },
+       "remotes/origin/master": {
+        "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+        "committerDate": "2026-09-11T21:50:25+00:00",
+        "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+       }
+      },
+      "bundleHead": "365c7550be2c347e52d96c7c348b47105c060a31",
+      "fsck": {
+       "ok": true,
+       "output": ""
+      },
+      "heads": {
+       "HEAD": "365c7550be2c347e52d96c7c348b47105c060a31",
+       "refs/heads/master": "365c7550be2c347e52d96c7c348b47105c060a31",
+       "refs/remotes/origin/HEAD": "3ffba1627c798667e13ac3cb837eb218231667a8",
+       "refs/remotes/origin/master": "3ffba1627c798667e13ac3cb837eb218231667a8",
+       "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+       "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+       "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+       "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+       "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+       "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+       "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+       "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+       "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+      },
+      "kind": "GIT_BUNDLE",
+      "refsMissingAfterRestore": [],
+      "refsRestored": 12,
+      "sha256": "205bcee5bec489857058d219c1d1b8bef4845505be551aeb943b93d5df2518f6",
+      "size": 2374476,
+      "tags": {
+       "hz-master-01": {
+        "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+        "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+        "taggerDate": "2026-09-11T20:43:40+00:00",
+        "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+       },
+       "hz-master-01-complete": {
+        "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+        "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+        "taggerDate": "2026-09-11T20:57:10+00:00",
+        "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+       },
+       "hz-phase-2": {
+        "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+        "objectType": "tag",
+        "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+        "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+        "taggerDate": "2026-09-04T22:24:00+00:00",
+        "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+       },
+       "hz-phase-3-stage1": {
+        "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+        "objectType": "commit",
+        "tree": "8e396856912e72926afd70641891beda115fa8ab"
+       },
+       "hz-phase-3-stage2-ready": {
+        "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+        "objectType": "commit",
+        "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+       },
+       "hz-sprint-01": {
+        "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+        "objectType": "commit",
+        "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+       },
+       "hz-sprint-01.1": {
+        "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+        "objectType": "commit",
+        "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+       },
+       "hz-sprint-01.2": {
+        "commit": "7004829165399ff722564884044f9db6aa89c467",
+        "objectType": "commit",
+        "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+       },
+       "hz-zero-x-sprint-01": {
+        "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+        "objectType": "tag",
+        "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+        "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+        "taggerDate": "2026-09-05T22:43:47+00:00",
+        "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+       }
+      }
+     }
+    },
+    "sha256": "b1a96dc08b998d65f36a0feb963e978ce31226c7db370ef24d0c9bf07d9ca5b2",
+    "sidecars": [],
+    "size": 2382926,
+    "specialMembers": [],
+    "unsafeMembers": []
+   },
+   "HOLLYWOOD-ZERO-ALLT/HOLLYWOOD-ZERO-SESSION-TRANSFER-5b3d3ba.tar.gz": {
+    "documents": [
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.json",
+      "sha256": "dd4308c2dbcbdf04baf3e9dd4a02618b4652466364dffa7baa7931049de66096",
+      "size": 10145
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.md",
+      "sha256": "49acaf0b81bdeb8ac89c2a2048536081df650488134f4be6d87371d81f56ea62",
+      "size": 18185
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-zx-sprint01h-e302ef4.log",
+      "sha256": "5086709abefa0c2f29ec9a3a378654015c734591ce520fa5d88d783420d983b0",
+      "size": 4658
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown-mutants.json",
+      "sha256": "0503e71cbfd9bec43ae519a9cad91dcd969c9e912094aecc23174803191271df",
+      "size": 2097
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown.json",
+      "sha256": "347cff49fdb23612ad04e61e1ba0deae855eed6e36ebca516f7492f22026efc8",
+      "size": 2267
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-mutants.json",
+      "sha256": "eb0cf0554e69d5f7cf500667e76049034c662f14c927ffc9804b557cc0b278ae",
+      "size": 2369
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02.json",
+      "sha256": "cafb63aaecc5777ba08f880146bcafea48af2650c960a06ee0b33c93b5097c42",
+      "size": 2764
+     }
+    ],
+    "entries": [
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02.json",
+      "sha256": "cafb63aaecc5777ba08f880146bcafea48af2650c960a06ee0b33c93b5097c42",
+      "size": 2764
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown.json",
+      "sha256": "347cff49fdb23612ad04e61e1ba0deae855eed6e36ebca516f7492f22026efc8",
+      "size": 2267
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-breakdown-mutants.json",
+      "sha256": "0503e71cbfd9bec43ae519a9cad91dcd969c9e912094aecc23174803191271df",
+      "size": 2097
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/evidence-master02-mutants.json",
+      "sha256": "eb0cf0554e69d5f7cf500667e76049034c662f14c927ffc9804b557cc0b278ae",
+      "size": 2369
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.md",
+      "sha256": "49acaf0b81bdeb8ac89c2a2048536081df650488134f4be6d87371d81f56ea62",
+      "size": 18185
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "home/claude/hollywood-zero/docs/HZ-SESSION-CONTINUATION.json",
+      "sha256": "dd4308c2dbcbdf04baf3e9dd4a02618b4652466364dffa7baa7931049de66096",
+      "size": 10145
+     },
+     {
+      "kind": "OTHER",
+      "name": "home/claude/hollywood-zero/docs/evidence-zx-sprint01h-e302ef4.log",
+      "sha256": "5086709abefa0c2f29ec9a3a378654015c734591ce520fa5d88d783420d983b0",
+      "size": 4658
+     },
+     {
+      "kind": "GIT_BUNDLE",
+      "name": "home/claude/hollywood-zero-transfer-5b3d3ba.bundle",
+      "sha256": "73b32e843c6d92795226c6745900fefc9af05210d5843de32b2bd8c2f486a615",
+      "size": 2414499
+     }
+    ],
+    "kind": "TAR",
+    "nested": {
+     "home/claude/hollywood-zero-transfer-5b3d3ba.bundle": {
+      "branches": {
+       "heads/master": {
+        "commit": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+        "committerDate": "2026-09-12T01:15:16+00:00",
+        "tree": "294fd09a38e50a6d0550c79cae2dc621b1409404"
+       },
+       "remotes/origin/HEAD": {
+        "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+        "committerDate": "2026-09-11T21:50:25+00:00",
+        "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+       },
+       "remotes/origin/master": {
+        "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+        "committerDate": "2026-09-11T21:50:25+00:00",
+        "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+       }
+      },
+      "bundleHead": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+      "fsck": {
+       "ok": true,
+       "output": ""
+      },
+      "heads": {
+       "HEAD": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+       "refs/heads/master": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+       "refs/remotes/origin/HEAD": "3ffba1627c798667e13ac3cb837eb218231667a8",
+       "refs/remotes/origin/master": "3ffba1627c798667e13ac3cb837eb218231667a8",
+       "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+       "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+       "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+       "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+       "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+       "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+       "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+       "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+       "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+      },
+      "kind": "GIT_BUNDLE",
+      "refsMissingAfterRestore": [],
+      "refsRestored": 12,
+      "sha256": "73b32e843c6d92795226c6745900fefc9af05210d5843de32b2bd8c2f486a615",
+      "size": 2414499,
+      "tags": {
+       "hz-master-01": {
+        "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+        "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+        "taggerDate": "2026-09-11T20:43:40+00:00",
+        "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+       },
+       "hz-master-01-complete": {
+        "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+        "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+        "taggerDate": "2026-09-11T20:57:10+00:00",
+        "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+       },
+       "hz-phase-2": {
+        "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+        "objectType": "tag",
+        "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+        "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+        "taggerDate": "2026-09-04T22:24:00+00:00",
+        "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+       },
+       "hz-phase-3-stage1": {
+        "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+        "objectType": "commit",
+        "tree": "8e396856912e72926afd70641891beda115fa8ab"
+       },
+       "hz-phase-3-stage2-ready": {
+        "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+        "objectType": "commit",
+        "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+       },
+       "hz-sprint-01": {
+        "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+        "objectType": "commit",
+        "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+       },
+       "hz-sprint-01.1": {
+        "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+        "objectType": "commit",
+        "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+       },
+       "hz-sprint-01.2": {
+        "commit": "7004829165399ff722564884044f9db6aa89c467",
+        "objectType": "commit",
+        "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+       },
+       "hz-zero-x-sprint-01": {
+        "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+        "objectType": "tag",
+        "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+        "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+        "taggerDate": "2026-09-05T22:43:47+00:00",
+        "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+       }
+      }
+     }
+    },
+    "sha256": "37be2912374d490e01a9c1230c9076288ae2495fbd6e72dda8fdc28eb4a9604e",
+    "sidecars": [],
+    "size": 2422230,
+    "specialMembers": [],
+    "unsafeMembers": []
+   },
+   "HOLLYWOOD-ZERO-ALLT/HZ-017-VERIFIER-EVIDENCE-aa7c4ac.tar.gz": {
+    "documents": [
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/VERIFICATION-aa7c4ac.md",
+      "sha256": "83e5bd00a98be2c481d009e6eafb8bcdba5b76206c77b1039ab82be1384fc16c",
+      "size": 2489
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master02.json",
+      "sha256": "238dbc6b83afe3726380473bc9c9df57bfdd2ceb3c7be2a9476e6b81668be214",
+      "size": 2764
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master02_breakdown.json",
+      "sha256": "f6c91e5201277e499f662eec7d155e068a8db4b3a14e6194081271c97aac3bc8",
+      "size": 2267
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master03_shots.json",
+      "sha256": "1b738143383ee5de0c5ba0cce61310eb2717cfaf1e72f8ffbdd9759586d2d5a4",
+      "size": 2355
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master04_assets.json",
+      "sha256": "2cb60d9a02eeaacc7403838614de9c3343514114f1b57d382cd84d251af0b646",
+      "size": 765
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master05_performance.json",
+      "sha256": "222e628dfa808993fc37563a9d86a39099bb12386153cc912eb3497e29ef2d83",
+      "size": 1177
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master06_execution.json",
+      "sha256": "2d6b6584dc30aef248c55148ca9f7479e8367cc15dfb23980d37eda97281741a",
+      "size": 2020
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master07_first_light.json",
+      "sha256": "d604cdfc86baeaa10f719e0bfc57d36e8c0d33edae4bafbbe6b77fba744b5adc",
+      "size": 1432
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/m07-mutants-independent.json",
+      "sha256": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "size": 6125
+     },
+     {
+      "kind": "OTHER",
+      "name": "pack/mutants.log",
+      "sha256": "9f9c2d9a0bb0c62f3d6f5db404625a902a87432a548754bde013e0cda011f4e8",
+      "size": 1596
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/probes-part2.json",
+      "sha256": "9c5bb339efe320e7a25419fbc8fbf00a1956381c94ed81e16bd7f8f6e4b75b26",
+      "size": 5068
+     }
+    ],
+    "entries": [
+     {
+      "kind": "OTHER",
+      "name": "pack/mutants.log",
+      "sha256": "9f9c2d9a0bb0c62f3d6f5db404625a902a87432a548754bde013e0cda011f4e8",
+      "size": 1596
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master06_execution.json",
+      "sha256": "2d6b6584dc30aef248c55148ca9f7479e8367cc15dfb23980d37eda97281741a",
+      "size": 2020
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/m07-mutants-independent.json",
+      "sha256": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "size": 6125
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master02_breakdown.json",
+      "sha256": "f6c91e5201277e499f662eec7d155e068a8db4b3a14e6194081271c97aac3bc8",
+      "size": 2267
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master03_shots.json",
+      "sha256": "1b738143383ee5de0c5ba0cce61310eb2717cfaf1e72f8ffbdd9759586d2d5a4",
+      "size": 2355
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master07_first_light.json",
+      "sha256": "d604cdfc86baeaa10f719e0bfc57d36e8c0d33edae4bafbbe6b77fba744b5adc",
+      "size": 1432
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master04_assets.json",
+      "sha256": "2cb60d9a02eeaacc7403838614de9c3343514114f1b57d382cd84d251af0b646",
+      "size": 765
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/probes-part2.json",
+      "sha256": "9c5bb339efe320e7a25419fbc8fbf00a1956381c94ed81e16bd7f8f6e4b75b26",
+      "size": 5068
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master05_performance.json",
+      "sha256": "222e628dfa808993fc37563a9d86a39099bb12386153cc912eb3497e29ef2d83",
+      "size": 1177
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/ev-test_master02.json",
+      "sha256": "238dbc6b83afe3726380473bc9c9df57bfdd2ceb3c7be2a9476e6b81668be214",
+      "size": 2764
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "pack/VERIFICATION-aa7c4ac.md",
+      "sha256": "83e5bd00a98be2c481d009e6eafb8bcdba5b76206c77b1039ab82be1384fc16c",
+      "size": 2489
+     }
+    ],
+    "kind": "TAR",
+    "nested": {},
+    "sha256": "dc213bd4e6e531f0f833bad03efc3777af818f29a418da13074ecac3a9171e72",
+    "sidecars": [],
+    "size": 6382,
+    "specialMembers": [],
+    "unsafeMembers": []
+   },
+   "HOLLYWOOD-ZERO-ALLT/HZ-018-HANDOFF-84f4541.tar.gz": {
+    "documents": [
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/MANIFEST.md",
+      "sha256": "73eee096dc51692c43cd211b0263e148f7fa111ce034b12b3792498014d3f1a7",
+      "size": 1131
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RELEASE-TRUTH.md",
+      "sha256": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+      "size": 2602
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RESTORE-TO-GITHUB.md",
+      "sha256": "0572c90896a7d4d8de4b59719bd74122b71185ab0183349c0ce145e13ed42811",
+      "size": 1123
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light-mutants.json",
+      "sha256": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "size": 6125
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light.json",
+      "sha256": "0d52a17df842a7445bcc791d2b498ceea778f884940e29dfd3bfabf29208b5ec",
+      "size": 1447
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening-mutants.json",
+      "sha256": "1b61e4dfb24ed2d45bd35fa648f52f146df9a1903d81a62fa83bf28263296014",
+      "size": 5973
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening.json",
+      "sha256": "46eec9c6974bc43b568cb60f8fd7f53eb8ed656e839bb47b6ac4b77278b282ac",
+      "size": 1065
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/gate2.out",
+      "sha256": "e38831860e65150e6f9c1ec1f999a762ac8f088058b9e9ba3bd9afd7ca6ac023",
+      "size": 1004
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/gate3.out",
+      "sha256": "f2f2a2b114bf5759a27187ab5fda303d155d3a35f16d60ed91cde6e54ea2e81d",
+      "size": 1004
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/skeptic-018.json",
+      "sha256": "c3dcd214f7ba13022d784ca4f2901b05b25becdd58c963f8ebcd7f31e6e427b3",
+      "size": 2729
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/verify.sh",
+      "sha256": "a5e175cc1e70464e567fb8dd02afc088daf6d1ef3490c95275b25dff81ad5c3b",
+      "size": 1416
+     }
+    ],
+    "entries": [
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RESTORE-TO-GITHUB.md",
+      "sha256": "0572c90896a7d4d8de4b59719bd74122b71185ab0183349c0ce145e13ed42811",
+      "size": 1123
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening-mutants.json",
+      "sha256": "1b61e4dfb24ed2d45bd35fa648f52f146df9a1903d81a62fa83bf28263296014",
+      "size": 5973
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/gate3.out",
+      "sha256": "f2f2a2b114bf5759a27187ab5fda303d155d3a35f16d60ed91cde6e54ea2e81d",
+      "size": 1004
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/skeptic-018.json",
+      "sha256": "c3dcd214f7ba13022d784ca4f2901b05b25becdd58c963f8ebcd7f31e6e427b3",
+      "size": 2729
+     },
+     {
+      "kind": "CHECKSUM",
+      "name": "handoff/SHA256SUMS.txt",
+      "sha256": "a6196dd39ffd6cea270eb5bc18dfdd73779ad516616f596ecbcf0fd6f96a3884",
+      "size": 1085
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light.json",
+      "sha256": "0d52a17df842a7445bcc791d2b498ceea778f884940e29dfd3bfabf29208b5ec",
+      "size": 1447
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening.json",
+      "sha256": "46eec9c6974bc43b568cb60f8fd7f53eb8ed656e839bb47b6ac4b77278b282ac",
+      "size": 1065
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light-mutants.json",
+      "sha256": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "size": 6125
+     },
+     {
+      "kind": "GIT_BUNDLE",
+      "name": "handoff/hollywood-zero-018-candidate-84f4541.bundle",
+      "sha256": "06b226d3c2051c75ba059070c558056eaccd339604080b1f5f21a808500d7720",
+      "size": 2586079
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/MANIFEST.md",
+      "sha256": "73eee096dc51692c43cd211b0263e148f7fa111ce034b12b3792498014d3f1a7",
+      "size": 1131
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/verify.sh",
+      "sha256": "a5e175cc1e70464e567fb8dd02afc088daf6d1ef3490c95275b25dff81ad5c3b",
+      "size": 1416
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RELEASE-TRUTH.md",
+      "sha256": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+      "size": 2602
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/gate2.out",
+      "sha256": "e38831860e65150e6f9c1ec1f999a762ac8f088058b9e9ba3bd9afd7ca6ac023",
+      "size": 1004
+     }
+    ],
+    "kind": "TAR",
+    "nested": {
+     "handoff/hollywood-zero-018-candidate-84f4541.bundle": {
+      "branches": {
+       "heads/hz-mega-017b": {
+        "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+        "committerDate": "2026-09-12T10:24:25+00:00",
+        "tree": "a54606307bbef1bc66ccaa21ed2d09cb7fd6512c"
+       },
+       "heads/hz-mega-018": {
+        "commit": "84f45417ae4551f14d3e2dc91524e870340488bb",
+        "committerDate": "2026-09-12T12:33:01+00:00",
+        "tree": "53f4dd4bbbad63566e7d46b5267c019aaf70c648"
+       },
+       "remotes/origin/HEAD": {
+        "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+        "committerDate": "2026-09-12T10:24:25+00:00",
+        "tree": "a54606307bbef1bc66ccaa21ed2d09cb7fd6512c"
+       },
+       "remotes/origin/hz-mega-017b": {
+        "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+        "committerDate": "2026-09-12T10:24:25+00:00",
+        "tree": "a54606307bbef1bc66ccaa21ed2d09cb7fd6512c"
+       },
+       "remotes/origin/master": {
+        "commit": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+        "committerDate": "2026-09-12T04:02:46+00:00",
+        "tree": "b11ee766d051e73e23500ed7eb8b4c5fb43caade"
+       }
+      },
+      "bundleHead": "84f45417ae4551f14d3e2dc91524e870340488bb",
+      "fsck": {
+       "ok": true,
+       "output": ""
+      },
+      "heads": {
+       "HEAD": "84f45417ae4551f14d3e2dc91524e870340488bb",
+       "refs/heads/hz-mega-017b": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+       "refs/heads/hz-mega-018": "84f45417ae4551f14d3e2dc91524e870340488bb",
+       "refs/remotes/origin/HEAD": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+       "refs/remotes/origin/hz-mega-017b": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+       "refs/remotes/origin/master": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+       "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+       "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+       "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+       "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+       "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+       "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+       "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+       "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+       "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+      },
+      "kind": "GIT_BUNDLE",
+      "refsMissingAfterRestore": [],
+      "refsRestored": 14,
+      "sha256": "06b226d3c2051c75ba059070c558056eaccd339604080b1f5f21a808500d7720",
+      "size": 2586079,
+      "tags": {
+       "hz-master-01": {
+        "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+        "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+        "taggerDate": "2026-09-11T20:43:40+00:00",
+        "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+       },
+       "hz-master-01-complete": {
+        "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+        "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+        "taggerDate": "2026-09-11T20:57:10+00:00",
+        "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+       },
+       "hz-phase-2": {
+        "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+        "objectType": "tag",
+        "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+        "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+        "taggerDate": "2026-09-04T22:24:00+00:00",
+        "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+       },
+       "hz-phase-3-stage1": {
+        "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+        "objectType": "commit",
+        "tree": "8e396856912e72926afd70641891beda115fa8ab"
+       },
+       "hz-phase-3-stage2-ready": {
+        "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+        "objectType": "commit",
+        "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+       },
+       "hz-sprint-01": {
+        "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+        "objectType": "commit",
+        "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+       },
+       "hz-sprint-01.1": {
+        "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+        "objectType": "commit",
+        "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+       },
+       "hz-sprint-01.2": {
+        "commit": "7004829165399ff722564884044f9db6aa89c467",
+        "objectType": "commit",
+        "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+       },
+       "hz-zero-x-sprint-01": {
+        "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+        "objectType": "tag",
+        "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+        "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+        "taggerDate": "2026-09-05T22:43:47+00:00",
+        "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+       }
+      }
+     }
+    },
+    "sha256": "4f44ceb764949cc777e031b375480781d45b532f02dc35c1607d4d3328f56e11",
+    "sidecars": [
+     {
+      "claimed": "06b226d3c2051c75ba059070c558056eaccd339604080b1f5f21a808500d7720",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "hollywood-zero-018-candidate-84f4541.bundle"
+     },
+     {
+      "claimed": "73eee096dc51692c43cd211b0263e148f7fa111ce034b12b3792498014d3f1a7",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "MANIFEST.md"
+     },
+     {
+      "claimed": "a9d7e1e71ef57cc85ab869ca912d401f9723cb0b3a782a184a99f56c4547569b",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "RELEASE-TRUTH.md"
+     },
+     {
+      "claimed": "0572c90896a7d4d8de4b59719bd74122b71185ab0183349c0ce145e13ed42811",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "RESTORE-TO-GITHUB.md"
+     },
+     {
+      "claimed": "a5e175cc1e70464e567fb8dd02afc088daf6d1ef3490c95275b25dff81ad5c3b",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "verify.sh"
+     },
+     {
+      "claimed": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master07-first-light-mutants.json"
+     },
+     {
+      "claimed": "0d52a17df842a7445bcc791d2b498ceea778f884940e29dfd3bfabf29208b5ec",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master07-first-light.json"
+     },
+     {
+      "claimed": "1b61e4dfb24ed2d45bd35fa648f52f146df9a1903d81a62fa83bf28263296014",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master08-hardening-mutants.json"
+     },
+     {
+      "claimed": "46eec9c6974bc43b568cb60f8fd7f53eb8ed656e839bb47b6ac4b77278b282ac",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master08-hardening.json"
+     },
+     {
+      "claimed": "c3dcd214f7ba13022d784ca4f2901b05b25becdd58c963f8ebcd7f31e6e427b3",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "skeptic-018.json"
+     },
+     {
+      "claimed": "e38831860e65150e6f9c1ec1f999a762ac8f088058b9e9ba3bd9afd7ca6ac023",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "gate2.out"
+     },
+     {
+      "claimed": "f2f2a2b114bf5759a27187ab5fda303d155d3a35f16d60ed91cde6e54ea2e81d",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "gate3.out"
+     }
+    ],
+    "size": 2588349,
+    "specialMembers": [],
+    "unsafeMembers": []
+   },
+   "HOLLYWOOD-ZERO-ALLT/HZ-020-HANDOFF-93876c0.tar.gz": {
+    "documents": [
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/MANIFEST.md",
+      "sha256": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+      "size": 4106
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RELEASE-TRUTH.md",
+      "sha256": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+      "size": 3754
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RESTORE-TO-GITHUB.md",
+      "sha256": "c2ab940912b71ac3f4cc1d7d37915e929f27a9fbf6d174ee41c9413e491ba061",
+      "size": 1572
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light-mutants.json",
+      "sha256": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "size": 6125
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light.json",
+      "sha256": "0d52a17df842a7445bcc791d2b498ceea778f884940e29dfd3bfabf29208b5ec",
+      "size": 1447
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening-mutants.json",
+      "sha256": "1b61e4dfb24ed2d45bd35fa648f52f146df9a1903d81a62fa83bf28263296014",
+      "size": 5973
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening.json",
+      "sha256": "46eec9c6974bc43b568cb60f8fd7f53eb8ed656e839bb47b6ac4b77278b282ac",
+      "size": 1065
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master09-moviebrain-mutants.json",
+      "sha256": "aeadd876fd679e40f4be70eeab900e00c7bc35bdbcd0d0148775b8fa4e36e4a6",
+      "size": 5845
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master09-moviebrain.json",
+      "sha256": "66d147fc404df48c314f8ab1581e5c4d5205c3397c01dfd50b0be713a74db38a",
+      "size": 3780
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/g020-r1.out",
+      "sha256": "4d5080521b996f2c185d299398f3239b2103e67660c070b11e8b2d4681eeed9d",
+      "size": 1105
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/g020-r2.out",
+      "sha256": "bbd11c02f5c986a121aa5a397e680b120b5642a836d37ff8f298882b38f949aa",
+      "size": 1105
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/g020-r3.out",
+      "sha256": "5f357169b6b862fe1207904c37d00deabfddae86592ab86a51ad61d242c88bd0",
+      "size": 1105
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/mutC.log",
+      "sha256": "c9e0ab356c7be3a970e301bcc73ae83ed944b94eea3830d3218c079686427892",
+      "size": 2135
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/verify.sh",
+      "sha256": "8979ca8d44d54bb1223359b260ab3af2dfed2537be9507e5b31549c0892d7941",
+      "size": 2683
+     }
+    ],
+    "entries": [
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RESTORE-TO-GITHUB.md",
+      "sha256": "c2ab940912b71ac3f4cc1d7d37915e929f27a9fbf6d174ee41c9413e491ba061",
+      "size": 1572
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening-mutants.json",
+      "sha256": "1b61e4dfb24ed2d45bd35fa648f52f146df9a1903d81a62fa83bf28263296014",
+      "size": 5973
+     },
+     {
+      "kind": "GIT_BUNDLE",
+      "name": "handoff/hollywood-zero-020-candidate-93876c0.bundle",
+      "sha256": "d9bf58535cb9d35992203e9239ef79421d6f626a4e1441c3f37ec1838fe13e92",
+      "size": 2655393
+     },
+     {
+      "kind": "CHECKSUM",
+      "name": "handoff/SHA256SUMS.txt",
+      "sha256": "22254100d7548d243a607b5eed4dcd8994b903aa3859e351a29c9a1465cd6feb",
+      "size": 1367
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/g020-r2.out",
+      "sha256": "bbd11c02f5c986a121aa5a397e680b120b5642a836d37ff8f298882b38f949aa",
+      "size": 1105
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light.json",
+      "sha256": "0d52a17df842a7445bcc791d2b498ceea778f884940e29dfd3bfabf29208b5ec",
+      "size": 1447
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master09-moviebrain-mutants.json",
+      "sha256": "aeadd876fd679e40f4be70eeab900e00c7bc35bdbcd0d0148775b8fa4e36e4a6",
+      "size": 5845
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/g020-r1.out",
+      "sha256": "4d5080521b996f2c185d299398f3239b2103e67660c070b11e8b2d4681eeed9d",
+      "size": 1105
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master08-hardening.json",
+      "sha256": "46eec9c6974bc43b568cb60f8fd7f53eb8ed656e839bb47b6ac4b77278b282ac",
+      "size": 1065
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/mutC.log",
+      "sha256": "c9e0ab356c7be3a970e301bcc73ae83ed944b94eea3830d3218c079686427892",
+      "size": 2135
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master07-first-light-mutants.json",
+      "sha256": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "size": 6125
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/evidence-master09-moviebrain.json",
+      "sha256": "66d147fc404df48c314f8ab1581e5c4d5205c3397c01dfd50b0be713a74db38a",
+      "size": 3780
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/g020-r3.out",
+      "sha256": "5f357169b6b862fe1207904c37d00deabfddae86592ab86a51ad61d242c88bd0",
+      "size": 1105
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/MANIFEST.md",
+      "sha256": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+      "size": 4106
+     },
+     {
+      "kind": "OTHER",
+      "name": "handoff/verify.sh",
+      "sha256": "8979ca8d44d54bb1223359b260ab3af2dfed2537be9507e5b31549c0892d7941",
+      "size": 2683
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "handoff/RELEASE-TRUTH.md",
+      "sha256": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+      "size": 3754
+     }
+    ],
+    "kind": "TAR",
+    "nested": {
+     "handoff/hollywood-zero-020-candidate-93876c0.bundle": {
+      "branches": {
+       "heads/hz-mega-018": {
+        "commit": "84f45417ae4551f14d3e2dc91524e870340488bb",
+        "committerDate": "2026-09-12T12:33:01+00:00",
+        "tree": "53f4dd4bbbad63566e7d46b5267c019aaf70c648"
+       },
+       "heads/hz-mega-020": {
+        "commit": "93876c0baca3e80ac796aa9f6953f74cb545c15f",
+        "committerDate": "2026-09-12T19:31:09+00:00",
+        "tree": "96b39628139c12a0bebe78b013c45a83d91736f3"
+       },
+       "remotes/origin/HEAD": {
+        "commit": "84f45417ae4551f14d3e2dc91524e870340488bb",
+        "committerDate": "2026-09-12T12:33:01+00:00",
+        "tree": "53f4dd4bbbad63566e7d46b5267c019aaf70c648"
+       },
+       "remotes/origin/hz-mega-017b": {
+        "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+        "committerDate": "2026-09-12T10:24:25+00:00",
+        "tree": "a54606307bbef1bc66ccaa21ed2d09cb7fd6512c"
+       },
+       "remotes/origin/hz-mega-018": {
+        "commit": "84f45417ae4551f14d3e2dc91524e870340488bb",
+        "committerDate": "2026-09-12T12:33:01+00:00",
+        "tree": "53f4dd4bbbad63566e7d46b5267c019aaf70c648"
+       }
+      },
+      "bundleHead": "93876c0baca3e80ac796aa9f6953f74cb545c15f",
+      "fsck": {
+       "ok": true,
+       "output": ""
+      },
+      "heads": {
+       "HEAD": "93876c0baca3e80ac796aa9f6953f74cb545c15f",
+       "refs/heads/hz-mega-018": "84f45417ae4551f14d3e2dc91524e870340488bb",
+       "refs/heads/hz-mega-020": "93876c0baca3e80ac796aa9f6953f74cb545c15f",
+       "refs/remotes/origin/HEAD": "84f45417ae4551f14d3e2dc91524e870340488bb",
+       "refs/remotes/origin/hz-mega-017b": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+       "refs/remotes/origin/hz-mega-018": "84f45417ae4551f14d3e2dc91524e870340488bb",
+       "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+       "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+       "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+       "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+       "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+       "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+       "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+       "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+       "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+      },
+      "kind": "GIT_BUNDLE",
+      "refsMissingAfterRestore": [],
+      "refsRestored": 14,
+      "sha256": "d9bf58535cb9d35992203e9239ef79421d6f626a4e1441c3f37ec1838fe13e92",
+      "size": 2655393,
+      "tags": {
+       "hz-master-01": {
+        "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+        "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+        "taggerDate": "2026-09-11T20:43:40+00:00",
+        "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+       },
+       "hz-master-01-complete": {
+        "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+        "objectType": "tag",
+        "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+        "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+        "taggerDate": "2026-09-11T20:57:10+00:00",
+        "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+       },
+       "hz-phase-2": {
+        "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+        "objectType": "tag",
+        "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+        "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+        "taggerDate": "2026-09-04T22:24:00+00:00",
+        "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+       },
+       "hz-phase-3-stage1": {
+        "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+        "objectType": "commit",
+        "tree": "8e396856912e72926afd70641891beda115fa8ab"
+       },
+       "hz-phase-3-stage2-ready": {
+        "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+        "objectType": "commit",
+        "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+       },
+       "hz-sprint-01": {
+        "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+        "objectType": "commit",
+        "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+       },
+       "hz-sprint-01.1": {
+        "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+        "objectType": "commit",
+        "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+       },
+       "hz-sprint-01.2": {
+        "commit": "7004829165399ff722564884044f9db6aa89c467",
+        "objectType": "commit",
+        "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+       },
+       "hz-zero-x-sprint-01": {
+        "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+        "objectType": "tag",
+        "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+        "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+        "taggerDate": "2026-09-05T22:43:47+00:00",
+        "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+       }
+      }
+     }
+    },
+    "sha256": "48afd763ed4e945dc894b83cf4e4e4d519c81ae4c0953b02a99b0de01ddcaddc",
+    "sidecars": [
+     {
+      "claimed": "d9bf58535cb9d35992203e9239ef79421d6f626a4e1441c3f37ec1838fe13e92",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "hollywood-zero-020-candidate-93876c0.bundle"
+     },
+     {
+      "claimed": "3c3933b9b0f22582438644f1cd699567dc512816b3eca48336c5d972fbd745c3",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "MANIFEST.md"
+     },
+     {
+      "claimed": "4cdef0ea6964a2ea04d0fc687e38941da123e8078efcd0744ea7fa75e4b24c7e",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "RELEASE-TRUTH.md"
+     },
+     {
+      "claimed": "c2ab940912b71ac3f4cc1d7d37915e929f27a9fbf6d174ee41c9413e491ba061",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "RESTORE-TO-GITHUB.md"
+     },
+     {
+      "claimed": "8979ca8d44d54bb1223359b260ab3af2dfed2537be9507e5b31549c0892d7941",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "verify.sh"
+     },
+     {
+      "claimed": "89c8fd4c05406bf25df532448e1995a97420ff0ec61c90fcfe7ee88e1921e29c",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master07-first-light-mutants.json"
+     },
+     {
+      "claimed": "0d52a17df842a7445bcc791d2b498ceea778f884940e29dfd3bfabf29208b5ec",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master07-first-light.json"
+     },
+     {
+      "claimed": "1b61e4dfb24ed2d45bd35fa648f52f146df9a1903d81a62fa83bf28263296014",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master08-hardening-mutants.json"
+     },
+     {
+      "claimed": "46eec9c6974bc43b568cb60f8fd7f53eb8ed656e839bb47b6ac4b77278b282ac",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master08-hardening.json"
+     },
+     {
+      "claimed": "aeadd876fd679e40f4be70eeab900e00c7bc35bdbcd0d0148775b8fa4e36e4a6",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master09-moviebrain-mutants.json"
+     },
+     {
+      "claimed": "66d147fc404df48c314f8ab1581e5c4d5205c3397c01dfd50b0be713a74db38a",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "evidence-master09-moviebrain.json"
+     },
+     {
+      "claimed": "4d5080521b996f2c185d299398f3239b2103e67660c070b11e8b2d4681eeed9d",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "g020-r1.out"
+     },
+     {
+      "claimed": "bbd11c02f5c986a121aa5a397e680b120b5642a836d37ff8f298882b38f949aa",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "g020-r2.out"
+     },
+     {
+      "claimed": "5f357169b6b862fe1207904c37d00deabfddae86592ab86a51ad61d242c88bd0",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "g020-r3.out"
+     },
+     {
+      "claimed": "c9e0ab356c7be3a970e301bcc73ae83ed944b94eea3830d3218c079686427892",
+      "ok": true,
+      "present": true,
+      "sidecar": "handoff/SHA256SUMS.txt",
+      "target": "mutC.log"
+     }
+    ],
+    "size": 2660359,
+    "specialMembers": [],
+    "unsafeMembers": []
+   },
+   "HOLLYWOOD-ZERO-ALLT/hollywood-zero-017-candidate-aa7c4ac.bundle": {
+    "branches": {
+     "heads/hz-mega-017b": {
+      "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+      "committerDate": "2026-09-12T10:24:25+00:00",
+      "tree": "a54606307bbef1bc66ccaa21ed2d09cb7fd6512c"
+     },
+     "heads/master": {
+      "commit": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+      "committerDate": "2026-09-12T04:02:46+00:00",
+      "tree": "b11ee766d051e73e23500ed7eb8b4c5fb43caade"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+      "committerDate": "2026-09-12T04:02:46+00:00",
+      "tree": "b11ee766d051e73e23500ed7eb8b4c5fb43caade"
+     },
+     "remotes/origin/master": {
+      "commit": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+      "committerDate": "2026-09-12T04:02:46+00:00",
+      "tree": "b11ee766d051e73e23500ed7eb8b4c5fb43caade"
+     }
+    },
+    "bundleHead": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+     "refs/heads/hz-mega-017b": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
+     "refs/heads/master": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+     "refs/remotes/origin/HEAD": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+     "refs/remotes/origin/master": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+     "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+     "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+     "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+     "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+     "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+     "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+     "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+     "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+     "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 13,
+    "sha256": "05319354279a72a9f8d65d8741e3ecbf7895b6c2f32d6ec0e95a53d08496586a",
+    "size": 2564431,
+    "tags": {
+     "hz-master-01": {
+      "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+      "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+      "taggerDate": "2026-09-11T20:43:40+00:00",
+      "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+     },
+     "hz-master-01-complete": {
+      "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+      "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+      "taggerDate": "2026-09-11T20:57:10+00:00",
+      "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+     },
+     "hz-phase-2": {
+      "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+      "objectType": "tag",
+      "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+      "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+      "taggerDate": "2026-09-04T22:24:00+00:00",
+      "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+     },
+     "hz-phase-3-stage1": {
+      "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+      "objectType": "commit",
+      "tree": "8e396856912e72926afd70641891beda115fa8ab"
+     },
+     "hz-phase-3-stage2-ready": {
+      "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+      "objectType": "commit",
+      "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+     },
+     "hz-sprint-01": {
+      "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+      "objectType": "commit",
+      "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+     },
+     "hz-sprint-01.1": {
+      "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+      "objectType": "commit",
+      "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+     },
+     "hz-sprint-01.2": {
+      "commit": "7004829165399ff722564884044f9db6aa89c467",
+      "objectType": "commit",
+      "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+     },
+     "hz-zero-x-sprint-01": {
+      "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+      "objectType": "tag",
+      "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+      "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+      "taggerDate": "2026-09-05T22:43:47+00:00",
+      "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+     }
+    }
+   },
+   "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-12cd2b2.bundle": {
+    "branches": {
+     "heads/master": {
+      "commit": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+      "committerDate": "2026-09-12T01:50:49+00:00",
+      "tree": "abb3e5adfa25087a87b16a1a7b339a940d51d5b6"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     },
+     "remotes/origin/master": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     }
+    },
+    "bundleHead": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+     "refs/heads/master": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
+     "refs/remotes/origin/HEAD": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/remotes/origin/master": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+     "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+     "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+     "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+     "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+     "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+     "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+     "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+     "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 12,
+    "sha256": "59bb708b166fd048b8b436d094a2242587665710a230b09e04688712d1ef6514",
+    "size": 2468317,
+    "tags": {
+     "hz-master-01": {
+      "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+      "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+      "taggerDate": "2026-09-11T20:43:40+00:00",
+      "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+     },
+     "hz-master-01-complete": {
+      "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+      "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+      "taggerDate": "2026-09-11T20:57:10+00:00",
+      "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+     },
+     "hz-phase-2": {
+      "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+      "objectType": "tag",
+      "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+      "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+      "taggerDate": "2026-09-04T22:24:00+00:00",
+      "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+     },
+     "hz-phase-3-stage1": {
+      "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+      "objectType": "commit",
+      "tree": "8e396856912e72926afd70641891beda115fa8ab"
+     },
+     "hz-phase-3-stage2-ready": {
+      "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+      "objectType": "commit",
+      "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+     },
+     "hz-sprint-01": {
+      "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+      "objectType": "commit",
+      "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+     },
+     "hz-sprint-01.1": {
+      "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+      "objectType": "commit",
+      "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+     },
+     "hz-sprint-01.2": {
+      "commit": "7004829165399ff722564884044f9db6aa89c467",
+      "objectType": "commit",
+      "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+     },
+     "hz-zero-x-sprint-01": {
+      "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+      "objectType": "tag",
+      "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+      "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+      "taggerDate": "2026-09-05T22:43:47+00:00",
+      "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+     }
+    }
+   },
+   "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-1d37b89.bundle": {
+    "branches": {
+     "heads/master": {
+      "commit": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+      "committerDate": "2026-09-12T04:02:46+00:00",
+      "tree": "b11ee766d051e73e23500ed7eb8b4c5fb43caade"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     },
+     "remotes/origin/master": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     }
+    },
+    "bundleHead": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+     "refs/heads/master": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
+     "refs/remotes/origin/HEAD": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/remotes/origin/master": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+     "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+     "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+     "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+     "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+     "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+     "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+     "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+     "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 12,
+    "sha256": "4e164a362043f93e4427645f475b5e6537fff6b33e909d43d4bdcd4115bb0331",
+    "size": 2536679,
+    "tags": {
+     "hz-master-01": {
+      "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+      "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+      "taggerDate": "2026-09-11T20:43:40+00:00",
+      "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+     },
+     "hz-master-01-complete": {
+      "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+      "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+      "taggerDate": "2026-09-11T20:57:10+00:00",
+      "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+     },
+     "hz-phase-2": {
+      "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+      "objectType": "tag",
+      "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+      "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+      "taggerDate": "2026-09-04T22:24:00+00:00",
+      "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+     },
+     "hz-phase-3-stage1": {
+      "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+      "objectType": "commit",
+      "tree": "8e396856912e72926afd70641891beda115fa8ab"
+     },
+     "hz-phase-3-stage2-ready": {
+      "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+      "objectType": "commit",
+      "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+     },
+     "hz-sprint-01": {
+      "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+      "objectType": "commit",
+      "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+     },
+     "hz-sprint-01.1": {
+      "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+      "objectType": "commit",
+      "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+     },
+     "hz-sprint-01.2": {
+      "commit": "7004829165399ff722564884044f9db6aa89c467",
+      "objectType": "commit",
+      "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+     },
+     "hz-zero-x-sprint-01": {
+      "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+      "objectType": "tag",
+      "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+      "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+      "taggerDate": "2026-09-05T22:43:47+00:00",
+      "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+     }
+    }
+   },
+   "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-365c755.bundle": {
+    "branches": {
+     "heads/master": {
+      "commit": "365c7550be2c347e52d96c7c348b47105c060a31",
+      "committerDate": "2026-09-12T00:44:29+00:00",
+      "tree": "6437f20d272137134c5a4ee3732e34fae4375042"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     },
+     "remotes/origin/master": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     }
+    },
+    "bundleHead": "365c7550be2c347e52d96c7c348b47105c060a31",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "365c7550be2c347e52d96c7c348b47105c060a31",
+     "refs/heads/master": "365c7550be2c347e52d96c7c348b47105c060a31",
+     "refs/remotes/origin/HEAD": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/remotes/origin/master": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+     "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+     "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+     "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+     "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+     "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+     "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+     "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+     "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 12,
+    "sha256": "205bcee5bec489857058d219c1d1b8bef4845505be551aeb943b93d5df2518f6",
+    "size": 2374476,
+    "tags": {
+     "hz-master-01": {
+      "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+      "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+      "taggerDate": "2026-09-11T20:43:40+00:00",
+      "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+     },
+     "hz-master-01-complete": {
+      "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+      "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+      "taggerDate": "2026-09-11T20:57:10+00:00",
+      "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+     },
+     "hz-phase-2": {
+      "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+      "objectType": "tag",
+      "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+      "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+      "taggerDate": "2026-09-04T22:24:00+00:00",
+      "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+     },
+     "hz-phase-3-stage1": {
+      "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+      "objectType": "commit",
+      "tree": "8e396856912e72926afd70641891beda115fa8ab"
+     },
+     "hz-phase-3-stage2-ready": {
+      "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+      "objectType": "commit",
+      "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+     },
+     "hz-sprint-01": {
+      "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+      "objectType": "commit",
+      "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+     },
+     "hz-sprint-01.1": {
+      "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+      "objectType": "commit",
+      "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+     },
+     "hz-sprint-01.2": {
+      "commit": "7004829165399ff722564884044f9db6aa89c467",
+      "objectType": "commit",
+      "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+     },
+     "hz-zero-x-sprint-01": {
+      "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+      "objectType": "tag",
+      "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+      "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+      "taggerDate": "2026-09-05T22:43:47+00:00",
+      "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+     }
+    }
+   },
+   "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-5b3d3ba.bundle": {
+    "branches": {
+     "heads/master": {
+      "commit": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+      "committerDate": "2026-09-12T01:15:16+00:00",
+      "tree": "294fd09a38e50a6d0550c79cae2dc621b1409404"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     },
+     "remotes/origin/master": {
+      "commit": "3ffba1627c798667e13ac3cb837eb218231667a8",
+      "committerDate": "2026-09-11T21:50:25+00:00",
+      "tree": "c86c3b70091ed3fd2a4e10ad572ca998267304ab"
+     }
+    },
+    "bundleHead": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+     "refs/heads/master": "5b3d3bac6760ea067ea6e066802161641561f3a5",
+     "refs/remotes/origin/HEAD": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/remotes/origin/master": "3ffba1627c798667e13ac3cb837eb218231667a8",
+     "refs/tags/hz-master-01": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+     "refs/tags/hz-master-01-complete": "d24a6ec1ce7c97149334658c6262810112dd1988",
+     "refs/tags/hz-phase-2": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+     "refs/tags/hz-phase-3-stage1": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+     "refs/tags/hz-phase-3-stage2-ready": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+     "refs/tags/hz-sprint-01": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+     "refs/tags/hz-sprint-01.1": "608146578e7a05a30fc66a5b606962ac914132f9",
+     "refs/tags/hz-sprint-01.2": "7004829165399ff722564884044f9db6aa89c467",
+     "refs/tags/hz-zero-x-sprint-01": "f5f82306a46a5dcee4c5b762155ba04e85813fb9"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 12,
+    "sha256": "73b32e843c6d92795226c6745900fefc9af05210d5843de32b2bd8c2f486a615",
+    "size": 2414499,
+    "tags": {
+     "hz-master-01": {
+      "commit": "1cdcb16acd7942df92ef7e39cb89d44ab90cd7e4",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry. Battery 22/22 x3. Zero-X regressions 40/40.",
+      "tagObject": "6c36006004546d7c57e48cc253ee25af25df7cb3",
+      "taggerDate": "2026-09-11T20:43:40+00:00",
+      "tree": "f92e4853c79c53918672ba3cd274a29c15ab8775"
+     },
+     "hz-master-01-complete": {
+      "commit": "dbf1b6608852e706dd36608ce6c0ceb22a370000",
+      "objectType": "tag",
+      "subject": "HZ-MASTER-01 COMPLETE: DB contract, schema version, atomicity, auth, CORS, media security, state machine, capability registry, rollback, idempotency, concurrency, crash/restart, backup/restore, artifa",
+      "tagObject": "d24a6ec1ce7c97149334658c6262810112dd1988",
+      "taggerDate": "2026-09-11T20:57:10+00:00",
+      "tree": "bab774158bdb5690961774f4c84c7c29913e995c"
+     },
+     "hz-phase-2": {
+      "commit": "e86a3f46ed975bde46042578511d8a133a9aebe6",
+      "objectType": "tag",
+      "subject": "HOLLYWOOD ZERO Phase II \u2014 Autonomous Studio Intelligence. LEVEL 2 LOCAL INDUSTRIAL FACTORY PROVEN. Source frozen.",
+      "tagObject": "76fca00103b413a4917cc416a4cbb73fc70a9ac3",
+      "taggerDate": "2026-09-04T22:24:00+00:00",
+      "tree": "48608ef435e5c7f92c4d9184d436a3cb6622ffc0"
+     },
+     "hz-phase-3-stage1": {
+      "commit": "96535db8fb96db7c74c159bf3657a0a7a29a857f",
+      "objectType": "commit",
+      "tree": "8e396856912e72926afd70641891beda115fa8ab"
+     },
+     "hz-phase-3-stage2-ready": {
+      "commit": "8c0dabdf0fe0deb8c9f193fca37b3fa8dd66d327",
+      "objectType": "commit",
+      "tree": "a9923a873227df8cbb349e85cf535b858d9054d2"
+     },
+     "hz-sprint-01": {
+      "commit": "5e2cde1196f207594bfb5402cc6e947a0c9483da",
+      "objectType": "commit",
+      "tree": "930a42bbe0750cf28c578f014f4f81cd4acb156e"
+     },
+     "hz-sprint-01.1": {
+      "commit": "608146578e7a05a30fc66a5b606962ac914132f9",
+      "objectType": "commit",
+      "tree": "5e49aa85a5107b4a1beb7dcff45593c0a809496d"
+     },
+     "hz-sprint-01.2": {
+      "commit": "7004829165399ff722564884044f9db6aa89c467",
+      "objectType": "commit",
+      "tree": "4c036de5eda58fb32196b2d7c9a53b2eb63ce9d1"
+     },
+     "hz-zero-x-sprint-01": {
+      "commit": "eba9b11d7f9b8463d3a2cd0090e9b48d74cbc89f",
+      "objectType": "tag",
+      "subject": "ZERO-X SPRINT 01 \u2014 State & Continuity Intelligence \u2014 FINAL FREEZE",
+      "tagObject": "f5f82306a46a5dcee4c5b762155ba04e85813fb9",
+      "taggerDate": "2026-09-05T22:43:47+00:00",
+      "tree": "5f49aebb62224964853509f9c63b1c5d5a45fd61"
+     }
+    }
+   }
+  },
+  "sha256": "c4f851c784660f9d8aef42f3167490c205b718cabf3842ebbd8da585cfa600a7",
+  "sidecars": [],
+  "size": 24896222,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/09-HOLLYWOOD-ZERO/historical/HOLLYWOOD-ZERO-ALLT.tar.gz",
+ "sha256": "c4f851c784660f9d8aef42f3167490c205b718cabf3842ebbd8da585cfa600a7",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

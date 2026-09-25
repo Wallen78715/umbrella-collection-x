@@ -1,0 +1,1081 @@
+{
+ "artifact": "80149c6945100d6220c16a70f6b3d0d480132891da6d528c3d592fff2d6d1ae2.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "B/ASSURANCE-FINDINGS.md",
+    "sha256": "31e6a94b12e376fc74ab7cda86ec44d4456cbde2fa6d12e3680ede0fe1c2147e",
+    "size": 1178
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/CANDIDATE-18-RECEIPT.txt",
+    "sha256": "2ae7f924db66e46dceee6f7d093d8384db52e0fdbbef5be3908c29f62c8bf585",
+    "size": 2040
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/CLEANROOM-NEXTGEN.json",
+    "sha256": "c32e0de5bf12539d9b43b99d6d3d20ffd035b4f576920d756bdc8ff126e0e4e1",
+    "size": 1326
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/DECISION-HISTORY.md",
+    "sha256": "aafe44229ee4c2cb7df90cd7320b8616d1f593287e79a6d87925d18b20ef0f1d",
+    "size": 13686
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/HOSTILE-CAMPAIGN-RECORD.md",
+    "sha256": "41dcdba0de10d939417c3bccb128e57b830d933dfc450cf5343edc6864b2d757",
+    "size": 2020
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/MUTATION-REGISTER.md",
+    "sha256": "baf28d8b8129d6f8639802ca8772e2281abd6183c373637c2989cfc943d6fcb9",
+    "size": 4425
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/NEXTGEN-CANDIDATE-18-GATE-REPORT.md",
+    "sha256": "a98e31dd0da297288e7a7c3958b64f907b50c9826d5980ac2aa36c9263ae3a06",
+    "size": 10780
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/NEXTGEN-LEDGER.md",
+    "sha256": "fb874bf3a552030393803c1ba4749ad9a3e74d9ccb3046ec06e873c3f6a404e4",
+    "size": 48391
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/README-PACKAGE-B-RECONCILIATION.md",
+    "sha256": "9b201231f1a92ac4e0b779f10126417fc81dde55ee04913ed13433646f6d0db9",
+    "size": 767
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/REVIEW-BRIEFING-CANDIDATE-18.md",
+    "sha256": "5e7fa4eff98fb9e4117a8669f7868a907f8be4a46f2f07cc42bb3a65ce0149b6",
+    "size": 2289
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/TEST-BATTERY-REGISTER.md",
+    "sha256": "5ccd30441f01639a32ebf3e52679625f55082e396364e526159d5bb1aa80c94f",
+    "size": 18227
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/TRACEABILITY.md",
+    "sha256": "3a649ca167f88b314c8ab426e3ef10a756bbbf8eb4ad2f5cb5a353c60cdc31ef",
+    "size": 14302
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-INTEGRATED.txt",
+    "sha256": "12f95a8c414ebd7c8001c3062c26d8e9663ed749f8a4b4c89fb03c5db84f5d15",
+    "size": 18820
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S2A.txt",
+    "sha256": "58ad86d6bc6383ba9ab2f8d00b4f5128171ed3317dfe262a50f85f2be48f4a6c",
+    "size": 2708
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S2B.txt",
+    "sha256": "5466b7d4a047844e5d683ea2639f49b9ce43d0c6b850b0902d0ef24be60c798b",
+    "size": 3792
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S2C.txt",
+    "sha256": "fde487889e9f2c4475581339c7108e7a5f996907fb3f10d557155a3865772074",
+    "size": 3295
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S3.txt",
+    "sha256": "79632b852760de04d04ff6303dced0a7d9f327b1d159f2f840e53252ffbe4982",
+    "size": 3361
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S4.txt",
+    "sha256": "adda4e6a247538c0374a5f8b260e523671caaf231a433242cbff55f60db049e5",
+    "size": 2273
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S5.txt",
+    "sha256": "ddd6b891213c6addf62d847cfba36a2407503a4b38dc005d1261ef735feedcc7",
+    "size": 1868
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S7.txt",
+    "sha256": "6870b96b472371fa2018b0d8468a39d23e67f1892d3868b06bd2c38ed35bbac4",
+    "size": 4616
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-CONTROLS.txt",
+    "sha256": "4140076e8ca89685cacd5b8b2774c212c27889565013304c2815dffc712daae9",
+    "size": 2197
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-DAMAGED.txt",
+    "sha256": "27dacf0bfea94fdcf21fa4b7ea412e4996207f864363865353122f1726a061b1",
+    "size": 1912
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-DONE-FLOOR.txt",
+    "sha256": "0aee73975e335fd277fec22b863b5490bec683a5188fb99f32085863128a45a7",
+    "size": 1537
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-FENCE.txt",
+    "sha256": "3d7aeb90dfb4c4028fc136f217d2533eb0b3369f19f14b566fb16c81bb94c57f",
+    "size": 2273
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-RECOVERY.txt",
+    "sha256": "84ed05ec1ee75320b2da0cb3dd84f969242b62da08302feff6834f97fc2c6fec",
+    "size": 2256
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-REMOVE.txt",
+    "sha256": "0e768504b33390c0228a2013cc65bdd783fd1c533a6f82bbd60fb6f4e22de5ca",
+    "size": 2032
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-REPLAY.txt",
+    "sha256": "84a19dfda6e8ec839ae557c3017da674edf5bfaf5a08f5d88b271abb029cc478",
+    "size": 2170
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-AA.txt",
+    "sha256": "30d62b57dd4c7bff3af23b4ac47e1c20dd9a71254c21c85cb96947dc6441a0e2",
+    "size": 2431
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X10.txt",
+    "sha256": "5c8457d75955dc2af549b3aec1809bef41972e842f7a54fcc2de93edb7226f6f",
+    "size": 2849
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X11.txt",
+    "sha256": "52c82de6a9f006a602d46fd48bb979fd74cff2f8aaba4937d8672c1b7ef24961",
+    "size": 3704
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12A.txt",
+    "sha256": "b4f192a790d5e43f77180794b50d3c71e7268fe5f327ddf4e7f9706b4038a390",
+    "size": 2383
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12B.txt",
+    "sha256": "d1730ad0836484e02a20d6c558ac4a06f56780f158e3b4353a0a0d971837543f",
+    "size": 1935
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12C.txt",
+    "sha256": "e618fade85d427f0315a694c28164cd6a64e92e89c8fc7a715393cdf9b79efd2",
+    "size": 2649
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12D.txt",
+    "sha256": "e9279298b548d66eb33fd36b6688aed9659c7e6230d688d96b489ad467cd630c",
+    "size": 3084
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X2.txt",
+    "sha256": "9387d42abdd207aee1500e2d5bcf51ff651b8c613132ec8406eac77c14b9084d",
+    "size": 2552
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X3.txt",
+    "sha256": "faaeeb2468f0cf1fd47a125f3a73796cfb4975873c027887b530594f1483d68d",
+    "size": 1973
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X4.txt",
+    "sha256": "1db329d6f74818aa6d8f54a3960f6cfd0caf2b014a71cca7fabbc7fc9a0df5d0",
+    "size": 2343
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X5.txt",
+    "sha256": "fea164a93eb276da04b524a77861f9219425db7354bf6db0407d567f1a69b681",
+    "size": 2141
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X5R.txt",
+    "sha256": "8f7aa22109d1d05066289d0a34e297f245da41e9c09dc33f86b666618c60b92b",
+    "size": 2364
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X6.txt",
+    "sha256": "777c3d966a0a390410d4b0b1755edfb709cd5f5dddc41f6b8c4b41a3478108ec",
+    "size": 2411
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X7.txt",
+    "sha256": "9fd00321c5acd8154c4adbf27624689fe66df5bd304163262bdc83ef4d730245",
+    "size": 2586
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X8.txt",
+    "sha256": "a9dbcdf78299aa75814185f7880b0be5b506f05e30e3cb4f3401584f101f9caf",
+    "size": 3297
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X9.txt",
+    "sha256": "3b14a54d90819b1ca5e15f4eefb86adab32050909772c097ab8cc43f877f7276",
+    "size": 2308
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C9-PROVISIONAL.txt",
+    "sha256": "bbe828a20bc61ada76179dfe846d720b995923ea73767e91bc96b4842abef707",
+    "size": 3595
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C9-REVIEW.txt",
+    "sha256": "424cc94b83d06407817dbd1e803443ca4be1233c026a22daf73d6b7da2c494e3",
+    "size": 2702
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-LBX09.txt",
+    "sha256": "ff86b8fe8223c7a4bcbba364da08393ca8755a9d90d22b720be1ddfe8dd17443",
+    "size": 971
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-LBX11.txt",
+    "sha256": "b603ea46a64fc9c25bf50c1127064220a6bcb44150bcaf865660671d6c7a1a29",
+    "size": 1555
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-A.txt",
+    "sha256": "b4c3d976945c65249f07d7fc6331209d0a93ea4b53219555ca2eadfae3aefacc",
+    "size": 7517
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AA.txt",
+    "sha256": "527306db3a18b32c873a5d5f0d7e8d66bc905396ff753d9e5c60e912b8cdf530",
+    "size": 3060
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AB.txt",
+    "sha256": "1c1bbee0edceb0c2b1d6140b87508ec22ca41b8351af059c8cbec81afdba2a89",
+    "size": 2286
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AC.txt",
+    "sha256": "f2266cd78aba5bb7ffb47d09e8b70b941ba284bae99889da839115828e293dbd",
+    "size": 2106
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AD.txt",
+    "sha256": "996c280c7575a4c55161624c0c56a0f5c85a612ebf93c917138ae0806ac78be6",
+    "size": 2818
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AE.txt",
+    "sha256": "d63551e5930011e1b53d21b2185e0559bf3ebf7414ea877f12155012eefb46f4",
+    "size": 1596
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AF.txt",
+    "sha256": "b555a55a0cbc641fd28520be2d862cea96c3cc4aa9cd8ecd98a1f5bbaecd29ea",
+    "size": 3040
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AG.txt",
+    "sha256": "72735336b609465a9da4da9cb6e1603ca37e8e156652067bcba89cdb124fa858",
+    "size": 1869
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-B.txt",
+    "sha256": "b3ee495bdbb2d68c8651b6619402828c45980ea75dcdcff4a73370135d895af3",
+    "size": 3756
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-C.txt",
+    "sha256": "2eec528632420b0afa2fd75af4749908a4e6d8dff81c97ba0baed35fb6eda904",
+    "size": 3616
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-D.txt",
+    "sha256": "5a0ad170e9f959555b42d865c541b885640fecb8d771834706d17d3def837581",
+    "size": 4862
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-E.txt",
+    "sha256": "e5c62ad871f9f7a31020af027428547fa1c76dae5bd39deef565e8eb004a1cc3",
+    "size": 3359
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-F.txt",
+    "sha256": "9a050f72f1225c30e2728030cfef2a6790b30bd6e5313cbf44ee1455a214c1c1",
+    "size": 2391
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-G.txt",
+    "sha256": "564f3411ebc74dd6c52402bac0ec51b32ff585eeedb5394ecae83aa363369262",
+    "size": 2623
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-H.txt",
+    "sha256": "4c772d5482ae524f5619ef0eadc9ae9623df0b522a0761309b2ef3406e2ca2d0",
+    "size": 5759
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-I.txt",
+    "sha256": "05474a911db10f16d99e62f3029094d6be4717e411de57e50e66754d4a9c4224",
+    "size": 4230
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-J.txt",
+    "sha256": "8b466b260d7d20b1c8e3a4fc08f8998930616e768e7ebbf5621a0c134c2cac60",
+    "size": 3427
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-K.txt",
+    "sha256": "225e65b09f0d60e5be01f309e68757d07337e6aa1225ce08383ed7b6d468a10b",
+    "size": 4266
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-L.txt",
+    "sha256": "30d04c0c317e8d01ac3375b0b9fcc5015f16c5a0645c3e65e7a3791c20ff22b3",
+    "size": 2687
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-M.txt",
+    "sha256": "2867aa800ed269dd66f5a2213b24ab804b03fcefef7cbcadbe050485cc7fd83c",
+    "size": 3275
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-N.txt",
+    "sha256": "a8e6e5c46f084855a344e606acc595e748fa2635cd5c3d014232e74cad75260c",
+    "size": 2649
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-O.txt",
+    "sha256": "f80264dc8a07cd3f771a819c1f464978f41de6d9735648bd5c2275f4b04296ff",
+    "size": 2803
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-P.txt",
+    "sha256": "7a53c72001fdb5f46aa3041f35e7ff335f53b45325f62230cedee9963dfbb280",
+    "size": 2799
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-Q.txt",
+    "sha256": "25e004dcaf6602ac15af4583725f475f23c0eefc4b9403bd868eb2d5050fb661",
+    "size": 2600
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-R.txt",
+    "sha256": "5abc13730e1fe451de49f77bf5d902de892ab4721612a0d179f64e61e0e94019",
+    "size": 2511
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-S.txt",
+    "sha256": "99e0aa71513d09144211b6439a8bfeb635d7562006484ba9d7fd8bafe05a117f",
+    "size": 4662
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-T.txt",
+    "sha256": "7ea6bedccdc28cbbb00b07826becd4f4885d157d0ab1f4ea22204aaead257fd9",
+    "size": 4077
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-U.txt",
+    "sha256": "cf1c35058821f6078bb70a9861842ea38b979ce4a0432d5566997f2522dc56bc",
+    "size": 5176
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-V.txt",
+    "sha256": "8d9194612c30dd4771b09125d895ae335b5ac59b5e925ed892b8f349469e2205",
+    "size": 2318
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-W.txt",
+    "sha256": "9350efba1be7c9d446546740e915f02ea6d441adacfd1a947050cf820fb369c6",
+    "size": 2510
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-X.txt",
+    "sha256": "5e844eb4a21e443a398b6462251038710b891f7e90e7fa55644f884cfa53dd81",
+    "size": 2212
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-Y.txt",
+    "sha256": "979a677288d4cb29b28ece304d993e08e72675a032d49f631022a056d6f9cd9b",
+    "size": 2188
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-Z.txt",
+    "sha256": "619c7b69b6155d7b135fb2255a34265eee01a96bbfe2785a9bb3ef85c74da0fa",
+    "size": 2401
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S2A.txt",
+    "sha256": "6c014956827584039f7e84fe6b961e7db0512bde7c0ab1d2b14777571bfb45b1",
+    "size": 2714
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S2B.txt",
+    "sha256": "31b6ee9cd993558d810000201bbd9e05968d83f04450d9db89f436ab665ceab0",
+    "size": 3798
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S2C.txt",
+    "sha256": "0738bc99dc9c7ba622a812f2610e5195d4f85bbade57f9d36d7f9b3b97d1f493",
+    "size": 3301
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S3.txt",
+    "sha256": "d3702bb1bc749f87c1bbb7ce82be69b83c005b6f37d3dbe226474339587a3d2c",
+    "size": 3367
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S4.txt",
+    "sha256": "cdfa2ead3973267df0130e216964c60658cf2b3eb6c23a899d91fb1da2fdb552",
+    "size": 2279
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S5.txt",
+    "sha256": "2260bb2b8a53e96b63522c5f52f04c01fa4ee5d2cbc7a6c8e15cbfb9715f642d",
+    "size": 1874
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S7.txt",
+    "sha256": "3573ddf2c25f2712902a9bcaf37d9649d08b51f6783b93451a0cb5b5d13281a1",
+    "size": 4622
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "B/README-PACKAGE-B-RECONCILIATION.md",
+    "sha256": "9b201231f1a92ac4e0b779f10126417fc81dde55ee04913ed13433646f6d0db9",
+    "size": 767
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/MUTATION-REGISTER.md",
+    "sha256": "baf28d8b8129d6f8639802ca8772e2281abd6183c373637c2989cfc943d6fcb9",
+    "size": 4425
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/HOSTILE-CAMPAIGN-RECORD.md",
+    "sha256": "41dcdba0de10d939417c3bccb128e57b830d933dfc450cf5343edc6864b2d757",
+    "size": 2020
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/CLEANROOM-NEXTGEN.json",
+    "sha256": "c32e0de5bf12539d9b43b99d6d3d20ffd035b4f576920d756bdc8ff126e0e4e1",
+    "size": 1326
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X7.txt",
+    "sha256": "9fd00321c5acd8154c4adbf27624689fe66df5bd304163262bdc83ef4d730245",
+    "size": 2586
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C9-PROVISIONAL.txt",
+    "sha256": "bbe828a20bc61ada76179dfe846d720b995923ea73767e91bc96b4842abef707",
+    "size": 3595
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C9-REVIEW.txt",
+    "sha256": "424cc94b83d06407817dbd1e803443ca4be1233c026a22daf73d6b7da2c494e3",
+    "size": 2702
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AA.txt",
+    "sha256": "527306db3a18b32c873a5d5f0d7e8d66bc905396ff753d9e5c60e912b8cdf530",
+    "size": 3060
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-W.txt",
+    "sha256": "9350efba1be7c9d446546740e915f02ea6d441adacfd1a947050cf820fb369c6",
+    "size": 2510
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-Y.txt",
+    "sha256": "979a677288d4cb29b28ece304d993e08e72675a032d49f631022a056d6f9cd9b",
+    "size": 2188
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S5.txt",
+    "sha256": "2260bb2b8a53e96b63522c5f52f04c01fa4ee5d2cbc7a6c8e15cbfb9715f642d",
+    "size": 1874
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-CONTROLS.txt",
+    "sha256": "4140076e8ca89685cacd5b8b2774c212c27889565013304c2815dffc712daae9",
+    "size": 2197
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S7.txt",
+    "sha256": "6870b96b472371fa2018b0d8468a39d23e67f1892d3868b06bd2c38ed35bbac4",
+    "size": 4616
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X8.txt",
+    "sha256": "a9dbcdf78299aa75814185f7880b0be5b506f05e30e3cb4f3401584f101f9caf",
+    "size": 3297
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-P.txt",
+    "sha256": "7a53c72001fdb5f46aa3041f35e7ff335f53b45325f62230cedee9963dfbb280",
+    "size": 2799
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-H.txt",
+    "sha256": "4c772d5482ae524f5619ef0eadc9ae9623df0b522a0761309b2ef3406e2ca2d0",
+    "size": 5759
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S4.txt",
+    "sha256": "adda4e6a247538c0374a5f8b260e523671caaf231a433242cbff55f60db049e5",
+    "size": 2273
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S2A.txt",
+    "sha256": "58ad86d6bc6383ba9ab2f8d00b4f5128171ed3317dfe262a50f85f2be48f4a6c",
+    "size": 2708
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AC.txt",
+    "sha256": "f2266cd78aba5bb7ffb47d09e8b70b941ba284bae99889da839115828e293dbd",
+    "size": 2106
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-T.txt",
+    "sha256": "7ea6bedccdc28cbbb00b07826becd4f4885d157d0ab1f4ea22204aaead257fd9",
+    "size": 4077
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S2B.txt",
+    "sha256": "31b6ee9cd993558d810000201bbd9e05968d83f04450d9db89f436ab665ceab0",
+    "size": 3798
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-N.txt",
+    "sha256": "a8e6e5c46f084855a344e606acc595e748fa2635cd5c3d014232e74cad75260c",
+    "size": 2649
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S4.txt",
+    "sha256": "cdfa2ead3973267df0130e216964c60658cf2b3eb6c23a899d91fb1da2fdb552",
+    "size": 2279
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-REMOVE.txt",
+    "sha256": "0e768504b33390c0228a2013cc65bdd783fd1c533a6f82bbd60fb6f4e22de5ca",
+    "size": 2032
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S2A.txt",
+    "sha256": "6c014956827584039f7e84fe6b961e7db0512bde7c0ab1d2b14777571bfb45b1",
+    "size": 2714
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X5.txt",
+    "sha256": "fea164a93eb276da04b524a77861f9219425db7354bf6db0407d567f1a69b681",
+    "size": 2141
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12D.txt",
+    "sha256": "e9279298b548d66eb33fd36b6688aed9659c7e6230d688d96b489ad467cd630c",
+    "size": 3084
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-C.txt",
+    "sha256": "2eec528632420b0afa2fd75af4749908a4e6d8dff81c97ba0baed35fb6eda904",
+    "size": 3616
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-J.txt",
+    "sha256": "8b466b260d7d20b1c8e3a4fc08f8998930616e768e7ebbf5621a0c134c2cac60",
+    "size": 3427
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-FENCE.txt",
+    "sha256": "3d7aeb90dfb4c4028fc136f217d2533eb0b3369f19f14b566fb16c81bb94c57f",
+    "size": 2273
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-G.txt",
+    "sha256": "564f3411ebc74dd6c52402bac0ec51b32ff585eeedb5394ecae83aa363369262",
+    "size": 2623
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X4.txt",
+    "sha256": "1db329d6f74818aa6d8f54a3960f6cfd0caf2b014a71cca7fabbc7fc9a0df5d0",
+    "size": 2343
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-DAMAGED.txt",
+    "sha256": "27dacf0bfea94fdcf21fa4b7ea412e4996207f864363865353122f1726a061b1",
+    "size": 1912
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X5R.txt",
+    "sha256": "8f7aa22109d1d05066289d0a34e297f245da41e9c09dc33f86b666618c60b92b",
+    "size": 2364
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-U.txt",
+    "sha256": "cf1c35058821f6078bb70a9861842ea38b979ce4a0432d5566997f2522dc56bc",
+    "size": 5176
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-R.txt",
+    "sha256": "5abc13730e1fe451de49f77bf5d902de892ab4721612a0d179f64e61e0e94019",
+    "size": 2511
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12A.txt",
+    "sha256": "b4f192a790d5e43f77180794b50d3c71e7268fe5f327ddf4e7f9706b4038a390",
+    "size": 2383
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-F.txt",
+    "sha256": "9a050f72f1225c30e2728030cfef2a6790b30bd6e5313cbf44ee1455a214c1c1",
+    "size": 2391
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-DONE-FLOOR.txt",
+    "sha256": "0aee73975e335fd277fec22b863b5490bec683a5188fb99f32085863128a45a7",
+    "size": 1537
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AG.txt",
+    "sha256": "72735336b609465a9da4da9cb6e1603ca37e8e156652067bcba89cdb124fa858",
+    "size": 1869
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-K.txt",
+    "sha256": "225e65b09f0d60e5be01f309e68757d07337e6aa1225ce08383ed7b6d468a10b",
+    "size": 4266
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-S.txt",
+    "sha256": "99e0aa71513d09144211b6439a8bfeb635d7562006484ba9d7fd8bafe05a117f",
+    "size": 4662
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AB.txt",
+    "sha256": "1c1bbee0edceb0c2b1d6140b87508ec22ca41b8351af059c8cbec81afdba2a89",
+    "size": 2286
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X3.txt",
+    "sha256": "faaeeb2468f0cf1fd47a125f3a73796cfb4975873c027887b530594f1483d68d",
+    "size": 1973
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AF.txt",
+    "sha256": "b555a55a0cbc641fd28520be2d862cea96c3cc4aa9cd8ecd98a1f5bbaecd29ea",
+    "size": 3040
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-REPLAY.txt",
+    "sha256": "84a19dfda6e8ec839ae557c3017da674edf5bfaf5a08f5d88b271abb029cc478",
+    "size": 2170
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-O.txt",
+    "sha256": "f80264dc8a07cd3f771a819c1f464978f41de6d9735648bd5c2275f4b04296ff",
+    "size": 2803
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-M.txt",
+    "sha256": "2867aa800ed269dd66f5a2213b24ab804b03fcefef7cbcadbe050485cc7fd83c",
+    "size": 3275
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12B.txt",
+    "sha256": "d1730ad0836484e02a20d6c558ac4a06f56780f158e3b4353a0a0d971837543f",
+    "size": 1935
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-A.txt",
+    "sha256": "b4c3d976945c65249f07d7fc6331209d0a93ea4b53219555ca2eadfae3aefacc",
+    "size": 7517
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-X.txt",
+    "sha256": "5e844eb4a21e443a398b6462251038710b891f7e90e7fa55644f884cfa53dd81",
+    "size": 2212
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X10.txt",
+    "sha256": "5c8457d75955dc2af549b3aec1809bef41972e842f7a54fcc2de93edb7226f6f",
+    "size": 2849
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-E.txt",
+    "sha256": "e5c62ad871f9f7a31020af027428547fa1c76dae5bd39deef565e8eb004a1cc3",
+    "size": 3359
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S2C.txt",
+    "sha256": "fde487889e9f2c4475581339c7108e7a5f996907fb3f10d557155a3865772074",
+    "size": 3295
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X12C.txt",
+    "sha256": "e618fade85d427f0315a694c28164cd6a64e92e89c8fc7a715393cdf9b79efd2",
+    "size": 2649
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AE.txt",
+    "sha256": "d63551e5930011e1b53d21b2185e0559bf3ebf7414ea877f12155012eefb46f4",
+    "size": 1596
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S2C.txt",
+    "sha256": "0738bc99dc9c7ba622a812f2610e5195d4f85bbade57f9d36d7f9b3b97d1f493",
+    "size": 3301
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X6.txt",
+    "sha256": "777c3d966a0a390410d4b0b1755edfb709cd5f5dddc41f6b8c4b41a3478108ec",
+    "size": 2411
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-LBX11.txt",
+    "sha256": "b603ea46a64fc9c25bf50c1127064220a6bcb44150bcaf865660671d6c7a1a29",
+    "size": 1555
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-B.txt",
+    "sha256": "b3ee495bdbb2d68c8651b6619402828c45980ea75dcdcff4a73370135d895af3",
+    "size": 3756
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X2.txt",
+    "sha256": "9387d42abdd207aee1500e2d5bcf51ff651b8c613132ec8406eac77c14b9084d",
+    "size": 2552
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-LBX09.txt",
+    "sha256": "ff86b8fe8223c7a4bcbba364da08393ca8755a9d90d22b720be1ddfe8dd17443",
+    "size": 971
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-I.txt",
+    "sha256": "05474a911db10f16d99e62f3029094d6be4717e411de57e50e66754d4a9c4224",
+    "size": 4230
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S5.txt",
+    "sha256": "ddd6b891213c6addf62d847cfba36a2407503a4b38dc005d1261ef735feedcc7",
+    "size": 1868
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C11-RECOVERY.txt",
+    "sha256": "84ed05ec1ee75320b2da0cb3dd84f969242b62da08302feff6834f97fc2c6fec",
+    "size": 2256
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S7.txt",
+    "sha256": "3573ddf2c25f2712902a9bcaf37d9649d08b51f6783b93451a0cb5b5d13281a1",
+    "size": 4622
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NGREG-C02-S3.txt",
+    "sha256": "d3702bb1bc749f87c1bbb7ce82be69b83c005b6f37d3dbe226474339587a3d2c",
+    "size": 3367
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X11.txt",
+    "sha256": "52c82de6a9f006a602d46fd48bb979fd74cff2f8aaba4937d8672c1b7ef24961",
+    "size": 3704
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-X9.txt",
+    "sha256": "3b14a54d90819b1ca5e15f4eefb86adab32050909772c097ab8cc43f877f7276",
+    "size": 2308
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-Z.txt",
+    "sha256": "619c7b69b6155d7b135fb2255a34265eee01a96bbfe2785a9bb3ef85c74da0fa",
+    "size": 2401
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-INTEGRATED.txt",
+    "sha256": "12f95a8c414ebd7c8001c3062c26d8e9663ed749f8a4b4c89fb03c5db84f5d15",
+    "size": 18820
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-V.txt",
+    "sha256": "8d9194612c30dd4771b09125d895ae335b5ac59b5e925ed892b8f349469e2205",
+    "size": 2318
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-D.txt",
+    "sha256": "5a0ad170e9f959555b42d865c541b885640fecb8d771834706d17d3def837581",
+    "size": 4862
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S3.txt",
+    "sha256": "79632b852760de04d04ff6303dced0a7d9f327b1d159f2f840e53252ffbe4982",
+    "size": 3361
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C02-S2B.txt",
+    "sha256": "5466b7d4a047844e5d683ea2639f49b9ce43d0c6b850b0902d0ef24be60c798b",
+    "size": 3792
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-C8-AA.txt",
+    "sha256": "30d62b57dd4c7bff3af23b4ac47e1c20dd9a71254c21c85cb96947dc6441a0e2",
+    "size": 2431
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-AD.txt",
+    "sha256": "996c280c7575a4c55161624c0c56a0f5c85a612ebf93c917138ae0806ac78be6",
+    "size": 2818
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-Q.txt",
+    "sha256": "25e004dcaf6602ac15af4583725f475f23c0eefc4b9403bd868eb2d5050fb661",
+    "size": 2600
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/mutation-records/MUTATION-NEXTGEN-L.txt",
+    "sha256": "30d04c0c317e8d01ac3375b0b9fcc5015f16c5a0645c3e65e7a3791c20ff22b3",
+    "size": 2687
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/NEXTGEN-LEDGER.md",
+    "sha256": "fb874bf3a552030393803c1ba4749ad9a3e74d9ccb3046ec06e873c3f6a404e4",
+    "size": 48391
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/ASSURANCE-FINDINGS.md",
+    "sha256": "31e6a94b12e376fc74ab7cda86ec44d4456cbde2fa6d12e3680ede0fe1c2147e",
+    "size": 1178
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/TEST-BATTERY-REGISTER.md",
+    "sha256": "5ccd30441f01639a32ebf3e52679625f55082e396364e526159d5bb1aa80c94f",
+    "size": 18227
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/TRACEABILITY.md",
+    "sha256": "3a649ca167f88b314c8ab426e3ef10a756bbbf8eb4ad2f5cb5a353c60cdc31ef",
+    "size": 14302
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/DECISION-HISTORY.md",
+    "sha256": "aafe44229ee4c2cb7df90cd7320b8616d1f593287e79a6d87925d18b20ef0f1d",
+    "size": 13686
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/CANDIDATE-18-RECEIPT.txt",
+    "sha256": "2ae7f924db66e46dceee6f7d093d8384db52e0fdbbef5be3908c29f62c8bf585",
+    "size": 2040
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/NEXTGEN-CANDIDATE-18-GATE-REPORT.md",
+    "sha256": "a98e31dd0da297288e7a7c3958b64f907b50c9826d5980ac2aa36c9263ae3a06",
+    "size": 10780
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "B/REVIEW-BRIEFING-CANDIDATE-18.md",
+    "sha256": "5e7fa4eff98fb9e4117a8669f7868a907f8be4a46f2f07cc42bb3a65ce0149b6",
+    "size": 2289
+   }
+  ],
+  "kind": "TAR",
+  "nested": {},
+  "sha256": "80149c6945100d6220c16a70f6b3d0d480132891da6d528c3d592fff2d6d1ae2",
+  "sidecars": [],
+  "size": 84245,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/recovered-from-incomplete-transport/candidate-18-intake/LION-BEAT-C18-PACKAGE-B-RECONCILIATION.tar.gz",
+ "sha256": "80149c6945100d6220c16a70f6b3d0d480132891da6d528c3d592fff2d6d1ae2",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

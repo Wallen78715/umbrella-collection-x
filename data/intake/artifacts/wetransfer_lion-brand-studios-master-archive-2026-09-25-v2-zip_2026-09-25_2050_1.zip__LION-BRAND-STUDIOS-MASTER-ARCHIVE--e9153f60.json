@@ -1,0 +1,3063 @@
+{
+ "artifact": "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "OTHER",
+    "name": "./.env.example",
+    "sha256": "7da4827255d3bccebc82d2d075c0bf917adc14c06863ff8a91339fd7306fa0f6",
+    "size": 718
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./ARCHITECTURE.md",
+    "sha256": "f72c1a3dd9cf71bd7717d1c2421747555ff4371421b850b22622a19e75c3e082",
+    "size": 2757
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./CAPABILITY-REGISTRY.md",
+    "sha256": "b6673ec50e11ca4075fdb5d46c37ae23b724720d97760cc3eff2c4192bcdd599",
+    "size": 6310
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./DEPLOYMENT-TRUTH-MATRIX.md",
+    "sha256": "1314b2aa3320c1d78b5bbe9e42495dd6243f672e5e4ea7813db5d7385061b3dd",
+    "size": 2360
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./FUTURE-CONTRACTS.md",
+    "sha256": "52bf2a8f658c7e4051bd4344d0ef7bd3bad67bd6721a8c0c7de4d47eae0f59d3",
+    "size": 1945
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./LIMITATIONS.md",
+    "sha256": "3cd56532ade48ea491a6ade11e36ddb9057345852d0bdece923db3bf10ac6a1a",
+    "size": 18514
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002D.md",
+    "sha256": "798676241575c0fc0eb021090168acadc259063786c75c01d4d07c2d3e14f055",
+    "size": 1087
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002E.md",
+    "sha256": "6f9e97eeeccca74fd61bb895c2c5955bf4566b31d07b7245cf3f07c2326393ef",
+    "size": 1823
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002G.md",
+    "sha256": "0032fb93808a0a246d3e0de8bf17b3e61565386f6650c7e6e91832a4a97c9291",
+    "size": 1371
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002H.md",
+    "sha256": "2e4e8185e2f6735d775e94c74109f9890507bc3e6bd4dc9ca04e6a341b41aee1",
+    "size": 704
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002I.md",
+    "sha256": "e328d7e272a9f33aa3e7d5e1d72b271cf2126d6a3517140b8545ffa241827873",
+    "size": 1040
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ARBITER.md",
+    "sha256": "91dc5ab8a131476788b6f3dfbeb0b37f314db252dc28283628350c5fda606fcf",
+    "size": 606
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ARENA.md",
+    "sha256": "46bedf551fe7bacaad90284493d57e0adab3853ba9b72bc3f2bea8a7c86f913e",
+    "size": 1225
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ATTENTION.md",
+    "sha256": "36ad1116cd1ea38fdf8f3096b99281af87c199b7f2e5dc66dd0875c2886e5094",
+    "size": 1056
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CAPTAIN-INTEL.md",
+    "sha256": "75b942b5fd42851f49582e9d5b482ce14831a6f3f00b6d7724758a059952c5fa",
+    "size": 1239
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CAUSALITY.md",
+    "sha256": "1148411cec6cba676b5e27523a28561dde08353ada371d5235be10d0077caeb4",
+    "size": 1291
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CLIENT-PROTECTIONS.md",
+    "sha256": "97652ce5d667d88d4f9b0e237b383e12b5f2ba1cb9c6c86f98d171d8c254572f",
+    "size": 1999
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CONSOLE-001.md",
+    "sha256": "bab2c51af0e32ef2ae4e62a728dd559d8b6eb0c4d9bd6d82f7b5c3be63fcf78b",
+    "size": 1489
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-COUCH-001.md",
+    "sha256": "c195dc0fe8488568ca4c8c97c5d3aa2f55fa53bffcab280c6f71cc23f87105d4",
+    "size": 1086
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-DEPTH-002.md",
+    "sha256": "cd935a4c7992ad6f6c2552cc8fc2ae0b0430f579ce61c2337b96458e480443fc",
+    "size": 1472
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ENV-DREAM.md",
+    "sha256": "259341ddfa41eed3bd604fffcb12e957c7bf1b7a5b09e4ed2ad2263ad6e73317",
+    "size": 937
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-EXT-A.md",
+    "sha256": "88daacfb68263d1d3597d0de4014ffd58cada52841df9cd88b6b481ab2f9d453",
+    "size": 1280
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-FINDING-17.md",
+    "sha256": "7bd911d658f1edcfea960c1e7535b4205f99d0f143f3e5a4c951343deb8e9268",
+    "size": 1699
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-GAME-001.md",
+    "sha256": "ed8ce345f947b956730b193090ddab05a75839f2da2b72f3e535229af7d0d516",
+    "size": 936
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-GARDEN.md",
+    "sha256": "8c754ea88c94f7a3ad12e69791367bb63c01cf50f9e573900f98d31985def42a",
+    "size": 597
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-HISTORY-TRUTH.md",
+    "sha256": "b259d1e28128672ebeb6d48f21c93f5549cd054ea3e8cdd07018a458cf72a79e",
+    "size": 1130
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-HISTORY.md",
+    "sha256": "b3afb554d5621296210aeb8c39f8d30ae1c9069ad3bcc423d76abe29bf1d25b0",
+    "size": 823
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-HQ.md",
+    "sha256": "6bfb6e7c60aebd280dbab4cadb9f07aefb72002d739407909a6d0a3d8b35514a",
+    "size": 788
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-KNOWLEDGE.md",
+    "sha256": "6d80c66536dcc46d7d8a9a640eac40412c6fc415f0875b9860116b118121594c",
+    "size": 1376
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-MAKERY.md",
+    "sha256": "e818f69ecd359cf5953c3bfb4b2bacbe887defbd03336283e9ec14334ea27ace",
+    "size": 1261
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-002.md",
+    "sha256": "7d07bfb224bd2051f3f7438520ae51f09ef6c3bd87bfe29007eaf6d69a48ba47",
+    "size": 2865
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-HOSTILE.md",
+    "sha256": "5e1d214c2f5bc285d52d3056356eacaad1e231bdf2799ad0c616f6f4f622aae6",
+    "size": 1775
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-SOCIAL.md",
+    "sha256": "303405b03b4ec1ecb5fad02d05c5d63daea2004e359a0f86115a94e8ed3e1acb",
+    "size": 1091
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-SYSTEMS.md",
+    "sha256": "2769aaa769351b2707848364c093144df637cbb5cc6c4db82e20b396b0e99ef0",
+    "size": 1356
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-W1.md",
+    "sha256": "12558a60f2dc7b34412b159945c8275494eba3be4347f2695d6313c2dd2fb995",
+    "size": 475
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-MOTION.md",
+    "sha256": "ca5b6e93bce3908b41e128acc3179fabd829e9e776ba76a91ab6feb6e22811a6",
+    "size": 1416
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-NPCS.md",
+    "sha256": "004b3bddf183ec0698f9eb5f53d5071f89ee0896d79b42a2e8dae996e7b8e6ff",
+    "size": 735
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-OCEAN.md",
+    "sha256": "8d9fb9857286ba6ed38e67741821fae96f917d5c66b7e6c713c03fb0ced50093",
+    "size": 1644
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-OMEGA-002.md",
+    "sha256": "3373e481e7b49076b1b8b1ca86ffacaff4938c47ad90803d136e701de9198769",
+    "size": 1644
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-PLUG-001.md",
+    "sha256": "7a3f343b6161e95f8862766ad9b24c3712e93f05e9855aba75ec10d229715dda",
+    "size": 2291
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-PROPAGATION.md",
+    "sha256": "6f64c6bdf0e426f749de4ea1790ef783b639fa352a92c07f2188a11d7d0be7f2",
+    "size": 1271
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-SCENE.md",
+    "sha256": "f8170a39ab1dd61a616331391586b8b77616b8bba9f0b4977b7ec133704ea39e",
+    "size": 1409
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-SCHEDULER.md",
+    "sha256": "c095474557f8437987d5084460b6a7d86cb001378fba7205033d75df32945d08",
+    "size": 1031
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-STAGE.md",
+    "sha256": "bd9a552072cd6df39ebca99c64f9da3a900d79010f5d59eaa69e90388f0cb67a",
+    "size": 952
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-SUPERCAMPAIGN.md",
+    "sha256": "9ed5edc378c1f5d51fff619513c69e8710eabadbde058a8be518d737ea728e37",
+    "size": 2068
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-TOWER.md",
+    "sha256": "6639dfaf13d6faa9bb0fe81174eec9eb7145de280576c75e73e3bdf3ee191e2c",
+    "size": 1376
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-TRANSPORT.md",
+    "sha256": "26b5fcb154143a9c79d263032fd2ea8ec9eeea862e96f36ad58f5039a150d685",
+    "size": 1415
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-XLAB.md",
+    "sha256": "46e1d5591d67d89b6a9e39a494b6c56897a1e98775358910157b03b35754da79",
+    "size": 1794
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./PRIVACY-CENSUS.md",
+    "sha256": "75f5918ab8bcda730aa940bad4a540e234339e43da58e9a959606013864ead58",
+    "size": 2791
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./QUICKSTART.md",
+    "sha256": "f8a1ebe7b86495626d4787aeb23c0c9b9478eb469c25f8a625eecffa75c58d46",
+    "size": 1243
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./RESTORE.md",
+    "sha256": "466d1d36b4fa4358316e644ce625cc6a4cd9dc15ede59a0af1c54d491c804f43",
+    "size": 2777
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./RUNBOOK.md",
+    "sha256": "9faf259681d378340561d49a8c3094be77af5b64f3e9b719fe1646d62288bb7c",
+    "size": 2074
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./WORLD-BOOK.md",
+    "sha256": "3e3fdadb4cc4af74842e61ef3a5c161ade215db5b10825b589d830da3ca8dfef",
+    "size": 8718
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./lionland-first-playable.html",
+    "sha256": "114a26157ee1ec7483abe2ac0c67bce39f34d4d66c719c65ec29097bd856628e",
+    "size": 430403
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-adapters.json",
+    "sha256": "35f390dcb9f6a4bef441b7798571fe5c6921205c6fd4b0e8e5b66c372e7727c3",
+    "size": 4197
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-capabilities.json",
+    "sha256": "b3c987234c681c01866271dad196960e0a43f7928f35fed04d2374284451a0d0",
+    "size": 2792
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-commands.json",
+    "sha256": "1516bf16cf5b44577dffd44410d8e9ccae348ffb3bff74f589fe565204db0524",
+    "size": 492
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-config-schema.json",
+    "sha256": "63995532998b72beb3a837565632960cc4e482a98d4dd98a9e3f0521000de4a2",
+    "size": 4830
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-dependencies.json",
+    "sha256": "22dda6eed16627cab2954365c3cdc9f73ae0089c86935df0738ac2fe9eeec9e3",
+    "size": 990
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-evidence.json",
+    "sha256": "62be8881e40e652eda720565cf2c4a4e5d3da2c6882f44af2945389ede7fbf67",
+    "size": 523
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-platform.json",
+    "sha256": "73cd9e2b021158fc4e5ba9dfe3774b514ce8ff3cdc48a248af830af2cf611712",
+    "size": 4872
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-runtime.json",
+    "sha256": "67137a0714ab22a81b030e5c8a4509e14e7fbacc9ed78c4acce6781ade0c5cdd",
+    "size": 115
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-stores.json",
+    "sha256": "12059f596a3dc86332fd4328a2d72dea6201ae10d9bc84f44de16ad2847b8fe0",
+    "size": 657
+   },
+   {
+    "kind": "OTHER",
+    "name": "./verify.sh",
+    "sha256": "02330bd59d54571099204960db0412c21fbc8e510a83a2530a4a105fc6a2ebc0",
+    "size": 1260
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-MAKERY.md",
+    "sha256": "e818f69ecd359cf5953c3bfb4b2bacbe887defbd03336283e9ec14334ea27ace",
+    "size": 1261
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-HISTORY.md",
+    "sha256": "b3afb554d5621296210aeb8c39f8d30ae1c9069ad3bcc423d76abe29bf1d25b0",
+    "size": 823
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-platform.json",
+    "sha256": "73cd9e2b021158fc4e5ba9dfe3774b514ce8ff3cdc48a248af830af2cf611712",
+    "size": 4872
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-HOSTILE.md",
+    "sha256": "5e1d214c2f5bc285d52d3056356eacaad1e231bdf2799ad0c616f6f4f622aae6",
+    "size": 1775
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-dependencies.json",
+    "sha256": "22dda6eed16627cab2954365c3cdc9f73ae0089c86935df0738ac2fe9eeec9e3",
+    "size": 990
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ARBITER.md",
+    "sha256": "91dc5ab8a131476788b6f3dfbeb0b37f314db252dc28283628350c5fda606fcf",
+    "size": 606
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CONSOLE-001.md",
+    "sha256": "bab2c51af0e32ef2ae4e62a728dd559d8b6eb0c4d9bd6d82f7b5c3be63fcf78b",
+    "size": 1489
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-SOCIAL.md",
+    "sha256": "303405b03b4ec1ecb5fad02d05c5d63daea2004e359a0f86115a94e8ed3e1acb",
+    "size": 1091
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./lionland-first-playable.html",
+    "sha256": "114a26157ee1ec7483abe2ac0c67bce39f34d4d66c719c65ec29097bd856628e",
+    "size": 430403
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002H.md",
+    "sha256": "2e4e8185e2f6735d775e94c74109f9890507bc3e6bd4dc9ca04e6a341b41aee1",
+    "size": 704
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-commands.json",
+    "sha256": "1516bf16cf5b44577dffd44410d8e9ccae348ffb3bff74f589fe565204db0524",
+    "size": 492
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-GAME-001.md",
+    "sha256": "ed8ce345f947b956730b193090ddab05a75839f2da2b72f3e535229af7d0d516",
+    "size": 936
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002I.md",
+    "sha256": "e328d7e272a9f33aa3e7d5e1d72b271cf2126d6a3517140b8545ffa241827873",
+    "size": 1040
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ARENA.md",
+    "sha256": "46bedf551fe7bacaad90284493d57e0adab3853ba9b72bc3f2bea8a7c86f913e",
+    "size": 1225
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002E.md",
+    "sha256": "6f9e97eeeccca74fd61bb895c2c5955bf4566b31d07b7245cf3f07c2326393ef",
+    "size": 1823
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-STAGE.md",
+    "sha256": "bd9a552072cd6df39ebca99c64f9da3a900d79010f5d59eaa69e90388f0cb67a",
+    "size": 952
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-NPCS.md",
+    "sha256": "004b3bddf183ec0698f9eb5f53d5071f89ee0896d79b42a2e8dae996e7b8e6ff",
+    "size": 735
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ENV-DREAM.md",
+    "sha256": "259341ddfa41eed3bd604fffcb12e957c7bf1b7a5b09e4ed2ad2263ad6e73317",
+    "size": 937
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-HISTORY-TRUTH.md",
+    "sha256": "b259d1e28128672ebeb6d48f21c93f5549cd054ea3e8cdd07018a458cf72a79e",
+    "size": 1130
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-TOWER.md",
+    "sha256": "6639dfaf13d6faa9bb0fe81174eec9eb7145de280576c75e73e3bdf3ee191e2c",
+    "size": 1376
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-XLAB.md",
+    "sha256": "46e1d5591d67d89b6a9e39a494b6c56897a1e98775358910157b03b35754da79",
+    "size": 1794
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002D.md",
+    "sha256": "798676241575c0fc0eb021090168acadc259063786c75c01d4d07c2d3e14f055",
+    "size": 1087
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-config-schema.json",
+    "sha256": "63995532998b72beb3a837565632960cc4e482a98d4dd98a9e3f0521000de4a2",
+    "size": 4830
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CAPTAIN-INTEL.md",
+    "sha256": "75b942b5fd42851f49582e9d5b482ce14831a6f3f00b6d7724758a059952c5fa",
+    "size": 1239
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./RESTORE.md",
+    "sha256": "466d1d36b4fa4358316e644ce625cc6a4cd9dc15ede59a0af1c54d491c804f43",
+    "size": 2777
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-EXT-A.md",
+    "sha256": "88daacfb68263d1d3597d0de4014ffd58cada52841df9cd88b6b481ab2f9d453",
+    "size": 1280
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-runtime.json",
+    "sha256": "67137a0714ab22a81b030e5c8a4509e14e7fbacc9ed78c4acce6781ade0c5cdd",
+    "size": 115
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-FINDING-17.md",
+    "sha256": "7bd911d658f1edcfea960c1e7535b4205f99d0f143f3e5a4c951343deb8e9268",
+    "size": 1699
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-SCHEDULER.md",
+    "sha256": "c095474557f8437987d5084460b6a7d86cb001378fba7205033d75df32945d08",
+    "size": 1031
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-GARDEN.md",
+    "sha256": "8c754ea88c94f7a3ad12e69791367bb63c01cf50f9e573900f98d31985def42a",
+    "size": 597
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-DEPTH-002.md",
+    "sha256": "cd935a4c7992ad6f6c2552cc8fc2ae0b0430f579ce61c2337b96458e480443fc",
+    "size": 1472
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-TRANSPORT.md",
+    "sha256": "26b5fcb154143a9c79d263032fd2ea8ec9eeea862e96f36ad58f5039a150d685",
+    "size": 1415
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-PROPAGATION.md",
+    "sha256": "6f64c6bdf0e426f749de4ea1790ef783b639fa352a92c07f2188a11d7d0be7f2",
+    "size": 1271
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CAUSALITY.md",
+    "sha256": "1148411cec6cba676b5e27523a28561dde08353ada371d5235be10d0077caeb4",
+    "size": 1291
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-SYSTEMS.md",
+    "sha256": "2769aaa769351b2707848364c093144df637cbb5cc6c4db82e20b396b0e99ef0",
+    "size": 1356
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./FUTURE-CONTRACTS.md",
+    "sha256": "52bf2a8f658c7e4051bd4344d0ef7bd3bad67bd6721a8c0c7de4d47eae0f59d3",
+    "size": 1945
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./QUICKSTART.md",
+    "sha256": "f8a1ebe7b86495626d4787aeb23c0c9b9478eb469c25f8a625eecffa75c58d46",
+    "size": 1243
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./WORLD-BOOK.md",
+    "sha256": "3e3fdadb4cc4af74842e61ef3a5c161ade215db5b10825b589d830da3ca8dfef",
+    "size": 8718
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-KNOWLEDGE.md",
+    "sha256": "6d80c66536dcc46d7d8a9a640eac40412c6fc415f0875b9860116b118121594c",
+    "size": 1376
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-SCENE.md",
+    "sha256": "f8170a39ab1dd61a616331391586b8b77616b8bba9f0b4977b7ec133704ea39e",
+    "size": 1409
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./DEPLOYMENT-TRUTH-MATRIX.md",
+    "sha256": "1314b2aa3320c1d78b5bbe9e42495dd6243f672e5e4ea7813db5d7385061b3dd",
+    "size": 2360
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-PLUG-001.md",
+    "sha256": "7a3f343b6161e95f8862766ad9b24c3712e93f05e9855aba75ec10d229715dda",
+    "size": 2291
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-HQ.md",
+    "sha256": "6bfb6e7c60aebd280dbab4cadb9f07aefb72002d739407909a6d0a3d8b35514a",
+    "size": 788
+   },
+   {
+    "kind": "OTHER",
+    "name": "./.env.example",
+    "sha256": "7da4827255d3bccebc82d2d075c0bf917adc14c06863ff8a91339fd7306fa0f6",
+    "size": 718
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-COUCH-001.md",
+    "sha256": "c195dc0fe8488568ca4c8c97c5d3aa2f55fa53bffcab280c6f71cc23f87105d4",
+    "size": 1086
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-evidence.json",
+    "sha256": "62be8881e40e652eda720565cf2c4a4e5d3da2c6882f44af2945389ede7fbf67",
+    "size": 523
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-MOTION.md",
+    "sha256": "ca5b6e93bce3908b41e128acc3179fabd829e9e776ba76a91ab6feb6e22811a6",
+    "size": 1416
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./RUNBOOK.md",
+    "sha256": "9faf259681d378340561d49a8c3094be77af5b64f3e9b719fe1646d62288bb7c",
+    "size": 2074
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "./MANIFEST.sha256",
+    "sha256": "8676ec5c1875b18516af798eca7581fdeea843c02f575bb0b0153b77985358df",
+    "size": 5643
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-002G.md",
+    "sha256": "0032fb93808a0a246d3e0de8bf17b3e61565386f6650c7e6e91832a4a97c9291",
+    "size": 1371
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-W1.md",
+    "sha256": "12558a60f2dc7b34412b159945c8275494eba3be4347f2695d6313c2dd2fb995",
+    "size": 475
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-OCEAN.md",
+    "sha256": "8d9fb9857286ba6ed38e67741821fae96f917d5c66b7e6c713c03fb0ced50093",
+    "size": 1644
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./ARCHITECTURE.md",
+    "sha256": "f72c1a3dd9cf71bd7717d1c2421747555ff4371421b850b22622a19e75c3e082",
+    "size": 2757
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./PRIVACY-CENSUS.md",
+    "sha256": "75f5918ab8bcda730aa940bad4a540e234339e43da58e9a959606013864ead58",
+    "size": 2791
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "./lionland.bundle",
+    "sha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+    "size": 1354256
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-METAVERSE-002.md",
+    "sha256": "7d07bfb224bd2051f3f7438520ae51f09ef6c3bd87bfe29007eaf6d69a48ba47",
+    "size": 2865
+   },
+   {
+    "kind": "OTHER",
+    "name": "./verify.sh",
+    "sha256": "02330bd59d54571099204960db0412c21fbc8e510a83a2530a4a105fc6a2ebc0",
+    "size": 1260
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-capabilities.json",
+    "sha256": "b3c987234c681c01866271dad196960e0a43f7928f35fed04d2374284451a0d0",
+    "size": 2792
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-CLIENT-PROTECTIONS.md",
+    "sha256": "97652ce5d667d88d4f9b0e237b383e12b5f2ba1cb9c6c86f98d171d8c254572f",
+    "size": 1999
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-stores.json",
+    "sha256": "12059f596a3dc86332fd4328a2d72dea6201ae10d9bc84f44de16ad2847b8fe0",
+    "size": 657
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-OMEGA-002.md",
+    "sha256": "3373e481e7b49076b1b8b1ca86ffacaff4938c47ad90803d136e701de9198769",
+    "size": 1644
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./manifest-adapters.json",
+    "sha256": "35f390dcb9f6a4bef441b7798571fe5c6921205c6fd4b0e8e5b66c372e7727c3",
+    "size": 4197
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-SUPERCAMPAIGN.md",
+    "sha256": "9ed5edc378c1f5d51fff619513c69e8710eabadbde058a8be518d737ea728e37",
+    "size": 2068
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./LIMITATIONS.md",
+    "sha256": "3cd56532ade48ea491a6ade11e36ddb9057345852d0bdece923db3bf10ac6a1a",
+    "size": 18514
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./MUTATION-ATTENTION.md",
+    "sha256": "36ad1116cd1ea38fdf8f3096b99281af87c199b7f2e5dc66dd0875c2886e5094",
+    "size": 1056
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "./CAPABILITY-REGISTRY.md",
+    "sha256": "b6673ec50e11ca4075fdb5d46c37ae23b724720d97760cc3eff2c4192bcdd599",
+    "size": 6310
+   }
+  ],
+  "kind": "TAR",
+  "nested": {
+   "./lionland.bundle": {
+    "branches": {
+     "heads/ll-arena-001": {
+      "commit": "2be8af756068731474c33d9ac81aa211ce9ae885",
+      "committerDate": "2026-09-15T13:10:39+00:00",
+      "tree": "d872c6c8c040a5eabc33da0528efe781abdd20f4"
+     },
+     "heads/ll-audit-002": {
+      "commit": "ae6de7176ec5dfe8e8e79b4499c8b719c7292818",
+      "committerDate": "2026-09-15T18:37:22+00:00",
+      "tree": "123d11dcdc4de8ba8d7b072472c0945e644f24bf"
+     },
+     "heads/ll-campaign-a": {
+      "commit": "3e9e7b52e51de00546a3f7a59788588a2f9a5726",
+      "committerDate": "2026-09-15T20:55:56+00:00",
+      "tree": "07830b50bdc677a8150f0ffd718e26be412c0138"
+     },
+     "heads/ll-campaign-c": {
+      "commit": "9453c266ff4076ee67bcb8df13b186c9813ad1bf",
+      "committerDate": "2026-09-15T21:03:21+00:00",
+      "tree": "cc6e98aa923618f74f66c950837a27653ec79f5c"
+     },
+     "heads/ll-campaign-d": {
+      "commit": "c9735c3562d36a678c4edf098c814b05bc80aeeb",
+      "committerDate": "2026-09-15T21:06:01+00:00",
+      "tree": "1ff910095bfec09b2a770861acf9e39202cabc61"
+     },
+     "heads/ll-campaign-e": {
+      "commit": "d8bdda40b8daa3d1a86688d829b582544246145e",
+      "committerDate": "2026-09-15T21:21:56+00:00",
+      "tree": "b653f83a470fbc802018e09596886942118800f4"
+     },
+     "heads/ll-campaign-f": {
+      "commit": "f6316cd6299eac64d5e1b16e0052122760a4b0b9",
+      "committerDate": "2026-09-15T21:52:22+00:00",
+      "tree": "e881101f71aa3c9222588332050bdadfc8c1f389"
+     },
+     "heads/ll-campaign-g": {
+      "commit": "c115fd4a93187debe6998660ef4994fdbf63fbfe",
+      "committerDate": "2026-09-15T22:15:20+00:00",
+      "tree": "3240e6f3eec042ee284c7647a2a8c1d7a4db4a32"
+     },
+     "heads/ll-campaign-h": {
+      "commit": "ab5d7d72502b8a44055e3d72c40bba1571954664",
+      "committerDate": "2026-09-15T23:07:58+00:00",
+      "tree": "f101156712726e89a7acfcdeabe3911856eef68d"
+     },
+     "heads/ll-campaign-i": {
+      "commit": "03078a11329c7ab4e40701b66513b6a84e5e9c40",
+      "committerDate": "2026-09-15T23:24:42+00:00",
+      "tree": "f109028282c26b163a66d0587280d2191b119e76"
+     },
+     "heads/ll-campaign-j": {
+      "commit": "e78b3d2c9c5957fd86914c2cb15710e3f3f26ab0",
+      "committerDate": "2026-09-15T23:39:36+00:00",
+      "tree": "f5556ff67ea7a6bc72034209cbf298cc1fbb89ce"
+     },
+     "heads/ll-campaign-k": {
+      "commit": "2562a72ff97e607cfaf7b154c572348fcb7ebfc9",
+      "committerDate": "2026-09-15T23:52:46+00:00",
+      "tree": "c218c481948ad8ca9f10f345df87012661df07f1"
+     },
+     "heads/ll-campaign-l": {
+      "commit": "27e0ef1998d218bf6945996e171963a0c503affc",
+      "committerDate": "2026-09-15T23:57:55+00:00",
+      "tree": "0627217ef72578fe6f6d2b14edb3f22b49d7ea5c"
+     },
+     "heads/ll-campaign-m": {
+      "commit": "20b44ff4591593ed36efab86b950846a2cd8c9c2",
+      "committerDate": "2026-09-16T00:56:40+00:00",
+      "tree": "4cb909bc1194741d3e62cfb4470fe422b4ad1c55"
+     },
+     "heads/ll-campaign-n": {
+      "commit": "118c1895e40ec35e843d37cee8432d41c29d6042",
+      "committerDate": "2026-09-16T01:01:35+00:00",
+      "tree": "824bab914b96d7c9420d135d6f33d32a431580c7"
+     },
+     "heads/ll-census-001": {
+      "commit": "aaf950fe673ffff9ed1dafd1f1d7605cab366f58",
+      "committerDate": "2026-09-15T18:17:57+00:00",
+      "tree": "60ad6d78b10413fe655fa7201a695b3ead7f4041"
+     },
+     "heads/ll-clientreality-001": {
+      "commit": "733b5bd5b6f6226a5503c5ced3b17f6cebaac3c6",
+      "committerDate": "2026-09-15T18:59:42+00:00",
+      "tree": "65440c490894a6b27c1be8231e75043db9d1e970"
+     },
+     "heads/ll-confirm-001": {
+      "commit": "820c779b9442767335933ac96dadd19663d7f386",
+      "committerDate": "2026-09-15T23:02:22+00:00",
+      "tree": "8ec06dd67c4fd459e6bcccf4e8d250c789de89d0"
+     },
+     "heads/ll-console-001": {
+      "commit": "19c968729c2eae68a933ca30add4ab4d034112d3",
+      "committerDate": "2026-09-15T11:53:35+00:00",
+      "tree": "9c2234e844370be07268af3d9b68d54374518757"
+     },
+     "heads/ll-couch-001": {
+      "commit": "c546f0067816422e09113328f23899c4ecfd3393",
+      "committerDate": "2026-09-15T12:01:41+00:00",
+      "tree": "8cc1783ad6572b675b34a77104afe8ab74c05b86"
+     },
+     "heads/ll-deadsurface-001": {
+      "commit": "3be0b5128ceeb2c8fd7e65506e971f62a9154e37",
+      "committerDate": "2026-09-15T18:33:16+00:00",
+      "tree": "13cde2e62f64a0966488a93c1bb28141340daf15"
+     },
+     "heads/ll-depth-002": {
+      "commit": "e6e2a41eb10eeb5b35d294c968c78212a424c43f",
+      "committerDate": "2026-09-15T13:05:12+00:00",
+      "tree": "6ff0814b3a92ca886841e0af5f4a9b38a9b36ef5"
+     },
+     "heads/ll-discovery-curve": {
+      "commit": "c6ba8c63eed665c797b76b67e822b06c8204bce4",
+      "committerDate": "2026-09-16T01:36:29+00:00",
+      "tree": "68d5044d8c2afd36e9bddb6458d626bc694f4c07"
+     },
+     "heads/ll-evidence-summary": {
+      "commit": "fa6248655863c1edd99be1e95129f53ae6c3c641",
+      "committerDate": "2026-09-16T00:31:34+00:00",
+      "tree": "890e0c969086c6b62f357c54559a2b9353044416"
+     },
+     "heads/ll-finding20-correction": {
+      "commit": "a71de6a94e894c7f600024a8fc15ba7243401f85",
+      "committerDate": "2026-09-16T02:53:09+00:00",
+      "tree": "a0ee0b53056d67249e059b83ae9fb341460c1b20"
+     },
+     "heads/ll-flakehunt": {
+      "commit": "47aed4ac435017909a15cd4074f43eef3a8521cc",
+      "committerDate": "2026-09-15T23:31:03+00:00",
+      "tree": "40021d105576397d9c5b2fd30506b5dc526fc3a3"
+     },
+     "heads/ll-game-001": {
+      "commit": "e08251282bc211a6fa6ec5364357e78302e6fcf2",
+      "committerDate": "2026-09-15T12:21:18+00:00",
+      "tree": "7548e0d9447bd584d589a2fcbf5f71cb4bae1bfb"
+     },
+     "heads/ll-game-001-ext-a": {
+      "commit": "1dc20cf7d4ac4ebbc89fb88cb34e702c64b320c2",
+      "committerDate": "2026-09-15T12:27:25+00:00",
+      "tree": "240bb45bb547dd43e79e732037759821d2bd6d90"
+     },
+     "heads/ll-grand-kingdom": {
+      "commit": "7d4db4fadfec71ae64e30d3e47cf8ff2d796bc6a",
+      "committerDate": "2026-09-15T15:46:35+00:00",
+      "tree": "07d80c857db799718f46d629804e760d0c4e7aa1"
+     },
+     "heads/ll-history-001": {
+      "commit": "d1026597ce90c5b766bffad4010c8d802f09cfbf",
+      "committerDate": "2026-09-15T14:59:10+00:00",
+      "tree": "6f4cede4dd8689cd5af7c95020265110b009ee53"
+     },
+     "heads/ll-max-001": {
+      "commit": "34b1c2c8600c484b5eb6192db2c3ae4b665db8fb",
+      "committerDate": "2026-09-15T19:08:38+00:00",
+      "tree": "f983da67cf20f01102ab4d1d47fa57bb09d85ae8"
+     },
+     "heads/ll-max-002": {
+      "commit": "37d72043246ece8a9ce8b19d224b6756b09e65d8",
+      "committerDate": "2026-09-15T19:54:23+00:00",
+      "tree": "498b77abb35100e91a1f666e93c6a9e1b80e7665"
+     },
+     "heads/ll-max-003": {
+      "commit": "8989face1ff90acde1125e0b2979f8ea7b0c92c3",
+      "committerDate": "2026-09-15T20:03:27+00:00",
+      "tree": "9bc27eb9c00ac587fa934e5f57a6b924744f01ef"
+     },
+     "heads/ll-max-004": {
+      "commit": "5fe9e27b617568e12dc003312bf7f37a2f25078d",
+      "committerDate": "2026-09-15T20:20:09+00:00",
+      "tree": "3f8a62bba609f5fb6ce97733ba2b70d71dd45e6c"
+     },
+     "heads/ll-max-005": {
+      "commit": "dfcf59d7cc14fd0e263d28c6e9f8988b158dc8ba",
+      "committerDate": "2026-09-15T20:28:22+00:00",
+      "tree": "c13069f8b0465fef740b1b5d6996996303790873"
+     },
+     "heads/ll-metaverse-001": {
+      "commit": "a4f0bcf60260c84a68b3a817fb7f8f715a67c8af",
+      "committerDate": "2026-09-15T10:27:43+00:00",
+      "tree": "d863aaeea12f9922519c9b54aab2de2aebc8df68"
+     },
+     "heads/ll-metaverse-002": {
+      "commit": "294ffaaf226bcf30173df0b62c2d460f3d582b5f",
+      "committerDate": "2026-09-15T10:45:49+00:00",
+      "tree": "90ef5296fbb3c7699941972b1b35ca2097b3183e"
+     },
+     "heads/ll-npc-001": {
+      "commit": "d4f204322d483545f087d40ef4e2b8e7ccf5538d",
+      "committerDate": "2026-09-15T15:24:57+00:00",
+      "tree": "67b3e5e7d8391294b639fa885098a2e8f2e8558d"
+     },
+     "heads/ll-omega-001": {
+      "commit": "0d239288db2b0f5b2ca6c83a78b01df1e5fc5bc0",
+      "committerDate": "2026-09-15T13:25:16+00:00",
+      "tree": "7729c8196b46a4d32d66c46cca8e54aba0b2b55e"
+     },
+     "heads/ll-omega-002": {
+      "commit": "2bddde2d9015d7e532c385f15f9a81d7f6cf8ca8",
+      "committerDate": "2026-09-15T15:21:10+00:00",
+      "tree": "a4a21a3f5d9a2b19281fe9cc121a3489c4f6e4f5"
+     },
+     "heads/ll-plug-001": {
+      "commit": "48d976d5fb8ca87f85e99097622422342a56f61c",
+      "committerDate": "2026-09-15T11:37:08+00:00",
+      "tree": "1b1f1723de6fd12106c73bc4aff8a9409067eb28"
+     },
+     "heads/ll-release-guard": {
+      "commit": "404ad99c3cf03fbea930f0c674ec8c49320c7108",
+      "committerDate": "2026-09-16T00:06:14+00:00",
+      "tree": "dd3ff6a3b7e1da39f7dd42aeec3af24d1ba2114f"
+     },
+     "heads/ll-repair-017": {
+      "commit": "6130376c84b61bcc32b653e8b1ab98096f8dd5a2",
+      "committerDate": "2026-09-15T20:34:51+00:00",
+      "tree": "eee5c60afb5d593a3ce6be94ffebabcc18e649a0"
+     },
+     "heads/ll-repair-019": {
+      "commit": "a32c157a73ec483ddf540032f57716307ff917ff",
+      "committerDate": "2026-09-15T22:59:13+00:00",
+      "tree": "de0999cf03f2585089b8b142c5dc2df4c7fe5dbd"
+     },
+     "heads/ll-repair-20-21": {
+      "commit": "1353ef4a9197d23a0b5768ab9c14df48a110919c",
+      "committerDate": "2026-09-16T01:29:20+00:00",
+      "tree": "9d94160c472c17cd61f839331d6d215ac7182d89"
+     },
+     "heads/ll-stage-001": {
+      "commit": "f7aed8934c03729010931f74ec52eb04bd4fa8da",
+      "committerDate": "2026-09-15T14:14:49+00:00",
+      "tree": "602ea86b08709eff864f6b01083ea671c36ce051"
+     },
+     "heads/ll-status-recon": {
+      "commit": "515751e5c23d2af6081a888cf313c5add59ef8c1",
+      "committerDate": "2026-09-16T07:28:30+00:00",
+      "tree": "1d685b95e67279a958a91584c4f62bfe551c05d1"
+     },
+     "heads/ll-superbuild-w0": {
+      "commit": "184e5e1747c86f3a4433fb96855b41fdae4c3e91",
+      "committerDate": "2026-09-16T10:35:58+00:00",
+      "tree": "e8b650ba3e6835bbadaec06989302d42413efb1f"
+     },
+     "heads/ll-superbuild-w2": {
+      "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+      "committerDate": "2026-09-16T19:01:35+00:00",
+      "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+     },
+     "heads/ll-transport-001": {
+      "commit": "62f645d7c3751b1f308e2da9290e50f2da59d41c",
+      "committerDate": "2026-09-15T15:38:28+00:00",
+      "tree": "bdd83c4f77df9f6173daa9b66f16c44e18e96fbb"
+     },
+     "heads/ll-workshop-001": {
+      "commit": "8e16a4887534d74f24ee68a7a731aefd878310d5",
+      "committerDate": "2026-09-15T13:36:03+00:00",
+      "tree": "e34b71320ca852227f9feeac9434197306e7e86e"
+     },
+     "heads/ll-world-001": {
+      "commit": "b60b880580470893081f67a1354006c795da834f",
+      "committerDate": "2026-09-16T07:58:14+00:00",
+      "tree": "8fd025b201eaf00af6a4f31e3de6a346aa7868ac"
+     },
+     "heads/ll-world-002": {
+      "commit": "130d0c69f1b43eca8c4d4b51d9408c5faffe2243",
+      "committerDate": "2026-09-16T08:28:18+00:00",
+      "tree": "6fa146c528c177b386c0577528ba7b1619cecc79"
+     },
+     "heads/ll-world-final-001": {
+      "commit": "84d47873c2ceafd8ea1ce603f4ad9f7e0454ae0c",
+      "committerDate": "2026-09-16T08:57:42+00:00",
+      "tree": "4d4ad3c35c45a3f179250007fce6aebe23e69310"
+     },
+     "heads/ll-xlab-002": {
+      "commit": "e80a6671d4e3242c8b53d523150f1e1bf5c5236f",
+      "committerDate": "2026-09-15T15:54:10+00:00",
+      "tree": "4af3dc0b691aa3da8fbaf29e6ee18deae12a3f12"
+     },
+     "heads/ll-xlab-003": {
+      "commit": "a1e1b9406e5413e7b6285dd96016c12854b2af8b",
+      "committerDate": "2026-09-15T15:57:47+00:00",
+      "tree": "09d4129d00bdd72f59289d6cc26e6787ec208448"
+     },
+     "heads/ll-xlab-004": {
+      "commit": "28f4f40e6b7bbe4bbf45846c52276488186bca6c",
+      "committerDate": "2026-09-15T16:03:59+00:00",
+      "tree": "44881ca23ba4b887ade300872707d1be70ca69fc"
+     },
+     "heads/ll-xlab-005": {
+      "commit": "ecb7fa482141f79745f901b65e8e6616e7593f8f",
+      "committerDate": "2026-09-15T16:28:58+00:00",
+      "tree": "f30160a5db2eb2baf9a2c5bdb040a6a4c43c720c"
+     },
+     "heads/ll-xlab-006": {
+      "commit": "307dd48127847de6771ef770a83f98cc956c0ad9",
+      "committerDate": "2026-09-15T16:31:56+00:00",
+      "tree": "0c09cf8e34ec1ed65d5e7bcfbf5ad843cf50eb9e"
+     },
+     "heads/ll-xlab-007": {
+      "commit": "d2c1b058c36fc7fa85faa5bcda016cf8dda2c580",
+      "committerDate": "2026-09-15T16:42:07+00:00",
+      "tree": "f3f2644d1581ac83995972fcba5d330b1bf9691e"
+     },
+     "heads/ll-xlab-008": {
+      "commit": "14e8b08a9fab3388c431527b38f51e4f4b9e8806",
+      "committerDate": "2026-09-15T16:46:28+00:00",
+      "tree": "76b1d0d360fa28a4a3828de77e8cdb3be0499ded"
+     },
+     "heads/ll-xlab-009": {
+      "commit": "442f20bcaf2cb21867831656aed9fcf94ea24fe2",
+      "committerDate": "2026-09-15T16:55:10+00:00",
+      "tree": "fa252c589691b6519be191d5669a115a82421bd1"
+     },
+     "heads/ll-xlab-010": {
+      "commit": "1e973efa17d2767484fe206ca0f98331e0266b57",
+      "committerDate": "2026-09-15T16:59:04+00:00",
+      "tree": "39867023d885e8b3c6d779021438292ed689ff9d"
+     },
+     "heads/ll-xlab-011": {
+      "commit": "42568179a5cc27a28637d8725554b8d279c3b3bd",
+      "committerDate": "2026-09-15T17:00:50+00:00",
+      "tree": "52fabf3f2e28041954b1ca304ccb96355f8fd80a"
+     },
+     "heads/ll-xlab-012": {
+      "commit": "50d8da0858771a22c3eadb5994e016d101fd7c8f",
+      "committerDate": "2026-09-15T17:30:57+00:00",
+      "tree": "81711a38143c0491a55b2e3835ec8679f4e950b4"
+     },
+     "heads/ll-xlab-013": {
+      "commit": "c71d580924d37d1bc3d540c209e604c8465f27c0",
+      "committerDate": "2026-09-15T18:09:49+00:00",
+      "tree": "72495209c53cf1dd51023537eb4b6add08a8ea0d"
+     },
+     "heads/main": {
+      "commit": "ea29e828c8d9f005d63c8ef6138a9d4299622713",
+      "committerDate": "2026-09-15T08:58:24+00:00",
+      "tree": "28e4d17ee1bbd45b65760417ed0a8b010e306222"
+     }
+    },
+    "bundleHead": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+     "refs/heads/ll-arena-001": "2be8af756068731474c33d9ac81aa211ce9ae885",
+     "refs/heads/ll-audit-002": "ae6de7176ec5dfe8e8e79b4499c8b719c7292818",
+     "refs/heads/ll-campaign-a": "3e9e7b52e51de00546a3f7a59788588a2f9a5726",
+     "refs/heads/ll-campaign-c": "9453c266ff4076ee67bcb8df13b186c9813ad1bf",
+     "refs/heads/ll-campaign-d": "c9735c3562d36a678c4edf098c814b05bc80aeeb",
+     "refs/heads/ll-campaign-e": "d8bdda40b8daa3d1a86688d829b582544246145e",
+     "refs/heads/ll-campaign-f": "f6316cd6299eac64d5e1b16e0052122760a4b0b9",
+     "refs/heads/ll-campaign-g": "c115fd4a93187debe6998660ef4994fdbf63fbfe",
+     "refs/heads/ll-campaign-h": "ab5d7d72502b8a44055e3d72c40bba1571954664",
+     "refs/heads/ll-campaign-i": "03078a11329c7ab4e40701b66513b6a84e5e9c40",
+     "refs/heads/ll-campaign-j": "e78b3d2c9c5957fd86914c2cb15710e3f3f26ab0",
+     "refs/heads/ll-campaign-k": "2562a72ff97e607cfaf7b154c572348fcb7ebfc9",
+     "refs/heads/ll-campaign-l": "27e0ef1998d218bf6945996e171963a0c503affc",
+     "refs/heads/ll-campaign-m": "20b44ff4591593ed36efab86b950846a2cd8c9c2",
+     "refs/heads/ll-campaign-n": "118c1895e40ec35e843d37cee8432d41c29d6042",
+     "refs/heads/ll-census-001": "aaf950fe673ffff9ed1dafd1f1d7605cab366f58",
+     "refs/heads/ll-clientreality-001": "733b5bd5b6f6226a5503c5ced3b17f6cebaac3c6",
+     "refs/heads/ll-confirm-001": "820c779b9442767335933ac96dadd19663d7f386",
+     "refs/heads/ll-console-001": "19c968729c2eae68a933ca30add4ab4d034112d3",
+     "refs/heads/ll-couch-001": "c546f0067816422e09113328f23899c4ecfd3393",
+     "refs/heads/ll-deadsurface-001": "3be0b5128ceeb2c8fd7e65506e971f62a9154e37",
+     "refs/heads/ll-depth-002": "e6e2a41eb10eeb5b35d294c968c78212a424c43f",
+     "refs/heads/ll-discovery-curve": "c6ba8c63eed665c797b76b67e822b06c8204bce4",
+     "refs/heads/ll-evidence-summary": "fa6248655863c1edd99be1e95129f53ae6c3c641",
+     "refs/heads/ll-finding20-correction": "a71de6a94e894c7f600024a8fc15ba7243401f85",
+     "refs/heads/ll-flakehunt": "47aed4ac435017909a15cd4074f43eef3a8521cc",
+     "refs/heads/ll-game-001": "e08251282bc211a6fa6ec5364357e78302e6fcf2",
+     "refs/heads/ll-game-001-ext-a": "1dc20cf7d4ac4ebbc89fb88cb34e702c64b320c2",
+     "refs/heads/ll-grand-kingdom": "7d4db4fadfec71ae64e30d3e47cf8ff2d796bc6a",
+     "refs/heads/ll-history-001": "d1026597ce90c5b766bffad4010c8d802f09cfbf",
+     "refs/heads/ll-max-001": "34b1c2c8600c484b5eb6192db2c3ae4b665db8fb",
+     "refs/heads/ll-max-002": "37d72043246ece8a9ce8b19d224b6756b09e65d8",
+     "refs/heads/ll-max-003": "8989face1ff90acde1125e0b2979f8ea7b0c92c3",
+     "refs/heads/ll-max-004": "5fe9e27b617568e12dc003312bf7f37a2f25078d",
+     "refs/heads/ll-max-005": "dfcf59d7cc14fd0e263d28c6e9f8988b158dc8ba",
+     "refs/heads/ll-metaverse-001": "a4f0bcf60260c84a68b3a817fb7f8f715a67c8af",
+     "refs/heads/ll-metaverse-002": "294ffaaf226bcf30173df0b62c2d460f3d582b5f",
+     "refs/heads/ll-npc-001": "d4f204322d483545f087d40ef4e2b8e7ccf5538d",
+     "refs/heads/ll-omega-001": "0d239288db2b0f5b2ca6c83a78b01df1e5fc5bc0",
+     "refs/heads/ll-omega-002": "2bddde2d9015d7e532c385f15f9a81d7f6cf8ca8",
+     "refs/heads/ll-plug-001": "48d976d5fb8ca87f85e99097622422342a56f61c",
+     "refs/heads/ll-release-guard": "404ad99c3cf03fbea930f0c674ec8c49320c7108",
+     "refs/heads/ll-repair-017": "6130376c84b61bcc32b653e8b1ab98096f8dd5a2",
+     "refs/heads/ll-repair-019": "a32c157a73ec483ddf540032f57716307ff917ff",
+     "refs/heads/ll-repair-20-21": "1353ef4a9197d23a0b5768ab9c14df48a110919c",
+     "refs/heads/ll-stage-001": "f7aed8934c03729010931f74ec52eb04bd4fa8da",
+     "refs/heads/ll-status-recon": "515751e5c23d2af6081a888cf313c5add59ef8c1",
+     "refs/heads/ll-superbuild-w0": "184e5e1747c86f3a4433fb96855b41fdae4c3e91",
+     "refs/heads/ll-superbuild-w2": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+     "refs/heads/ll-transport-001": "62f645d7c3751b1f308e2da9290e50f2da59d41c",
+     "refs/heads/ll-workshop-001": "8e16a4887534d74f24ee68a7a731aefd878310d5",
+     "refs/heads/ll-world-001": "b60b880580470893081f67a1354006c795da834f",
+     "refs/heads/ll-world-002": "130d0c69f1b43eca8c4d4b51d9408c5faffe2243",
+     "refs/heads/ll-world-final-001": "84d47873c2ceafd8ea1ce603f4ad9f7e0454ae0c",
+     "refs/heads/ll-xlab-002": "e80a6671d4e3242c8b53d523150f1e1bf5c5236f",
+     "refs/heads/ll-xlab-003": "a1e1b9406e5413e7b6285dd96016c12854b2af8b",
+     "refs/heads/ll-xlab-004": "28f4f40e6b7bbe4bbf45846c52276488186bca6c",
+     "refs/heads/ll-xlab-005": "ecb7fa482141f79745f901b65e8e6616e7593f8f",
+     "refs/heads/ll-xlab-006": "307dd48127847de6771ef770a83f98cc956c0ad9",
+     "refs/heads/ll-xlab-007": "d2c1b058c36fc7fa85faa5bcda016cf8dda2c580",
+     "refs/heads/ll-xlab-008": "14e8b08a9fab3388c431527b38f51e4f4b9e8806",
+     "refs/heads/ll-xlab-009": "442f20bcaf2cb21867831656aed9fcf94ea24fe2",
+     "refs/heads/ll-xlab-010": "1e973efa17d2767484fe206ca0f98331e0266b57",
+     "refs/heads/ll-xlab-011": "42568179a5cc27a28637d8725554b8d279c3b3bd",
+     "refs/heads/ll-xlab-012": "50d8da0858771a22c3eadb5994e016d101fd7c8f",
+     "refs/heads/ll-xlab-013": "c71d580924d37d1bc3d540c209e604c8465f27c0",
+     "refs/heads/main": "ea29e828c8d9f005d63c8ef6138a9d4299622713",
+     "refs/tags/lionland-arena-v0.9.2-movement-arena": "b0bdf9d5e75644a6a804488e287c2af5a6d31b51",
+     "refs/tags/lionland-audit-v3.0.0-client-truth": "9392590ee07236dea9b9c1a1561a073394e72213",
+     "refs/tags/lionland-campaign-a-v3.8.0-coverage": "82ea51f950341cde92ddc454c544333a78431277",
+     "refs/tags/lionland-campaign-b-v3.9.0-perceptual": "d2784a01610021c91f8394d8c23ca66fd32c210e",
+     "refs/tags/lionland-campaign-c-v4.0.0-runtime": "da135c701d209dec87143ffa2239285d8eec4ce4",
+     "refs/tags/lionland-campaign-d-v4.1.0-concurrency": "7b40eff0befa4f50fc8402bbc4a698694843dae1",
+     "refs/tags/lionland-campaign-e-v4.2.0-quietsoak": "9fe9a62bf4bc9c786774174a1758b7f1566f9cfe",
+     "refs/tags/lionland-campaign-f-v4.3.0-guard-audit": "c9db0a216a92f53a1886e527cc188cc074242489",
+     "refs/tags/lionland-campaign-f-v4.4.0-guards-resolved": "c60cfe2d85e3dbd11a166f49cfdf3df8d0e3f724",
+     "refs/tags/lionland-campaign-g-v4.5.0-evidence-forensics": "335c10021b639e2c329adc32a3ccb27272f7c56b",
+     "refs/tags/lionland-campaign-h-v4.8.0-temporal": "5ce9b0bf7b2fdf708952eb101a91df9768f66407",
+     "refs/tags/lionland-campaign-i-v4.9.0-claim-integrity": "0e0d7d02a27f7a98c6f059bee999f9bb8d1bda51",
+     "refs/tags/lionland-campaign-j-v5.0.0-child-speech": "f214835b8dedc4653f2263d8c014bd47d067d158",
+     "refs/tags/lionland-campaign-k-v5.1.0-fault-injection": "b1ff4fbbd43494c6e1e0b47e94f193d091fc5009",
+     "refs/tags/lionland-campaign-l-v5.2.0-handoff": "0cac86107ea77f2d5a1334db9835f95f0458ab89",
+     "refs/tags/lionland-campaign-m-v5.5.0-reproducible": "f2b201b4b0805747e800fda914dfc0dd127653d4",
+     "refs/tags/lionland-campaign-n-v5.6.0-operability": "5e129d2fc59a713a7b241d5a97360cd463de39b5",
+     "refs/tags/lionland-census-v2.7.0-safety-reachability": "42fc3a88002c43dec1fcbff7b78c8ddb9b073e7a",
+     "refs/tags/lionland-client-v2.9.0-golden-client-journey": "a3012c16233ec675f4db0b3c095a941697fc410a",
+     "refs/tags/lionland-closure-v6.0.0-evidence": "ae2dbfe79fc8f69dcdebad96b391b526ae35be62",
+     "refs/tags/lionland-closure-v6.1.0-dossier": "901ced9f6acca0780f950ab349d776bfe918170c",
+     "refs/tags/lionland-confirm-v4.7.0-post-repair": "f4044d19a8d53a05a18671bb0bdf823c665e338c",
+     "refs/tags/lionland-console-v0.6.0-submission-prep": "5d6340a61563c49409a46e0f8bcde6e64e418d5d",
+     "refs/tags/lionland-correction-v5.9.0-record-restored": "5c45f5ba4bd9eea77ef72d881f3ac1099b4592b5",
+     "refs/tags/lionland-couch-v0.7.0-family-play": "6d623de607675514b0bc3eeb37f8290b291c1782",
+     "refs/tags/lionland-depth-v0.9.1-thin-zones-closed": "6a53f6b74f26dfa3fe6fc265471223f62a841edd",
+     "refs/tags/lionland-discovery-v5.7.0-curve": "45163e5129c64cbc1af8fa8e33eb4c4c196d9e64",
+     "refs/tags/lionland-evidence-v5.4.0-derived-truth": "dda5833bdb3ec107046d75d37a2f2af6b1766a9c",
+     "refs/tags/lionland-finding20-v5.8.0-corrected": "cf2a4b9f67e29c13248138161b87dae3d975e740",
+     "refs/tags/lionland-flake-v4.9.1-timing-bounds": "5affb380967b874e4c1469618f32b490357ee75b",
+     "refs/tags/lionland-flakehunt-v4.9.2-instrument": "2ffd06b474025a2f801c815c55c4493e6a0a06dc",
+     "refs/tags/lionland-game-v0.8.0-living-trilogy-engine": "4ea15a510dc65ca647918ae434a9414beadb8c95",
+     "refs/tags/lionland-game-v0.9.0-living-kingdom": "15153f9170d66fec9e5c4f286111c780daa6460f",
+     "refs/tags/lionland-guard-v5.3.0-release-guard": "162e5dae176951cf37e9f30b4da12cd71e1cd697",
+     "refs/tags/lionland-highhalls-v1.0.0-complete": "e04c188c747dff7751ea2c4c28613a722c046a9f",
+     "refs/tags/lionland-history-v0.9.6-history-hall": "e4924c07264ee4025ee14c38e2983f9dcc6419c9",
+     "refs/tags/lionland-max-v3.3.0-client-closure-attacked": "54e6ea5abe39bba35793339ae5c7fb330c5339ac",
+     "refs/tags/lionland-max-v3.4.0-hostile-client": "74866c5978e5212ae6ab88076b34d459d55c0a3e",
+     "refs/tags/lionland-max-v3.5.0-differential-clean": "0c86658b812741209a8e6e5d37fdc24400ed6aea",
+     "refs/tags/lionland-max-v3.6.0-concurrent-clean": "50c1b34b7a0a26cf398e16b47c8c0643deeb7dcc",
+     "refs/tags/lionland-max-v3.7.0-accessibility-truth": "27524caff2702b480d5838bc579c0f27f25ddc77",
+     "refs/tags/lionland-npc-v1.2.0-inhabited-kingdom": "26431522c7244f0a3e3931008c0cb0d49d38aa14",
+     "refs/tags/lionland-ocean-v1.3.0-transport-and-sea": "bbffd026d578c9eae851e157a75b7e1ea7a30b1f",
+     "refs/tags/lionland-omega-v1.1.0-world-platform": "d7ee498d20b70138c007e10a47af6c10682abf4f",
+     "refs/tags/lionland-plug-v0.5.0-deployable": "4e758c8c8d6ddfd09537fc576e76edf49326b8db",
+     "refs/tags/lionland-reality-v3.1.0-child-safety-reachable": "914588d574344d1c2c51292517645cf508e013b3",
+     "refs/tags/lionland-reality-v3.2.0-fail-closed-policy": "acfe6d55fb9a10a0249366a4bcd371af4c4baad8",
+     "refs/tags/lionland-repair-v3.7.0-finding17": "1118bf636d6c63fcff32b2007c8e13bc5adb865b",
+     "refs/tags/lionland-repair-v4.6.0-finding19": "27631ac47cff2af06047789fa999aa21b400104e",
+     "refs/tags/lionland-stage-v0.9.5-captain-stage": "63fbb86223b00117f19dca17de9422445d8c8390",
+     "refs/tags/lionland-superbuild-v9.3.0-no-coercion-floor": "db14f3adcb3285af28c0096e032dc828a33ba401",
+     "refs/tags/lionland-superbuild-w1-v7.1.0-coop": "da6972304d56d0f05735d19baefd3f8812b5aa2f",
+     "refs/tags/lionland-superbuild-w1-v7.2.0-workshop": "fc9db610bd83ed1f63843dadbb32ca35c7a21211",
+     "refs/tags/lionland-superbuild-w1-v7.3.0-language": "07f72998ce5a09c220a759a2be09cf1dcd6bc9b4",
+     "refs/tags/lionland-superbuild-w1-v7.4.0-social": "7ad889ece193492efa243fb593333e791f9ccbd2",
+     "refs/tags/lionland-superbuild-w1-v7.5.0-wave1-checkpoint": "661fa79cb738b1679e62ed5c35f8f82d8e2f8f99",
+     "refs/tags/lionland-superbuild-w1-v7.6.0-voyage": "ed678117b1bfff4f8799072034bc8ceafdffb947",
+     "refs/tags/lionland-superbuild-w2-v7.10.0-attacked": "41042658ce9dd7ab6eb190876bf7e5e2a63046b8",
+     "refs/tags/lionland-superbuild-w2-v7.7.0-island-voice": "ab56c4b0fd53add1efda26ae6a446068bff8be90",
+     "refs/tags/lionland-superbuild-w2-v7.8.0-object-ecology": "fbcd2b7c7c04144be9111299f2395d7e4275f20e",
+     "refs/tags/lionland-superbuild-w2-v7.9.0-return-value": "502bf09703112249b43629a05ff6632b0e0ae2ff",
+     "refs/tags/lionland-superbuild-w2-v8.0.0-wave2-gate": "6d84c9c9c79e83cf728f1f79603e38259179e841",
+     "refs/tags/lionland-superbuild-w3-v8.1.0-npc-society": "f5ed69c14872eec5b6ab5fe62646d41bad503cf5",
+     "refs/tags/lionland-superbuild-w3-v8.2.0-geography-remembered": "09c25cdd5e59714f9c3634a7f699c3cb3077349e",
+     "refs/tags/lionland-superbuild-w3-v8.3.0-movement-noticed": "ae006d69e9b91f5022b0385f739450d50fb72415",
+     "refs/tags/lionland-superbuild-w3-v8.4.0-finding25": "d083dc8d17c10c53f6e2c2540386399cd6d0a8ac",
+     "refs/tags/lionland-superbuild-w3-v8.5.0-wave3-checkpoint": "d0632c3a93ab85c7a01bd95a998d0a00eda0d8e7",
+     "refs/tags/lionland-superbuild-w4-v8.6.0-age-captain": "7f2d7de895ed0ad814940b65933cbd5108ce7506",
+     "refs/tags/lionland-superbuild-w4-v8.7.0-safety-companion": "b882ca2bb4bea55b5107047356235c4ff2739ad0",
+     "refs/tags/lionland-superbuild-w4-v8.8.0-captain-complete": "5c1afcf392bde39b2e230719cd81b1c7f831634f",
+     "refs/tags/lionland-superbuild-w4-v8.9.0-age-truth": "432e76e225687b011ab587d2a6c77f25565744c6",
+     "refs/tags/lionland-superbuild-w4-v9.0.0-wave4-checkpoint": "e4c8533b0643b2db442e010aae776ed66a45f9c0",
+     "refs/tags/lionland-superbuild-w5-v10.0.0-wave5-final": "78289b9eee9918f2df88229b0bf5ec054d272151",
+     "refs/tags/lionland-superbuild-w5-v9.1.0-finding26": "100d8cd6aaa78977b3dda1721c69ff545fa24d54",
+     "refs/tags/lionland-superbuild-w5-v9.10.0-spot-coverage": "8f367136b65fb75363cb60666f2c4aba21382cc5",
+     "refs/tags/lionland-superbuild-w5-v9.11.0-language-coverage": "ab9aa1e494db21d8f5e61c3d48d12eb4a13e8bfd",
+     "refs/tags/lionland-superbuild-w5-v9.12.0-finding27": "4d02ef7f24d13da933fa89913ac2fb3067542d66",
+     "refs/tags/lionland-superbuild-w5-v9.13.0-finding28": "5b59c9334154e30d7bbd1ff6d84946f615610783",
+     "refs/tags/lionland-superbuild-w5-v9.14.0-policy-binding": "2300571fe883430da7d40957bb9e94cdfe054ae9",
+     "refs/tags/lionland-superbuild-w5-v9.15.0-policy-complete": "b65286a1594373509fe1d4033354421d58238490",
+     "refs/tags/lionland-superbuild-w5-v9.16.0-report-honesty": "20275c8e831b1866375dee3ef858150e85abe176",
+     "refs/tags/lionland-superbuild-w5-v9.17.0-memory-honesty": "378f998386ade9d2db2944969925b095bfcfa063",
+     "refs/tags/lionland-superbuild-w5-v9.18.0-captain-scripted": "3c78c9c29661d5a96abff86f2d71260663f37ff9",
+     "refs/tags/lionland-superbuild-w5-v9.19.0-time-kindness": "f7ec3a16d7e957d50b30e22a4474fcb942d25a2a",
+     "refs/tags/lionland-superbuild-w5-v9.2.0-the-stage": "71820e9399a656941fff97e07da21f09d134faaf",
+     "refs/tags/lionland-superbuild-w5-v9.20.0-truthfulness-floor": "c0b5d51281090f440dcae45a132e290254a8245b",
+     "refs/tags/lionland-superbuild-w5-v9.4.0-the-tower": "70a8f565b9fba91dde927f759dd677b905635a47",
+     "refs/tags/lionland-superbuild-w5-v9.5.0-tower-routes": "52f1f4bf01453b48cacb9b0be916d75b05353c32",
+     "refs/tags/lionland-superbuild-w5-v9.6.0-wave5-checkpoint": "16e8bc4366feba85b8653c8804e61273c692323d",
+     "refs/tags/lionland-superbuild-w5-v9.7.0-history-provenance": "aef355971eb17036d71d52038da903784d401280",
+     "refs/tags/lionland-superbuild-w5-v9.8.0-full-zone-journey": "cfe0a8e3b8f41624afbff6e645b5eeb1641ccc76",
+     "refs/tags/lionland-superbuild-w5-v9.9.0-everyone-met": "50ab1bedb374be26c7513eeadd112c23024f938e",
+     "refs/tags/lionland-superbuild-w6-v10.1.0-composition-truth": "458614f9bee956877dc69595d2dad3db1c39fd5f",
+     "refs/tags/lionland-superbuild-w6-v10.10.0-world-book": "52d8e93d1fb1eb776e6353ff894168c229f24f31",
+     "refs/tags/lionland-superbuild-w6-v10.11.0-dark-adjudication": "ca336472f9af07a92401c5654e79ae550ac5b942",
+     "refs/tags/lionland-superbuild-w6-v10.2.0-the-unexplained": "1bf879b67ffe910fb0ea36f53b1e9c7f67fb4c3a",
+     "refs/tags/lionland-superbuild-w6-v10.3.0-help-anywhere": "f3da23daa0f6de6f7a8bd2b39b11f29a73ac43a1",
+     "refs/tags/lionland-superbuild-w6-v10.4.0-always-stop": "a903bd1595cdc3a127afaa1a82a6ebc48e564dab",
+     "refs/tags/lionland-superbuild-w6-v10.5.0-finding29": "47fc937d15fd6601ec83caf192d1863e33e7880a",
+     "refs/tags/lionland-superbuild-w6-v10.6.0-finding30": "5b58d968f0ca4f15a93991d1bb0b9d7e161fbd33",
+     "refs/tags/lionland-superbuild-w6-v10.7.0-refusals": "608b852cb340b9f035fd8f8ebbba116e4c12368c",
+     "refs/tags/lionland-superbuild-w6-v10.8.0-naming": "89bfc9fa90cb394fa75ec8a66a8537c2080dd074",
+     "refs/tags/lionland-superbuild-w6-v10.9.0-evidence-custody": "f87916c907f9fccffa21db2ce61225a931be33f9",
+     "refs/tags/lionland-superbuild-w6-v11.0.0-wave6-checkpoint": "232f6473d6913163096cf7d5431f204464811478",
+     "refs/tags/lionland-superbuild-w6-v11.1.0-finding31": "42c4947dfd5fca70819381634c8bab937b9ceb8f",
+     "refs/tags/lionland-superbuild-w6-v11.2.0-visibility-question": "d0959165af8fa798e93584bfe296a507adba9e4f",
+     "refs/tags/lionland-superbuild-w7-v11.3.0-a11y-and-signatures": "1d72d8d6edd6e3d564e329ace63cc834c14a28cb",
+     "refs/tags/lionland-superbuild-w7-v11.4.0-banded-learning": "a7bb1d456a868591a3feccbb1e325e5fe9f86800",
+     "refs/tags/lionland-superbuild-w7-v11.5.0-learning-provenance": "7b07275fed3884cbbb963ba12224afa0ffe4e49b",
+     "refs/tags/lionland-tower-v0.9.3-knowledge-tower": "635df90a24f1af877150496554b8652dd125e063",
+     "refs/tags/lionland-transport-v1.3.0-connected-kingdom": "451bc2ca9928bbbd9db3b1bb8f0819ed13b01ca2",
+     "refs/tags/lionland-ui-v2.8.0-client-integrity": "3fcd10bdd8f1ded68e2be95e3ddfb84cd46d9e2b",
+     "refs/tags/lionland-v0.1.0-builder-rc1": "8e1ff48bd12c2caa2363d66aae6e9725d37d5b01",
+     "refs/tags/lionland-v0.1.0-builder-rc2": "d43bbf5954d50bc97c1060d844574c3fd43bcf82",
+     "refs/tags/lionland-v0.2.0-builder": "c3b0b357cf3ce50dbb8a7f3e38c44871b48e5575",
+     "refs/tags/lionland-v0.3.0-metaverse-builder": "65f5b09cacd33c369871c7d4fb4fcf4b2ee3206d",
+     "refs/tags/lionland-v0.4.0-metaverse-candidate": "a01d80cb132bf801c3e4035be7e42e085a78e678",
+     "refs/tags/lionland-workshop-v0.9.4-creator-workshop": "fba6fc16c943762d3f1735ed2b949d2e0159e4bb",
+     "refs/tags/lionland-world-v6.2.0-finding22-repaired": "5da9fc458df654096529c34872939c1638f77a33",
+     "refs/tags/lionland-world-v6.3.0-npc-loop": "82f511b30c1a037d7635756ae9c70fe4080395ed",
+     "refs/tags/lionland-world-v6.4.0-quest-loop": "dec08798bad6da2edad986fafcae6bcf87f43297",
+     "refs/tags/lionland-world-v6.5.0-handoff-audit": "0902da75ee90cb9bb5c91af2851cee740e5322ea",
+     "refs/tags/lionland-world-v6.6.0-event-loop": "0e97b86a27168f7d1e83ca70307b37f7d8370cbb",
+     "refs/tags/lionland-world-v6.7.0-transport-loop": "7b604d272132a561171f053c745ad2df2106f286",
+     "refs/tags/lionland-world-v6.8.0-inventory-loop": "de1d024bd2bcf7e7268b46224b37a2979c309f56",
+     "refs/tags/lionland-world-v6.9.0-kingdom-journey": "7f56a7c1cfd497f8ad021379ae797cc4fda7946f",
+     "refs/tags/lionland-world-v7.0.0-playable-checkpoint": "765be83dea7560549d606e2c6c9b3532746807f4",
+     "refs/tags/lionland-xlab-v1.4.0-world-primitives": "89febc63ed930a747ff626bc10a4fd570bd0cb1b",
+     "refs/tags/lionland-xlab-v1.5.0-causal-world": "e185d26152803d4785a8d99cf20f809808e83658",
+     "refs/tags/lionland-xlab-v1.6.0-knowledge-physics": "d4ae9d45edd4b4804c7add623a27d4211d701628",
+     "refs/tags/lionland-xlab-v1.7.0-embodied-captain": "577d1d9e27356588e8c90bd358f2c3a7e78baab6",
+     "refs/tags/lionland-xlab-v1.8.0-npc-society": "cb53e7643b38db1faa41e1945d66b63477483ca7",
+     "refs/tags/lionland-xlab-v1.9.0-information-travels": "472be8a40f6499b14b9b875046c93d0284e550f0",
+     "refs/tags/lionland-xlab-v2.0.0-causally-alive": "1d60eb084a1e0e97f77491b07bc062da5f21fd38",
+     "refs/tags/lionland-xlab-v2.1.0-body-intelligence": "1bd9c914cd1e218c6bf5373726b0b4c87f550ccb",
+     "refs/tags/lionland-xlab-v2.2.0-history-sensitive-truth": "177c2150932a27b73f3c0c16170cc497fe3b405d",
+     "refs/tags/lionland-xlab-v2.3.0-arbitration": "9e84383b34a5098fbb3826d7c47194afb93ca0a0",
+     "refs/tags/lionland-xlab-v2.4.0-world-attention": "31a3e5885191612d42ec851898f231223695fb8c",
+     "refs/tags/lionland-xlab-v2.5.0-deterministic-world": "ca84688e2c2e328ab0ca38375210081721a38d07",
+     "refs/tags/lionland-xlab-v2.6.0-environment-and-dreaming": "c15827600de974c27451b810d9eb0ede206719b5",
+     "refs/tags/ll-f002a-interactive-world": "9123042f4f5bbeb9d7e985287dbf8125c4ee2a40",
+     "refs/tags/ll-f002b-metaverse-entry": "3235bab2726f9fc39fe2760605dbfa2d9b0e31ac",
+     "refs/tags/ll-f002c-collection-foundation": "5a06f2c06913879685f46085942a1dba12850526",
+     "refs/tags/ll-f002d-captain-alive": "a2c97b83fcb45aaf7d6e0be27342326639af17f7",
+     "refs/tags/ll-f002e-great-adventure": "61e8ac1a3292c5e3ee4d5e0f05ff247d73f54edb",
+     "refs/tags/ll-f002g-great-expedition": "45c5d0c748b02e68438557a9866433d438f55817",
+     "refs/tags/ll-f002h-living-world": "c2f250fb7ac868968d830fff4e57a58b09cbe3cb",
+     "refs/tags/ll-garden": "c652bd973d01091cfd9fd114ccda234c68a6039a",
+     "refs/tags/ll-harbor-coral": "c10dbbc29e43d10fd8d34a459a72b2a3d13e4545",
+     "refs/tags/ll-m0-founding-architecture": "93d90a8ece728cf3d7ab8a14f7fa59bcf82352f0",
+     "refs/tags/ll-m1-governed-world": "a930a881f3ad427da365e165900952e4bdc61a5e",
+     "refs/tags/ll-m2-expanding-world": "a2916243d6cb58edc26f0ecf68a2bcc44d042bca"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 219,
+    "sha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+    "size": 1354256,
+    "tags": {
+     "lionland-arena-v0.9.2-movement-arena": {
+      "commit": "2be8af756068731474c33d9ac81aa211ce9ae885",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE MOVEMENT ARENA (F-012). First of the High Halls. Turn-based untimed routines where the LION moves and never the child; no camera, no sensors, no body data, nothing measured or compared",
+      "tagObject": "b0bdf9d5e75644a6a804488e287c2af5a6d31b51",
+      "taggerDate": "2026-09-15T13:10:53+00:00",
+      "tree": "d872c6c8c040a5eabc33da0528efe781abdd20f4"
+     },
+     "lionland-audit-v3.0.0-client-truth": {
+      "commit": "ae6de7176ec5dfe8e8e79b4499c8b719c7292818",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CLIENT TRUTH (audit). Secure-context independence, identity-collision resistance, guardian controls proven through the screen. 286 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "9392590ee07236dea9b9c1a1561a073394e72213",
+      "taggerDate": "2026-09-15T18:37:44+00:00",
+      "tree": "123d11dcdc4de8ba8d7b072472c0945e644f24bf"
+     },
+     "lionland-campaign-a-v3.8.0-coverage": {
+      "commit": "785748ad579f2a6aef99ba7974f47ad59db691c3",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN A: transition/authority coverage census. Soak measured at 5/15 declared transitions. 333 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "82ea51f950341cde92ddc454c544333a78431277",
+      "taggerDate": "2026-09-15T20:48:04+00:00",
+      "tree": "264732e42ad7cbc50f207df829cd28eac92414bf"
+     },
+     "lionland-campaign-b-v3.9.0-perceptual": {
+      "commit": "3e9e7b52e51de00546a3f7a59788588a2f9a5726",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN B: perceptual surface clean; suspected Finding 18 withdrawn as a false positive. 337 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "d2784a01610021c91f8394d8c23ca66fd32c210e",
+      "taggerDate": "2026-09-15T20:56:24+00:00",
+      "tree": "07830b50bdc677a8150f0ffd718e26be412c0138"
+     },
+     "lionland-campaign-c-v4.0.0-runtime": {
+      "commit": "9453c266ff4076ee67bcb8df13b186c9813ad1bf",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN C: degraded runtime clean; one candidate finding declined as unrealistic. 348 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "da135c701d209dec87143ffa2239285d8eec4ce4",
+      "taggerDate": "2026-09-15T21:03:50+00:00",
+      "tree": "cc6e98aa923618f74f66c950837a27653ec79f5c"
+     },
+     "lionland-campaign-d-v4.1.0-concurrency": {
+      "commit": "c9735c3562d36a678c4edf098c814b05bc80aeeb",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN D: composed multi-child/multi-guardian concurrency clean. Two families on one device. 352 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "7b40eff0befa4f50fc8402bbc4a698694843dae1",
+      "taggerDate": "2026-09-15T21:06:30+00:00",
+      "tree": "1ff910095bfec09b2a770861acf9e39202cabc61"
+     },
+     "lionland-campaign-e-v4.2.0-quietsoak": {
+      "commit": "d8bdda40b8daa3d1a86688d829b582544246145e",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN E: coverage-directed quiet soak clean at 15/15. Four consecutive clean campaigns, no repairs. 355 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "9fe9a62bf4bc9c786774174a1758b7f1566f9cfe",
+      "taggerDate": "2026-09-15T21:22:31+00:00",
+      "tree": "b653f83a470fbc802018e09596886942118800f4"
+     },
+     "lionland-campaign-f-v4.3.0-guard-audit": {
+      "commit": "53cd18981a8b5898047ad82087202bc3e007cf67",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN F: attacked the campaigns' own guards. 5/11 survived initially, 9/11 now, 2 open, 1 real product defect (Finding 19) unrepaired. Closure evidence NOT complete. 355 batteries. Froz",
+      "tagObject": "c9db0a216a92f53a1886e527cc188cc074242489",
+      "taggerDate": "2026-09-15T21:28:34+00:00",
+      "tree": "d5d30d3b633b0ed37a55512fa3e2f6a46c008486"
+     },
+     "lionland-campaign-f-v4.4.0-guards-resolved": {
+      "commit": "f6316cd6299eac64d5e1b16e0052122760a4b0b9",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN F resolved 11/11 (9 killed, 2 equivalent then killed re-cast). Three genuine guard weaknesses closed. Finding 19 unrepaired. 355 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "c60cfe2d85e3dbd11a166f49cfdf3df8d0e3f724",
+      "taggerDate": "2026-09-15T21:52:56+00:00",
+      "tree": "e881101f71aa3c9222588332050bdadfc8c1f389"
+     },
+     "lionland-campaign-g-v4.5.0-evidence-forensics": {
+      "commit": "c115fd4a93187debe6998660ef4994fdbf63fbfe",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN G: evidence forensics. Custody verified; two verification-tooling gaps found and fixed. 355 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "335c10021b639e2c329adc32a3ccb27272f7c56b",
+      "taggerDate": "2026-09-15T22:15:55+00:00",
+      "tree": "3240e6f3eec042ee284c7647a2a8c1d7a4db4a32"
+     },
+     "lionland-campaign-h-v4.8.0-temporal": {
+      "commit": "ab5d7d72502b8a44055e3d72c40bba1571954664",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN H: temporal adversarial. FINDING 20 (daily limit runs on the device clock) classified, not repaired. 360 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "5ce9b0bf7b2fdf708952eb101a91df9768f66407",
+      "taggerDate": "2026-09-15T23:08:27+00:00",
+      "tree": "f101156712726e89a7acfcdeabe3911856eef68d"
+     },
+     "lionland-campaign-i-v4.9.0-claim-integrity": {
+      "commit": "656b547fd36542cde8b5a5d9f9df9af75f452ff0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN I: claim integrity. 8/9 claims upheld; the false clock claim corrected and marked an open decision. 364 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "0e0d7d02a27f7a98c6f059bee999f9bb8d1bda51",
+      "taggerDate": "2026-09-15T23:15:08+00:00",
+      "tree": "7efe8d88c034490213ae3fd4597a79804d52b502"
+     },
+     "lionland-campaign-j-v5.0.0-child-speech": {
+      "commit": "e78b3d2c9c5957fd86914c2cb15710e3f3f26ab0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN J: child-facing speech audit clean. No trait praise, no claims about the child, no outcome promises, honesty preserved. 371 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "f214835b8dedc4653f2263d8c014bd47d067d158",
+      "taggerDate": "2026-09-15T23:40:07+00:00",
+      "tree": "f5556ff67ea7a6bc72034209cbf298cc1fbb89ce"
+     },
+     "lionland-campaign-k-v5.1.0-fault-injection": {
+      "commit": "2562a72ff97e607cfaf7b154c572348fcb7ebfc9",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN K: fault injection. FINDING 21 (write-failure divergence) classified, deferred to the Persistence Contract. 376 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "b1ff4fbbd43494c6e1e0b47e94f193d091fc5009",
+      "taggerDate": "2026-09-15T23:53:14+00:00",
+      "tree": "c218c481948ad8ca9f10f345df87012661df07f1"
+     },
+     "lionland-campaign-l-v5.2.0-handoff": {
+      "commit": "27e0ef1998d218bf6945996e171963a0c503affc",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN L: handoff literalism. RESTORE.md corrected and tested; recursive gate-in-test removed; red-gate release retracted. 382 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "0cac86107ea77f2d5a1334db9835f95f0458ab89",
+      "taggerDate": "2026-09-15T23:58:31+00:00",
+      "tree": "0627217ef72578fe6f6d2b14edb3f22b49d7ea5c"
+     },
+     "lionland-campaign-m-v5.5.0-reproducible": {
+      "commit": "20b44ff4591593ed36efab86b950846a2cd8c9c2",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN M: build reproducibility clean. Byte-identical builds, stable manifest, no embedded machine state. Frozen audit target 294ffaa untouched.",
+      "tagObject": "f2b201b4b0805747e800fda914dfc0dd127653d4",
+      "taggerDate": "2026-09-16T00:57:19+00:00",
+      "tree": "4cb909bc1194741d3e62cfb4470fe422b4ad1c55"
+     },
+     "lionland-campaign-n-v5.6.0-operability": {
+      "commit": "118c1895e40ec35e843d37cee8432d41c29d6042",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAMPAIGN N: operability without a pointer, clean and locked. Frozen audit target 294ffaa untouched.",
+      "tagObject": "5e129d2fc59a713a7b241d5a97360cd463de39b5",
+      "taggerDate": "2026-09-16T01:02:14+00:00",
+      "tree": "824bab914b96d7c9420d135d6f33d32a431580c7"
+     },
+     "lionland-census-v2.7.0-safety-reachability": {
+      "commit": "aaf950fe673ffff9ed1dafd1f1d7605cab366f58",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 SYSTEMIC CENSUS + SAFETY REACHABILITY (consolidation). Found and fixed a guardian time-policy control that was proven in the engine and unreachable from the shipped client. 276 batteries, ",
+      "tagObject": "42fc3a88002c43dec1fcbff7b78c8ddb9b073e7a",
+      "taggerDate": "2026-09-15T18:18:18+00:00",
+      "tree": "60ad6d78b10413fe655fa7201a695b3ead7f4041"
+     },
+     "lionland-client-v2.9.0-golden-client-journey": {
+      "commit": "3be0b5128ceeb2c8fd7e65506e971f62a9154e37",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 GOLDEN CLIENT JOURNEY (consolidation). The client is now executed headlessly and its buttons pressed; a severe browser-only transport defect found and fixed. 284 batteries. Frozen audit ta",
+      "tagObject": "a3012c16233ec675f4db0b3c095a941697fc410a",
+      "taggerDate": "2026-09-15T18:33:38+00:00",
+      "tree": "13cde2e62f64a0966488a93c1bb28141340daf15"
+     },
+     "lionland-closure-v6.0.0-evidence": {
+      "commit": "d63572074254fc2cbcfc3fec8a571976c9ee4827",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CLIENT REALITY-001 closure evidence: mutation 51/51 re-derived with the repaired harness; quiet interval confirmed product-unchanged since f2b2eaa. Frozen audit target 294ffaa untouched.",
+      "tagObject": "ae2dbfe79fc8f69dcdebad96b391b526ae35be62",
+      "taggerDate": "2026-09-16T02:23:01+00:00",
+      "tree": "d8f8ce2c16ee1f81abc45802ad3f9ea0ddb06774"
+     },
+     "lionland-closure-v6.1.0-dossier": {
+      "commit": "27a4c01512afcb31e2ac7fd633f34d255fa4a6b6",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CLIENT REALITY-001 closure dossier. Quiet confirmation satisfied; archive-only clean-room restore performed CLEAN against the repaired lineage. Frozen audit target 294ffaa untouched.",
+      "tagObject": "901ced9f6acca0780f950ab349d776bfe918170c",
+      "taggerDate": "2026-09-16T02:27:04+00:00",
+      "tree": "d146ae6cda0f9667dcf0c5930981d152e6706b91"
+     },
+     "lionland-confirm-v4.7.0-post-repair": {
+      "commit": "820c779b9442767335933ac96dadd19663d7f386",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CONFIRMATION PASS after Finding 19. Suite x3, guard audit resolved, clean-room green, manifest verified by script. 356 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "f4044d19a8d53a05a18671bb0bdf823c665e338c",
+      "taggerDate": "2026-09-15T23:02:49+00:00",
+      "tree": "8ec06dd67c4fd459e6bcccf4e8d250c789de89d0"
+     },
+     "lionland-console-v0.6.0-submission-prep": {
+      "commit": "19c968729c2eae68a933ca30add4ab4d034112d3",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CONSOLE-PORTABLE ARCHITECTURE / CONTROLLER-FIRST REFERENCE BUILD / SUBMISSION-PREPARATION PACKAGE / BUILDER-VERIFIED / CLEAN-ROOM RESTORABLE (LL-CONSOLE-001). Platform-neutral core, canoni",
+      "tagObject": "5d6340a61563c49409a46e0f8bcde6e64e418d5d",
+      "taggerDate": "2026-09-15T11:53:56+00:00",
+      "tree": "9c2234e844370be07268af3d9b68d54374518757"
+     },
+     "lionland-correction-v5.9.0-record-restored": {
+      "commit": "3600ef95a87c5b3fcc6ab505b98e071964b9d328",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 builder error self-reported and reverted. Findings 20 and 21 confirmed REPAIRED; record restored. Frozen audit target 294ffaa untouched.",
+      "tagObject": "5c45f5ba4bd9eea77ef72d881f3ac1099b4592b5",
+      "taggerDate": "2026-09-16T01:43:46+00:00",
+      "tree": "110bb2c1456bea288c877122118dfdcb59136262"
+     },
+     "lionland-couch-v0.7.0-family-play": {
+      "commit": "c546f0067816422e09113328f23899c4ecfd3393",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LOCAL COUCH CO-OP (F-010). Two children, one console, one controller each; sharing a screen does not share authority. 134 batteries, 190 cumulative mutation attacks. Seat mechanics CREATIV",
+      "tagObject": "6d623de607675514b0bc3eeb37f8290b291c1782",
+      "taggerDate": "2026-09-15T12:02:03+00:00",
+      "tree": "8cc1783ad6572b675b34a77104afe8ab74c05b86"
+     },
+     "lionland-depth-v0.9.1-thin-zones-closed": {
+      "commit": "e6e2a41eb10eeb5b35d294c968c78212a424c43f",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 thin zones closed (F-011). Lion Gate and World Explorer deepened with free play, derived views, real geography and ambient life; both now measure non-thin. Two real adjacency bugs and one ",
+      "tagObject": "6a53f6b74f26dfa3fe6fc265471223f62a841edd",
+      "taggerDate": "2026-09-15T13:05:12+00:00",
+      "tree": "6ff0814b3a92ca886841e0af5f4a9b38a9b36ef5"
+     },
+     "lionland-discovery-v5.7.0-curve": {
+      "commit": "c6ba8c63eed665c797b76b67e822b06c8204bce4",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 DISCOVERY CURVE derived. Last documented finding at Campaign K; three campaigns since. Frozen audit target 294ffaa untouched.",
+      "tagObject": "45163e5129c64cbc1af8fa8e33eb4c4c196d9e64",
+      "taggerDate": "2026-09-16T01:37:49+00:00",
+      "tree": "68d5044d8c2afd36e9bddb6458d626bc694f4c07"
+     },
+     "lionland-evidence-v5.4.0-derived-truth": {
+      "commit": "fa6248655863c1edd99be1e95129f53ae6c3c641",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 EVIDENCE GENERATOR. Status derived from the repository; negation bug and stale finding doc corrected. Frozen audit target 294ffaa untouched.",
+      "tagObject": "dda5833bdb3ec107046d75d37a2f2af6b1766a9c",
+      "taggerDate": "2026-09-16T00:32:04+00:00",
+      "tree": "890e0c969086c6b62f357c54559a2b9353044416"
+     },
+     "lionland-finding20-v5.8.0-corrected": {
+      "commit": "6c2e3b3231660624a1ee13e78f6c43da196969e0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 20 corrected: high-water mark already present; residual exposure is a frozen counter, not a reset one. Frozen audit target 294ffaa untouched.",
+      "tagObject": "cf2a4b9f67e29c13248138161b87dae3d975e740",
+      "taggerDate": "2026-09-16T01:41:26+00:00",
+      "tree": "df950b854fdd93746b18aaf17492b22a2c305b0a"
+     },
+     "lionland-flake-v4.9.1-timing-bounds": {
+      "commit": "03078a11329c7ab4e40701b66513b6a84e5e9c40",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 wall-clock budget assertions replaced with deterministic work bounds. Flake cause still unproven. 364 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "5affb380967b874e4c1469618f32b490357ee75b",
+      "taggerDate": "2026-09-15T23:25:12+00:00",
+      "tree": "f109028282c26b163a66d0587280d2191b119e76"
+     },
+     "lionland-flakehunt-v4.9.2-instrument": {
+      "commit": "47aed4ac435017909a15cd4074f43eef3a8521cc",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 flake hunter with a working negative control. Flake still unexplained; next occurrence will be captured. 366 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "2ffd06b474025a2f801c815c55c4493e6a0a06dc",
+      "taggerDate": "2026-09-15T23:32:05+00:00",
+      "tree": "40021d105576397d9c5b2fd30506b5dc526fc3a3"
+     },
+     "lionland-game-v0.8.0-living-trilogy-engine": {
+      "commit": "e08251282bc211a6fa6ec5364357e78302e6fcf2",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LIVING-TRILOGY ENGINE / CANON FIREWALL / PLAYER TIMELINES (LL-GAME-001). Story graph, 7 canon classes with one provenance-bearing promotion path, knowledge-gated choices, earned authored e",
+      "tagObject": "4ea15a510dc65ca647918ae434a9414beadb8c95",
+      "taggerDate": "2026-09-15T12:21:23+00:00",
+      "tree": "7548e0d9447bd584d589a2fcbf5f71cb4bae1bfb"
+     },
+     "lionland-game-v0.9.0-living-kingdom": {
+      "commit": "1dc20cf7d4ac4ebbc89fb88cb34e702c64b320c2",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LIVING-KINGDOM OPEN-WORLD FOUNDATION (LL-GAME-001 + Extension A). World Model 4.0 with every canonical zone addressed and atlas state derived from canon, honestly empty reserved regions, f",
+      "tagObject": "15153f9170d66fec9e5c4f286111c780daa6460f",
+      "taggerDate": "2026-09-15T12:27:33+00:00",
+      "tree": "240bb45bb547dd43e79e732037759821d2bd6d90"
+     },
+     "lionland-guard-v5.3.0-release-guard": {
+      "commit": "404ad99c3cf03fbea930f0c674ec8c49320c7108",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 RELEASE GUARD. A red-gate release is now mechanically impossible. 387 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "162e5dae176951cf37e9f30b4da12cd71e1cd697",
+      "taggerDate": "2026-09-16T00:06:52+00:00",
+      "tree": "dd3ff6a3b7e1da39f7dd42aeec3af24d1ba2114f"
+     },
+     "lionland-highhalls-v1.0.0-complete": {
+      "commit": "d1026597ce90c5b766bffad4010c8d802f09cfbf",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE HIGH HALLS COMPLETE (F-014..F-018). Knowledge Tower, Creator Workshop, Captain Stage, History Hall and Mission HQ all open; the region is BUILT. 185 batteries, 281 cumulative mutation ",
+      "tagObject": "e04c188c747dff7751ea2c4c28613a722c046a9f",
+      "taggerDate": "2026-09-15T14:59:22+00:00",
+      "tree": "6f4cede4dd8689cd5af7c95020265110b009ee53"
+     },
+     "lionland-history-v0.9.6-history-hall": {
+      "commit": "7b35afc4dd1fb61203adfe652af8f4be83ffb069",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE HISTORY HALL (F-017). Handleable reconstructions, five provenance classes bound inseparably to every claim, Captain who says when nobody knows, empty era slots awaiting sourced history",
+      "tagObject": "e4924c07264ee4025ee14c38e2983f9dcc6419c9",
+      "taggerDate": "2026-09-15T14:57:20+00:00",
+      "tree": "2b09690091d498724ffeee395543007251c76b47"
+     },
+     "lionland-max-v3.3.0-client-closure-attacked": {
+      "commit": "34b1c2c8600c484b5eb6192db2c3ae4b665db8fb",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CLIENT REALITY CLOSURE ATTACKED (LL-MAX-001). Ten mutants against the client protections; four gaps found and closed. 297 batteries, 426 cumulative attacks. Frozen audit target 294ffaa unt",
+      "tagObject": "54e6ea5abe39bba35793339ae5c7fb330c5339ac",
+      "taggerDate": "2026-09-15T19:09:00+00:00",
+      "tree": "f983da67cf20f01102ab4d1d47fa57bb09d85ae8"
+     },
+     "lionland-max-v3.4.0-hostile-client": {
+      "commit": "37d72043246ece8a9ce8b19d224b6756b09e65d8",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 HOSTILE CLIENT JOURNEY (LL-MAX-001). Timer leak, unbounded reduced-motion loop and three raw-error passthroughs found and fixed. 305 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "74866c5978e5212ae6ab88076b34d459d55c0a3e",
+      "taggerDate": "2026-09-15T19:54:49+00:00",
+      "tree": "498b77abb35100e91a1f666e93c6a9e1b80e7665"
+     },
+     "lionland-max-v3.5.0-differential-clean": {
+      "commit": "8989face1ff90acde1125e0b2979f8ea7b0c92c3",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 DIFFERENTIAL CAMPAIGN CLEAN (LL-MAX-001). First campaign with zero findings; closure ledger written; status NOT CLOSED. 308 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "0c86658b812741209a8e6e5d37fdc24400ed6aea",
+      "taggerDate": "2026-09-15T20:03:52+00:00",
+      "tree": "9bc27eb9c00ac587fa934e5f57a6b924744f01ef"
+     },
+     "lionland-max-v3.6.0-concurrent-clean": {
+      "commit": "5fe9e27b617568e12dc003312bf7f37a2f25078d",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CONCURRENT + LONG SOAK CLEAN (LL-MAX-001 campaign 8). Two clients on one world, 3000-press soak, zero product defects. 312 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "50c1b34b7a0a26cf398e16b47c8c0643deeb7dcc",
+      "taggerDate": "2026-09-15T20:20:34+00:00",
+      "tree": "3f8a62bba609f5fb6ce97733ba2b70d71dd45e6c"
+     },
+     "lionland-max-v3.7.0-accessibility-truth": {
+      "commit": "3e02dde3335621bebea3b75778e26f9c99720938",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 ACCESSIBILITY & INPUT TRUTH (LL-MAX-001 campaign 9). Colour-only flagship puzzle found and fixed; untimed discrete input, reduced motion and labelling proven. 317 batteries. Frozen audit t",
+      "tagObject": "27524caff2702b480d5838bc579c0f27f25ddc77",
+      "taggerDate": "2026-09-15T20:24:53+00:00",
+      "tree": "e52eb1f06f38865abdff545962b993ccc293914c"
+     },
+     "lionland-npc-v1.2.0-inhabited-kingdom": {
+      "commit": "d4f204322d483545f087d40ef4e2b8e7ccf5538d",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE INHABITED KINGDOM (F-020). Six residents with homes, jobs and hourly routines who notice what a child has actually done, remember it as world facts and never as a score, see only the c",
+      "tagObject": "26431522c7244f0a3e3931008c0cb0d49d38aa14",
+      "taggerDate": "2026-09-15T15:25:11+00:00",
+      "tree": "67b3e5e7d8391294b639fa885098a2e8f2e8558d"
+     },
+     "lionland-ocean-v1.3.0-transport-and-sea": {
+      "commit": "62f645d7c3751b1f308e2da9290e50f2da59d41c",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 TRANSPORT NETWORK + OCEAN DEPTH (F-021/F-022). Lion tram to the High Halls, rides that never bypass a destination's authority, a sea with route choice and waypoints that must be sailed, we",
+      "tagObject": "bbffd026d578c9eae851e157a75b7e1ea7a30b1f",
+      "taggerDate": "2026-09-15T15:38:41+00:00",
+      "tree": "bdd83c4f77df9f6173daa9b66f16c44e18e96fbb"
+     },
+     "lionland-omega-v1.1.0-world-platform": {
+      "commit": "2bddde2d9015d7e532c385f15f9a81d7f6cf8ca8",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 WORLD PLATFORM GOVERNANCE (F-019 / LL-OMEGA-002). Universal runtime fabric, governed creation fabric, expansion engine that optimizes the world and never the child, character capability ma",
+      "tagObject": "d7ee498d20b70138c007e10a47af6c10682abf4f",
+      "taggerDate": "2026-09-15T15:21:21+00:00",
+      "tree": "a4a21a3f5d9a2b19281fe9cc121a3489c4f6e4f5"
+     },
+     "lionland-plug-v0.5.0-deployable": {
+      "commit": "48d976d5fb8ca87f85e99097622422342a56f61c",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 DEPLOYABLE / CONNECTABLE BUILDER CANDIDATE (LL-PLUG-001). One-command boot, typed configuration contract, secrets boundary, governed contract-only adapter fabric, honest liveness/readiness",
+      "tagObject": "4e758c8c8d6ddfd09537fc576e76edf49326b8db",
+      "taggerDate": "2026-09-15T11:37:29+00:00",
+      "tree": "1b1f1723de6fd12106c73bc4aff8a9409067eb28"
+     },
+     "lionland-reality-v3.1.0-child-safety-reachable": {
+      "commit": "867dbf6c08c9941b7b97cbdbc14c5a8a67796b90",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CHILD SAFETY REACHABLE (CLIENT REALITY-001). Help, report and why-cant-I wired to buttons and proven through the screen; a session/player id defect in the child's own report view fixed; pe",
+      "tagObject": "914588d574344d1c2c51292517645cf508e013b3",
+      "taggerDate": "2026-09-15T18:49:04+00:00",
+      "tree": "febeb46e20c628720736becf963e232a9e87b5c0"
+     },
+     "lionland-reality-v3.2.0-fail-closed-policy": {
+      "commit": "733b5bd5b6f6226a5503c5ced3b17f6cebaac3c6",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FAIL-CLOSED GUARDIAN POLICY + CROSS-CHILD SCREEN ISOLATION (CLIENT REALITY-001). Policy validated at the boundary; unknown values narrow permission; no child's identity survives an explore",
+      "tagObject": "acfe6d55fb9a10a0249366a4bcd371af4c4baad8",
+      "taggerDate": "2026-09-15T19:00:06+00:00",
+      "tree": "65440c490894a6b27c1be8231e75043db9d1e970"
+     },
+     "lionland-repair-v3.7.0-finding17": {
+      "commit": "6130376c84b61bcc32b653e8b1ab98096f8dd5a2",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 17 REPAIRED. Atomic identity/authority transition plus a structural action guard; 9/9 mutants killed through the real client. 330 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "1118bf636d6c63fcff32b2007c8e13bc5adb865b",
+      "taggerDate": "2026-09-15T20:35:19+00:00",
+      "tree": "eee5c60afb5d593a3ce6be94ffebabcc18e649a0"
+     },
+     "lionland-repair-v4.6.0-finding19": {
+      "commit": "a32c157a73ec483ddf540032f57716307ff917ff",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 19 REPAIRED. Safe reduced-motion helper; no-answer means no preference. 3/3 mutants killed. No open findings from campaigns A-G. 358 batteries. Frozen audit target 294ffaa untouche",
+      "tagObject": "27631ac47cff2af06047789fa999aa21b400104e",
+      "taggerDate": "2026-09-15T22:59:41+00:00",
+      "tree": "de0999cf03f2585089b8b142c5dc2df4c7fe5dbd"
+     },
+     "lionland-stage-v0.9.5-captain-stage": {
+      "commit": "f7aed8934c03729010931f74ec52eb04bd4fa8da",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE CAPTAIN STAGE (F-016). Third of the High Halls. Always-available repeatable shows, closed part enum, an audience that answers with a feeling and never a figure, praised stepping-down, ",
+      "tagObject": "63fbb86223b00117f19dca17de9422445d8c8390",
+      "taggerDate": "2026-09-15T14:14:59+00:00",
+      "tree": "602ea86b08709eff864f6b01083ea671c36ce051"
+     },
+     "lionland-superbuild-v9.3.0-no-coercion-floor": {
+      "commit": "93c28d91d621eb08361876a547696f632f0be01f",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 cross-cutting no-coercion floor. Base Camp 84d4787 untouched.",
+      "tagObject": "db14f3adcb3285af28c0096e032dc828a33ba401",
+      "taggerDate": "2026-09-16T14:11:49+00:00",
+      "tree": "f5ee292afb80e66b41273acf8a578d5ce2a378ff"
+     },
+     "lionland-superbuild-w1-v7.1.0-coop": {
+      "commit": "f718e7c7a8841cc592d27e1cf664f449f2dbf8d0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 1: co-op child-playable; FINDING 23 (guardian fail-open) repaired. Base Camp 84d4787 untouched.",
+      "tagObject": "da6972304d56d0f05735d19baefd3f8812b5aa2f",
+      "taggerDate": "2026-09-16T09:26:05+00:00",
+      "tree": "74735bce3e00828d419702ab6dcaa86f1c85d78f"
+     },
+     "lionland-superbuild-w1-v7.2.0-workshop": {
+      "commit": "7044615396c770a20105d9bbcc916011812cfd93",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 1: playable creation loop with closed vocabularies. Base Camp 84d4787 untouched.",
+      "tagObject": "fc9db610bd83ed1f63843dadbb32ca35c7a21211",
+      "taggerDate": "2026-09-16T09:48:31+00:00",
+      "tree": "b4701e121579d902945db5dd2116946cc6f01bd1"
+     },
+     "lionland-superbuild-w1-v7.3.0-language": {
+      "commit": "58e58bdb9427dcb42d31764b35679ec49703df8c",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 1: the language bridge made perceivable. Base Camp 84d4787 untouched.",
+      "tagObject": "07f72998ce5a09c220a759a2be09cf1dcd6bc9b4",
+      "taggerDate": "2026-09-16T10:12:37+00:00",
+      "tree": "d31f1f1462d67e7eac5c1079a5ed63a15d09aab7"
+     },
+     "lionland-superbuild-w1-v7.4.0-social": {
+      "commit": "bd61e791f497f15066b9f446d5e6d66cd4289dff",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 1: governed local relationships. Guardian approves, child blocks alone. Base Camp 84d4787 untouched.",
+      "tagObject": "7ad889ece193492efa243fb593333e791f9ccbd2",
+      "taggerDate": "2026-09-16T10:17:09+00:00",
+      "tree": "005d46c5c2240669cefdff92461100dd0e5907a5"
+     },
+     "lionland-superbuild-w1-v7.5.0-wave1-checkpoint": {
+      "commit": "4de1794aad4477c1109524d60e59ed662950faf3",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 1 CHECKPOINT. Four systems surfaced, ocean traced PARTIAL, zone gap 13/13, harness validity pinned. Base Camp 84d4787 untouched.",
+      "tagObject": "661fa79cb738b1679e62ed5c35f8f82d8e2f8f99",
+      "taggerDate": "2026-09-16T10:21:52+00:00",
+      "tree": "0b730944bc74d423aebd3c5883c046cd7ee2c193"
+     },
+     "lionland-superbuild-w1-v7.6.0-voyage": {
+      "commit": "184e5e1747c86f3a4433fb96855b41fdae4c3e91",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 1 COMPLETE. The Island of Whispers is reached by completing a genuine voyage. Base Camp 84d4787 untouched.",
+      "tagObject": "ed678117b1bfff4f8799072034bc8ceafdffb947",
+      "taggerDate": "2026-09-16T10:36:55+00:00",
+      "tree": "e8b650ba3e6835bbadaec06989302d42413efb1f"
+     },
+     "lionland-superbuild-w2-v7.10.0-attacked": {
+      "commit": "5ffd772079b9a0bf73121c293e4ccb141fb1f6da",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 2 attacked: 8/8 mutants killed. Base Camp 84d4787 untouched.",
+      "tagObject": "41042658ce9dd7ab6eb190876bf7e5e2a63046b8",
+      "taggerDate": "2026-09-16T11:28:46+00:00",
+      "tree": "c4dfa8df5f80054e527a63a291446e81b892d742"
+     },
+     "lionland-superbuild-w2-v7.7.0-island-voice": {
+      "commit": "81f498db44cdb251195f3380c901bcf6de717ad5",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 2: depth matrix derived; the Island of Whispers given its voice. Base Camp 84d4787 untouched.",
+      "tagObject": "ab56c4b0fd53add1efda26ae6a446068bff8be90",
+      "taggerDate": "2026-09-16T10:43:33+00:00",
+      "tree": "71e25c20cbd8a83ac06b9a9ce2818cb9c3123dbb"
+     },
+     "lionland-superbuild-w2-v7.8.0-object-ecology": {
+      "commit": "78753f8d8e6cffc0d4c251520baeec2b647a2fbb",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 2: the voyage-to-possession chain proven. Base Camp 84d4787 untouched.",
+      "tagObject": "fbcd2b7c7c04144be9111299f2395d7e4275f20e",
+      "taggerDate": "2026-09-16T10:56:05+00:00",
+      "tree": "c76c0e7f726f66d40ef8d84fb0f4720f896724fc"
+     },
+     "lionland-superbuild-w2-v7.9.0-return-value": {
+      "commit": "f61caa7d9e9b0570d10e464f053a444c43be327d",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 2: return value proven inside the honest persistence boundary. Base Camp 84d4787 untouched.",
+      "tagObject": "502bf09703112249b43629a05ff6632b0e0ae2ff",
+      "taggerDate": "2026-09-16T11:25:35+00:00",
+      "tree": "64f83a5c2914d9a11c31469fc7d9fafd2401eadd"
+     },
+     "lionland-superbuild-w2-v8.0.0-wave2-gate": {
+      "commit": "22c1760e9eabb66a3972a9c4f15f02ba681b0845",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 2 GATE: the canonical journey materially deeper by composition. Base Camp 84d4787 untouched.",
+      "tagObject": "6d84c9c9c79e83cf728f1f79603e38259179e841",
+      "taggerDate": "2026-09-16T11:34:05+00:00",
+      "tree": "599eff968c1731a1a6cb3f6f0bebb346cbf3f05f"
+     },
+     "lionland-superbuild-w3-v8.1.0-npc-society": {
+      "commit": "c17e816dcdb14b486e5a25236ef990af924c9dd0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 3: NPC society. Three empty zones inhabited by Lion Land native residents; Founder canon untouched. Base Camp 84d4787 untouched.",
+      "tagObject": "f5ed69c14872eec5b6ab5fe62646d41bad503cf5",
+      "taggerDate": "2026-09-16T11:51:55+00:00",
+      "tree": "56435711ac2ac8d6279c65e72952f78239dcbc59"
+     },
+     "lionland-superbuild-w3-v8.2.0-geography-remembered": {
+      "commit": "b527abf30b4a0990eacc2093c4cca7295782dc49",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 3: geography remembered rather than quizzed. Base Camp 84d4787 untouched.",
+      "tagObject": "09c25cdd5e59714f9c3634a7f699c3cb3077349e",
+      "taggerDate": "2026-09-16T11:57:44+00:00",
+      "tree": "f5be9662732041c77beaef5186a279b8852cadaf"
+     },
+     "lionland-superbuild-w3-v8.3.0-movement-noticed": {
+      "commit": "c76705ddf771fc9c6b65e0e5acf6573d44df93b1",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 3: movement noticed for happening. Base Camp 84d4787 untouched.",
+      "tagObject": "ae006d69e9b91f5022b0385f739450d50fb72415",
+      "taggerDate": "2026-09-16T12:06:02+00:00",
+      "tree": "2379bf5a9ec594afb0531f1aece56fcfbf2c20b9"
+     },
+     "lionland-superbuild-w3-v8.4.0-finding25": {
+      "commit": "65d9c4a1c7e475211fe0925a095d6b32afb480dc",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 3: Finding 25 repaired; every world fact is now noticed. Base Camp 84d4787 untouched.",
+      "tagObject": "d083dc8d17c10c53f6e2c2540386399cd6d0a8ac",
+      "taggerDate": "2026-09-16T12:11:18+00:00",
+      "tree": "16efe0e252af310c4228cfb8f8454d1d8706872a"
+     },
+     "lionland-superbuild-w3-v8.5.0-wave3-checkpoint": {
+      "commit": "1cdc8a46593437bdcb59359098896cec02f160c1",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 3 CHECKPOINT: Adventure + Learning. 8/8 mutants killed. Base Camp 84d4787 untouched.",
+      "tagObject": "d0632c3a93ab85c7a01bd95a998d0a00eda0d8e7",
+      "taggerDate": "2026-09-16T12:22:31+00:00",
+      "tree": "ad0ca472152f3a7d2b73c3ceade1ceef7ace5779"
+     },
+     "lionland-superbuild-w4-v8.6.0-age-captain": {
+      "commit": "ab7e34a71f11a6d4a1a641053245efa2baf93a5c",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 4: Captain speaks to the child in front of him. Base Camp 84d4787 untouched.",
+      "tagObject": "7f2d7de895ed0ad814940b65933cbd5108ce7506",
+      "taggerDate": "2026-09-16T12:26:51+00:00",
+      "tree": "891cef4a503c043a7a4ae7a4a5ef7fcb51b1e08c"
+     },
+     "lionland-superbuild-w4-v8.7.0-safety-companion": {
+      "commit": "976c9d737ec499e6d1b237c8166d90c56217cdff",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 4: the band-aware safety companion, after the report. Base Camp 84d4787 untouched.",
+      "tagObject": "b882ca2bb4bea55b5107047356235c4ff2739ad0",
+      "taggerDate": "2026-09-16T12:30:32+00:00",
+      "tree": "5545e0e828dbb51fe00682f87f056078a8877ecc"
+     },
+     "lionland-superbuild-w4-v8.8.0-captain-complete": {
+      "commit": "6256e769fa28e2096c03f7071b938cbd24466aca",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 4: every Captain capability reachable and band-aware. Base Camp 84d4787 untouched.",
+      "tagObject": "5c1afcf392bde39b2e230719cd81b1c7f831634f",
+      "taggerDate": "2026-09-16T12:44:09+00:00",
+      "tree": "eb3ee301c9f5707f9ded3ea40e5f2e2842183497"
+     },
+     "lionland-superbuild-w4-v8.9.0-age-truth": {
+      "commit": "c60e840feb95d13c9c926c5e130116ed5521c923",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 4: the honest age-differentiation map. Base Camp 84d4787 untouched.",
+      "tagObject": "432e76e225687b011ab587d2a6c77f25565744c6",
+      "taggerDate": "2026-09-16T12:50:53+00:00",
+      "tree": "0fe9971a7d14cf8c375296bb399adf7625db0ee8"
+     },
+     "lionland-superbuild-w4-v9.0.0-wave4-checkpoint": {
+      "commit": "d5728289635560cfd283b57e5125e5f40d47f6f7",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 4 CHECKPOINT: Captain complete and age-aware. 6/6 mutants killed. Base Camp 84d4787 untouched.",
+      "tagObject": "e4c8533b0643b2db442e010aae776ed66a45f9c0",
+      "taggerDate": "2026-09-16T13:03:57+00:00",
+      "tree": "98b2b2e0095185fd96bf2ac4eb9d4ca31c62fd8b"
+     },
+     "lionland-superbuild-w5-v10.0.0-wave5-final": {
+      "commit": "016799b05fd7a4df22bbdad9e1416d522e847a2b",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 5 FINAL CHECKPOINT. Two floors, coverage invariants, three findings repaired. Base Camp 84d4787 untouched.",
+      "tagObject": "78289b9eee9918f2df88229b0bf5ec054d272151",
+      "taggerDate": "2026-09-16T16:50:58+00:00",
+      "tree": "f9e187e9644070e263ae494cddb9f9c2b63dfb23"
+     },
+     "lionland-superbuild-w5-v9.1.0-finding26": {
+      "commit": "4aabc42a18756c7f78c96a671954b0aabf746ff9",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 5: Finding 26 repaired; every world fact provably reachable. Base Camp 84d4787 untouched.",
+      "tagObject": "100d8cd6aaa78977b3dda1721c69ff545fa24d54",
+      "taggerDate": "2026-09-16T13:10:45+00:00",
+      "tree": "f0a1f264ea7a00fbb31a5856fb57c0834ccfb8de"
+     },
+     "lionland-superbuild-w5-v9.10.0-spot-coverage": {
+      "commit": "df66c8bd7f1945a7891c6a51e6077358bf128009",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 5: spot coverage enforced; the hall shows a child what is known and how. Base Camp 84d4787 untouched.",
+      "tagObject": "8f367136b65fb75363cb60666f2c4aba21382cc5",
+      "taggerDate": "2026-09-16T15:24:40+00:00",
+      "tree": "a22167639b0bb18b7deae1ee4891b1a314b3fbf1"
+     },
+     "lionland-superbuild-w5-v9.11.0-language-coverage": {
+      "commit": "c122f6a889ef1b3632d4ad6e3831f4dc750b353b",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 5: every guest language covered by every preset. Base Camp 84d4787 untouched.",
+      "tagObject": "ab9aa1e494db21d8f5e61c3d48d12eb4a13e8bfd",
+      "taggerDate": "2026-09-16T15:37:29+00:00",
+      "tree": "5af2c2a0952171a79003ebe7f6fc41b30809d025"
+     },
+     "lionland-superbuild-w5-v9.12.0-finding27": {
+      "commit": "d73f1e177c5cea3548632e053b7f6b127ca2b911",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 27 repaired: friends:NONE is now the strictest setting. Base Camp 84d4787 untouched.",
+      "tagObject": "4d02ef7f24d13da933fa89913ac2fb3067542d66",
+      "taggerDate": "2026-09-16T15:57:09+00:00",
+      "tree": "0f00137b1773054a6923cc928e6ba73d8da97e09"
+     },
+     "lionland-superbuild-w5-v9.13.0-finding28": {
+      "commit": "e2dc8def2562a41c935ddc9c3eed02d138508dca",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 28 repaired: the events guardian control now works. Base Camp 84d4787 untouched.",
+      "tagObject": "5b59c9334154e30d7bbd1ff6d84946f615610783",
+      "taggerDate": "2026-09-16T16:05:26+00:00",
+      "tree": "a07abade5b1d02bdab30a6493d3e926c1e0b5e39"
+     },
+     "lionland-superbuild-w5-v9.14.0-policy-binding": {
+      "commit": "be7dc106c44fba6ea4f293625d4ba729e7e7320a",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 every guardian control must bind. Base Camp 84d4787 untouched.",
+      "tagObject": "2300571fe883430da7d40957bb9e94cdfe054ae9",
+      "taggerDate": "2026-09-16T16:08:21+00:00",
+      "tree": "a4f643b6abdafa692d849b2898f67ad9a4746217"
+     },
+     "lionland-superbuild-w5-v9.15.0-policy-complete": {
+      "commit": "6dc1ab9e5237f451c2819a8060aba208fb23899b",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 guardian policy bindings complete and attacked. Base Camp 84d4787 untouched.",
+      "tagObject": "b65286a1594373509fe1d4033354421d58238490",
+      "taggerDate": "2026-09-16T16:10:48+00:00",
+      "tree": "aeb3e625ea44b1ad6c95ddb29e802e832f2e5061"
+     },
+     "lionland-superbuild-w5-v9.16.0-report-honesty": {
+      "commit": "cc784cbd6eea14dc89ade3ceb08a03b4b806514a",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 a child's report makes no false promises, and that is now enforced. Base Camp 84d4787 untouched.",
+      "tagObject": "20275c8e831b1866375dee3ef858150e85abe176",
+      "taggerDate": "2026-09-16T16:18:30+00:00",
+      "tree": "b3dabd9bbd176ea6b8d5c10141a314bcd9aedd5c"
+     },
+     "lionland-superbuild-w5-v9.17.0-memory-honesty": {
+      "commit": "79a6f451bece66e7a6c23915d2ccd2e7d3158763",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Captain remembers only what happened. Base Camp 84d4787 untouched.",
+      "tagObject": "378f998386ade9d2db2944969925b095bfcfa063",
+      "taggerDate": "2026-09-16T16:26:31+00:00",
+      "tree": "01a56dc069d70b7a0369e1959fa6ec6e89f672be"
+     },
+     "lionland-superbuild-w5-v9.18.0-captain-scripted": {
+      "commit": "fc416dcf74c7cc4042695039a475fdfc159dcd4c",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Captain never claims to be more than he is. Base Camp 84d4787 untouched.",
+      "tagObject": "3c78c9c29661d5a96abff86f2d71260663f37ff9",
+      "taggerDate": "2026-09-16T16:36:08+00:00",
+      "tree": "4ff2f522739e01b5adb6cac5d49050234dc4aad0"
+     },
+     "lionland-superbuild-w5-v9.19.0-time-kindness": {
+      "commit": "253412c756c6cfef246c4a32ed12ef0cf074a8e4",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 ending a session stays kind and honest. Base Camp 84d4787 untouched.",
+      "tagObject": "f7ec3a16d7e957d50b30e22a4474fcb942d25a2a",
+      "taggerDate": "2026-09-16T16:41:10+00:00",
+      "tree": "51a4d1a12b2808e0a66b20183b705f085b5a93c3"
+     },
+     "lionland-superbuild-w5-v9.2.0-the-stage": {
+      "commit": "77cfdb33db63ac22268b22805922a442e6ea7726",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 5: the canonical journey visits the Captain Stage. Base Camp 84d4787 untouched.",
+      "tagObject": "71820e9399a656941fff97e07da21f09d134faaf",
+      "taggerDate": "2026-09-16T14:06:52+00:00",
+      "tree": "81bcc3b45bb1ce9a869a3711b1bfc0702ebc0c25"
+     },
+     "lionland-superbuild-w5-v9.20.0-truthfulness-floor": {
+      "commit": "9eccf62e90135c4a5aef8f7e524f21a6ccea08e3",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 the truthfulness floor, sibling to no-coercion. Base Camp 84d4787 untouched.",
+      "tagObject": "c0b5d51281090f440dcae45a132e290254a8245b",
+      "taggerDate": "2026-09-16T16:47:13+00:00",
+      "tree": "d64ca708a3ad4294d5b3d772f08461081044ced8"
+     },
+     "lionland-superbuild-w5-v9.4.0-the-tower": {
+      "commit": "9c9c0291b73ca6a63c5061b8cdf6d3a93da9eef7",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 5: the journey climbs the Knowledge Tower. Base Camp 84d4787 untouched.",
+      "tagObject": "70a8f565b9fba91dde927f759dd677b905635a47",
+      "taggerDate": "2026-09-16T14:23:44+00:00",
+      "tree": "ef0cc8e5e57f2ed82d0d8ced97c36d1631d6c57a"
+     },
+     "lionland-superbuild-w5-v9.5.0-tower-routes": {
+      "commit": "ad8059efa92efb7fa4e5446100051bc60d7d58c5",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 5: every route up the tower proven alone. Base Camp 84d4787 untouched.",
+      "tagObject": "52f1f4bf01453b48cacb9b0be916d75b05353c32",
+      "taggerDate": "2026-09-16T14:29:29+00:00",
+      "tree": "d5f71b2e43e1a04d7ce2945061c92fa5be3de539"
+     },
+     "lionland-superbuild-w5-v9.6.0-wave5-checkpoint": {
+      "commit": "0b2af1a9afb7bbea97ff42fa6cf935d4cac0d578",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 5 CHECKPOINT. Base Camp 84d4787 untouched.",
+      "tagObject": "16e8bc4366feba85b8653c8804e61273c692323d",
+      "taggerDate": "2026-09-16T14:31:02+00:00",
+      "tree": "30d8bd9e7241bf2937efdbb3f590e2a137bd084f"
+     },
+     "lionland-superbuild-w5-v9.7.0-history-provenance": {
+      "commit": "98ad256745267fd0155f83ddde55d4bbc77436c0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 5: the History Hall's provenance discipline protected. Base Camp 84d4787 untouched.",
+      "tagObject": "aef355971eb17036d71d52038da903784d401280",
+      "taggerDate": "2026-09-16T14:46:26+00:00",
+      "tree": "cee289d38f29cd79133a0ff7a6fc30fdbd45aa0f"
+     },
+     "lionland-superbuild-w5-v9.8.0-full-zone-journey": {
+      "commit": "ff2f5a612f0d4c3024ca33c80ed18023f6de929d",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 5: the journey enters every reachable zone, enforced. Base Camp 84d4787 untouched.",
+      "tagObject": "cfe0a8e3b8f41624afbff6e645b5eeb1641ccc76",
+      "taggerDate": "2026-09-16T15:01:50+00:00",
+      "tree": "c651c36231bd238eb83fd556c89bdb9c5c718c19"
+     },
+     "lionland-superbuild-w5-v9.9.0-everyone-met": {
+      "commit": "eb441422cce5370aee4e3f55a975748e0e28bb9a",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 5: every inhabitant met, every item proven earnable. Base Camp 84d4787 untouched.",
+      "tagObject": "50ab1bedb374be26c7513eeadd112c23024f938e",
+      "taggerDate": "2026-09-16T15:09:08+00:00",
+      "tree": "af58f649dea463c061b4ce1af284f1a01cd4eb37"
+     },
+     "lionland-superbuild-w6-v10.1.0-composition-truth": {
+      "commit": "ba342e7bdb8f6fb3a339ed8b149b2f4bde9e800e",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 6: the composition gap stated, one true connection made. Base Camp 84d4787 untouched.",
+      "tagObject": "458614f9bee956877dc69595d2dad3db1c39fd5f",
+      "taggerDate": "2026-09-16T16:57:29+00:00",
+      "tree": "7f1594cf12c57951ba1d68703147ee44379d1670"
+     },
+     "lionland-superbuild-w6-v10.10.0-world-book": {
+      "commit": "61e011c6ac732212c20afb814e7c5a60c51e7456",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 the World Book current again, for a parent to read. Base Camp 84d4787 untouched.",
+      "tagObject": "52d8e93d1fb1eb776e6353ff894168c229f24f31",
+      "taggerDate": "2026-09-16T18:12:49+00:00",
+      "tree": "1d269bbc174cf337711f93b7e9e7a927725c55c2"
+     },
+     "lionland-superbuild-w6-v10.11.0-dark-adjudication": {
+      "commit": "0bf00053adf2283c6a9feff26cf49b699bd817be",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 the four remaining dark modules adjudicated. 58 of 101 reachable. Base Camp 84d4787 untouched.",
+      "tagObject": "ca336472f9af07a92401c5654e79ae550ac5b942",
+      "taggerDate": "2026-09-16T18:21:32+00:00",
+      "tree": "5a94d3781e0d410d9b456494399eeeedf41cc087"
+     },
+     "lionland-superbuild-w6-v10.2.0-the-unexplained": {
+      "commit": "73d7cf475d664caa45f2eece3f1bcfcf42d8704a",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 6: the mystery that composes the world, protected unresolved. Base Camp 84d4787 untouched.",
+      "tagObject": "1bf879b67ffe910fb0ea36f53b1e9c7f67fb4c3a",
+      "taggerDate": "2026-09-16T17:01:34+00:00",
+      "tree": "6f2cbfd275c277becdd43dd714495ccaab273983"
+     },
+     "lionland-superbuild-w6-v10.3.0-help-anywhere": {
+      "commit": "4d6465f247fd7e098fc22423608e332d6d419248",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 6: help reachable from anywhere a child can stand. Base Camp 84d4787 untouched.",
+      "tagObject": "f3da23daa0f6de6f7a8bd2b39b11f29a73ac43a1",
+      "taggerDate": "2026-09-16T17:06:02+00:00",
+      "tree": "c0118193d289a79ea65cc57840db28e374f3411e"
+     },
+     "lionland-superbuild-w6-v10.4.0-always-stop": {
+      "commit": "2b829370a518f9cf8ad8de35dcee194a4189bed6",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 6: a child can always stop. Base Camp 84d4787 untouched.",
+      "tagObject": "a903bd1595cdc3a127afaa1a82a6ebc48e564dab",
+      "taggerDate": "2026-09-16T17:17:57+00:00",
+      "tree": "1e204841098102c78ac69ca8d022f955e772e1bd"
+     },
+     "lionland-superbuild-w6-v10.5.0-finding29": {
+      "commit": "4534c53682c1e23b2afaaba4b32ce635c95dceb1",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 29 repaired: a refusal names the setting a grown-up actually chose. Base Camp 84d4787 untouched.",
+      "tagObject": "47fc937d15fd6601ec83caf192d1863e33e7880a",
+      "taggerDate": "2026-09-16T17:22:37+00:00",
+      "tree": "f856972de644886ea962b31cb23c383761af868b"
+     },
+     "lionland-superbuild-w6-v10.6.0-finding30": {
+      "commit": "7464e5dc9f503832b375c1cfd39129cf1ae5a2b4",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 30 repaired: refusals say what would help. Base Camp 84d4787 untouched.",
+      "tagObject": "5b58d968f0ca4f15a93991d1bb0b9d7e161fbd33",
+      "taggerDate": "2026-09-16T17:50:58+00:00",
+      "tree": "5b0c7737b746f2b7fef944b9438d1b21725a0a50"
+     },
+     "lionland-superbuild-w6-v10.7.0-refusals": {
+      "commit": "8006538bcca0d35cbec1e3063fdd8406be3f0ffd",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 every refusal true and useful, audit standing. Base Camp 84d4787 untouched.",
+      "tagObject": "608b852cb340b9f035fd8f8ebbba116e4c12368c",
+      "taggerDate": "2026-09-16T17:55:03+00:00",
+      "tree": "013113642cea644f59d74737543f34574b9537f7"
+     },
+     "lionland-superbuild-w6-v10.8.0-naming": {
+      "commit": "161ad03da63c45d75af82cba90b83012ba4b05b9",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 the first thing a child does, protected. Base Camp 84d4787 untouched.",
+      "tagObject": "89bfc9fa90cb394fa75ec8a66a8537c2080dd074",
+      "taggerDate": "2026-09-16T18:02:22+00:00",
+      "tree": "00be5b126f075faff152b3d93ce3c04ef1a57714"
+     },
+     "lionland-superbuild-w6-v10.9.0-evidence-custody": {
+      "commit": "e35346fd209f6e776f4b408739042d91ab420e48",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 evidence custody: the fact pack in the repository, marked historical. Base Camp 84d4787 untouched.",
+      "tagObject": "f87916c907f9fccffa21db2ce61225a931be33f9",
+      "taggerDate": "2026-09-16T18:07:15+00:00",
+      "tree": "43d221d6089b125b5bef30a02197a4b0f09d7629"
+     },
+     "lionland-superbuild-w6-v11.0.0-wave6-checkpoint": {
+      "commit": "dcda6b20390d406f3a53a61857057cf44663d08b",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-SUPERBUILD Wave 6 CHECKPOINT. Base Camp 84d4787 untouched.",
+      "tagObject": "232f6473d6913163096cf7d5431f204464811478",
+      "taggerDate": "2026-09-16T18:26:11+00:00",
+      "tree": "bb45ba06b6e432ce7592b0fdbfbb193937a63827"
+     },
+     "lionland-superbuild-w6-v11.1.0-finding31": {
+      "commit": "8dacbb5573ef6c54063ab2d68cfd94df3047f659",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 FINDING 31 repaired: a parent can reach every control they are offered. Base Camp 84d4787 untouched.",
+      "tagObject": "42c4947dfd5fca70819381634c8bab937b9ceb8f",
+      "taggerDate": "2026-09-16T18:35:29+00:00",
+      "tree": "0d9fead5a1f08b8ed7ecc6fd279addc858224bfc"
+     },
+     "lionland-superbuild-w6-v11.2.0-visibility-question": {
+      "commit": "8f6b866e3d0001da3f9a4897c6be98ed79c17165",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 the guardian visibility question, recorded not answered. Base Camp 84d4787 untouched.",
+      "tagObject": "d0959165af8fa798e93584bfe296a507adba9e4f",
+      "taggerDate": "2026-09-16T18:38:40+00:00",
+      "tree": "ed0691736f5f57e9a6c9236a974ee4c9f82b84d9"
+     },
+     "lionland-superbuild-w7-v11.3.0-a11y-and-signatures": {
+      "commit": "8d8d1166cb1090273b67855a5aec82a1c6003a1e",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 7 opens: accessibility floor and UI-to-engine argument checking. Base Camp 84d4787 untouched.",
+      "tagObject": "1d72d8d6edd6e3d564e329ace63cc834c14a28cb",
+      "taggerDate": "2026-09-16T18:47:16+00:00",
+      "tree": "36c575e1043bd4b05ebe591ec8fd37f5da00b493"
+     },
+     "lionland-superbuild-w7-v11.4.0-banded-learning": {
+      "commit": "00acebd2bbfa419457d19ee8ddcbc4e0abbd8371",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 7: switching children proven; banded learning content corrected into the record. Base Camp 84d4787 untouched.",
+      "tagObject": "a7bb1d456a868591a3feccbb1e325e5fe9f86800",
+      "taggerDate": "2026-09-16T18:59:22+00:00",
+      "tree": "99d9ab7a5d9684761fc1ea15a9b33c6ee7a398db"
+     },
+     "lionland-superbuild-w7-v11.5.0-learning-provenance": {
+      "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 Wave 7: every fact taught to a child carries its source. Base Camp 84d4787 untouched.",
+      "tagObject": "7b07275fed3884cbbb963ba12224afa0ffe4e49b",
+      "taggerDate": "2026-09-16T19:02:41+00:00",
+      "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+     },
+     "lionland-tower-v0.9.3-knowledge-tower": {
+      "commit": "0d239288db2b0f5b2ca6c83a78b01df1e5fc5bc0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE KNOWLEDGE TOWER (F-014). Six-level vertical mystery with moving architecture, three honest routes per floor, a hidden stair, five artifacts and an Orrery summit that resolves no reserv",
+      "tagObject": "635df90a24f1af877150496554b8652dd125e063",
+      "taggerDate": "2026-09-15T13:25:31+00:00",
+      "tree": "7729c8196b46a4d32d66c46cca8e54aba0b2b55e"
+     },
+     "lionland-transport-v1.3.0-connected-kingdom": {
+      "commit": "835938122f520710a2840daa2a91dc3299ba64db",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE CONNECTED KINGDOM (F-021). Transport network with a lion tram to all six High Halls, always available and never waiting, where every ride ends in the destination zone's own authority a",
+      "tagObject": "451bc2ca9928bbbd9db3b1bb8f0819ed13b01ca2",
+      "taggerDate": "2026-09-15T15:34:41+00:00",
+      "tree": "1400242072268db5c59bb4504c053301584b71ef"
+     },
+     "lionland-ui-v2.8.0-client-integrity": {
+      "commit": "5f8a091301b21749ce5d68051a621774990700f3",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CLIENT INTEGRITY (consolidation). Eleven dead buttons across four zones found and fixed; UI integrity locked by test. 280 batteries. Frozen audit target 294ffaa untouched.",
+      "tagObject": "3fcd10bdd8f1ded68e2be95e3ddfb84cd46d9e2b",
+      "taggerDate": "2026-09-15T18:22:13+00:00",
+      "tree": "5b5a0570494d94ade9ed676ca951799bc3c18a89"
+     },
+     "lionland-v0.1.0-builder-rc1": {
+      "commit": "cc662ddfeb7c6eed251bc5f00a76fcb39eb09792",
+      "objectType": "tag",
+      "subject": "Lion Land builder candidate RC1: 28/28 tests, GATE_GREEN, mutation 44/45, foundational platform + first playable, ready for separate review",
+      "tagObject": "8e1ff48bd12c2caa2363d66aae6e9725d37d5b01",
+      "taggerDate": "2026-09-15T01:14:40+00:00",
+      "tree": "5d82b6853a94a3d8232b1207f7cc85ff53189a01"
+     },
+     "lionland-v0.1.0-builder-rc2": {
+      "commit": "610338cbf57b84a937031167db8179ccfff1c64d",
+      "objectType": "tag",
+      "subject": "Lion Land builder candidate RC2 at freeze-record commit",
+      "tagObject": "d43bbf5954d50bc97c1060d844574c3fd43bcf82",
+      "taggerDate": "2026-09-15T01:15:25+00:00",
+      "tree": "3d928b971b5218c4738ff1fa9f60dd51d908f137"
+     },
+     "lionland-v0.2.0-builder": {
+      "commit": "9eda47f8e7d9bf0a9cc71d3569aed53d9379bee8",
+      "objectType": "tag",
+      "subject": "THE FIRST COMPLETE WORLD (LL-F-002I). Eight zones + expedition destination, three characters, five engines-of-story, 66 batteries, 91 recorded mutation attacks, Grand Tour + Full Restart + Hostile Ses",
+      "tagObject": "c3b0b357cf3ce50dbb8a7f3e38c44871b48e5575",
+      "taggerDate": "2026-09-15T04:00:33+00:00",
+      "tree": "5c62c6e999eb7117aa0022523b817f21a7ef4d84"
+     },
+     "lionland-v0.3.0-metaverse-builder": {
+      "commit": "a4f0bcf60260c84a68b3a817fb7f8f715a67c8af",
+      "objectType": "tag",
+      "subject": "LION LAND METAVERSE FOUNDATION \u2014 FULL-INTERACTIVITY BUILDER CANDIDATE. 103 batteries, 134 recorded mutation attacks, synthetic shared-world contracts proven to the recorded test floor. INDEPENDENT_AUD",
+      "tagObject": "65f5b09cacd33c369871c7d4fb4fcf4b2ee3206d",
+      "taggerDate": "2026-09-15T10:27:43+00:00",
+      "tree": "d863aaeea12f9922519c9b54aab2de2aebc8df68"
+     },
+     "lionland-v0.4.0-metaverse-candidate": {
+      "commit": "294ffaaf226bcf30173df0b62c2d460f3d582b5f",
+      "objectType": "tag",
+      "subject": "LION LAND METAVERSE FOUNDATION \u2014 FINAL BUILDER CANDIDATE (LL-METAVERSE-002). Four disclosed gaps closed: learning-by-doing, quest engine 2.0, travel/vehicles 2.0, safety engine and child help paths. 1",
+      "tagObject": "a01d80cb132bf801c3e4035be7e42e085a78e678",
+      "taggerDate": "2026-09-15T10:45:49+00:00",
+      "tree": "90ef5296fbb3c7699941972b1b35ca2097b3183e"
+     },
+     "lionland-workshop-v0.9.4-creator-workshop": {
+      "commit": "8e16a4887534d74f24ee68a7a731aefd878310d5",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE CREATOR WORKSHOP (F-015). Second of the High Halls. Endless materials, authored recipes, a kiln, kind curiosities for unauthored pairs, and a gallery private to its maker with no likes",
+      "tagObject": "fba6fc16c943762d3f1735ed2b949d2e0159e4bb",
+      "taggerDate": "2026-09-15T13:36:27+00:00",
+      "tree": "e34b71320ca852227f9feeac9434197306e7e86e"
+     },
+     "lionland-world-v6.2.0-finding22-repaired": {
+      "commit": "43b3d7a131f4b9af8a7ef5a5637a79142c7015ca",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-001 \u00a72: FINDING 22 repaired as a class. 13 of 14 OPEN zones child-reachable; the 14th correctly gated behind its canon journey. 7/7 mutants killed. Frozen audit target 294ffaa unt",
+      "tagObject": "5da9fc458df654096529c34872939c1638f77a33",
+      "taggerDate": "2026-09-16T07:38:30+00:00",
+      "tree": "d40d1e9fb3fce9007a1ff606a6aa652f824b8329"
+     },
+     "lionland-world-v6.3.0-npc-loop": {
+      "commit": "66e895876a2587977cb61ced2333a05d0c517e7e",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-001 \u00a75: playable NPC loop. A child can meet Fennel and Mo, and be remembered for what they did. 8/8 mutants killed. Frozen audit target 294ffaa untouched.",
+      "tagObject": "82f511b30c1a037d7635756ae9c70fe4080395ed",
+      "taggerDate": "2026-09-16T07:44:47+00:00",
+      "tree": "51977968c5100ff21c789577b2ea20f9fa7beaf5"
+     },
+     "lionland-world-v6.4.0-quest-loop": {
+      "commit": "b60b880580470893081f67a1354006c795da834f",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-001 \u00a76: playable quest loop; \u00a75 battery made time-independent. Frozen audit target 294ffaa untouched.",
+      "tagObject": "dec08798bad6da2edad986fafcae6bcf87f43297",
+      "taggerDate": "2026-09-16T07:59:05+00:00",
+      "tree": "8fd025b201eaf00af6a4f31e3de6a346aa7868ac"
+     },
+     "lionland-world-v6.5.0-handoff-audit": {
+      "commit": "af167fe45eb2eb4f4f1e25369a74f6a68687e4be",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-002 \u00a7001/\u00a7003/\u00a7005: derived handoff audit. LL-WORLD-001 incomplete; census instrument now self-proving. Frozen audit target 294ffaa untouched.",
+      "tagObject": "0902da75ee90cb9bb5c91af2851cee740e5322ea",
+      "taggerDate": "2026-09-16T08:08:08+00:00",
+      "tree": "a62c993bb6463023ad4471f819bf1a727f79c444"
+     },
+     "lionland-world-v6.6.0-event-loop": {
+      "commit": "0fb4f0c371814faad937379b377a21a3d393a431",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-002 \u00a7011: playable world-event loop, anti-FOMO enforced. Frozen audit target 294ffaa untouched.",
+      "tagObject": "0e97b86a27168f7d1e83ca70307b37f7d8370cbb",
+      "taggerDate": "2026-09-16T08:14:39+00:00",
+      "tree": "be475f03597f2cd4953364cecee900f163700902"
+     },
+     "lionland-world-v6.7.0-transport-loop": {
+      "commit": "8bd0334d3f59233904157d98d6bd3bf4ff7059c7",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-002 \u00a7013: playable transport loop. The lion tram reaches the halls. Frozen audit target 294ffaa untouched.",
+      "tagObject": "7b604d272132a561171f053c745ad2df2106f286",
+      "taggerDate": "2026-09-16T08:22:45+00:00",
+      "tree": "57b2535f0591be173b3fec982645650a89e687fd"
+     },
+     "lionland-world-v6.8.0-inventory-loop": {
+      "commit": "130d0c69f1b43eca8c4d4b51d9408c5faffe2243",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-FINAL-001 \u00a7008: playable possession loop, earned across return visits. Frozen audit target 294ffaa untouched.",
+      "tagObject": "de1d024bd2bcf7e7268b46224b37a2979c309f56",
+      "taggerDate": "2026-09-16T08:29:13+00:00",
+      "tree": "6fa146c528c177b386c0577528ba7b1619cecc79"
+     },
+     "lionland-world-v6.9.0-kingdom-journey": {
+      "commit": "0b0589d15fcbe24d56f8adb9684cf73a6bb37ee9",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD-FINAL-001 \u00a7022: the deep kingdom journey proven end to end through the shipped client. Frozen audit target 294ffaa untouched.",
+      "tagObject": "7f56a7c1cfd497f8ad021379ae797cc4fda7946f",
+      "taggerDate": "2026-09-16T08:41:51+00:00",
+      "tree": "57268de68102b69d045d76c3c7dfcdcde4a761bc"
+     },
+     "lionland-world-v7.0.0-playable-checkpoint": {
+      "commit": "84d47873c2ceafd8ea1ce603f4ad9f7e0454ae0c",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LL-WORLD playable-foundation CHECKPOINT. Six systems proven child-playable; five partial; one no. Base camp for the superbuild. Frozen audit target 294ffaa untouched.",
+      "tagObject": "765be83dea7560549d606e2c6c9b3532746807f4",
+      "taggerDate": "2026-09-16T08:58:49+00:00",
+      "tree": "4d4ad3c35c45a3f179250007fce6aebe23e69310"
+     },
+     "lionland-xlab-v1.4.0-world-primitives": {
+      "commit": "7d4db4fadfec71ae64e30d3e47cf8ff2d796bc6a",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 X-LAB PRIMITIVES + GRAND KINGDOM CONSOLIDATION (F-023 / LL-X LAB-001). Grand and Hostile Kingdom Journeys across all fifteen zones; ocean voyage state corrected to session-transient after ",
+      "tagObject": "89febc63ed930a747ff626bc10a4fd570bd0cb1b",
+      "taggerDate": "2026-09-15T15:46:52+00:00",
+      "tree": "07d80c857db799718f46d629804e760d0c4e7aa1"
+     },
+     "lionland-xlab-v1.5.0-causal-world": {
+      "commit": "e80a6671d4e3242c8b53d523150f1e1bf5c5236f",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CAUSAL WORLD MODEL + CONSEQUENCE LEDGER (xp_causality). The world explains itself in chains ending at what the child did, proven by empirical counterfactual against a second world where th",
+      "tagObject": "e185d26152803d4785a8d99cf20f809808e83658",
+      "taggerDate": "2026-09-15T15:54:23+00:00",
+      "tree": "4af3dc0b691aa3da8fbaf29e6ee18deae12a3f12"
+     },
+     "lionland-xlab-v1.6.0-knowledge-physics": {
+      "commit": "a1e1b9406e5413e7b6285dd96016c12854b2af8b",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CHARACTER KNOWLEDGE PHYSICS + SOCIAL KNOWLEDGE FIREWALL (xp_knowledge). Characters know only what they witnessed, were told, or is public; the firewall refuses questions about another chil",
+      "tagObject": "d4ae9d45edd4b4804c7add623a27d4211d701628",
+      "taggerDate": "2026-09-15T15:58:04+00:00",
+      "tree": "09d4129d00bdd72f59289d6cc26e6787ec208448"
+     },
+     "lionland-xlab-v1.7.0-embodied-captain": {
+      "commit": "28f4f40e6b7bbe4bbf45846c52276488186bca6c",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 EMBODIED CAPTAIN INTELLIGENCE (xp_captain). Offers justified by world state and legitimate knowledge, no child modelling anywhere (statically proven), help that never escalates. 229 batter",
+      "tagObject": "577d1d9e27356588e8c90bd358f2c3a7e78baab6",
+      "taggerDate": "2026-09-15T16:04:13+00:00",
+      "tree": "44881ca23ba4b887ade300872707d1be70ca69fc"
+     },
+     "lionland-xlab-v1.8.0-npc-society": {
+      "commit": "ecb7fa482141f79745f901b65e8e6616e7593f8f",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 LIVING NPC MICRO-SOCIETIES (xp_society); xp_animation HELD. Scenes emerge where routines coincide and a relationship is authored; no child concept can reach the module. 234 batteries, 355 ",
+      "tagObject": "cb53e7643b38db1faa41e1945d66b63477483ca7",
+      "taggerDate": "2026-09-15T16:29:16+00:00",
+      "tree": "f30160a5db2eb2baf9a2c5bdb040a6a4c43c720c"
+     },
+     "lionland-xlab-v1.9.0-information-travels": {
+      "commit": "307dd48127847de6771ef770a83f98cc956c0ad9",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 ACOUSTIC PERCEPTION + INFORMATION PROVENANCE (xp_propagation). Sound has bounded reach; hearing creates observation; observation can be told to someone present; every character can say why",
+      "tagObject": "472be8a40f6499b14b9b875046c93d0284e550f0",
+      "taggerDate": "2026-09-15T16:32:14+00:00",
+      "tree": "0c09cf8e34ec1ed65d5e7bcfbf5ad843cf50eb9e"
+     },
+     "lionland-xlab-v2.0.0-causally-alive": {
+      "commit": "d2c1b058c36fc7fa85faa5bcda016cf8dda2c580",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 THE FIRST CAUSALLY ALIVE COMPOSITION (LL-X LAB-002 \u00a77). WORLD to PERCEPTION to KNOWLEDGE to INTENT to ACTION to CONSEQUENCE to WORLD, each arrow owned by a different engine, none scripted,",
+      "tagObject": "1d60eb084a1e0e97f77491b07bc062da5f21fd38",
+      "taggerDate": "2026-09-15T16:42:23+00:00",
+      "tree": "f3f2644d1581ac83995972fcba5d330b1bf9691e"
+     },
+     "lionland-xlab-v2.1.0-body-intelligence": {
+      "commit": "14e8b08a9fab3388c431527b38f51e4f4b9e8806",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 BODY INTELLIGENCE (xp_animation, un-held under corrected scope). Six-stage resolution from intent to motion plan; animation expresses truth and cannot manufacture it; four layers kept sepa",
+      "tagObject": "1bd9c914cd1e218c6bf5373726b0b4c87f550ccb",
+      "taggerDate": "2026-09-15T16:46:45+00:00",
+      "tree": "76b1d0d360fa28a4a3828de77e8cdb3be0499ded"
+     },
+     "lionland-xlab-v2.2.0-history-sensitive-truth": {
+      "commit": "442f20bcaf2cb21867831656aed9fcf94ea24fe2",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 HISTORY-SENSITIVE TRUTH (LL-X LAB-003). Learned/true/actionable separated; contradiction retained as UNKNOWN; explanations read from recorded history and never fitted to current state; cou",
+      "tagObject": "177c2150932a27b73f3c0c16170cc497fe3b405d",
+      "taggerDate": "2026-09-15T16:55:26+00:00",
+      "tree": "fa252c589691b6519be191d5669a115a82421bd1"
+     },
+     "lionland-xlab-v2.3.0-arbitration": {
+      "commit": "1e973efa17d2767484fe206ca0f98331e0266b57",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 CONTENTION AND ARBITRATION (LL-X LAB-003). Intentions reserve nothing; a declared rule decides identically under every arrival permutation; interruption never completes; cycles bounded. 25",
+      "tagObject": "9e84383b34a5098fbb3826d7c47194afb93ca0a0",
+      "taggerDate": "2026-09-15T16:59:16+00:00",
+      "tree": "39867023d885e8b3c6d779021438292ed689ff9d"
+     },
+     "lionland-xlab-v2.4.0-world-attention": {
+      "commit": "42568179a5cc27a28637d8725554b8d279c3b3bd",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 WORLD ATTENTION ENGINE (LL-X LAB-002 \u00a76). Perception gate, declared concerns, bounded capacity, named ignores, order-independent selection; models characters and never the child. 264 batte",
+      "tagObject": "31a3e5885191612d42ec851898f231223695fb8c",
+      "taggerDate": "2026-09-15T17:01:06+00:00",
+      "tree": "52fabf3f2e28041954b1ca304ccb96355f8fd80a"
+     },
+     "lionland-xlab-v2.5.0-deterministic-world": {
+      "commit": "50d8da0858771a22c3eadb5994e016d101fd7c8f",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 BOUNDED SCHEDULER, MONSTER FIXTURE, DETERMINISTIC REPLAY, COUNTERFACTUAL BRANCHING (LL-X LAB-003). Nine overlapping causal chains run together and replay byte-identically; order matters an",
+      "tagObject": "ca84688e2c2e328ab0ca38375210081721a38d07",
+      "taggerDate": "2026-09-15T17:31:15+00:00",
+      "tree": "81711a38143c0491a55b2e3835ec8679f4e950b4"
+     },
+     "lionland-xlab-v2.6.0-environment-and-dreaming": {
+      "commit": "c71d580924d37d1bc3d540c209e604c8465f27c0",
+      "objectType": "tag",
+      "subject": "LION LAND \u2014 ENVIRONMENTAL CAUSALITY + WORLD DREAMING FOUNDATION (LL-X LAB-003). Weather changes reach and advisability, never authority and never availability; dreaming is bounded, authorized, canonic",
+      "tagObject": "c15827600de974c27451b810d9eb0ede206719b5",
+      "taggerDate": "2026-09-15T18:10:07+00:00",
+      "tree": "72495209c53cf1dd51023537eb4b6add08a8ea0d"
+     },
+     "ll-f002a-interactive-world": {
+      "commit": "e6cbc601e829dbf8161e77fc834c7011d13f6706",
+      "objectType": "tag",
+      "subject": "LL-F-002 Wave 1 + LL-F-002A: spatial world, interaction engine, golden interactive journey proven at engine and UI layers. Truth ceiling: FOUNDATIONAL / BUILDER-VERIFIED.",
+      "tagObject": "9123042f4f5bbeb9d7e985287dbf8125c4ee2a40",
+      "taggerDate": "2026-09-15T02:15:40+00:00",
+      "tree": "d91616d41f62c8f25568b9e7c9eb1fd253abdb84"
+     },
+     "ll-f002b-metaverse-entry": {
+      "commit": "77a78b6f01eb612c95de2673cfeed23e81514f75",
+      "objectType": "tag",
+      "subject": "Entry as arrival: avatar-first identity, family authority, wardrobe authority. Golden Entry Journey chained into the Golden Interactive Journey. Truth ceiling: FOUNDATIONAL / BUILDER-VERIFIED.",
+      "tagObject": "3235bab2726f9fc39fe2760605dbfa2d9b0e31ac",
+      "taggerDate": "2026-09-15T02:22:40+00:00",
+      "tree": "82104c842cd0dd01abe437855ef2b4948394d103"
+     },
+     "ll-f002c-collection-foundation": {
+      "commit": "cf6712901b040b06032bf835ff63da0cbd2d0664",
+      "objectType": "tag",
+      "subject": "Lion Collection + Reality Bridge foundation: three golden journeys green (interactive, entry, discovery). External capabilities honestly OFF. Truth ceiling: FOUNDATIONAL / BUILDER-VERIFIED.",
+      "tagObject": "5a06f2c06913879685f46085942a1dba12850526",
+      "taggerDate": "2026-09-15T02:28:24+00:00",
+      "tree": "885b11465e5101041b7edf96bde80a9ee695f7f7"
+     },
+     "ll-f002d-captain-alive": {
+      "commit": "8d22ba3e0e42d31c2a5b34e4f26b345adc17704a",
+      "objectType": "tag",
+      "subject": "Captain Alive: presence, knowledge boundary, walk-with-Captain, live parent-policy enforcement, 8/8 mutation kills on new seams. Four golden journeys green. Truth ceiling: FOUNDATIONAL / BUILDER-VERIF",
+      "tagObject": "a2c97b83fcb45aaf7d6e0be27342326639af17f7",
+      "taggerDate": "2026-09-15T02:49:53+00:00",
+      "tree": "641e8c7c68ea2c261189ad3417488320a902796c"
+     },
+     "ll-f002e-great-adventure": {
+      "commit": "8cfe27c7850be7728d2681a8818ef65078934b52",
+      "objectType": "tag",
+      "subject": "The First Great Adventure: adventure engine, three-zone Secret of the Starlight (title PROPOSED), canonical world consequences, routing fix, 9 KILLED + 1 proven-equivalent mutation campaign. Five gold",
+      "tagObject": "61e8ac1a3292c5e3ee4d5e0f05ff247d73f54edb",
+      "taggerDate": "2026-09-15T03:01:45+00:00",
+      "tree": "4cdc3ca088eef2004e513b9b6254573651c7273f"
+     },
+     "ll-f002g-great-expedition": {
+      "commit": "d76475443e1bf3bb6ddbc4ed7754b09f0d27510c",
+      "objectType": "tag",
+      "subject": "The Great Expedition: travel + expedition engines, The Wavesong, Island of Whispers (names PROPOSED), Coral canon closed (F-007), generalized companions, 12/12 mutation kills. Seven golden journeys gr",
+      "tagObject": "45c5d0c748b02e68438557a9866433d438f55817",
+      "taggerDate": "2026-09-15T03:22:23+00:00",
+      "tree": "926d945423c440001a1bd5f42f51c380c1e247e0"
+     },
+     "ll-f002h-living-world": {
+      "commit": "1d9d534ba47a35aaa5fa133e3a5bfddbe861dc1a",
+      "objectType": "tag",
+      "subject": "The Living World: time, rhythm, ambient life, micro-delight \u2014 all presentation, zero authority drift, proven by non-interference batteries and 6/6 mutation kills. Truth ceiling: FOUNDATIONAL / BUILDER",
+      "tagObject": "c2f250fb7ac868968d830fff4e57a58b09cbe3cb",
+      "taggerDate": "2026-09-15T03:46:40+00:00",
+      "tree": "6d59756ce423df1acc41b2b887d4b6437164c52d"
+     },
+     "ll-garden": {
+      "commit": "ea29e828c8d9f005d63c8ef6138a9d4299622713",
+      "objectType": "tag",
+      "subject": "The Health Garden: slow persistence made playable. Care-driven growth, 5/5 mutation kills, STATIC LAW no-clock battery. Mechanics CREATIVE_PROPOSAL (F-009). Truth ceiling: FOUNDATIONAL / BUILDER-VERIF",
+      "tagObject": "c652bd973d01091cfd9fd114ccda234c68a6039a",
+      "taggerDate": "2026-09-15T08:58:25+00:00",
+      "tree": "28e4d17ee1bbd45b65760417ed0a8b010e306222"
+     },
+     "ll-harbor-coral": {
+      "commit": "61a2326149c2fae38549cb0d227329fc979125fc",
+      "objectType": "tag",
+      "subject": "Adventure Harbor + Coral: fourth deep environment, discovery engine generalized, Coral mechanics PROPOSED. Truth ceiling: FOUNDATIONAL / BUILDER-VERIFIED.",
+      "tagObject": "c10dbbc29e43d10fd8d34a459a72b2a3d13e4545",
+      "taggerDate": "2026-09-15T03:12:30+00:00",
+      "tree": "f3258f85ff3b952fcce5893d46be97000ef3ddd5"
+     },
+     "ll-m0-founding-architecture": {
+      "commit": "833d6dba1f2cca5e95461f1a3fcfb1901395819f",
+      "objectType": "tag",
+      "subject": "LL-M0: founding architecture checkpoint, 13/13 tests, GATE_GREEN, truth ceiling FOUNDATIONAL/BUILDER-VERIFIED",
+      "tagObject": "93d90a8ece728cf3d7ab8a14f7fa59bcf82352f0",
+      "taggerDate": "2026-09-14T23:14:52+00:00",
+      "tree": "d3755936c464e19f3e954e18cf52b3bf3570787f"
+     },
+     "ll-m1-governed-world": {
+      "commit": "29721776ec464c1305f711981e41622413a20a66",
+      "objectType": "tag",
+      "subject": "LL-M1: wellbeing time policy, event engine, contention fix (parentTerminate legality), mutation programme 44/45 killed + 1 documented reachability survivor, 27/27 tests, GATE_GREEN",
+      "tagObject": "a930a881f3ad427da365e165900952e4bdc61a5e",
+      "taggerDate": "2026-09-15T01:01:34+00:00",
+      "tree": "751ebce4c071c0a6ce986938b84e1efb11f77bb1"
+     },
+     "ll-m2-expanding-world": {
+      "commit": "dadc599b7a697303120e017c3cc30d9d707802a8",
+      "objectType": "tag",
+      "subject": "LL-M2: education engine + geography domain + recommendations; 32/32 tests, GATE_GREEN, mutation 44/45",
+      "tagObject": "a2916243d6cb58edc26f0ecf68a2bcc44d042bca",
+      "taggerDate": "2026-09-15T01:21:38+00:00",
+      "tree": "6c63657dead12e5f2f1d346923f9d8a10914510e"
+     }
+    }
+   }
+  },
+  "sha256": "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f",
+  "sidecars": [
+   {
+    "claimed": "7da4827255d3bccebc82d2d075c0bf917adc14c06863ff8a91339fd7306fa0f6",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": ".env.example"
+   },
+   {
+    "claimed": "f72c1a3dd9cf71bd7717d1c2421747555ff4371421b850b22622a19e75c3e082",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "ARCHITECTURE.md"
+   },
+   {
+    "claimed": "b6673ec50e11ca4075fdb5d46c37ae23b724720d97760cc3eff2c4192bcdd599",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "CAPABILITY-REGISTRY.md"
+   },
+   {
+    "claimed": "1314b2aa3320c1d78b5bbe9e42495dd6243f672e5e4ea7813db5d7385061b3dd",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "DEPLOYMENT-TRUTH-MATRIX.md"
+   },
+   {
+    "claimed": "52bf2a8f658c7e4051bd4344d0ef7bd3bad67bd6721a8c0c7de4d47eae0f59d3",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "FUTURE-CONTRACTS.md"
+   },
+   {
+    "claimed": "3cd56532ade48ea491a6ade11e36ddb9057345852d0bdece923db3bf10ac6a1a",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "LIMITATIONS.md"
+   },
+   {
+    "claimed": "798676241575c0fc0eb021090168acadc259063786c75c01d4d07c2d3e14f055",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-002D.md"
+   },
+   {
+    "claimed": "6f9e97eeeccca74fd61bb895c2c5955bf4566b31d07b7245cf3f07c2326393ef",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-002E.md"
+   },
+   {
+    "claimed": "0032fb93808a0a246d3e0de8bf17b3e61565386f6650c7e6e91832a4a97c9291",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-002G.md"
+   },
+   {
+    "claimed": "2e4e8185e2f6735d775e94c74109f9890507bc3e6bd4dc9ca04e6a341b41aee1",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-002H.md"
+   },
+   {
+    "claimed": "e328d7e272a9f33aa3e7d5e1d72b271cf2126d6a3517140b8545ffa241827873",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-002I.md"
+   },
+   {
+    "claimed": "91dc5ab8a131476788b6f3dfbeb0b37f314db252dc28283628350c5fda606fcf",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-ARBITER.md"
+   },
+   {
+    "claimed": "46bedf551fe7bacaad90284493d57e0adab3853ba9b72bc3f2bea8a7c86f913e",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-ARENA.md"
+   },
+   {
+    "claimed": "36ad1116cd1ea38fdf8f3096b99281af87c199b7f2e5dc66dd0875c2886e5094",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-ATTENTION.md"
+   },
+   {
+    "claimed": "75b942b5fd42851f49582e9d5b482ce14831a6f3f00b6d7724758a059952c5fa",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-CAPTAIN-INTEL.md"
+   },
+   {
+    "claimed": "1148411cec6cba676b5e27523a28561dde08353ada371d5235be10d0077caeb4",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-CAUSALITY.md"
+   },
+   {
+    "claimed": "97652ce5d667d88d4f9b0e237b383e12b5f2ba1cb9c6c86f98d171d8c254572f",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-CLIENT-PROTECTIONS.md"
+   },
+   {
+    "claimed": "bab2c51af0e32ef2ae4e62a728dd559d8b6eb0c4d9bd6d82f7b5c3be63fcf78b",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-CONSOLE-001.md"
+   },
+   {
+    "claimed": "c195dc0fe8488568ca4c8c97c5d3aa2f55fa53bffcab280c6f71cc23f87105d4",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-COUCH-001.md"
+   },
+   {
+    "claimed": "cd935a4c7992ad6f6c2552cc8fc2ae0b0430f579ce61c2337b96458e480443fc",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-DEPTH-002.md"
+   },
+   {
+    "claimed": "259341ddfa41eed3bd604fffcb12e957c7bf1b7a5b09e4ed2ad2263ad6e73317",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-ENV-DREAM.md"
+   },
+   {
+    "claimed": "88daacfb68263d1d3597d0de4014ffd58cada52841df9cd88b6b481ab2f9d453",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-EXT-A.md"
+   },
+   {
+    "claimed": "7bd911d658f1edcfea960c1e7535b4205f99d0f143f3e5a4c951343deb8e9268",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-FINDING-17.md"
+   },
+   {
+    "claimed": "ed8ce345f947b956730b193090ddab05a75839f2da2b72f3e535229af7d0d516",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-GAME-001.md"
+   },
+   {
+    "claimed": "8c754ea88c94f7a3ad12e69791367bb63c01cf50f9e573900f98d31985def42a",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-GARDEN.md"
+   },
+   {
+    "claimed": "b259d1e28128672ebeb6d48f21c93f5549cd054ea3e8cdd07018a458cf72a79e",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-HISTORY-TRUTH.md"
+   },
+   {
+    "claimed": "b3afb554d5621296210aeb8c39f8d30ae1c9069ad3bcc423d76abe29bf1d25b0",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-HISTORY.md"
+   },
+   {
+    "claimed": "6bfb6e7c60aebd280dbab4cadb9f07aefb72002d739407909a6d0a3d8b35514a",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-HQ.md"
+   },
+   {
+    "claimed": "6d80c66536dcc46d7d8a9a640eac40412c6fc415f0875b9860116b118121594c",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-KNOWLEDGE.md"
+   },
+   {
+    "claimed": "e818f69ecd359cf5953c3bfb4b2bacbe887defbd03336283e9ec14334ea27ace",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-MAKERY.md"
+   },
+   {
+    "claimed": "7d07bfb224bd2051f3f7438520ae51f09ef6c3bd87bfe29007eaf6d69a48ba47",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-METAVERSE-002.md"
+   },
+   {
+    "claimed": "5e1d214c2f5bc285d52d3056356eacaad1e231bdf2799ad0c616f6f4f622aae6",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-METAVERSE-HOSTILE.md"
+   },
+   {
+    "claimed": "303405b03b4ec1ecb5fad02d05c5d63daea2004e359a0f86115a94e8ed3e1acb",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-METAVERSE-SOCIAL.md"
+   },
+   {
+    "claimed": "2769aaa769351b2707848364c093144df637cbb5cc6c4db82e20b396b0e99ef0",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-METAVERSE-SYSTEMS.md"
+   },
+   {
+    "claimed": "12558a60f2dc7b34412b159945c8275494eba3be4347f2695d6313c2dd2fb995",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-METAVERSE-W1.md"
+   },
+   {
+    "claimed": "ca5b6e93bce3908b41e128acc3179fabd829e9e776ba76a91ab6feb6e22811a6",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-MOTION.md"
+   },
+   {
+    "claimed": "004b3bddf183ec0698f9eb5f53d5071f89ee0896d79b42a2e8dae996e7b8e6ff",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-NPCS.md"
+   },
+   {
+    "claimed": "8d9fb9857286ba6ed38e67741821fae96f917d5c66b7e6c713c03fb0ced50093",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-OCEAN.md"
+   },
+   {
+    "claimed": "3373e481e7b49076b1b8b1ca86ffacaff4938c47ad90803d136e701de9198769",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-OMEGA-002.md"
+   },
+   {
+    "claimed": "7a3f343b6161e95f8862766ad9b24c3712e93f05e9855aba75ec10d229715dda",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-PLUG-001.md"
+   },
+   {
+    "claimed": "6f64c6bdf0e426f749de4ea1790ef783b639fa352a92c07f2188a11d7d0be7f2",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-PROPAGATION.md"
+   },
+   {
+    "claimed": "f8170a39ab1dd61a616331391586b8b77616b8bba9f0b4977b7ec133704ea39e",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-SCENE.md"
+   },
+   {
+    "claimed": "c095474557f8437987d5084460b6a7d86cb001378fba7205033d75df32945d08",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-SCHEDULER.md"
+   },
+   {
+    "claimed": "bd9a552072cd6df39ebca99c64f9da3a900d79010f5d59eaa69e90388f0cb67a",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-STAGE.md"
+   },
+   {
+    "claimed": "9ed5edc378c1f5d51fff619513c69e8710eabadbde058a8be518d737ea728e37",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-SUPERCAMPAIGN.md"
+   },
+   {
+    "claimed": "6639dfaf13d6faa9bb0fe81174eec9eb7145de280576c75e73e3bdf3ee191e2c",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-TOWER.md"
+   },
+   {
+    "claimed": "26b5fcb154143a9c79d263032fd2ea8ec9eeea862e96f36ad58f5039a150d685",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-TRANSPORT.md"
+   },
+   {
+    "claimed": "46e1d5591d67d89b6a9e39a494b6c56897a1e98775358910157b03b35754da79",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "MUTATION-XLAB.md"
+   },
+   {
+    "claimed": "75f5918ab8bcda730aa940bad4a540e234339e43da58e9a959606013864ead58",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "PRIVACY-CENSUS.md"
+   },
+   {
+    "claimed": "f8a1ebe7b86495626d4787aeb23c0c9b9478eb469c25f8a625eecffa75c58d46",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "QUICKSTART.md"
+   },
+   {
+    "claimed": "466d1d36b4fa4358316e644ce625cc6a4cd9dc15ede59a0af1c54d491c804f43",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "RESTORE.md"
+   },
+   {
+    "claimed": "9faf259681d378340561d49a8c3094be77af5b64f3e9b719fe1646d62288bb7c",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "RUNBOOK.md"
+   },
+   {
+    "claimed": "3e3fdadb4cc4af74842e61ef3a5c161ade215db5b10825b589d830da3ca8dfef",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "WORLD-BOOK.md"
+   },
+   {
+    "claimed": "114a26157ee1ec7483abe2ac0c67bce39f34d4d66c719c65ec29097bd856628e",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "lionland-first-playable.html"
+   },
+   {
+    "claimed": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "lionland.bundle"
+   },
+   {
+    "claimed": "35f390dcb9f6a4bef441b7798571fe5c6921205c6fd4b0e8e5b66c372e7727c3",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-adapters.json"
+   },
+   {
+    "claimed": "b3c987234c681c01866271dad196960e0a43f7928f35fed04d2374284451a0d0",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-capabilities.json"
+   },
+   {
+    "claimed": "1516bf16cf5b44577dffd44410d8e9ccae348ffb3bff74f589fe565204db0524",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-commands.json"
+   },
+   {
+    "claimed": "63995532998b72beb3a837565632960cc4e482a98d4dd98a9e3f0521000de4a2",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-config-schema.json"
+   },
+   {
+    "claimed": "22dda6eed16627cab2954365c3cdc9f73ae0089c86935df0738ac2fe9eeec9e3",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-dependencies.json"
+   },
+   {
+    "claimed": "62be8881e40e652eda720565cf2c4a4e5d3da2c6882f44af2945389ede7fbf67",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-evidence.json"
+   },
+   {
+    "claimed": "73cd9e2b021158fc4e5ba9dfe3774b514ce8ff3cdc48a248af830af2cf611712",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-platform.json"
+   },
+   {
+    "claimed": "67137a0714ab22a81b030e5c8a4509e14e7fbacc9ed78c4acce6781ade0c5cdd",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-runtime.json"
+   },
+   {
+    "claimed": "12059f596a3dc86332fd4328a2d72dea6201ae10d9bc84f44de16ad2847b8fe0",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "manifest-stores.json"
+   },
+   {
+    "claimed": "02330bd59d54571099204960db0412c21fbc8e510a83a2530a4a105fc6a2ebc0",
+    "ok": true,
+    "present": true,
+    "sidecar": "./MANIFEST.sha256",
+    "target": "verify.sh"
+   }
+  ],
+  "size": 1507114,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/05-LION-LAND/LIONLAND-COMPLETE-169a581.tar.gz",
+ "sha256": "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

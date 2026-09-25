@@ -1,0 +1,137 @@
+{
+ "artifact": "390e6723318d4aec07b7aa9c7a9825eef752b9676db65f71bae595be310ac0f6.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "README.md",
+    "sha256": "895a013483f088858bf4d87d0891348ed51ea8bda80abd35a68a3dfaf2364d76",
+    "size": 2508
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-category-and-customer.html",
+    "sha256": "431c52c9ee8b825261fe293945870a0e66d92c76fd48cc7e986486fe6757dac8",
+    "size": 14509
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-commercial-foundation.html",
+    "sha256": "9e874689da49af3d673d43bb9f1bf9df65575daa77a127992fe61e83677a137a",
+    "size": 11986
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-fieldwork-package.html",
+    "sha256": "3c2afd9a973480e4eda8c36b04e8b814d7a2ad88f1d8ca4065a8fcff1d6053c4",
+    "size": 16463
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-validation-guide.html",
+    "sha256": "f5bc1f0eb53175928ca2e18736c4ca1dad0e45b651fc417a8948c74d36dbd41d",
+    "size": 11870
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-fieldwork-package.html",
+    "sha256": "3c2afd9a973480e4eda8c36b04e8b814d7a2ad88f1d8ca4065a8fcff1d6053c4",
+    "size": 16463
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-category-and-customer.html",
+    "sha256": "431c52c9ee8b825261fe293945870a0e66d92c76fd48cc7e986486fe6757dac8",
+    "size": 14509
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "README.md",
+    "sha256": "895a013483f088858bf4d87d0891348ed51ea8bda80abd35a68a3dfaf2364d76",
+    "size": 2508
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "whiteboxx-commercial-01.bundle",
+    "sha256": "b5636cbd40b812e3d47c173aa97d20d65279724a56f5af0f79c03e02eafa920c",
+    "size": 83801
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-commercial-foundation.html",
+    "sha256": "9e874689da49af3d673d43bb9f1bf9df65575daa77a127992fe61e83677a137a",
+    "size": 11986
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "whiteboxx-validation-guide.html",
+    "sha256": "f5bc1f0eb53175928ca2e18736c4ca1dad0e45b651fc417a8948c74d36dbd41d",
+    "size": 11870
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {
+   "whiteboxx-commercial-01.bundle": {
+    "branches": {
+     "heads/master": {
+      "commit": "0a841fa9a5f77a5d53fab0d792b2f64003e30398",
+      "committerDate": "2026-09-20T20:44:04+00:00",
+      "tree": "63b3189ae9fa13f063b2576909ad477f7a74ab2d"
+     }
+    },
+    "bundleHead": "0a841fa9a5f77a5d53fab0d792b2f64003e30398",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "0a841fa9a5f77a5d53fab0d792b2f64003e30398",
+     "refs/heads/master": "0a841fa9a5f77a5d53fab0d792b2f64003e30398",
+     "refs/tags/commercial-01": "f16c332843ed8de8040b7b7a01483719f12ae6e7"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 2,
+    "sha256": "b5636cbd40b812e3d47c173aa97d20d65279724a56f5af0f79c03e02eafa920c",
+    "size": 83801,
+    "tags": {
+     "commercial-01": {
+      "commit": "0a841fa9a5f77a5d53fab0d792b2f64003e30398",
+      "objectType": "tag",
+      "subject": "WHITEBOXX COMMERCIAL-01",
+      "tagObject": "f16c332843ed8de8040b7b7a01483719f12ae6e7",
+      "taggerDate": "2026-09-20T20:44:32+00:00",
+      "tree": "63b3189ae9fa13f063b2576909ad477f7a74ab2d"
+     }
+    }
+   }
+  },
+  "sha256": "390e6723318d4aec07b7aa9c7a9825eef752b9676db65f71bae595be310ac0f6",
+  "sidecars": [],
+  "size": 105921,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-COMMERCIAL-01.zip",
+ "sha256": "390e6723318d4aec07b7aa9c7a9825eef752b9676db65f71bae595be310ac0f6",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

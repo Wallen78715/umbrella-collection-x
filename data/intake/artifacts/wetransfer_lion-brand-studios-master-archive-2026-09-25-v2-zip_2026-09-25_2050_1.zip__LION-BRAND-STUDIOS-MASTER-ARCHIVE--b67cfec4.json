@@ -1,0 +1,82 @@
+{
+ "artifact": "2f3f39d4c40ba103bad7bc3ad54993ef7924a55acb7809338ba151a9f819650b.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "CASTLE-RECONCILIATION-01-2026-09-25/CASTLE-RECONCILIATION-01.json",
+    "sha256": "39c378e76fc24036e21f57e6b0aca64dba6bde5af7231a00bae55ca9d5d2db67",
+    "size": 8816
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CASTLE-RECONCILIATION-01-2026-09-25/CASTLE-RECONCILIATION-01.md",
+    "sha256": "e0a234ae13a59c986e436806d1f8f15e6a154492cadcf41e4bd643f47690fd69",
+    "size": 7491
+   }
+  ],
+  "entries": [
+   {
+    "kind": "CHECKSUM",
+    "name": "CASTLE-RECONCILIATION-01-2026-09-25/SHA256SUMS.txt",
+    "sha256": "18f540d130c5494713a6fc908f53b94366a496c9c684f4c70437a2e56477ca98",
+    "size": 190
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CASTLE-RECONCILIATION-01-2026-09-25/CASTLE-RECONCILIATION-01.json",
+    "sha256": "39c378e76fc24036e21f57e6b0aca64dba6bde5af7231a00bae55ca9d5d2db67",
+    "size": 8816
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CASTLE-RECONCILIATION-01-2026-09-25/CASTLE-RECONCILIATION-01.md",
+    "sha256": "e0a234ae13a59c986e436806d1f8f15e6a154492cadcf41e4bd643f47690fd69",
+    "size": 7491
+   }
+  ],
+  "kind": "TAR",
+  "nested": {},
+  "sha256": "2f3f39d4c40ba103bad7bc3ad54993ef7924a55acb7809338ba151a9f819650b",
+  "sidecars": [
+   {
+    "claimed": "39c378e76fc24036e21f57e6b0aca64dba6bde5af7231a00bae55ca9d5d2db67",
+    "ok": true,
+    "present": true,
+    "sidecar": "CASTLE-RECONCILIATION-01-2026-09-25/SHA256SUMS.txt",
+    "target": "CASTLE-RECONCILIATION-01.json"
+   },
+   {
+    "claimed": "e0a234ae13a59c986e436806d1f8f15e6a154492cadcf41e4bd643f47690fd69",
+    "ok": true,
+    "present": true,
+    "sidecar": "CASTLE-RECONCILIATION-01-2026-09-25/SHA256SUMS.txt",
+    "target": "CASTLE-RECONCILIATION-01.md"
+   }
+  ],
+  "size": 5284,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/CASTLE-RECONCILIATION-01-2026-09-25.tar.gz",
+ "sha256": "2f3f39d4c40ba103bad7bc3ad54993ef7924a55acb7809338ba151a9f819650b",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

@@ -1,0 +1,89 @@
+{
+ "artifact": "3475e22112654666f13aaff3c8aff382531bfc185a8ce1710efce3bc4da0e4fe.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "README.md",
+    "sha256": "e71ee33191c1b5fa9f6b653fa94a921cb0c2e10f24cbb18b4f6d4c9913ef80b6",
+    "size": 1851
+   }
+  ],
+  "entries": [
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "whiteboxx-physical-01.bundle",
+    "sha256": "f5d26b2858ddeb30f6480b9e16b81b842bdb424aeb68b05a19e74ca4dc95e050",
+    "size": 31350
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "README.md",
+    "sha256": "e71ee33191c1b5fa9f6b653fa94a921cb0c2e10f24cbb18b4f6d4c9913ef80b6",
+    "size": 1851
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {
+   "whiteboxx-physical-01.bundle": {
+    "branches": {
+     "heads/master": {
+      "commit": "2e958cc4d9752c6006e4e0a436b1178bb60ae83d",
+      "committerDate": "2026-09-20T21:09:10+00:00",
+      "tree": "c4c2990a7c3bd643247af47486782369e3061d55"
+     }
+    },
+    "bundleHead": "2e958cc4d9752c6006e4e0a436b1178bb60ae83d",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "2e958cc4d9752c6006e4e0a436b1178bb60ae83d",
+     "refs/heads/master": "2e958cc4d9752c6006e4e0a436b1178bb60ae83d",
+     "refs/tags/physical-01": "c280b7aeb43d050cf2d5c27497f661e1de345f55"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 2,
+    "sha256": "f5d26b2858ddeb30f6480b9e16b81b842bdb424aeb68b05a19e74ca4dc95e050",
+    "size": 31350,
+    "tags": {
+     "physical-01": {
+      "commit": "2e958cc4d9752c6006e4e0a436b1178bb60ae83d",
+      "objectType": "tag",
+      "subject": "WHITEBOXX PHYSICAL PRE-PROTOTYPE 01",
+      "tagObject": "c280b7aeb43d050cf2d5c27497f661e1de345f55",
+      "taggerDate": "2026-09-20T21:09:10+00:00",
+      "tree": "c4c2990a7c3bd643247af47486782369e3061d55"
+     }
+    }
+   }
+  },
+  "sha256": "3475e22112654666f13aaff3c8aff382531bfc185a8ce1710efce3bc4da0e4fe",
+  "sidecars": [],
+  "size": 32790,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-PHYSICAL-01.zip",
+ "sha256": "3475e22112654666f13aaff3c8aff382531bfc185a8ce1710efce3bc4da0e4fe",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

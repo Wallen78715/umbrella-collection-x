@@ -1,0 +1,34 @@
+{
+ "artifact": "07bf27d5716255f2c06358bf3738f0872c3a1386baf8ff9634b7d3121faf78c9.bundle",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "inheritedAnchor": true,
+ "inspection": {
+  "heads": {
+   "HEAD": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
+   "refs/heads/wbc-mega-003-repair": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
+   "refs/tags/wbc-mega-002-builder-candidate": "9c3503ff0c2dba46acdd47fcedf4dc700330a8ca"
+  },
+  "kind": "GIT_BUNDLE",
+  "prerequisites": [
+   "29e364a1a973be6ee2699116fba98c012841251a"
+  ],
+  "sha256": "07bf27d5716255f2c06358bf3738f0872c3a1386baf8ff9634b7d3121faf78c9",
+  "size": 10813,
+  "structureError": "THIN_BUNDLE: needs 1 prerequisite commit(s) it does not contain; not self-contained"
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "/: THIN_BUNDLE: needs 1 prerequisite commit(s) it does not contain; not self-contained"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/wbc-mega-003-repair.bundle",
+ "sha256": "07bf27d5716255f2c06358bf3738f0872c3a1386baf8ff9634b7d3121faf78c9",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED"
+ ],
+ "stoppedAt": "STRUCTURE_VERIFIED"
+}

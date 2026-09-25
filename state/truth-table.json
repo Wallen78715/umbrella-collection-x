@@ -1,7 +1,7 @@
 [
  {
   "admittedCandidate": "mind-d54de94-review-candidate",
-  "bundle": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
+  "bundle": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE.zip",
   "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
   "currentCandidate": "mind-v31-closure-candidate-2",
   "externalBlockers": [
@@ -201,7 +201,7 @@
  },
  {
   "admittedCandidate": null,
-  "bundle": "UMBRELLA-BUNDLE__1_.zip",
+  "bundle": "UMBRELLA-BUNDLE.zip",
   "commit": "cadab704cfca20e859eae868d47119f38de72895",
   "currentCandidate": "umbrella-universal-01",
   "externalBlockers": [

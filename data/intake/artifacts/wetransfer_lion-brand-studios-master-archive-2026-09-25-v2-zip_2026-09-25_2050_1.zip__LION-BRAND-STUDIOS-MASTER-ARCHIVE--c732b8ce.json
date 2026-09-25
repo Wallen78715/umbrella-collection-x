@@ -1,0 +1,784 @@
+{
+ "artifact": "b4215b8fd7fd8060ff437a7a50729b5c14bad61d5b028e95ffdb6627e6804f94.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "00_FINAL_FOUNDER_INDEX.json",
+    "sha256": "4954815086ebf559f494e8116ba0c1af4bda3d79e8e1527848e98eb92d41b077",
+    "size": 6854
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "AUDIT-DELTA-REGISTER.json",
+    "sha256": "37c6862af114813d3dab6a69f2ceb44d3f9cb9aed34798c24182625b38284c5c",
+    "size": 4936
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-brittleness.py",
+    "sha256": "0c77b6dc8e0bf5a6fb2c605f15a599c8d950447710293c9d7aa8067b8b7c97e1",
+    "size": 7643
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-claims.py",
+    "sha256": "162d4c72a16633e94fd914037530d493fe9c6b51743983e3bba2da400889a8a5",
+    "size": 9511
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-commercial.py",
+    "sha256": "cb2337767831d6ca346a1908f75aa411ab0303c0c758d429815667092262d975",
+    "size": 9922
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-firmware.py",
+    "sha256": "8e805bb57fef56b7a49f5de91d6d6a077fe67d4357ae29a3fc6f72ab81a3609d",
+    "size": 8461
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-hardware.py",
+    "sha256": "3a0020cb9f729d50b95f4c51719f7770784226d95ffbafa30d5813d635e4d19d",
+    "size": 7716
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-industrial_design.py",
+    "sha256": "73df8e5dcb2b445b69491c69b7713ecffc125981a776473034fcd5a493866778",
+    "size": 6253
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-positioning.py",
+    "sha256": "bbf31e38b316b3fca8b7d50fdf28806c4c8ff0dfedc697f3607139b8c130a666",
+    "size": 8596
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-recovery.py",
+    "sha256": "e236bc782d1e972553880f843a0eed507242e09a69eb8f14fccf599ed0cfa3f0",
+    "size": 7605
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-recovery_policy.py",
+    "sha256": "bd55c4a66a3573aaae73980880bfb0fad3c2786160ea667d8c50331686bde406",
+    "size": 9624
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-seal.py",
+    "sha256": "e825a643a93c0b17912b9b15ab7decf756bcf197221bcbaf94dda3b0dcf31ea1",
+    "size": 11547
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-sequencing.py",
+    "sha256": "77cc338e081155858f738af852398df86974511671c1136de637b5ef29cd27f7",
+    "size": 6479
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-trust_protocol.py",
+    "sha256": "0c6036afd037756aa996fe8f2c6ff2eb7af563518872fb4256b87432469dfc67",
+    "size": 12293
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-validation_kit.py",
+    "sha256": "215b0174f6b866586216d8c9818ff7a1010619f2843da8b2ad3fb8920ff409d6",
+    "size": 6787
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "BRITTLE-REPAIR-CANDIDATES.json",
+    "sha256": "5c9d0dcda6a3556af302167d29f414f7e936da1309c34df6b1a9c32ef572c1db",
+    "size": 2692
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "BUILD-LAW-WRITE-VERIFIED.json",
+    "sha256": "33c7dcb6cee0ae5794690b2f3a4ff5e76f3c4368cc87d1514b9b767ea0bb4715",
+    "size": 2548
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CODENAME-DECISION.json",
+    "sha256": "8b6e72f5a91bd8fc6bd78925fa7eb29858edd5d018e549c33e407f609dda925d",
+    "size": 638
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "GATE-RESULT.txt",
+    "sha256": "c64e5c11c3a001f32d2b6d602b182ca07f55a057601b834ab40fde13622347a2",
+    "size": 120
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-brittleness.py",
+    "sha256": "3cb5d8df005aab7ee8a64a9864a6b341a08c3064c2a47dfb2acf1a0a7cfc0f42",
+    "size": 7965
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-certification.py",
+    "sha256": "58592af24737b3c33b4ac92e80a04c652146266bf132c91347d1e2eca9bb4e9b",
+    "size": 10805
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-claim_ceiling.py",
+    "sha256": "2d59e641b6be15c44c33c198b166e34876de0b32fad9f094e6fbf12611de1337",
+    "size": 8028
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-cockpit.py",
+    "sha256": "77d05bf76a8bab7b38cd33ed73dd801a39f7d95f20f35ccb52c469ea2d420204",
+    "size": 7357
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-commercial.py",
+    "sha256": "0eb1ae566bb284b6330d6506ff5d2b47c3fa4cda558c4ced364f9a36c2241c63",
+    "size": 12915
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-cost.py",
+    "sha256": "f96110a047d45e580d701b67637fb4168b759f30ef81f2399acfb18bd5fcb94a",
+    "size": 5905
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-firmware.py",
+    "sha256": "4c7cad766f5f7aa7ee54b3c5dc9a22245fd40c923eed4f13590554fb1daf081e",
+    "size": 7535
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-hardware.py",
+    "sha256": "9f0ccff54927b1990bf0d5553b8320b1cac96855755610f19c81a7cb1f493985",
+    "size": 19167
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-industrial_design.py",
+    "sha256": "54e4580159f71a798a25d3e48a57b122e8c1ebda8337fac6671126d1382dc9b7",
+    "size": 8923
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-inventions.py",
+    "sha256": "d1f095e02675d769b606b5e8ffe307b4518a68b71aef089b3043cd1048a5cca5",
+    "size": 16154
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-market.py",
+    "sha256": "1827c9f1fadef40cba3474838db9f1585dda6d35500e5b890350653c7ba1e20c",
+    "size": 27108
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-positioning.py",
+    "sha256": "0789dd13eae56702d814d1f692b17834b3c26a206f5926aa14f8a508f5e0fc27",
+    "size": 8656
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-recovery.py",
+    "sha256": "50f2466c898b7128a0af7b9250800c37c97a9b6ffeb835250a01b039128cc125",
+    "size": 7517
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-recovery_policy.py",
+    "sha256": "d2899446d4a7156512d5010766404ef9af44290355e3477c41afe3e3e04e7eb7",
+    "size": 9600
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-seal.py",
+    "sha256": "93dc0d043881bc9fa619fb4df4b6133c1f182f3721c781477d54abc0a0ede797",
+    "size": 11211
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-sequencing.py",
+    "sha256": "ff6275b909c537e6c9b2dfffdddd3b37688e8448c3d1294854f42cbf04ec12e4",
+    "size": 6160
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-trust_protocol.py",
+    "sha256": "4b044ddf4967409f995487036cb7163a05a9afafe4b46c6ed1abae6c4ed582ae",
+    "size": 13475
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-validation_kit.py",
+    "sha256": "7176a08b4ac8ed25abc6a48744dfcd9ccc7710e5d58a79b57ccbf9ba8cb6fbcd",
+    "size": 7078
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "RECOVERY-ADJUDICATION.json",
+    "sha256": "e8a7c1b3f1d31d247c9a200ccae1e3501739edaccadcc58cfa2af3a57b04a61e",
+    "size": 1534
+   },
+   {
+    "kind": "OTHER",
+    "name": "TOOLING-ca_commit.sh",
+    "sha256": "63a8fa332a8584272dacfb6a3b837feee08b6b97d87d8b16ad1610a4041d711a",
+    "size": 1711
+   }
+  ],
+  "entries": [
+   {
+    "kind": "OTHER",
+    "name": "MODULE-cost.py",
+    "sha256": "f96110a047d45e580d701b67637fb4168b759f30ef81f2399acfb18bd5fcb94a",
+    "size": 5905
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-seal.py",
+    "sha256": "93dc0d043881bc9fa619fb4df4b6133c1f182f3721c781477d54abc0a0ede797",
+    "size": 11211
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-hardware.py",
+    "sha256": "3a0020cb9f729d50b95f4c51719f7770784226d95ffbafa30d5813d635e4d19d",
+    "size": 7716
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-firmware.py",
+    "sha256": "4c7cad766f5f7aa7ee54b3c5dc9a22245fd40c923eed4f13590554fb1daf081e",
+    "size": 7535
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-industrial_design.py",
+    "sha256": "73df8e5dcb2b445b69491c69b7713ecffc125981a776473034fcd5a493866778",
+    "size": 6253
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-claims.py",
+    "sha256": "162d4c72a16633e94fd914037530d493fe9c6b51743983e3bba2da400889a8a5",
+    "size": 9511
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "BRITTLE-REPAIR-CANDIDATES.json",
+    "sha256": "5c9d0dcda6a3556af302167d29f414f7e936da1309c34df6b1a9c32ef572c1db",
+    "size": 2692
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-brittleness.py",
+    "sha256": "0c77b6dc8e0bf5a6fb2c605f15a599c8d950447710293c9d7aa8067b8b7c97e1",
+    "size": 7643
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-trust_protocol.py",
+    "sha256": "4b044ddf4967409f995487036cb7163a05a9afafe4b46c6ed1abae6c4ed582ae",
+    "size": 13475
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-market.py",
+    "sha256": "1827c9f1fadef40cba3474838db9f1585dda6d35500e5b890350653c7ba1e20c",
+    "size": 27108
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-commercial.py",
+    "sha256": "cb2337767831d6ca346a1908f75aa411ab0303c0c758d429815667092262d975",
+    "size": 9922
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-validation_kit.py",
+    "sha256": "7176a08b4ac8ed25abc6a48744dfcd9ccc7710e5d58a79b57ccbf9ba8cb6fbcd",
+    "size": 7078
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-recovery_policy.py",
+    "sha256": "bd55c4a66a3573aaae73980880bfb0fad3c2786160ea667d8c50331686bde406",
+    "size": 9624
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-recovery.py",
+    "sha256": "50f2466c898b7128a0af7b9250800c37c97a9b6ffeb835250a01b039128cc125",
+    "size": 7517
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-commercial.py",
+    "sha256": "0eb1ae566bb284b6330d6506ff5d2b47c3fa4cda558c4ced364f9a36c2241c63",
+    "size": 12915
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "GATE-RESULT.txt",
+    "sha256": "c64e5c11c3a001f32d2b6d602b182ca07f55a057601b834ab40fde13622347a2",
+    "size": 120
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-recovery_policy.py",
+    "sha256": "d2899446d4a7156512d5010766404ef9af44290355e3477c41afe3e3e04e7eb7",
+    "size": 9600
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-firmware.py",
+    "sha256": "8e805bb57fef56b7a49f5de91d6d6a077fe67d4357ae29a3fc6f72ab81a3609d",
+    "size": 8461
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-sequencing.py",
+    "sha256": "77cc338e081155858f738af852398df86974511671c1136de637b5ef29cd27f7",
+    "size": 6479
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-industrial_design.py",
+    "sha256": "54e4580159f71a798a25d3e48a57b122e8c1ebda8337fac6671126d1382dc9b7",
+    "size": 8923
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-hardware.py",
+    "sha256": "9f0ccff54927b1990bf0d5553b8320b1cac96855755610f19c81a7cb1f493985",
+    "size": 19167
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-positioning.py",
+    "sha256": "bbf31e38b316b3fca8b7d50fdf28806c4c8ff0dfedc697f3607139b8c130a666",
+    "size": 8596
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-cockpit.py",
+    "sha256": "77d05bf76a8bab7b38cd33ed73dd801a39f7d95f20f35ccb52c469ea2d420204",
+    "size": 7357
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "AUDIT-DELTA-REGISTER.json",
+    "sha256": "37c6862af114813d3dab6a69f2ceb44d3f9cb9aed34798c24182625b38284c5c",
+    "size": 4936
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "BUILD-LAW-WRITE-VERIFIED.json",
+    "sha256": "33c7dcb6cee0ae5794690b2f3a4ff5e76f3c4368cc87d1514b9b767ea0bb4715",
+    "size": 2548
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "00_FINAL_FOUNDER_INDEX.json",
+    "sha256": "4954815086ebf559f494e8116ba0c1af4bda3d79e8e1527848e98eb92d41b077",
+    "size": 6854
+   },
+   {
+    "kind": "OTHER",
+    "name": "TOOLING-ca_commit.sh",
+    "sha256": "63a8fa332a8584272dacfb6a3b837feee08b6b97d87d8b16ad1610a4041d711a",
+    "size": 1711
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-certification.py",
+    "sha256": "58592af24737b3c33b4ac92e80a04c652146266bf132c91347d1e2eca9bb4e9b",
+    "size": 10805
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-validation_kit.py",
+    "sha256": "215b0174f6b866586216d8c9818ff7a1010619f2843da8b2ad3fb8920ff409d6",
+    "size": 6787
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-seal.py",
+    "sha256": "e825a643a93c0b17912b9b15ab7decf756bcf197221bcbaf94dda3b0dcf31ea1",
+    "size": 11547
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-recovery.py",
+    "sha256": "e236bc782d1e972553880f843a0eed507242e09a69eb8f14fccf599ed0cfa3f0",
+    "size": 7605
+   },
+   {
+    "kind": "OTHER",
+    "name": "BATTERY-trust_protocol.py",
+    "sha256": "0c6036afd037756aa996fe8f2c6ff2eb7af563518872fb4256b87432469dfc67",
+    "size": 12293
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-positioning.py",
+    "sha256": "0789dd13eae56702d814d1f692b17834b3c26a206f5926aa14f8a508f5e0fc27",
+    "size": 8656
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "RECOVERY-ADJUDICATION.json",
+    "sha256": "e8a7c1b3f1d31d247c9a200ccae1e3501739edaccadcc58cfa2af3a57b04a61e",
+    "size": 1534
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "CHECKSUMS.sha256",
+    "sha256": "0605c3d66e88c5b0c1cf03d9b2f05da290686fb45693b418ec9f72cc49a1e1f0",
+    "size": 3449
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CODENAME-DECISION.json",
+    "sha256": "8b6e72f5a91bd8fc6bd78925fa7eb29858edd5d018e549c33e407f609dda925d",
+    "size": 638
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-inventions.py",
+    "sha256": "d1f095e02675d769b606b5e8ffe307b4518a68b71aef089b3043cd1048a5cca5",
+    "size": 16154
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-brittleness.py",
+    "sha256": "3cb5d8df005aab7ee8a64a9864a6b341a08c3064c2a47dfb2acf1a0a7cfc0f42",
+    "size": 7965
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-claim_ceiling.py",
+    "sha256": "2d59e641b6be15c44c33c198b166e34876de0b32fad9f094e6fbf12611de1337",
+    "size": 8028
+   },
+   {
+    "kind": "OTHER",
+    "name": "MODULE-sequencing.py",
+    "sha256": "ff6275b909c537e6c9b2dfffdddd3b37688e8448c3d1294854f42cbf04ec12e4",
+    "size": 6160
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {},
+  "sha256": "b4215b8fd7fd8060ff437a7a50729b5c14bad61d5b028e95ffdb6627e6804f94",
+  "sidecars": [
+   {
+    "claimed": "4954815086ebf559f494e8116ba0c1af4bda3d79e8e1527848e98eb92d41b077",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "00_FINAL_FOUNDER_INDEX.json"
+   },
+   {
+    "claimed": "37c6862af114813d3dab6a69f2ceb44d3f9cb9aed34798c24182625b38284c5c",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "AUDIT-DELTA-REGISTER.json"
+   },
+   {
+    "claimed": "0c77b6dc8e0bf5a6fb2c605f15a599c8d950447710293c9d7aa8067b8b7c97e1",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-brittleness.py"
+   },
+   {
+    "claimed": "162d4c72a16633e94fd914037530d493fe9c6b51743983e3bba2da400889a8a5",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-claims.py"
+   },
+   {
+    "claimed": "cb2337767831d6ca346a1908f75aa411ab0303c0c758d429815667092262d975",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-commercial.py"
+   },
+   {
+    "claimed": "8e805bb57fef56b7a49f5de91d6d6a077fe67d4357ae29a3fc6f72ab81a3609d",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-firmware.py"
+   },
+   {
+    "claimed": "3a0020cb9f729d50b95f4c51719f7770784226d95ffbafa30d5813d635e4d19d",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-hardware.py"
+   },
+   {
+    "claimed": "73df8e5dcb2b445b69491c69b7713ecffc125981a776473034fcd5a493866778",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-industrial_design.py"
+   },
+   {
+    "claimed": "bbf31e38b316b3fca8b7d50fdf28806c4c8ff0dfedc697f3607139b8c130a666",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-positioning.py"
+   },
+   {
+    "claimed": "e236bc782d1e972553880f843a0eed507242e09a69eb8f14fccf599ed0cfa3f0",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-recovery.py"
+   },
+   {
+    "claimed": "bd55c4a66a3573aaae73980880bfb0fad3c2786160ea667d8c50331686bde406",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-recovery_policy.py"
+   },
+   {
+    "claimed": "e825a643a93c0b17912b9b15ab7decf756bcf197221bcbaf94dda3b0dcf31ea1",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-seal.py"
+   },
+   {
+    "claimed": "77cc338e081155858f738af852398df86974511671c1136de637b5ef29cd27f7",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-sequencing.py"
+   },
+   {
+    "claimed": "0c6036afd037756aa996fe8f2c6ff2eb7af563518872fb4256b87432469dfc67",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-trust_protocol.py"
+   },
+   {
+    "claimed": "215b0174f6b866586216d8c9818ff7a1010619f2843da8b2ad3fb8920ff409d6",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BATTERY-validation_kit.py"
+   },
+   {
+    "claimed": "5c9d0dcda6a3556af302167d29f414f7e936da1309c34df6b1a9c32ef572c1db",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BRITTLE-REPAIR-CANDIDATES.json"
+   },
+   {
+    "claimed": "33c7dcb6cee0ae5794690b2f3a4ff5e76f3c4368cc87d1514b9b767ea0bb4715",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "BUILD-LAW-WRITE-VERIFIED.json"
+   },
+   {
+    "claimed": "8b6e72f5a91bd8fc6bd78925fa7eb29858edd5d018e549c33e407f609dda925d",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CODENAME-DECISION.json"
+   },
+   {
+    "claimed": "c64e5c11c3a001f32d2b6d602b182ca07f55a057601b834ab40fde13622347a2",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "GATE-RESULT.txt"
+   },
+   {
+    "claimed": "3cb5d8df005aab7ee8a64a9864a6b341a08c3064c2a47dfb2acf1a0a7cfc0f42",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-brittleness.py"
+   },
+   {
+    "claimed": "58592af24737b3c33b4ac92e80a04c652146266bf132c91347d1e2eca9bb4e9b",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-certification.py"
+   },
+   {
+    "claimed": "2d59e641b6be15c44c33c198b166e34876de0b32fad9f094e6fbf12611de1337",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-claim_ceiling.py"
+   },
+   {
+    "claimed": "77d05bf76a8bab7b38cd33ed73dd801a39f7d95f20f35ccb52c469ea2d420204",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-cockpit.py"
+   },
+   {
+    "claimed": "0eb1ae566bb284b6330d6506ff5d2b47c3fa4cda558c4ced364f9a36c2241c63",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-commercial.py"
+   },
+   {
+    "claimed": "f96110a047d45e580d701b67637fb4168b759f30ef81f2399acfb18bd5fcb94a",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-cost.py"
+   },
+   {
+    "claimed": "4c7cad766f5f7aa7ee54b3c5dc9a22245fd40c923eed4f13590554fb1daf081e",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-firmware.py"
+   },
+   {
+    "claimed": "9f0ccff54927b1990bf0d5553b8320b1cac96855755610f19c81a7cb1f493985",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-hardware.py"
+   },
+   {
+    "claimed": "54e4580159f71a798a25d3e48a57b122e8c1ebda8337fac6671126d1382dc9b7",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-industrial_design.py"
+   },
+   {
+    "claimed": "d1f095e02675d769b606b5e8ffe307b4518a68b71aef089b3043cd1048a5cca5",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-inventions.py"
+   },
+   {
+    "claimed": "1827c9f1fadef40cba3474838db9f1585dda6d35500e5b890350653c7ba1e20c",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-market.py"
+   },
+   {
+    "claimed": "0789dd13eae56702d814d1f692b17834b3c26a206f5926aa14f8a508f5e0fc27",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-positioning.py"
+   },
+   {
+    "claimed": "50f2466c898b7128a0af7b9250800c37c97a9b6ffeb835250a01b039128cc125",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-recovery.py"
+   },
+   {
+    "claimed": "d2899446d4a7156512d5010766404ef9af44290355e3477c41afe3e3e04e7eb7",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-recovery_policy.py"
+   },
+   {
+    "claimed": "93dc0d043881bc9fa619fb4df4b6133c1f182f3721c781477d54abc0a0ede797",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-seal.py"
+   },
+   {
+    "claimed": "ff6275b909c537e6c9b2dfffdddd3b37688e8448c3d1294854f42cbf04ec12e4",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-sequencing.py"
+   },
+   {
+    "claimed": "4b044ddf4967409f995487036cb7163a05a9afafe4b46c6ed1abae6c4ed582ae",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-trust_protocol.py"
+   },
+   {
+    "claimed": "7176a08b4ac8ed25abc6a48744dfcd9ccc7710e5d58a79b57ccbf9ba8cb6fbcd",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "MODULE-validation_kit.py"
+   },
+   {
+    "claimed": "e8a7c1b3f1d31d247c9a200ccae1e3501739edaccadcc58cfa2af3a57b04a61e",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "RECOVERY-ADJUDICATION.json"
+   },
+   {
+    "claimed": "63a8fa332a8584272dacfb6a3b837feee08b6b97d87d8b16ad1610a4041d711a",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "TOOLING-ca_commit.sh"
+   }
+  ],
+  "size": 139062,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-FINAL.zip",
+ "sha256": "b4215b8fd7fd8060ff437a7a50729b5c14bad61d5b028e95ffdb6627e6804f94",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

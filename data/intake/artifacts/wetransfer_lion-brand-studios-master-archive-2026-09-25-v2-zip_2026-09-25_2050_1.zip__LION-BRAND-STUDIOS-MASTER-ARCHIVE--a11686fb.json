@@ -1,0 +1,518 @@
+{
+ "artifact": "41cf5fb1b76fd52e47ec5328baa858f52c9e9f0e729a648eaf98c4bac9257c30.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-al-camp.txt",
+    "sha256": "0c3455d5733176f9b8043e8181075d70a7bad1f29c2f759bc9e0201d26a3ff14",
+    "size": 1062
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-cc-camp.txt",
+    "sha256": "3e2ec18ba20452af289505faa28685820c8879fb013c7d8b4c0a543d587aa22c",
+    "size": 1222
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-cn-camp.txt",
+    "sha256": "4cf226ebf550b24f01c39631125126ab89b2ff8aba3fd13befef1a6bbf57f8e4",
+    "size": 1292
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-co-camp.txt",
+    "sha256": "2bb4f0eb5f347da9967a47c93448561d1fa6af9a2b1bc7c6523d7269f6cd0f62",
+    "size": 1389
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-dg-camp.txt",
+    "sha256": "796c67ab6b106c027c061fb2b370d50a26f74c775009bf3b6b0d6dce1e88efca",
+    "size": 874
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ec-camp.txt",
+    "sha256": "fd6a878d88d845731d3eb5ab47dd609e082fdd7827540cc507c5c21c5cdfd7b9",
+    "size": 866
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ga-camp.txt",
+    "sha256": "75d1891c75034a3ec8b6c6de0cdcd88eb02d898d1d32130229f165d973608830",
+    "size": 1224
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-me-camp.txt",
+    "sha256": "07203c8d7879e66cc7d9399ca26e2523010571573ebe5398c60d4d964311735c",
+    "size": 1012
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-or-camp.txt",
+    "sha256": "7f3b7c4e17f949d97df37450ec1e01d8c99ecd34f782bf7240e2e9d9c0d42e83",
+    "size": 1583
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COGNITIVE-CONSTELLATION-01-DIRECTIVE.txt",
+    "sha256": "885076c5b992004aeeba85354fdb15d16575cff170d433208b407729e7f9423b",
+    "size": 23216
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CONSTELLATION-0-CENSUS.json",
+    "sha256": "1c07ca2ab84e4db9a30df8ef2026ae81e449cde7e96d6c758419dd5c77e83dbf",
+    "size": 6481
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CONSTELLATION-REVIEW-MANIFEST.json",
+    "sha256": "2b7a0e5d3ae4ee6ea1385bf7f777d77e72d078acb934df572b40065554a1f099",
+    "size": 8431
+   },
+   {
+    "kind": "OTHER",
+    "name": "ENGINE-control_contradiction.py",
+    "sha256": "383c56076a3cd3b56ba86347c288107d75a768f2910c7327613e4019f90adc18",
+    "size": 10387
+   },
+   {
+    "kind": "OTHER",
+    "name": "ENGINE-gap_attribution.py",
+    "sha256": "4fbdd76ff2049af5fe751906f75f012217b9902ccfd0044d5bec695136c6983e",
+    "size": 9823
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "GATE-RESULT.txt",
+    "sha256": "bfcd3aa1d819121246273dc623cc16ad5c278f57a11edec450893d62f8cad930",
+    "size": 100
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-alchemy.py",
+    "sha256": "9934e47a3878f40f575dd3545618e5d24c7e71723806e38a4eee51b5a01a1465",
+    "size": 6569
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-council.py",
+    "sha256": "a771eb522e93bf8aeeb70ad054041fdeeccb1dd3efd5be449fe70fbe5b1bb548",
+    "size": 8228
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-degradation.py",
+    "sha256": "9165664d93e61b204ec6d41ddfd47c7937e9a1026f95ebf74ce1948b821a8de2",
+    "size": 5093
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-economy.py",
+    "sha256": "b59aa4181ae585c87c80ba4b43f26f34649050da8cf4dc62971685ecd64bed51",
+    "size": 7907
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-meta_evidence.py",
+    "sha256": "a189fc5faaafc981727fd9d9f603c3379ba6c887dadbb52851580c602b0d9540",
+    "size": 7823
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-orchestra.py",
+    "sha256": "88db6e3c8adb85e4e07f250fc28fbd944b2e604b20e534a0908ad6710587beaa",
+    "size": 12276
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-registry.py",
+    "sha256": "1a9a5eba5f581f1b926d02b00709c2df775b72491e160cdcc29c1aeb0c9af8e4",
+    "size": 7578
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PROGRAMME-REGISTER.json",
+    "sha256": "a546f4f2302df3dadc2768cb59d78d8cbaa736334e6ccf7f7dc372c4a75fcc0e",
+    "size": 125383
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "TWO-HOP-RECOVERY.txt",
+    "sha256": "a15a4c3ec100fe83e9de831df2d4692961ee3c06e31ee6d83138b80e78a20462",
+    "size": 749
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-OWNERSHIP.json",
+    "sha256": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "size": 4766
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-cn-camp.txt",
+    "sha256": "4cf226ebf550b24f01c39631125126ab89b2ff8aba3fd13befef1a6bbf57f8e4",
+    "size": 1292
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-council.py",
+    "sha256": "a771eb522e93bf8aeeb70ad054041fdeeccb1dd3efd5be449fe70fbe5b1bb548",
+    "size": 8228
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-alchemy.py",
+    "sha256": "9934e47a3878f40f575dd3545618e5d24c7e71723806e38a4eee51b5a01a1465",
+    "size": 6569
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PROGRAMME-REGISTER.json",
+    "sha256": "a546f4f2302df3dadc2768cb59d78d8cbaa736334e6ccf7f7dc372c4a75fcc0e",
+    "size": 125383
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-economy.py",
+    "sha256": "b59aa4181ae585c87c80ba4b43f26f34649050da8cf4dc62971685ecd64bed51",
+    "size": 7907
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CONSTELLATION-REVIEW-MANIFEST.json",
+    "sha256": "2b7a0e5d3ae4ee6ea1385bf7f777d77e72d078acb934df572b40065554a1f099",
+    "size": 8431
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "GATE-RESULT.txt",
+    "sha256": "bfcd3aa1d819121246273dc623cc16ad5c278f57a11edec450893d62f8cad930",
+    "size": 100
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-al-camp.txt",
+    "sha256": "0c3455d5733176f9b8043e8181075d70a7bad1f29c2f759bc9e0201d26a3ff14",
+    "size": 1062
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ec-camp.txt",
+    "sha256": "fd6a878d88d845731d3eb5ab47dd609e082fdd7827540cc507c5c21c5cdfd7b9",
+    "size": 866
+   },
+   {
+    "kind": "OTHER",
+    "name": "ENGINE-gap_attribution.py",
+    "sha256": "4fbdd76ff2049af5fe751906f75f012217b9902ccfd0044d5bec695136c6983e",
+    "size": 9823
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-registry.py",
+    "sha256": "1a9a5eba5f581f1b926d02b00709c2df775b72491e160cdcc29c1aeb0c9af8e4",
+    "size": 7578
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-dg-camp.txt",
+    "sha256": "796c67ab6b106c027c061fb2b370d50a26f74c775009bf3b6b0d6dce1e88efca",
+    "size": 874
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CONSTELLATION-0-CENSUS.json",
+    "sha256": "1c07ca2ab84e4db9a30df8ef2026ae81e449cde7e96d6c758419dd5c77e83dbf",
+    "size": 6481
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-orchestra.py",
+    "sha256": "88db6e3c8adb85e4e07f250fc28fbd944b2e604b20e534a0908ad6710587beaa",
+    "size": 12276
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-meta_evidence.py",
+    "sha256": "a189fc5faaafc981727fd9d9f603c3379ba6c887dadbb52851580c602b0d9540",
+    "size": 7823
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-OWNERSHIP.json",
+    "sha256": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "size": 4766
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-me-camp.txt",
+    "sha256": "07203c8d7879e66cc7d9399ca26e2523010571573ebe5398c60d4d964311735c",
+    "size": 1012
+   },
+   {
+    "kind": "OTHER",
+    "name": "PLANE-degradation.py",
+    "sha256": "9165664d93e61b204ec6d41ddfd47c7937e9a1026f95ebf74ce1948b821a8de2",
+    "size": 5093
+   },
+   {
+    "kind": "OTHER",
+    "name": "ENGINE-control_contradiction.py",
+    "sha256": "383c56076a3cd3b56ba86347c288107d75a768f2910c7327613e4019f90adc18",
+    "size": 10387
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-co-camp.txt",
+    "sha256": "2bb4f0eb5f347da9967a47c93448561d1fa6af9a2b1bc7c6523d7269f6cd0f62",
+    "size": 1389
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "CHECKSUMS.sha256",
+    "sha256": "c9effb2e4a64798e7d9db46eee14e3d1414586c77f1b8a750415efd0a59160c4",
+    "size": 2216
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COGNITIVE-CONSTELLATION-01-DIRECTIVE.txt",
+    "sha256": "885076c5b992004aeeba85354fdb15d16575cff170d433208b407729e7f9423b",
+    "size": 23216
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-or-camp.txt",
+    "sha256": "7f3b7c4e17f949d97df37450ec1e01d8c99ecd34f782bf7240e2e9d9c0d42e83",
+    "size": 1583
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ga-camp.txt",
+    "sha256": "75d1891c75034a3ec8b6c6de0cdcd88eb02d898d1d32130229f165d973608830",
+    "size": 1224
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-cc-camp.txt",
+    "sha256": "3e2ec18ba20452af289505faa28685820c8879fb013c7d8b4c0a543d587aa22c",
+    "size": 1222
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "TWO-HOP-RECOVERY.txt",
+    "sha256": "a15a4c3ec100fe83e9de831df2d4692961ee3c06e31ee6d83138b80e78a20462",
+    "size": 749
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {},
+  "sha256": "41cf5fb1b76fd52e47ec5328baa858f52c9e9f0e729a648eaf98c4bac9257c30",
+  "sidecars": [
+   {
+    "claimed": "0c3455d5733176f9b8043e8181075d70a7bad1f29c2f759bc9e0201d26a3ff14",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-al-camp.txt"
+   },
+   {
+    "claimed": "3e2ec18ba20452af289505faa28685820c8879fb013c7d8b4c0a543d587aa22c",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-cc-camp.txt"
+   },
+   {
+    "claimed": "4cf226ebf550b24f01c39631125126ab89b2ff8aba3fd13befef1a6bbf57f8e4",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-cn-camp.txt"
+   },
+   {
+    "claimed": "2bb4f0eb5f347da9967a47c93448561d1fa6af9a2b1bc7c6523d7269f6cd0f62",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-co-camp.txt"
+   },
+   {
+    "claimed": "796c67ab6b106c027c061fb2b370d50a26f74c775009bf3b6b0d6dce1e88efca",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-dg-camp.txt"
+   },
+   {
+    "claimed": "fd6a878d88d845731d3eb5ab47dd609e082fdd7827540cc507c5c21c5cdfd7b9",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-ec-camp.txt"
+   },
+   {
+    "claimed": "75d1891c75034a3ec8b6c6de0cdcd88eb02d898d1d32130229f165d973608830",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-ga-camp.txt"
+   },
+   {
+    "claimed": "07203c8d7879e66cc7d9399ca26e2523010571573ebe5398c60d4d964311735c",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-me-camp.txt"
+   },
+   {
+    "claimed": "7f3b7c4e17f949d97df37450ec1e01d8c99ecd34f782bf7240e2e9d9c0d42e83",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-or-camp.txt"
+   },
+   {
+    "claimed": "885076c5b992004aeeba85354fdb15d16575cff170d433208b407729e7f9423b",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "COGNITIVE-CONSTELLATION-01-DIRECTIVE.txt"
+   },
+   {
+    "claimed": "1c07ca2ab84e4db9a30df8ef2026ae81e449cde7e96d6c758419dd5c77e83dbf",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CONSTELLATION-0-CENSUS.json"
+   },
+   {
+    "claimed": "2b7a0e5d3ae4ee6ea1385bf7f777d77e72d078acb934df572b40065554a1f099",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CONSTELLATION-REVIEW-MANIFEST.json"
+   },
+   {
+    "claimed": "383c56076a3cd3b56ba86347c288107d75a768f2910c7327613e4019f90adc18",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "ENGINE-control_contradiction.py"
+   },
+   {
+    "claimed": "4fbdd76ff2049af5fe751906f75f012217b9902ccfd0044d5bec695136c6983e",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "ENGINE-gap_attribution.py"
+   },
+   {
+    "claimed": "bfcd3aa1d819121246273dc623cc16ad5c278f57a11edec450893d62f8cad930",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "GATE-RESULT.txt"
+   },
+   {
+    "claimed": "9934e47a3878f40f575dd3545618e5d24c7e71723806e38a4eee51b5a01a1465",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PLANE-alchemy.py"
+   },
+   {
+    "claimed": "a771eb522e93bf8aeeb70ad054041fdeeccb1dd3efd5be449fe70fbe5b1bb548",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PLANE-council.py"
+   },
+   {
+    "claimed": "9165664d93e61b204ec6d41ddfd47c7937e9a1026f95ebf74ce1948b821a8de2",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PLANE-degradation.py"
+   },
+   {
+    "claimed": "b59aa4181ae585c87c80ba4b43f26f34649050da8cf4dc62971685ecd64bed51",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PLANE-economy.py"
+   },
+   {
+    "claimed": "a189fc5faaafc981727fd9d9f603c3379ba6c887dadbb52851580c602b0d9540",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PLANE-meta_evidence.py"
+   },
+   {
+    "claimed": "88db6e3c8adb85e4e07f250fc28fbd944b2e604b20e534a0908ad6710587beaa",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PLANE-orchestra.py"
+   },
+   {
+    "claimed": "1a9a5eba5f581f1b926d02b00709c2df775b72491e160cdcc29c1aeb0c9af8e4",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PLANE-registry.py"
+   },
+   {
+    "claimed": "a546f4f2302df3dadc2768cb59d78d8cbaa736334e6ccf7f7dc372c4a75fcc0e",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PROGRAMME-REGISTER.json"
+   },
+   {
+    "claimed": "a15a4c3ec100fe83e9de831df2d4692961ee3c06e31ee6d83138b80e78a20462",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "TWO-HOP-RECOVERY.txt"
+   },
+   {
+    "claimed": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "WRITER-OWNERSHIP.json"
+   }
+  ],
+  "size": 94862,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-COGNITIVE-CONSTELLATION-01-HANDOFF.zip",
+ "sha256": "41cf5fb1b76fd52e47ec5328baa858f52c9e9f0e729a648eaf98c4bac9257c30",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

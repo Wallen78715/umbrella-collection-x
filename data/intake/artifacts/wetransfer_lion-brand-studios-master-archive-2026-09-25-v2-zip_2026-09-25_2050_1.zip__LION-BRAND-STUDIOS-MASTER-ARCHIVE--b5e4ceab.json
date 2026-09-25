@@ -1,0 +1,1536 @@
+{
+ "artifact": "00d30afa3e5337be53503be227dfcad2cef32563149d89442282e3f939c3b6c5.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/00-START-HERE.md",
+    "sha256": "a177ac6d4e5432170e3f45e9f8f37700e7014bbcaf5d2ff29538d1a1a090de32",
+    "size": 1763
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/WBC-MEGA-002-INDEPENDENT-AUDIT-REPORT.md",
+    "sha256": "f9d22a913d37fa75b13e9e6d7bc79c40f7942682989ef2f4d7056c398c3d2f03",
+    "size": 8697
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/README-BUILDER-EVIDENCE.txt",
+    "sha256": "b8f55133ff58185e1a8a9ea12de5cd37df3d9510f339f8d1ad784976868d0efb",
+    "size": 385
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-ARCHITECTURE-LOCK.json",
+    "sha256": "7adc3dfe94bf49f14afdec1e293de5d1bcb5c45ee593c7eed1192dc6e29954d9",
+    "size": 10974
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-BASELINE.json",
+    "sha256": "af74014668740c9a9ac988273f61aa9a800b0f2ad518419784f608672b65ef4b",
+    "size": 2563
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-CAPABILITY-CLAIM-MATRIX.json",
+    "sha256": "6614594c8fd82718c594d12ee54871d8d5f5d595e94444f24c1d160b1e30c0e1",
+    "size": 4457
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-EVIDENCE-MANIFEST.json",
+    "sha256": "41ce8e08ebbfee70086bb03a4e9e0fdfc16457410932b460ab473acf83887291",
+    "size": 13623
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-MUTATION-CENSUS.json",
+    "sha256": "a4edbbf18af3e2983bf59ae942e61ccf77afa8e9da7502a7dd79f636418c1a93",
+    "size": 291
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-PROGRAMME-CHECKPOINT.json",
+    "sha256": "783807067ebb41a67b6274c4cf8e962a9c215669e1d2e30d4ef1692b93ffd918",
+    "size": 2658
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc01-transit-mutants.json",
+    "sha256": "3b77bf246182431b8563543ed8c55ffc557458511a07ef06247988577aebd250",
+    "size": 4143
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc01-transit.json",
+    "sha256": "d80d0d026b230de4eb7864af1992b8ea4c89607eef76b8b58d4410efe2fc466c",
+    "size": 774
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc02-policy-vault-mutants.json",
+    "sha256": "3c5da3f77355ba825a0ec6c90b323bbfc3c5a24dc2df6b302c844c55fd4cc7c6",
+    "size": 7008
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc02-policy-vault.json",
+    "sha256": "5c72dcaa6fed3444d23ba5fdde8bade9648b6331fcab789f7b372dfbe9745624",
+    "size": 1030
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc03-recorder-mutants.json",
+    "sha256": "b81e08a171554b3c390ba02e718afcf12f1a1dbef09211964184e6e48a062a9e",
+    "size": 7054
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc03-recorder.json",
+    "sha256": "baf17f4d41f9d47d1f435a9fcdb8ff4b683e89cd6a1203b44956980335fc3813",
+    "size": 1250
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc04-reconstruct-mutants.json",
+    "sha256": "68fd6da9922b6a8f8f2700aa404d43f9719a894d18cf2de2a1c41a3e13176d73",
+    "size": 6445
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc04-reconstruct.json",
+    "sha256": "2a079fe81c268a862a2c3233709d54a467e286652b1403f2e060288be84d268e",
+    "size": 996
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc05-blast-mutants.json",
+    "sha256": "b944929051cbb16421c2f5ffce68610c72ac3dd101ee4f6eb4cfc2f373288907",
+    "size": 6884
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc05-blast.json",
+    "sha256": "817863a2d1823941ab01a9aeed29942be807d5778078a9c1bb1616a341955270",
+    "size": 1175
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc06-anchor-mutants.json",
+    "sha256": "138adbc9099943042570a8923c73d1ec7066a02f9e4fbe531d539a014a29480c",
+    "size": 4815
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc06-anchor.json",
+    "sha256": "3f4d45993620ff786a7547ea70abb9c475dd4a6374d040af2064d82ca3c0aba5",
+    "size": 731
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc07-retest-mutants.json",
+    "sha256": "fa22242125c6139ec7471f9fdde49c3ce887cc33c0065f0dc0339f65ce4ed8b1",
+    "size": 8676
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc07-retest.json",
+    "sha256": "2cbc88873ed3f590c63a6d151be5b39483ae4249654f2d7de7fd24a9d1327b6c",
+    "size": 1694
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc08-meta-gate.json",
+    "sha256": "fa2b5093a4f94c54279e83c61c429ea97380133d01be3013499dee102d2147d0",
+    "size": 901
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc08-meta-mutants.json",
+    "sha256": "351741425cc789312038b4100f8bd90c0e49540acbeaefa6a13b33f42bfb503c",
+    "size": 986
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc09-flake-gate.json",
+    "sha256": "c7fe38a42e40dce71ad420e89e17ff29e2439394ecf70344573e1e2a6f3dab18",
+    "size": 1983
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc09-meta-mutants.json",
+    "sha256": "467c151d056e3a8224cae17d768088a1b2fba02eb7f63109b3cd733d993fc1e3",
+    "size": 839
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc10-providers-mutants.json",
+    "sha256": "a1388110181dcbaa55144a1697910ddb4686e53a39e19270edf0e9b285af6d3d",
+    "size": 5683
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc10-providers.json",
+    "sha256": "cb80974dd43788a0d4e7cdebecd1fd14fbefb7a3eabbcd8a38f91c297f3d743e",
+    "size": 735
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc11-envelope-mutants.json",
+    "sha256": "6b1f93fc13d7f872fe6603840d62d147720bcca228710e9b984c7f0ae15805c8",
+    "size": 6089
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc11-envelope.json",
+    "sha256": "f7a0acec81c807a98a3b3bad5a14f75f6c7b57c722a81cb7fcc3283f715340ae",
+    "size": 734
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc12-witness-mutants.json",
+    "sha256": "731739e82ccffaae432c94c8ba1b9da2877b249a1d80819d6ba4f3d843797bc8",
+    "size": 6068
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc12-witness.json",
+    "sha256": "f5eb42bbc8831b81b430cb980f75fd54c2d0aa8d6f3a9f8a1ee6f3d9c932e27d",
+    "size": 733
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc13-isolation-mutants.json",
+    "sha256": "99f16da1b769fa84f827848b2e49bfbb30759cb68543c44647a61fff62b9ca4c",
+    "size": 5236
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc13-isolation.json",
+    "sha256": "25b408ec70224ce57b9ee8e44659181f8f75c76232eba476f25ecf2a5f09bf1e",
+    "size": 735
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc14-nomansland-mutants.json",
+    "sha256": "03c3e9b0a949722d4d8f102886e1c7034face0c74b7a5ed9517002e968e8a434",
+    "size": 5668
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc14-nomansland.json",
+    "sha256": "2d8462638f7bb276f089f90a8fd4b9a9268098aa372279ad8f840bef93ba4396",
+    "size": 693
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc15-sentinel-mutants.json",
+    "sha256": "84b3eeae17a71bad13de6f566a8e09bdca97fbf34cc1a0d9fd1e0eaa9d373b70",
+    "size": 6064
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc15-sentinel.json",
+    "sha256": "e01650bd9fedc0fbf5f5be792b5e8402a65d8bd3905ce13c859d45c91663f0a5",
+    "size": 777
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc16-firewall-mutants.json",
+    "sha256": "884c19acbd76e2b37a6f4c5ced8294992d46dd2d9297c6147b1a584354c8c2cd",
+    "size": 6081
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc16-firewall.json",
+    "sha256": "2be5552e298f791e81e42e27d557b611381f762fe0d402e3dc501bc2e345641c",
+    "size": 778
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc17-minprivilege-mutants.json",
+    "sha256": "d7b4dc5a331f0fa700ed0bf6bd88b452b708771ac1a8cad349e7b56032b9550c",
+    "size": 6121
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc17-minprivilege.json",
+    "sha256": "cf3f157af1c04cb0b188a5baaadd24eff76000cbd1896855bde5d9b769369648",
+    "size": 782
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc18-egress-mutants.json",
+    "sha256": "cd56901475d3d1b7932b31fbe7ff667874ea34f7a3662d54a64b6b894b5cfbbd",
+    "size": 6034
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc18-egress.json",
+    "sha256": "fdf40a5def992dbd8543304af834fe1b031439d6ac4f49b48dd90f1162d12204",
+    "size": 819
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc19-lockdown-mutants.json",
+    "sha256": "0d3530248fbee1bb150edf0bf6677425618c252766a2d3b00baff3903cfb8c33",
+    "size": 6046
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc19-lockdown.json",
+    "sha256": "7cccb77d01e3f8373f5e286d8367091ae89b8f8e2e673d8715e2c7590fe0ae60",
+    "size": 734
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc20-twin-mutants.json",
+    "sha256": "fe2196c295486cce99a3e75682d506dc55e98c56e1a4a980df1605b4a1c897ea",
+    "size": 6018
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc20-twin.json",
+    "sha256": "f4fe25f9f6d8c3ed56b7fb874a0cbaa3cb36e14f27cd2f7f271a49bccb70554c",
+    "size": 730
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc21-closure.json",
+    "sha256": "820a1d2a610663f6e784c5aeae18968d9c8d6b4b1775cbe391d6735d1659cccc",
+    "size": 627
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk01-kernel-mutants.json",
+    "sha256": "04528b690a13cac89586e3872907719ea9e8e9e2460d8b797ff7c1b107b5b7c3",
+    "size": 8296
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk01-kernel.json",
+    "sha256": "1da71b438c97db7372509bd625fab0d3cf2c7c1562cb66a514ca19277462b155",
+    "size": 1123
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk02-ceiling-mutants.json",
+    "sha256": "abf7d4c71a189dea3907762381f045373af5d5294f4e985c1b95838e53c3300b",
+    "size": 6023
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk02-ceiling.json",
+    "sha256": "ff0b235ef56246fb3e308a4ce9b8c6ae1ceffc22f09f186fd64cef2818cb3035",
+    "size": 908
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk03-control-mutants.json",
+    "sha256": "8e335236a5e63d23d570ab0c7110ef1c5e481c137ac331213bb66b95086b0e78",
+    "size": 7006
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk03-control.json",
+    "sha256": "71176f61c58eb6799f68153005cbf9cfaee95be1b3d92a66b731ad4f22295cb3",
+    "size": 952
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk04-mediation-mutants.json",
+    "sha256": "2e014ed57415053e644f6529768d0a590c428b4b244895f59f1656998485f459",
+    "size": 5751
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk04-mediation.json",
+    "sha256": "b4270c08535b45ea0153874c67b88994de2b67bb875a31689591308ad47f4940",
+    "size": 822
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk05-evidence-mutants.json",
+    "sha256": "b5e5fb4219088328e72f6364df66e2c17ae268f89de8590df88caa520d3c7006",
+    "size": 7030
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk05-evidence.json",
+    "sha256": "cdefcbddfabfb75e1725ade3d681a16dbb3e088123701d9e94ce9b56f490ea19",
+    "size": 821
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk06-silence-mutants.json",
+    "sha256": "94606d76b3781c45f5bef551c7e5660cea06c16f58dd6f6fb83d535a782eac9b",
+    "size": 5340
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk06-silence.json",
+    "sha256": "b8f969a32077ee8303ef544b3889ed1a6d40b85268c5065a7ce5c748187dd943",
+    "size": 734
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk07-decisionpath-mutants.json",
+    "sha256": "f04dff4d3d0ae4d021ac6bbb1b6a58a9d2ea68c60750ce5e2a3eb338c8338daf",
+    "size": 8259
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk07-decisionpath.json",
+    "sha256": "f8d1327036da450a229a0ab3e34ccbb95c130a753a8c8a5a4db5dc078df4327b",
+    "size": 998
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk08-transformation-mutants.json",
+    "sha256": "b87b40b95704f7cbeac5f436be2b40943f9bc712710d5d1bbd71750541d679dc",
+    "size": 6177
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk08-transformation.json",
+    "sha256": "0851113a64ad72bc9e438aec6fa39de043b1903c2e7246444462d17518982747",
+    "size": 870
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk09-coverage-mutants.json",
+    "sha256": "dd5d7cf4702aa153182110d299b31eb01fb64fca801f3f18b66a9cc6d26a39ff",
+    "size": 6513
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk09-coverage.json",
+    "sha256": "9ad4d1cb5dbe8f4964776efba29722be0394c67868d1fdd37335d3c68b8a5a96",
+    "size": 907
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk10-stripping-mutants.json",
+    "sha256": "fbad274c55909adc18ea7bd199f085dd6fb14d3c969e38c90906a1a7a3b7cfe4",
+    "size": 8224
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk10-stripping.json",
+    "sha256": "fcff667515263b2067dc9da5f6d758f9edd9d3b25c39047496d90c46e1578a20",
+    "size": 1038
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk11-humanboundary-mutants.json",
+    "sha256": "f9423b6098dd276523d7234e244e3a58f8b3d937597cc0fb9843ec4ecd505eb9",
+    "size": 6131
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk11-humanboundary.json",
+    "sha256": "6696e3cd4ac9a406753afc5223608bbfea3ef0bce6d33999c7d4d483675a961f",
+    "size": 826
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk12-escalation-mutants.json",
+    "sha256": "9f7dc16da244e8a7619a32f6c593deebb9b63caf5f317e1b2a3ad420c04db20f",
+    "size": 6473
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk12-escalation.json",
+    "sha256": "e28a7ab8f093efdddb085331295298e5b483173919e785cb480103ac76e5391c",
+    "size": 780
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk13-deferral-mutants.json",
+    "sha256": "b99f5ba2659eb460f28906bd810a659e37a307e0073ce73ac01caf30ae7e438d",
+    "size": 6987
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk13-deferral.json",
+    "sha256": "fcdc2902ea6be38346d2d39a8975206e47780475dbda0a8f0fca93cf24eed0bd",
+    "size": 1080
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk14-floor-mutants.json",
+    "sha256": "a864903e796e7c7f42eb223bbca18c25740bb46a029e46fd26cd50bf0cc97f26",
+    "size": 5304
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk14-floor.json",
+    "sha256": "c6576fcb8971906569b9fae85f2f3c735820dd1af3e901d35657d9a680de5b8d",
+    "size": 775
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk15-simplification-mutants.json",
+    "sha256": "e0891d458a3e92aab3caad6a2d60534caffee2d81d130314a8d33a2a1aca7bad",
+    "size": 5685
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk15-simplification.json",
+    "sha256": "2096eaf1d6644cf1ac4a40994afab2fb65dba398c02879cd77e8198787ce4404",
+    "size": 698
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk16-adaptation-mutants.json",
+    "sha256": "e95b96f7afc50818da25f771aed3005c7272e1552c3fa48c95a4bc3397b9ec5b",
+    "size": 6899
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk16-adaptation.json",
+    "sha256": "310ddb5c21e739b9b1a2d17b7fb32aee15b0288b8ae9e91383bb2b75ec8a38e3",
+    "size": 781
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk17-delegation-mutants.json",
+    "sha256": "f9c61242971fa600911b91967fde69171b296fbe751bc58c08c8c1da642daf57",
+    "size": 6605
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk17-delegation.json",
+    "sha256": "1d58557e939ad4ccb158a7b762e000961a2bd7ae7923fa1987245626c30f3043",
+    "size": 737
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk18-chain-mutants.json",
+    "sha256": "a1a42cba73df08967921ca61140aadb01b88807c4d7181e656861fce6faf86fa",
+    "size": 7352
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk18-chain.json",
+    "sha256": "51d363ec312be7dbf08e28448cbedf9663a00896724eeeb52b556e504ea66cc6",
+    "size": 775
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk19-census-mutants.json",
+    "sha256": "f5f8e8570e8c71bb26d217773616307f51e60996464b080180f499f651ce83cc",
+    "size": 3114
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk19-census.json",
+    "sha256": "8bd9503c342433db9c9c03331098ee38ac7c444494260b324be9fde518343d95",
+    "size": 517
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk20-profile-mutants.json",
+    "sha256": "4d9e09cc3c91b0cd4c72a9ccc8b3ea394aa2d5f2c0041ef741b572650bdb1aed",
+    "size": 5623
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk20-profile.json",
+    "sha256": "9aec2350296dee0a27936f59f30dc10788a4d567fea2302d2b89d135653d0adf",
+    "size": 648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk21-bounds-mutants.json",
+    "sha256": "adee7d7ad2ba71569e619ac3871b026879c1028356e12c4c6dd3b56a237e63ec",
+    "size": 5722
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk21-bounds.json",
+    "sha256": "bba3c5df50d8a77ff9953cae7d4dbda395754701fb4ec2bcf6cdac2895a63145",
+    "size": 647
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk22-protection-mutants.json",
+    "sha256": "35f135f1d8794f7b52a3549b219decdbeffb23b3c757791482cbdb9eeb7b4011",
+    "size": 6173
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk22-protection.json",
+    "sha256": "86d0629271d116c37734d394731ff66ad5ee0d386493885cb9fe83142c7a0cdc",
+    "size": 737
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk23-labels-mutants.json",
+    "sha256": "8e8b238ba94a67f6738536919e991697f29d5ba4602fad1f5cd84583940dd18c",
+    "size": 4902
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk23-labels.json",
+    "sha256": "2a1575a0fa3da2939e54e667d30d1397e0dd381dbdb2a37dacce5cc759f9b204",
+    "size": 648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk24-interaction-mutants.json",
+    "sha256": "76cdbeeabb8fcf0b2bc0f2d6b579e1e627853a2861ff7a6146a23c3583472775",
+    "size": 4536
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk24-interaction.json",
+    "sha256": "afdc453eb718fb2e5e63fd8b2a8a5310e8819283e15e7f828d4dda9638b0e491",
+    "size": 610
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/failure-register.json",
+    "sha256": "3ff10733cc615c12f04671ae4728236cfc028ff4a534123370fc6a56c7c570ca",
+    "size": 10275
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/061-external-dependency-contracts.md",
+    "sha256": "8040b66a2fafdaeb18c9abf7cfb5c3e65ae231204cce20e835a33775091b95df",
+    "size": 12278
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/098-independent-audit-handoff.md",
+    "sha256": "d53348d1d211be946a2efd119016eeeca6821d3ada92bc28e30f2e87319faae7",
+    "size": 7585
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/D4a-external-dependency-study.md",
+    "sha256": "9fbc8c6f624b9cad1291b0483e95be713eaf8a60b3b82d469ebf89e4794702c2",
+    "size": 8124
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/SHA256SUMS-WBC-MEGA-002-AUDIT-PACKAGE.txt",
+    "sha256": "568632cd01fbf5572f6d43c665c9597bf1e0b3de210e6155f732bf63e5654662",
+    "size": 992
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/WBC-INDEPENDENT-AUDIT-PACKAGE-INDEX.md",
+    "sha256": "21bd9e849ea226f28e8f88b493f544a1dcf690e1f4cf6760092684032d563bed",
+    "size": 4498
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/00-README-START-HERE.md",
+    "sha256": "c400f7812856255c8ff9e991781d0aef9a9850bfd341c622dca81008e9e2a1b0",
+    "size": 1503
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/01-IDENTITY.md",
+    "sha256": "74481ace5ae95e4519d7a7eac11124ea8bb60e966604864dbe661d9109b1150f",
+    "size": 1616
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/02-commit-lineage.txt",
+    "sha256": "5082a61b601c2260421f515db845e653ab8f40d53aaa72b9bfa48c221cf0e357",
+    "size": 490
+   },
+   {
+    "kind": "OTHER",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/03-full.diff",
+    "sha256": "c496a0435c8e94e201aecf1d2a1963f701a4502e18f3819cb84659a6ac5dba3f",
+    "size": 43199
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/04-CLOSING-REPORT.md",
+    "sha256": "4a2ba5bcd515ed32001df23c7ee64831f8135487241c9f2346d2b30beb2e658b",
+    "size": 3054
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/05-FINDING-REGISTER.json",
+    "sha256": "b1853c3cf5aace5878758188f7484b2d90d9fa1cf4ae88cefb61fab5a7ea4fa6",
+    "size": 6554
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/06-REPRODUCTION-COMMANDS.md",
+    "sha256": "eaffb20d0b79009764251d130a2b4eca1db82ddca07005598fef4e91b29e6726",
+    "size": 2405
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/07-MUTATION-INVENTORY.json",
+    "sha256": "49808b833e9278b647b8730ae44468e84cd906bc6332335a04190003d527e18c",
+    "size": 4667
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/08-HZ-BOUNDARY-TEST-PROTOCOL.md",
+    "sha256": "bee9ea61a758a0f5e52283c256852d5ad04be843d29fe8bd1f4730d769938529",
+    "size": 3013
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/09-REVIEWER-INSTRUCTIONS.md",
+    "sha256": "8f8669f5affbc892cc3af02ec7b7cd9c393e1b3fdcbaf7a800d26ee88a528e4a",
+    "size": 3563
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/00-START-HERE.md",
+    "sha256": "a177ac6d4e5432170e3f45e9f8f37700e7014bbcaf5d2ff29538d1a1a090de32",
+    "size": 1763
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/06-REPRODUCTION-COMMANDS.md",
+    "sha256": "eaffb20d0b79009764251d130a2b4eca1db82ddca07005598fef4e91b29e6726",
+    "size": 2405
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "sha256": "264272d5748124624587c82afe4d67fbad877bb25bfd6b1390a3d6d65c62bf86",
+    "size": 973
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/09-REVIEWER-INSTRUCTIONS.md",
+    "sha256": "8f8669f5affbc892cc3af02ec7b7cd9c393e1b3fdcbaf7a800d26ee88a528e4a",
+    "size": 3563
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/08-HZ-BOUNDARY-TEST-PROTOCOL.md",
+    "sha256": "bee9ea61a758a0f5e52283c256852d5ad04be843d29fe8bd1f4730d769938529",
+    "size": 3013
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/02-commit-lineage.txt",
+    "sha256": "5082a61b601c2260421f515db845e653ab8f40d53aaa72b9bfa48c221cf0e357",
+    "size": 490
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/07-MUTATION-INVENTORY.json",
+    "sha256": "49808b833e9278b647b8730ae44468e84cd906bc6332335a04190003d527e18c",
+    "size": 4667
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/00-README-START-HERE.md",
+    "sha256": "c400f7812856255c8ff9e991781d0aef9a9850bfd341c622dca81008e9e2a1b0",
+    "size": 1503
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/04-CLOSING-REPORT.md",
+    "sha256": "4a2ba5bcd515ed32001df23c7ee64831f8135487241c9f2346d2b30beb2e658b",
+    "size": 3054
+   },
+   {
+    "kind": "OTHER",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/03-full.diff",
+    "sha256": "c496a0435c8e94e201aecf1d2a1963f701a4502e18f3819cb84659a6ac5dba3f",
+    "size": 43199
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/repo.bundle",
+    "sha256": "04ff3fc9ae0992212c5fe686f0b7f5c8a894d30934f47e93b1ba0e459dda708a",
+    "size": 714835
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/05-FINDING-REGISTER.json",
+    "sha256": "b1853c3cf5aace5878758188f7484b2d90d9fa1cf4ae88cefb61fab5a7ea4fa6",
+    "size": 6554
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/01-IDENTITY.md",
+    "sha256": "74481ace5ae95e4519d7a7eac11124ea8bb60e966604864dbe661d9109b1150f",
+    "size": 1616
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/WBC-MEGA-002-INDEPENDENT-AUDIT-REPORT.md",
+    "sha256": "f9d22a913d37fa75b13e9e6d7bc79c40f7942682989ef2f4d7056c398c3d2f03",
+    "size": 8697
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc01-transit.json",
+    "sha256": "d80d0d026b230de4eb7864af1992b8ea4c89607eef76b8b58d4410efe2fc466c",
+    "size": 774
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk24-interaction-mutants.json",
+    "sha256": "76cdbeeabb8fcf0b2bc0f2d6b579e1e627853a2861ff7a6146a23c3583472775",
+    "size": 4536
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc18-egress-mutants.json",
+    "sha256": "cd56901475d3d1b7932b31fbe7ff667874ea34f7a3662d54a64b6b894b5cfbbd",
+    "size": 6034
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc17-minprivilege-mutants.json",
+    "sha256": "d7b4dc5a331f0fa700ed0bf6bd88b452b708771ac1a8cad349e7b56032b9550c",
+    "size": 6121
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc17-minprivilege.json",
+    "sha256": "cf3f157af1c04cb0b188a5baaadd24eff76000cbd1896855bde5d9b769369648",
+    "size": 782
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk23-labels-mutants.json",
+    "sha256": "8e8b238ba94a67f6738536919e991697f29d5ba4602fad1f5cd84583940dd18c",
+    "size": 4902
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc05-blast.json",
+    "sha256": "817863a2d1823941ab01a9aeed29942be807d5778078a9c1bb1616a341955270",
+    "size": 1175
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk16-adaptation-mutants.json",
+    "sha256": "e95b96f7afc50818da25f771aed3005c7272e1552c3fa48c95a4bc3397b9ec5b",
+    "size": 6899
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk22-protection-mutants.json",
+    "sha256": "35f135f1d8794f7b52a3549b219decdbeffb23b3c757791482cbdb9eeb7b4011",
+    "size": 6173
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-PROGRAMME-CHECKPOINT.json",
+    "sha256": "783807067ebb41a67b6274c4cf8e962a9c215669e1d2e30d4ef1692b93ffd918",
+    "size": 2658
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc12-witness.json",
+    "sha256": "f5eb42bbc8831b81b430cb980f75fd54c2d0aa8d6f3a9f8a1ee6f3d9c932e27d",
+    "size": 733
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk03-control-mutants.json",
+    "sha256": "8e335236a5e63d23d570ab0c7110ef1c5e481c137ac331213bb66b95086b0e78",
+    "size": 7006
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc08-meta-mutants.json",
+    "sha256": "351741425cc789312038b4100f8bd90c0e49540acbeaefa6a13b33f42bfb503c",
+    "size": 986
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc09-meta-mutants.json",
+    "sha256": "467c151d056e3a8224cae17d768088a1b2fba02eb7f63109b3cd733d993fc1e3",
+    "size": 839
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk01-kernel.json",
+    "sha256": "1da71b438c97db7372509bd625fab0d3cf2c7c1562cb66a514ca19277462b155",
+    "size": 1123
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc02-policy-vault.json",
+    "sha256": "5c72dcaa6fed3444d23ba5fdde8bade9648b6331fcab789f7b372dfbe9745624",
+    "size": 1030
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk06-silence-mutants.json",
+    "sha256": "94606d76b3781c45f5bef551c7e5660cea06c16f58dd6f6fb83d535a782eac9b",
+    "size": 5340
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc01-transit-mutants.json",
+    "sha256": "3b77bf246182431b8563543ed8c55ffc557458511a07ef06247988577aebd250",
+    "size": 4143
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk15-simplification-mutants.json",
+    "sha256": "e0891d458a3e92aab3caad6a2d60534caffee2d81d130314a8d33a2a1aca7bad",
+    "size": 5685
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-MUTATION-CENSUS.json",
+    "sha256": "a4edbbf18af3e2983bf59ae942e61ccf77afa8e9da7502a7dd79f636418c1a93",
+    "size": 291
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/README-BUILDER-EVIDENCE.txt",
+    "sha256": "b8f55133ff58185e1a8a9ea12de5cd37df3d9510f339f8d1ad784976868d0efb",
+    "size": 385
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk09-coverage.json",
+    "sha256": "9ad4d1cb5dbe8f4964776efba29722be0394c67868d1fdd37335d3c68b8a5a96",
+    "size": 907
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk07-decisionpath-mutants.json",
+    "sha256": "f04dff4d3d0ae4d021ac6bbb1b6a58a9d2ea68c60750ce5e2a3eb338c8338daf",
+    "size": 8259
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk18-chain.json",
+    "sha256": "51d363ec312be7dbf08e28448cbedf9663a00896724eeeb52b556e504ea66cc6",
+    "size": 775
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc16-firewall.json",
+    "sha256": "2be5552e298f791e81e42e27d557b611381f762fe0d402e3dc501bc2e345641c",
+    "size": 778
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk04-mediation.json",
+    "sha256": "b4270c08535b45ea0153874c67b88994de2b67bb875a31689591308ad47f4940",
+    "size": 822
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk11-humanboundary.json",
+    "sha256": "6696e3cd4ac9a406753afc5223608bbfea3ef0bce6d33999c7d4d483675a961f",
+    "size": 826
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc08-meta-gate.json",
+    "sha256": "fa2b5093a4f94c54279e83c61c429ea97380133d01be3013499dee102d2147d0",
+    "size": 901
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-ARCHITECTURE-LOCK.json",
+    "sha256": "7adc3dfe94bf49f14afdec1e293de5d1bcb5c45ee593c7eed1192dc6e29954d9",
+    "size": 10974
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk10-stripping-mutants.json",
+    "sha256": "fbad274c55909adc18ea7bd199f085dd6fb14d3c969e38c90906a1a7a3b7cfe4",
+    "size": 8224
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk14-floor-mutants.json",
+    "sha256": "a864903e796e7c7f42eb223bbca18c25740bb46a029e46fd26cd50bf0cc97f26",
+    "size": 5304
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc06-anchor.json",
+    "sha256": "3f4d45993620ff786a7547ea70abb9c475dd4a6374d040af2064d82ca3c0aba5",
+    "size": 731
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc21-closure.json",
+    "sha256": "820a1d2a610663f6e784c5aeae18968d9c8d6b4b1775cbe391d6735d1659cccc",
+    "size": 627
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-CAPABILITY-CLAIM-MATRIX.json",
+    "sha256": "6614594c8fd82718c594d12ee54871d8d5f5d595e94444f24c1d160b1e30c0e1",
+    "size": 4457
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc11-envelope-mutants.json",
+    "sha256": "6b1f93fc13d7f872fe6603840d62d147720bcca228710e9b984c7f0ae15805c8",
+    "size": 6089
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc04-reconstruct.json",
+    "sha256": "2a079fe81c268a862a2c3233709d54a467e286652b1403f2e060288be84d268e",
+    "size": 996
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk19-census.json",
+    "sha256": "8bd9503c342433db9c9c03331098ee38ac7c444494260b324be9fde518343d95",
+    "size": 517
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc19-lockdown.json",
+    "sha256": "7cccb77d01e3f8373f5e286d8367091ae89b8f8e2e673d8715e2c7590fe0ae60",
+    "size": 734
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk19-census-mutants.json",
+    "sha256": "f5f8e8570e8c71bb26d217773616307f51e60996464b080180f499f651ce83cc",
+    "size": 3114
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc02-policy-vault-mutants.json",
+    "sha256": "3c5da3f77355ba825a0ec6c90b323bbfc3c5a24dc2df6b302c844c55fd4cc7c6",
+    "size": 7008
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk12-escalation.json",
+    "sha256": "e28a7ab8f093efdddb085331295298e5b483173919e785cb480103ac76e5391c",
+    "size": 780
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc03-recorder-mutants.json",
+    "sha256": "b81e08a171554b3c390ba02e718afcf12f1a1dbef09211964184e6e48a062a9e",
+    "size": 7054
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk14-floor.json",
+    "sha256": "c6576fcb8971906569b9fae85f2f3c735820dd1af3e901d35657d9a680de5b8d",
+    "size": 775
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk11-humanboundary-mutants.json",
+    "sha256": "f9423b6098dd276523d7234e244e3a58f8b3d937597cc0fb9843ec4ecd505eb9",
+    "size": 6131
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk21-bounds-mutants.json",
+    "sha256": "adee7d7ad2ba71569e619ac3871b026879c1028356e12c4c6dd3b56a237e63ec",
+    "size": 5722
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk07-decisionpath.json",
+    "sha256": "f8d1327036da450a229a0ab3e34ccbb95c130a753a8c8a5a4db5dc078df4327b",
+    "size": 998
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc07-retest-mutants.json",
+    "sha256": "fa22242125c6139ec7471f9fdde49c3ce887cc33c0065f0dc0339f65ce4ed8b1",
+    "size": 8676
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk24-interaction.json",
+    "sha256": "afdc453eb718fb2e5e63fd8b2a8a5310e8819283e15e7f828d4dda9638b0e491",
+    "size": 610
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc14-nomansland-mutants.json",
+    "sha256": "03c3e9b0a949722d4d8f102886e1c7034face0c74b7a5ed9517002e968e8a434",
+    "size": 5668
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk09-coverage-mutants.json",
+    "sha256": "dd5d7cf4702aa153182110d299b31eb01fb64fca801f3f18b66a9cc6d26a39ff",
+    "size": 6513
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk23-labels.json",
+    "sha256": "2a1575a0fa3da2939e54e667d30d1397e0dd381dbdb2a37dacce5cc759f9b204",
+    "size": 648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk10-stripping.json",
+    "sha256": "fcff667515263b2067dc9da5f6d758f9edd9d3b25c39047496d90c46e1578a20",
+    "size": 1038
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc12-witness-mutants.json",
+    "sha256": "731739e82ccffaae432c94c8ba1b9da2877b249a1d80819d6ba4f3d843797bc8",
+    "size": 6068
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc06-anchor-mutants.json",
+    "sha256": "138adbc9099943042570a8923c73d1ec7066a02f9e4fbe531d539a014a29480c",
+    "size": 4815
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc03-recorder.json",
+    "sha256": "baf17f4d41f9d47d1f435a9fcdb8ff4b683e89cd6a1203b44956980335fc3813",
+    "size": 1250
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc18-egress.json",
+    "sha256": "fdf40a5def992dbd8543304af834fe1b031439d6ac4f49b48dd90f1162d12204",
+    "size": 819
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk16-adaptation.json",
+    "sha256": "310ddb5c21e739b9b1a2d17b7fb32aee15b0288b8ae9e91383bb2b75ec8a38e3",
+    "size": 781
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk12-escalation-mutants.json",
+    "sha256": "9f7dc16da244e8a7619a32f6c593deebb9b63caf5f317e1b2a3ad420c04db20f",
+    "size": 6473
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk04-mediation-mutants.json",
+    "sha256": "2e014ed57415053e644f6529768d0a590c428b4b244895f59f1656998485f459",
+    "size": 5751
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc10-providers.json",
+    "sha256": "cb80974dd43788a0d4e7cdebecd1fd14fbefb7a3eabbcd8a38f91c297f3d743e",
+    "size": 735
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc11-envelope.json",
+    "sha256": "f7a0acec81c807a98a3b3bad5a14f75f6c7b57c722a81cb7fcc3283f715340ae",
+    "size": 734
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk21-bounds.json",
+    "sha256": "bba3c5df50d8a77ff9953cae7d4dbda395754701fb4ec2bcf6cdac2895a63145",
+    "size": 647
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk20-profile.json",
+    "sha256": "9aec2350296dee0a27936f59f30dc10788a4d567fea2302d2b89d135653d0adf",
+    "size": 648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc10-providers-mutants.json",
+    "sha256": "a1388110181dcbaa55144a1697910ddb4686e53a39e19270edf0e9b285af6d3d",
+    "size": 5683
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk05-evidence.json",
+    "sha256": "cdefcbddfabfb75e1725ade3d681a16dbb3e088123701d9e94ce9b56f490ea19",
+    "size": 821
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc16-firewall-mutants.json",
+    "sha256": "884c19acbd76e2b37a6f4c5ced8294992d46dd2d9297c6147b1a584354c8c2cd",
+    "size": 6081
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk02-ceiling-mutants.json",
+    "sha256": "abf7d4c71a189dea3907762381f045373af5d5294f4e985c1b95838e53c3300b",
+    "size": 6023
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk08-transformation-mutants.json",
+    "sha256": "b87b40b95704f7cbeac5f436be2b40943f9bc712710d5d1bbd71750541d679dc",
+    "size": 6177
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk13-deferral-mutants.json",
+    "sha256": "b99f5ba2659eb460f28906bd810a659e37a307e0073ce73ac01caf30ae7e438d",
+    "size": 6987
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc19-lockdown-mutants.json",
+    "sha256": "0d3530248fbee1bb150edf0bf6677425618c252766a2d3b00baff3903cfb8c33",
+    "size": 6046
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc13-isolation.json",
+    "sha256": "25b408ec70224ce57b9ee8e44659181f8f75c76232eba476f25ecf2a5f09bf1e",
+    "size": 735
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk15-simplification.json",
+    "sha256": "2096eaf1d6644cf1ac4a40994afab2fb65dba398c02879cd77e8198787ce4404",
+    "size": 698
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc20-twin-mutants.json",
+    "sha256": "fe2196c295486cce99a3e75682d506dc55e98c56e1a4a980df1605b4a1c897ea",
+    "size": 6018
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk02-ceiling.json",
+    "sha256": "ff0b235ef56246fb3e308a4ce9b8c6ae1ceffc22f09f186fd64cef2818cb3035",
+    "size": 908
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc15-sentinel.json",
+    "sha256": "e01650bd9fedc0fbf5f5be792b5e8402a65d8bd3905ce13c859d45c91663f0a5",
+    "size": 777
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk18-chain-mutants.json",
+    "sha256": "a1a42cba73df08967921ca61140aadb01b88807c4d7181e656861fce6faf86fa",
+    "size": 7352
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/failure-register.json",
+    "sha256": "3ff10733cc615c12f04671ae4728236cfc028ff4a534123370fc6a56c7c570ca",
+    "size": 10275
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk13-deferral.json",
+    "sha256": "fcdc2902ea6be38346d2d39a8975206e47780475dbda0a8f0fca93cf24eed0bd",
+    "size": 1080
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc13-isolation-mutants.json",
+    "sha256": "99f16da1b769fa84f827848b2e49bfbb30759cb68543c44647a61fff62b9ca4c",
+    "size": 5236
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk17-delegation-mutants.json",
+    "sha256": "f9c61242971fa600911b91967fde69171b296fbe751bc58c08c8c1da642daf57",
+    "size": 6605
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk05-evidence-mutants.json",
+    "sha256": "b5e5fb4219088328e72f6364df66e2c17ae268f89de8590df88caa520d3c7006",
+    "size": 7030
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc07-retest.json",
+    "sha256": "2cbc88873ed3f590c63a6d151be5b39483ae4249654f2d7de7fd24a9d1327b6c",
+    "size": 1694
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-EVIDENCE-MANIFEST.json",
+    "sha256": "41ce8e08ebbfee70086bb03a4e9e0fdfc16457410932b460ab473acf83887291",
+    "size": 13623
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk20-profile-mutants.json",
+    "sha256": "4d9e09cc3c91b0cd4c72a9ccc8b3ea394aa2d5f2c0041ef741b572650bdb1aed",
+    "size": 5623
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc14-nomansland.json",
+    "sha256": "2d8462638f7bb276f089f90a8fd4b9a9268098aa372279ad8f840bef93ba4396",
+    "size": 693
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk08-transformation.json",
+    "sha256": "0851113a64ad72bc9e438aec6fa39de043b1903c2e7246444462d17518982747",
+    "size": 870
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/WBC-MEGA-002-BASELINE.json",
+    "sha256": "af74014668740c9a9ac988273f61aa9a800b0f2ad518419784f608672b65ef4b",
+    "size": 2563
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk06-silence.json",
+    "sha256": "b8f969a32077ee8303ef544b3889ed1a6d40b85268c5065a7ce5c748187dd943",
+    "size": 734
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk17-delegation.json",
+    "sha256": "1d58557e939ad4ccb158a7b762e000961a2bd7ae7923fa1987245626c30f3043",
+    "size": 737
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc20-twin.json",
+    "sha256": "f4fe25f9f6d8c3ed56b7fb874a0cbaa3cb36e14f27cd2f7f271a49bccb70554c",
+    "size": 730
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk22-protection.json",
+    "sha256": "86d0629271d116c37734d394731ff66ad5ee0d386493885cb9fe83142c7a0cdc",
+    "size": 737
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk01-kernel-mutants.json",
+    "sha256": "04528b690a13cac89586e3872907719ea9e8e9e2460d8b797ff7c1b107b5b7c3",
+    "size": 8296
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc04-reconstruct-mutants.json",
+    "sha256": "68fd6da9922b6a8f8f2700aa404d43f9719a894d18cf2de2a1c41a3e13176d73",
+    "size": 6445
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc15-sentinel-mutants.json",
+    "sha256": "84b3eeae17a71bad13de6f566a8e09bdca97fbf34cc1a0d9fd1e0eaa9d373b70",
+    "size": 6064
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc05-blast-mutants.json",
+    "sha256": "b944929051cbb16421c2f5ffce68610c72ac3dd101ee4f6eb4cfc2f373288907",
+    "size": 6884
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbk03-control.json",
+    "sha256": "71176f61c58eb6799f68153005cbf9cfaee95be1b3d92a66b731ad4f22295cb3",
+    "size": 952
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/evidence-bundle/evidence-wbc09-flake-gate.json",
+    "sha256": "c7fe38a42e40dce71ad420e89e17ff29e2439394ecf70344573e1e2a6f3dab18",
+    "size": 1983
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/SHA256SUMS-WBC-MEGA-002-AUDIT-PACKAGE.txt",
+    "sha256": "568632cd01fbf5572f6d43c665c9597bf1e0b3de210e6155f732bf63e5654662",
+    "size": 992
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/D4a-external-dependency-study.md",
+    "sha256": "9fbc8c6f624b9cad1291b0483e95be713eaf8a60b3b82d469ebf89e4794702c2",
+    "size": 8124
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/061-external-dependency-contracts.md",
+    "sha256": "8040b66a2fafdaeb18c9abf7cfb5c3e65ae231204cce20e835a33775091b95df",
+    "size": 12278
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/098-independent-audit-handoff.md",
+    "sha256": "d53348d1d211be946a2efd119016eeeca6821d3ada92bc28e30f2e87319faae7",
+    "size": 7585
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WBC-MEGA-PROJECT-FULL/01-WBC-MEGA-002-audit/source-docs/WBC-INDEPENDENT-AUDIT-PACKAGE-INDEX.md",
+    "sha256": "21bd9e849ea226f28e8f88b493f544a1dcf690e1f4cf6760092684032d563bed",
+    "size": 4498
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {
+   "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/repo.bundle": {
+    "branches": {
+     "heads/wbc-mega-003-repair": {
+      "commit": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
+      "committerDate": "2026-09-17T00:57:48+00:00",
+      "tree": "332fc62ec6a101aa99060c9b3da65b0c8f59c828"
+     }
+    },
+    "fsck": {
+     "ok": true,
+     "output": "notice: HEAD points to an unborn branch (master)"
+    },
+    "heads": {
+     "refs/heads/wbc-mega-003-repair": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
+     "refs/tags/wbc-mega-002-builder-candidate": "9c3503ff0c2dba46acdd47fcedf4dc700330a8ca",
+     "refs/tags/wbc-mega-002-evidence": "e3b7c76c383dbe9a20b531d00e5fc2775818b849"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 3,
+    "sha256": "04ff3fc9ae0992212c5fe686f0b7f5c8a894d30934f47e93b1ba0e459dda708a",
+    "size": 714835,
+    "tags": {
+     "wbc-mega-002-builder-candidate": {
+      "commit": "29e364a1a973be6ee2699116fba98c012841251a",
+      "objectType": "tag",
+      "subject": "WBC-MEGA-002 BUILDER CANDIDATE",
+      "tagObject": "9c3503ff0c2dba46acdd47fcedf4dc700330a8ca",
+      "taggerDate": "2026-09-14T19:13:27+00:00",
+      "tree": "b720cf53895f8c42150bf72ed6c3cc4a41c7e4a0"
+     },
+     "wbc-mega-002-evidence": {
+      "commit": "ea2a24dca6ae478e75bd34ae95af209f8e40121e",
+      "objectType": "tag",
+      "subject": "Evidence for candidate 29e364a. Not the candidate.",
+      "tagObject": "e3b7c76c383dbe9a20b531d00e5fc2775818b849",
+      "taggerDate": "2026-09-14T19:14:50+00:00",
+      "tree": "ce8019493176345f0662e7f808c950c97fbfd083"
+     }
+    }
+   }
+  },
+  "sha256": "00d30afa3e5337be53503be227dfcad2cef32563149d89442282e3f939c3b6c5",
+  "sidecars": [
+   {
+    "claimed": "c400f7812856255c8ff9e991781d0aef9a9850bfd341c622dca81008e9e2a1b0",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "00-README-START-HERE.md"
+   },
+   {
+    "claimed": "74481ace5ae95e4519d7a7eac11124ea8bb60e966604864dbe661d9109b1150f",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "01-IDENTITY.md"
+   },
+   {
+    "claimed": "5082a61b601c2260421f515db845e653ab8f40d53aaa72b9bfa48c221cf0e357",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "02-commit-lineage.txt"
+   },
+   {
+    "claimed": "c496a0435c8e94e201aecf1d2a1963f701a4502e18f3819cb84659a6ac5dba3f",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "03-full.diff"
+   },
+   {
+    "claimed": "4a2ba5bcd515ed32001df23c7ee64831f8135487241c9f2346d2b30beb2e658b",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "04-CLOSING-REPORT.md"
+   },
+   {
+    "claimed": "b1853c3cf5aace5878758188f7484b2d90d9fa1cf4ae88cefb61fab5a7ea4fa6",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "05-FINDING-REGISTER.json"
+   },
+   {
+    "claimed": "eaffb20d0b79009764251d130a2b4eca1db82ddca07005598fef4e91b29e6726",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "06-REPRODUCTION-COMMANDS.md"
+   },
+   {
+    "claimed": "49808b833e9278b647b8730ae44468e84cd906bc6332335a04190003d527e18c",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "07-MUTATION-INVENTORY.json"
+   },
+   {
+    "claimed": "bee9ea61a758a0f5e52283c256852d5ad04be843d29fe8bd1f4730d769938529",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "08-HZ-BOUNDARY-TEST-PROTOCOL.md"
+   },
+   {
+    "claimed": "8f8669f5affbc892cc3af02ec7b7cd9c393e1b3fdcbaf7a800d26ee88a528e4a",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "09-REVIEWER-INSTRUCTIONS.md"
+   },
+   {
+    "claimed": "04ff3fc9ae0992212c5fe686f0b7f5c8a894d30934f47e93b1ba0e459dda708a",
+    "ok": true,
+    "present": true,
+    "sidecar": "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/SHA256SUMS.txt",
+    "target": "repo.bundle"
+   }
+  ],
+  "size": 849268,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WBC-MEGA-PROJECT-FULL.zip",
+ "sha256": "00d30afa3e5337be53503be227dfcad2cef32563149d89442282e3f939c3b6c5",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

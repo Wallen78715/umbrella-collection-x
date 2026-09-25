@@ -2,12 +2,12 @@
  "artifact": "files__4_.zip",
  "classification": {
   "class": "DUPLICATE",
-  "duplicateOf": "UMBRELLA-BUNDLE__1_.zip",
+  "duplicateOf": "UMBRELLA-BUNDLE.zip",
   "relation": "WRAPPER",
   "why": "content-hash collapse: WRAPPER of a8b2b50d9d83\u2026"
  },
  "collapse": {
-  "canonical": "UMBRELLA-BUNDLE__1_.zip",
+  "canonical": "UMBRELLA-BUNDLE.zip",
   "canonicalSha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
   "class": "DUPLICATE",
   "relation": "WRAPPER"
@@ -15,7 +15,7 @@
  "duplicateCheck": {
   "by": "sha256",
   "confirmed": true,
-  "original": "UMBRELLA-BUNDLE__1_.zip"
+  "original": "UMBRELLA-BUNDLE.zip"
  },
  "eligibilityBlockers": [
   "class DUPLICATE is preserved, not onboarded"

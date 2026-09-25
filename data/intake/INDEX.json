@@ -93,7 +93,7 @@
   ],
   "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
  },
- "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip": {
+ "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE.zip": {
   "blockers": [
    "no independent checksum anchor"
   ],
@@ -111,11 +111,52 @@
   ],
   "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
  },
- "UMBRELLA-BUNDLE__1_.zip": {
+ "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip": {
+  "blockers": [
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
+  "externalAnchors": [],
+  "problems": [],
+  "sha256": "d93ca9b9d06ccbffb93f4beb745df87aae028693ef17ec3c229a49e367a25d59",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_RECORDED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "UMBRELLA-BUNDLE.zip": {
   "blockers": [
    "Track-2 material goes through the TRACK2_INTAKE lane, never product onboarding"
   ],
   "class": "TRACK2_REFERENCE",
+  "externalAnchors": [
+   {
+    "anchorFile": "UMBRELLA-BUNDLE_zip.sha256",
+    "claimedName": "UMBRELLA-BUNDLE.zip"
+   }
+  ],
+  "problems": [],
+  "sha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "UMBRELLA-BUNDLE__1_.zip": {
+  "blockers": [
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
   "externalAnchors": [
    {
     "anchorFile": "UMBRELLA-BUNDLE_zip.sha256",
@@ -223,5 +264,655 @@
    "REGISTERED"
   ],
   "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip": {
+  "blockers": [
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
+  "externalAnchors": [],
+  "problems": [
+   "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip/LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/wbc-mega-003-repair.bundle: THIN_BUNDLE: needs 1 prerequisite commit(s) it does not contain; not self-contained"
+  ],
+  "sha256": "2274fbcf7c81c4a5912c1d25baa047338b9156ff539f8307927ec69d8d8517fa",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip": {
+  "blockers": [
+   "estate archive: a preservation/intake estate, never a live repository (FR-T1-029)"
+  ],
+  "class": "ESTATE_ARCHIVE",
+  "externalAnchors": [],
+  "problems": [
+   "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/wbc-mega-003-repair.bundle: THIN_BUNDLE: needs 1 prerequisite commit(s) it does not contain; not self-contained"
+  ],
+  "sha256": "0775d87e63355d469db1fe11ce5df9f964149497f051cf20ed579bf2f4773a6e",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "e5db6c9b6d839c614ae3d452d2df2a693e63a8e9ebec7c048c42d0f3011ddf40",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/CASTLE-RECONCILIATION-01-2026-09-25.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "2f3f39d4c40ba103bad7bc3ad54993ef7924a55acb7809338ba151a9f819650b",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/LION-BRAND-PORTFOLIO-DOSSIER.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "668402e2d65737beafbde64b13d0a66fcf6da11374a9930b9a2de8947f336df8",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/MASTER-INTAKE-BATCH-01-2026-09-25.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "81140f2ca19a547eac6d2fb9bf87e9e013eae35ab62be6597ffb511214fcbd0a",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/MASTER-INTAKE-BATCH-01-ADDENDUM-A-2026-09-25.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "17ffd2a4f5451f2b0b321887e7c1f4d8d7bd44d725a200b9ec36f1acc92acb2f",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "da980a8afc8e9b3ca2ac744439fdd72c3d951283d39f30264e6e40d8752b7679",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/WRITER-TRANSFER-01-2026-09-25.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "refs lost on restore: ['worktrees/bb-base-7kstuayz/HEAD']",
+   "refs lost on restore: ['worktrees/bb-base-7kstuayz/HEAD']",
+   "refs lost on restore: ['worktrees/hz-ctl/HEAD', 'worktrees/hz-s2/HEAD']"
+  ],
+  "sha256": "d6ff71070b93619a48ddfac28b0cee1c00628c67364c6491c782a313f5a14e48",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED"
+  ],
+  "stoppedAt": "IDENTITY_VERIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "5c503797a845ba350949fb4ad6d93ba426cc852f6d17441b081b98d43fddb17f",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/02-UMBRELLA/UMBRELLA-BUNDLE.zip": {
+  "blockers": [
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
+  "externalAnchors": [
+   {
+    "anchorFile": "UMBRELLA-BUNDLE_zip.sha256",
+    "claimedName": "UMBRELLA-BUNDLE.zip"
+   }
+  ],
+  "problems": [],
+  "sha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/03-CYBERKIDZ/CYBERKIDZ-FRYST-ALLT-e0803da.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/04-HEALTHKIDZ/HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1-983dca2.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/04-HEALTHKIDZ/historical/HEALTHKIDZ-BUNDLE.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "refs lost on restore: ['worktrees/hk-freeze/HEAD']",
+   "refs lost on restore: ['worktrees/hk-freeze/HEAD']",
+   "refs lost on restore: ['worktrees/hk-freeze/HEAD']"
+  ],
+  "sha256": "a22ab633246533f385412d7eea872e4198525401f94743dee2ef42a815eac1c2",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED"
+  ],
+  "stoppedAt": "IDENTITY_VERIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/05-LION-LAND/LIONLAND-COMPLETE-169a581.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/historical/lionbeat-FINAL-candidate-1.bundle": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "2180a974109e29b2e09dbc803aa3a49a4738ce7bc30a9209335c653067b6357b",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/historical/lionbeat-complete02-wip-9a5f2df.bundle": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "2c0f20ee97a9a1716adafab219b9ff6e6a4171d8f819f247cd8bd0f2b2e31876",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/recovered-from-incomplete-transport/candidate-18-intake/LION-BEAT-C18-PACKAGE-A-BLIND.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/recovered-from-incomplete-transport/candidate-18-intake/LION-BEAT-C18-PACKAGE-B-RECONCILIATION.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "80149c6945100d6220c16a70f6b3d0d480132891da6d528c3d592fff2d6d1ae2",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/07-LION-EMPIRE-CORE/LION-EMPIRE-CORE-01-ALL-FILES.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "53e8fd26a7d6de75fc4409da26604c4bc107572c99b15525aeb3a0a39dd7692c",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/07-LION-EMPIRE-CORE/LION-EMPIRE-CORE-01-HANDOFF.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "23551a23f0f3853eb814f9b342a3e5271cb7d26ebed7aa151bc715d8a660c2d9",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/historical/WHITEBOX-ALLT.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "dcc62a2439199be061bedb0252476d632db1ac688785eb27a2878fd3694f0353",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/1-AKTUELLT/WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "refs lost on restore: ['worktrees/bb-base-7kstuayz/HEAD']"
+  ],
+  "sha256": "6296198dbaa5e78bf1254f77e9a04ec352bdaf0ec71a1d8f970e134189e9ada8",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED"
+  ],
+  "stoppedAt": "IDENTITY_VERIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/2-KALLKOD/WHITEBOXX-ESTATE-PACKAGE.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "refs lost on restore: ['worktrees/bb-base-7kstuayz/HEAD']"
+  ],
+  "sha256": "bbe3517b0011615d33bda8ab8d361d1b035f41b1ae482c62d2c66f5f9112d371",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED"
+  ],
+  "stoppedAt": "IDENTITY_VERIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WBC-MEGA-PROJECT-FULL.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "00d30afa3e5337be53503be227dfcad2cef32563149d89442282e3f939c3b6c5",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-ASR-REPAIR-01-INDEPENDENT-AUDIT-PACKAGE.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "61609b04c7ea9c2152e9b7ca275722b9e7d02a904739efb62417d2fbb640bde0",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-COCKPIT-ULTRA-REVIEW-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "aceba9bea1f6b2d168974fa03c45d2d0a396198466b3a8f11d5bece495197f2e",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-COGNITIVE-CONSTELLATION-01-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "41cf5fb1b76fd52e47ec5328baa858f52c9e9f0e729a648eaf98c4bac9257c30",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-COMMAND-LAYER3-REVIEW-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "f5dddb89ae750c867d99e39b89411d80dcc6ab9e9bff6d3ac381ba223bd272df",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-COMMERCIAL-01.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "390e6723318d4aec07b7aa9c7a9825eef752b9676db65f71bae595be310ac0f6",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-FINAL.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "b4215b8fd7fd8060ff437a7a50729b5c14bad61d5b028e95ffdb6627e6804f94",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-HEAD-DRAGON-01-REVIEW-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "e722f140cbd70d94fcf19fd5060c103908ccfe478f300464d2c170ccfd755a91",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-HEAD-DRAGON-04-REVIEW-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "5fa77b4f91034aa5a553154d67eb193132eda56ba0ba07e04ef2c6019fd9481c",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-PHYSICAL-01.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "3475e22112654666f13aaff3c8aff382531bfc185a8ce1710efce3bc4da0e4fe",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-PRODUCT-FOUNDATION-01-REVIEW-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "fcd8c73bb3d34abdfc23de2b4de0b083ed9ed081cc3f4adc9da594da54d25079",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-SV-REPAIR-01-REVIEW-HANDOFF.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "5e0fab49b34878129f3c8f26ff77d769819383d84e888ca5dc468888ae35741f",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/wbc-mega-003-repair.bundle": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "/: THIN_BUNDLE: needs 1 prerequisite commit(s) it does not contain; not self-contained"
+  ],
+  "sha256": "07bf27d5716255f2c06358bf3738f0872c3a1386baf8ff9634b7d3121faf78c9",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED"
+  ],
+  "stoppedAt": "STRUCTURE_VERIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/09-HOLLYWOOD-ZERO/HOLLYWOOD-ZERO-CHAT-ARCHIVE.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "refs lost on restore: ['worktrees/hz-ctl/HEAD', 'worktrees/hz-s2/HEAD']",
+   "refs lost on restore: ['worktrees/hz-ctl/HEAD', 'worktrees/hz-s2/HEAD']"
+  ],
+  "sha256": "75ecb8acc9d2c0e2aa5e88d17b2076499fb0ddc6f6050f2bb9f2f4aa5f4b50e8",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED"
+  ],
+  "stoppedAt": "IDENTITY_VERIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/09-HOLLYWOOD-ZERO/historical/HOLLYWOOD-ZERO-ALLT.tar.gz": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "no classification supplied"
+  ],
+  "sha256": "c4f851c784660f9d8aef42f3167490c205b718cabf3842ebbd8da585cfa600a7",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED"
+  ],
+  "stoppedAt": "CLASSIFIED"
+ },
+ "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/10-CROSS-PROJECT/Lion-Brand-Studios-ALL-PROJECTS.zip": {
+  "blockers": [],
+  "class": null,
+  "externalAnchors": [],
+  "problems": [
+   "refs lost on restore: ['worktrees/hk-freeze/HEAD']",
+   "refs lost on restore: ['worktrees/hk-freeze/HEAD']",
+   "refs lost on restore: ['worktrees/hk-freeze/HEAD']"
+  ],
+  "sha256": "99ae54121b4def839d1d639f40b56cf9a328418aea3f86cfb4fcab5c0f7a99a9",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED"
+  ],
+  "stoppedAt": "IDENTITY_VERIFIED"
  }
 }

@@ -1,0 +1,531 @@
+{
+ "artifact": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/RECOVERY-MANIFEST.json",
+    "sha256": "e16ee4927cc860cb3a94425167c500efa63003dd70317195749f37169410085a",
+    "size": 8985
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/RECOVERY-SUPERSESSION.md",
+    "sha256": "60eabf8b85c43eac1534cd87c4ceb2650fe6c78f2f6cc7709179bd5167d6e850",
+    "size": 3392
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/RESTORE-TO-GITHUB.md",
+    "sha256": "56012ce851437e74fff944f3ed3d7e24587888641f18c3f13f1b5eade0820eb9",
+    "size": 2784
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/START-HERE.md",
+    "sha256": "ecb6c861808f3195c038130841de5d111012f1d3ef3c2bdd2e169b48142f5056",
+    "size": 3648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/AI-SAFETY.md",
+    "sha256": "07e1d1964b9bd784cc09ceda5522ac56ad6a504d2082dd380489162a38672542",
+    "size": 1029
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/ARCHITECTURE.md",
+    "sha256": "2d2bc72a0f620d206ed0f25a296f17107482fb9b0000768d1af5a2bf0f2a1d34",
+    "size": 2194
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/BACKUP-RESTORE.md",
+    "sha256": "f4d2bf3d65bad9f201f14e1eadb322e1850ee04aa327823c36aa41d9046756c1",
+    "size": 576
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/CAPABILITIES.md",
+    "sha256": "9788e8e7a62ba17bec5f453f477abaa8fcadfd025b9a602aa23180789b854171",
+    "size": 670
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/CAPTAIN-RUNTIME-INTEGRATION.md",
+    "sha256": "9b1c2d77c4dfbb8feb379ebec00ae88ce8d794bd1f9ef11f7bf9ddf2704ecb3a",
+    "size": 1642
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/DEPLOYMENT.md",
+    "sha256": "d2bb1749d2ce2e8077c3f3d84fbadc69e8393a6d3d7cac0f7833e6ca9f3c2b5c",
+    "size": 760
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/KNOWN-LIMITATIONS.md",
+    "sha256": "b12b95b6e56c9a885bec83e02fe4b840cfa3ae670bb06fce60ad669d93f74fa5",
+    "size": 764
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/PRIVACY.md",
+    "sha256": "a20a0dc4e79d7131278b879aebf700f21ec8bfb3e103902a62f4edabc0401835",
+    "size": 1071
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/README.md",
+    "sha256": "6046c0d06baee54e1b2fae676a543570d5272e52aaebef54cb4b2267d9d87443",
+    "size": 1803
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/RECOVERY-SUPERSESSION.md",
+    "sha256": "60eabf8b85c43eac1534cd87c4ceb2650fe6c78f2f6cc7709179bd5167d6e850",
+    "size": 3392
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/RELEASE-VERIFY.md",
+    "sha256": "3d779a75167a763be88121b9aac0a9b4cc4bda7233b75bfcd42ff2d501289030",
+    "size": 810
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/SECURITY.md",
+    "sha256": "29250cbdb2c8a00587d3584d3332aefedccc50d52c3ab84ad46048f46f5cc12c",
+    "size": 1154
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/handoff-manifest.txt",
+    "sha256": "63e98388a0fec5ee57db1c21382a0b08b9acbb18279cbab64c6e1ede400fddf2",
+    "size": 2483
+   },
+   {
+    "kind": "OTHER",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/verify.sh",
+    "sha256": "950c1259f6732474afb6b4a651f0b348c5f39a1daab47e9335fb49fe72b8af62",
+    "size": 350
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/RESTORE-TO-GITHUB.md",
+    "sha256": "56012ce851437e74fff944f3ed3d7e24587888641f18c3f13f1b5eade0820eb9",
+    "size": 2784
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/handoff-manifest.txt",
+    "sha256": "63e98388a0fec5ee57db1c21382a0b08b9acbb18279cbab64c6e1ede400fddf2",
+    "size": 2483
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/START-HERE.md",
+    "sha256": "ecb6c861808f3195c038130841de5d111012f1d3ef3c2bdd2e169b48142f5056",
+    "size": 3648
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/RECOVERY-MANIFEST.json",
+    "sha256": "e16ee4927cc860cb3a94425167c500efa63003dd70317195749f37169410085a",
+    "size": 8985
+   },
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/healthkidz-lionland-v5.6.0-transfer-983dca2.bundle",
+    "sha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+    "size": 1214206
+   },
+   {
+    "kind": "OTHER",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/verify.sh",
+    "sha256": "950c1259f6732474afb6b4a651f0b348c5f39a1daab47e9335fb49fe72b8af62",
+    "size": 350
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/BACKUP-RESTORE.md",
+    "sha256": "f4d2bf3d65bad9f201f14e1eadb322e1850ee04aa327823c36aa41d9046756c1",
+    "size": 576
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/SECURITY.md",
+    "sha256": "29250cbdb2c8a00587d3584d3332aefedccc50d52c3ab84ad46048f46f5cc12c",
+    "size": 1154
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/AI-SAFETY.md",
+    "sha256": "07e1d1964b9bd784cc09ceda5522ac56ad6a504d2082dd380489162a38672542",
+    "size": 1029
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/CAPABILITIES.md",
+    "sha256": "9788e8e7a62ba17bec5f453f477abaa8fcadfd025b9a602aa23180789b854171",
+    "size": 670
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/PRIVACY.md",
+    "sha256": "a20a0dc4e79d7131278b879aebf700f21ec8bfb3e103902a62f4edabc0401835",
+    "size": 1071
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/README.md",
+    "sha256": "6046c0d06baee54e1b2fae676a543570d5272e52aaebef54cb4b2267d9d87443",
+    "size": 1803
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/RELEASE-VERIFY.md",
+    "sha256": "3d779a75167a763be88121b9aac0a9b4cc4bda7233b75bfcd42ff2d501289030",
+    "size": 810
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/DEPLOYMENT.md",
+    "sha256": "d2bb1749d2ce2e8077c3f3d84fbadc69e8393a6d3d7cac0f7833e6ca9f3c2b5c",
+    "size": 760
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/CAPTAIN-RUNTIME-INTEGRATION.md",
+    "sha256": "9b1c2d77c4dfbb8feb379ebec00ae88ce8d794bd1f9ef11f7bf9ddf2704ecb3a",
+    "size": 1642
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/ARCHITECTURE.md",
+    "sha256": "2d2bc72a0f620d206ed0f25a296f17107482fb9b0000768d1af5a2bf0f2a1d34",
+    "size": 2194
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/KNOWN-LIMITATIONS.md",
+    "sha256": "b12b95b6e56c9a885bec83e02fe4b840cfa3ae670bb06fce60ad669d93f74fa5",
+    "size": 764
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/docs/RECOVERY-SUPERSESSION.md",
+    "sha256": "60eabf8b85c43eac1534cd87c4ceb2650fe6c78f2f6cc7709179bd5167d6e850",
+    "size": 3392
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/RECOVERY-SUPERSESSION.md",
+    "sha256": "60eabf8b85c43eac1534cd87c4ceb2650fe6c78f2f6cc7709179bd5167d6e850",
+    "size": 3392
+   }
+  ],
+  "kind": "TAR",
+  "nested": {
+   "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/healthkidz-lionland-v5.6.0-transfer-983dca2.bundle": {
+    "branches": {
+     "heads/healthkidz-master-completion": {
+      "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
+      "committerDate": "2026-09-11T17:59:29+00:00",
+      "tree": "8ea5b6bdf502b03a54121b9108ef401e825879c6"
+     },
+     "heads/healthkidz-transfer-seal-repair": {
+      "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+      "committerDate": "2026-09-22T12:04:21+00:00",
+      "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a"
+     },
+     "heads/master": {
+      "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
+      "committerDate": "2026-09-10T22:45:06+00:00",
+      "tree": "08df1320bcdf9ea3b12258fa64130cdb1dcbc559"
+     },
+     "heads/pack2-real-ai-vision": {
+      "commit": "03ff2ea764ea29ed0aa46fcba3ebd00d7d5af16e",
+      "committerDate": "2026-09-11T01:22:51+00:00",
+      "tree": "edf66477f34bd0b5be230dbce7f1998bfc9092d1"
+     },
+     "heads/pack3-captain-living-experience": {
+      "commit": "bf3df94c325d1b39d8c8912b8660a4b2d2305bb9",
+      "committerDate": "2026-09-11T03:43:53+00:00",
+      "tree": "b99bec10e9da849e80ef8fa0b21988fe6203adb4"
+     },
+     "heads/pack3.1-real-world-verification": {
+      "commit": "d9598dd9024bafe57c273c320895458d380d2f84",
+      "committerDate": "2026-09-11T03:54:41+00:00",
+      "tree": "ec6265d4f23278e5a06189a58da7b4cecd39061f"
+     },
+     "heads/pack4-captain-shield-cyberkidz": {
+      "commit": "23fe2becfdd69efe8c50c6bb0bbb87474b0f53c1",
+      "committerDate": "2026-09-11T13:17:09+00:00",
+      "tree": "6a6bb030cc7a584bd6d4058d19b15a7ce29f36a8"
+     },
+     "heads/pack5-production-hardening-healthkidz": {
+      "commit": "9f9f1e3012b5d9c4ce2b3c754ffcafedcecf0d68",
+      "committerDate": "2026-09-11T15:33:05+00:00",
+      "tree": "4becbcb3016038dfc56feef2d76e934a9dbd8b88"
+     }
+    },
+    "bundleHead": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+     "refs/heads/healthkidz-master-completion": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
+     "refs/heads/healthkidz-transfer-seal-repair": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+     "refs/heads/master": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
+     "refs/heads/pack2-real-ai-vision": "03ff2ea764ea29ed0aa46fcba3ebd00d7d5af16e",
+     "refs/heads/pack3-captain-living-experience": "bf3df94c325d1b39d8c8912b8660a4b2d2305bb9",
+     "refs/heads/pack3.1-real-world-verification": "d9598dd9024bafe57c273c320895458d380d2f84",
+     "refs/heads/pack4-captain-shield-cyberkidz": "23fe2becfdd69efe8c50c6bb0bbb87474b0f53c1",
+     "refs/heads/pack5-production-hardening-healthkidz": "9f9f1e3012b5d9c4ce2b3c754ffcafedcecf0d68",
+     "refs/tags/concurrency-proven": "ecc7ef5301ea2fdd958dabea9d4d739ef97d5bf2",
+     "refs/tags/connectivity-phase1-2-mapped": "43afe0eee9d757005560b9c924397d3cdc61828a",
+     "refs/tags/connectivity-verified": "ffe6dd64d13cf2a1f3b1293ee28c36914e1722eb",
+     "refs/tags/connectivity-verified-complete": "825809471ed499e5b503da44dde14d85c0757ce4",
+     "refs/tags/cyberkidz-app-v1": "963a9244f5fd2e7ecb92088b1450f169bdbc7994",
+     "refs/tags/cyberkidz-backend-v3": "664e3d467bbee830b14160e0beeb5c2fc2a2257b",
+     "refs/tags/cyberkidz-canonical-app": "745f08c53996f30b6c39b5189d6fa60f69ddba7c",
+     "refs/tags/cyberkidz-jh-pilot-v1": "8d5e3ac714552ee267a5ab6772f68b8138f2a55f",
+     "refs/tags/disproven-and-fixed": "2c3155eaeccce38a1e333f8e02b93fa1beb8fe28",
+     "refs/tags/every-button-checked": "ebcd5ffc94dc04eb1494140c43d0afdbabbc0645",
+     "refs/tags/healthkidz-master-beauty-final-candidate-v5.6.0": "5f9e076971c4a2db75539ea78ef4daa652ced928",
+     "refs/tags/healthkidz-v5.2.0-rc1-local": "d4b56c3eae828b97667a603acb086571689530b9",
+     "refs/tags/healthkidz-v5.4.0-pack3-rc1": "1455dfc88e5b317df0e759783e6a74789e1adbc4",
+     "refs/tags/lion-land-world-alive-frozen": "0da0e52717ad4afe6248cfff29394200f1d17d69",
+     "refs/tags/operational-reality-staging-local": "f609dc1f565b24c83048d05f65d66a929183ba95",
+     "refs/tags/part36-proxy-hardened": "4fb30bb1656901a83afefd3997d76559a8dd41ee",
+     "refs/tags/proven-again": "b582aa75df98c13e346d96874d6780ceb82396c2",
+     "refs/tags/proven-round3": "d44b4ad8dfb4f637236dee3fe22921374efc06b8",
+     "refs/tags/proven-staging-local": "dd9c70e5f8f292e6ed57dcb092025bb4bba99a89",
+     "refs/tags/r4-invariants-proven": "6686411469959a04cb42258798249f63a72b124d",
+     "refs/tags/reality-activation-staging-local": "9bc8ee63b1251934e7f1aca277fac54f10183286",
+     "refs/tags/round2-broken-and-fixed": "8fe27a4d92dcf4e77e25c94a028a3067f76adb4b",
+     "refs/tags/round3-broken-and-fixed": "c997f2008e7c9adb9b2d804f916bcf6291291ddc",
+     "refs/tags/round4-broken-and-fixed": "bb237b554803fbdc72707c2187a5abe1e3d3be70",
+     "refs/tags/round6-broken-and-fixed": "2335fbc8e4784ba03db644ffab72f3db4d3e520f",
+     "refs/tags/total-connected-universe-frozen": "6d0c89d4e2353efe1eea73c41e1338df3092ba25",
+     "refs/tags/total-cutover-enforced": "64d031496fc41ca81d825716dfd325c1964ae818",
+     "refs/tags/ui-responsiveness-pass": "96dbd8f53eaf26ebbb189ae9b054ceaaa653dc75",
+     "refs/tags/universe-cutover-staging-local": "ba4f65690d00ef5fed21a9b91137d0145b6e3bbc",
+     "refs/tags/universe-final-freeze": "a05d9489228008dd93d82104b65b2352c82fa4bd",
+     "refs/tags/universe-production-ready-unhosted": "c84206ad88295f8f0780b61e528b58784628141e",
+     "refs/tags/world-activation-social-real": "3918d06d59de0deb30e367489248ee31e724b94f"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 40,
+    "sha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+    "size": 1214206,
+    "tags": {
+     "concurrency-proven": {
+      "commit": "ecc7ef5301ea2fdd958dabea9d4d739ef97d5bf2",
+      "objectType": "commit",
+      "tree": "9b4ec6427ff8c3a6b3ef659d3539522b868c8b60"
+     },
+     "connectivity-phase1-2-mapped": {
+      "commit": "43afe0eee9d757005560b9c924397d3cdc61828a",
+      "objectType": "commit",
+      "tree": "f93dd62ba29a5a580edebfed859491c30b146ebe"
+     },
+     "connectivity-verified": {
+      "commit": "ffe6dd64d13cf2a1f3b1293ee28c36914e1722eb",
+      "objectType": "commit",
+      "tree": "b1571d7fdd13163e77e0cce70154316809b175c2"
+     },
+     "connectivity-verified-complete": {
+      "commit": "825809471ed499e5b503da44dde14d85c0757ce4",
+      "objectType": "commit",
+      "tree": "3455eadd359a8e34a19d766a7fe8ca74206eb655"
+     },
+     "cyberkidz-app-v1": {
+      "commit": "963a9244f5fd2e7ecb92088b1450f169bdbc7994",
+      "objectType": "commit",
+      "tree": "7bcf2e69fc472d7fe19a163a35811739d662d9b3"
+     },
+     "cyberkidz-backend-v3": {
+      "commit": "664e3d467bbee830b14160e0beeb5c2fc2a2257b",
+      "objectType": "commit",
+      "tree": "9fa47e89734773d0a8d79ffedc3ab26da8179ccb"
+     },
+     "cyberkidz-canonical-app": {
+      "commit": "745f08c53996f30b6c39b5189d6fa60f69ddba7c",
+      "objectType": "commit",
+      "tree": "6e540d5c07cdac5067e933ee7d5f6b927ecef086"
+     },
+     "cyberkidz-jh-pilot-v1": {
+      "commit": "420172a9a72ca07d5bbf84e0ff4efeb29368746e",
+      "objectType": "tag",
+      "subject": "CyberKidz Johns Hopkins student pilot v1",
+      "tagObject": "8d5e3ac714552ee267a5ab6772f68b8138f2a55f",
+      "taggerDate": "2026-09-05T17:12:36+00:00",
+      "tree": "ed336afe22fcc20c9c6bd5423cef12417ca1c32e"
+     },
+     "disproven-and-fixed": {
+      "commit": "2c3155eaeccce38a1e333f8e02b93fa1beb8fe28",
+      "objectType": "commit",
+      "tree": "c1b493dd4387a0b1cd8da04842db73cff0acc339"
+     },
+     "every-button-checked": {
+      "commit": "ebcd5ffc94dc04eb1494140c43d0afdbabbc0645",
+      "objectType": "commit",
+      "tree": "ddfae783b3a3acf42a33101ca165471d57fdbb91"
+     },
+     "healthkidz-master-beauty-final-candidate-v5.6.0": {
+      "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+      "objectType": "tag",
+      "subject": "HealthKidz v5.6.0 \u2014 local engineering release candidate (Beauty Final). Frozen product commit bfa1e74; pre-beauty immutable candidate 0e25739; evidence/handoff HEAD 6c9fd3a. Master Gate Run 1/2/3 PASS",
+      "tagObject": "5f9e076971c4a2db75539ea78ef4daa652ced928",
+      "taggerDate": "2026-09-11T18:47:34+00:00",
+      "tree": "af75072b196179c38cfbf6c063870acc817e12f0"
+     },
+     "healthkidz-v5.2.0-rc1-local": {
+      "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
+      "objectType": "tag",
+      "subject": "HealthKidz 5.2.0-rc1 Pack 1B Local Deployment Hardened Final reviewed candidate fe90a3a Canonical gate 63/63 x3 attack_teflon floor 178/178 x3 Real cloud not verified Container image not built AI/Visi",
+      "tagObject": "d4b56c3eae828b97667a603acb086571689530b9",
+      "taggerDate": "2026-09-10T22:53:12+00:00",
+      "tree": "08df1320bcdf9ea3b12258fa64130cdb1dcbc559"
+     },
+     "healthkidz-v5.4.0-pack3-rc1": {
+      "commit": "c007b4258f8ce248aca000794686cda20af79fb2",
+      "objectType": "tag",
+      "subject": "HEALTHKIDZ PACK 3 \u2014 CAPTAIN LIVING EXPERIENCE ENGINEERING FREEZE CANDIDATE",
+      "tagObject": "1455dfc88e5b317df0e759783e6a74789e1adbc4",
+      "taggerDate": "2026-09-11T03:43:43+00:00",
+      "tree": "cf2ef05ebb538b6db34165ceeb42e6e450f5ecd3"
+     },
+     "lion-land-world-alive-frozen": {
+      "commit": "0da0e52717ad4afe6248cfff29394200f1d17d69",
+      "objectType": "commit",
+      "tree": "9a868b8cd35b42513b1b3806c868352b505a0d36"
+     },
+     "operational-reality-staging-local": {
+      "commit": "f609dc1f565b24c83048d05f65d66a929183ba95",
+      "objectType": "commit",
+      "tree": "97f9f98d1ac45376873a0c3d9fb7a4ab603b1e23"
+     },
+     "part36-proxy-hardened": {
+      "commit": "4fb30bb1656901a83afefd3997d76559a8dd41ee",
+      "objectType": "commit",
+      "tree": "a6a2fe0de13f31e4d977e932a69a2d718cbed579"
+     },
+     "proven-again": {
+      "commit": "b582aa75df98c13e346d96874d6780ceb82396c2",
+      "objectType": "commit",
+      "tree": "5e4fbaa572715ea89cea82ce6184f9c089368e91"
+     },
+     "proven-round3": {
+      "commit": "d44b4ad8dfb4f637236dee3fe22921374efc06b8",
+      "objectType": "commit",
+      "tree": "63ca8974687f073d7bbe2c2940f52669d986e424"
+     },
+     "proven-staging-local": {
+      "commit": "dd9c70e5f8f292e6ed57dcb092025bb4bba99a89",
+      "objectType": "commit",
+      "tree": "ab06b0b5e6cc5d96b63d9cb833a8c4704ea0fd07"
+     },
+     "r4-invariants-proven": {
+      "commit": "6686411469959a04cb42258798249f63a72b124d",
+      "objectType": "commit",
+      "tree": "228cff84b558f3c68bbcc779f7c25e598f55c5dd"
+     },
+     "reality-activation-staging-local": {
+      "commit": "9bc8ee63b1251934e7f1aca277fac54f10183286",
+      "objectType": "commit",
+      "tree": "4d44bbfc7ec36800a098b8995976b73c4eb5ad41"
+     },
+     "round2-broken-and-fixed": {
+      "commit": "8fe27a4d92dcf4e77e25c94a028a3067f76adb4b",
+      "objectType": "commit",
+      "tree": "99201959019026ce1d77798b596cb31610051678"
+     },
+     "round3-broken-and-fixed": {
+      "commit": "c997f2008e7c9adb9b2d804f916bcf6291291ddc",
+      "objectType": "commit",
+      "tree": "338f0ccf9fde1c3d0cf074738032a0262bc0e0d5"
+     },
+     "round4-broken-and-fixed": {
+      "commit": "bb237b554803fbdc72707c2187a5abe1e3d3be70",
+      "objectType": "commit",
+      "tree": "15e295c6f9fde18baaff514686ab0825ed647c07"
+     },
+     "round6-broken-and-fixed": {
+      "commit": "2335fbc8e4784ba03db644ffab72f3db4d3e520f",
+      "objectType": "commit",
+      "tree": "99ffb20ee86777e89c487a688ab9a9b6a150d534"
+     },
+     "total-connected-universe-frozen": {
+      "commit": "6d0c89d4e2353efe1eea73c41e1338df3092ba25",
+      "objectType": "commit",
+      "tree": "6dac54ac661e67c49294425e7f219dc64b5adfe0"
+     },
+     "total-cutover-enforced": {
+      "commit": "64d031496fc41ca81d825716dfd325c1964ae818",
+      "objectType": "commit",
+      "tree": "d57c89e6b5cf4106b08c25fed29983b0cf012be1"
+     },
+     "ui-responsiveness-pass": {
+      "commit": "96dbd8f53eaf26ebbb189ae9b054ceaaa653dc75",
+      "objectType": "commit",
+      "tree": "32f37776c643daeae5c7581a9e2b7fba6c1d31e5"
+     },
+     "universe-cutover-staging-local": {
+      "commit": "ba4f65690d00ef5fed21a9b91137d0145b6e3bbc",
+      "objectType": "commit",
+      "tree": "dd23767f891e0a70d61521f73d0391027be578b8"
+     },
+     "universe-final-freeze": {
+      "commit": "a05d9489228008dd93d82104b65b2352c82fa4bd",
+      "objectType": "commit",
+      "tree": "78a3ecd0eec299194fd3aee4bc31f5c415df017b"
+     },
+     "universe-production-ready-unhosted": {
+      "commit": "c84206ad88295f8f0780b61e528b58784628141e",
+      "objectType": "commit",
+      "tree": "2fe346679c91849480fec1cb13b68e501c984a34"
+     },
+     "world-activation-social-real": {
+      "commit": "3918d06d59de0deb30e367489248ee31e724b94f",
+      "objectType": "commit",
+      "tree": "9b44db337115f5a15f7e1c1571678f8f98b7d571"
+     }
+    }
+   }
+  },
+  "sha256": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965",
+  "sidecars": [],
+  "size": 1219633,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/04-HEALTHKIDZ/HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1-983dca2.tar.gz",
+ "sha256": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

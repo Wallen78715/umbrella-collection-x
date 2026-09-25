@@ -3,11 +3,15 @@
   "evidence": [
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/MIND-INDEPENDENT-REVIEW-d54de94__2___1_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/UMBRELLA-BUNDLE__1_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__1_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__2_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__3_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__4_.zip.json",
-   "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__5_.zip.json"
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__5_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/02-UMBRELLA/UMBRELLA-BUNDLE.zip.json"
   ],
   "id": "INC-001",
   "key": "DUPLICATE_UPLOAD:",
@@ -16,7 +20,7 @@
   "regression": "tests/test_intake.py::test_duplicate_claim_is_hash_checked",
   "severity": "LOW",
   "status": "OPEN",
-  "summary": "7 of 10 uploads are byte-identical re-wrappings of another upload",
+  "summary": "11 of 52 uploads are byte-identical re-wrappings of another upload",
   "systems": []
  },
  {

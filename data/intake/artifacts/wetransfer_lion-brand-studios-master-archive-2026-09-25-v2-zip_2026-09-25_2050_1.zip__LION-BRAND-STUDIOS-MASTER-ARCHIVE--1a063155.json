@@ -1,0 +1,101 @@
+{
+ "artifact": "5c503797a845ba350949fb4ad6d93ba426cc852f6d17441b081b98d43fddb17f.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/CROSS-CHECK-OF-THE-BUILD-ORDER-START-STATE.md",
+    "sha256": "b533df3f6ae23b4ae6c1d1ec1e03993d295656aa3e7a846e5ef72b8adcc35ed6",
+    "size": 2462
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/FOUNDER-FULL-FEDERATION-BUILD-ORDER-2026-09-25.md",
+    "sha256": "54a51b5852622ef1fa67870090eba3db630e6b3eb5bdcacabe39b8a4cb2a51e8",
+    "size": 18914
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/README.md",
+    "sha256": "8aef9ad30dd42b9e90885e2c08ec708bd0ee69268720c04fa3e103cfde4a2994",
+    "size": 816
+   }
+  ],
+  "entries": [
+   {
+    "kind": "CHECKSUM",
+    "name": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/SHA256SUMS.txt",
+    "sha256": "708447a639fe61b66138e448f2c793d8cd0895294765479fc25f901086c656ed",
+    "size": 304
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/README.md",
+    "sha256": "8aef9ad30dd42b9e90885e2c08ec708bd0ee69268720c04fa3e103cfde4a2994",
+    "size": 816
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/FOUNDER-FULL-FEDERATION-BUILD-ORDER-2026-09-25.md",
+    "sha256": "54a51b5852622ef1fa67870090eba3db630e6b3eb5bdcacabe39b8a4cb2a51e8",
+    "size": 18914
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/CROSS-CHECK-OF-THE-BUILD-ORDER-START-STATE.md",
+    "sha256": "b533df3f6ae23b4ae6c1d1ec1e03993d295656aa3e7a846e5ef72b8adcc35ed6",
+    "size": 2462
+   }
+  ],
+  "kind": "TAR",
+  "nested": {},
+  "sha256": "5c503797a845ba350949fb4ad6d93ba426cc852f6d17441b081b98d43fddb17f",
+  "sidecars": [
+   {
+    "claimed": "b533df3f6ae23b4ae6c1d1ec1e03993d295656aa3e7a846e5ef72b8adcc35ed6",
+    "ok": true,
+    "present": true,
+    "sidecar": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/SHA256SUMS.txt",
+    "target": "CROSS-CHECK-OF-THE-BUILD-ORDER-START-STATE.md"
+   },
+   {
+    "claimed": "54a51b5852622ef1fa67870090eba3db630e6b3eb5bdcacabe39b8a4cb2a51e8",
+    "ok": true,
+    "present": true,
+    "sidecar": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/SHA256SUMS.txt",
+    "target": "FOUNDER-FULL-FEDERATION-BUILD-ORDER-2026-09-25.md"
+   },
+   {
+    "claimed": "8aef9ad30dd42b9e90885e2c08ec708bd0ee69268720c04fa3e103cfde4a2994",
+    "ok": true,
+    "present": true,
+    "sidecar": "WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25/SHA256SUMS.txt",
+    "target": "README.md"
+   }
+  ],
+  "size": 9737,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/WRITER-TRANSFER-01-ADDENDUM-01-2026-09-25.tar.gz",
+ "sha256": "5c503797a845ba350949fb4ad6d93ba426cc852f6d17441b081b98d43fddb17f",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

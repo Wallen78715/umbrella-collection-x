@@ -1,12 +1,24 @@
 {
  "artifact": "UMBRELLA-BUNDLE__1_.zip",
  "classification": {
-  "class": "TRACK2_REFERENCE",
-  "role": "UMBRELLA_ORIGINAL_LINE",
-  "why": "The original UMBRELLA builder's repository. Track 1 never writes it (directive section 003). Read as a frozen intake: its manifests and portfolio registry are imported as REPORTED claims with provenance, never as Track-1 fact."
+  "class": "DUPLICATE",
+  "duplicateOf": "UMBRELLA-BUNDLE.zip",
+  "relation": "IDENTICAL",
+  "why": "content-hash collapse: IDENTICAL of a8b2b50d9d83\u2026"
+ },
+ "collapse": {
+  "canonical": "UMBRELLA-BUNDLE.zip",
+  "canonicalSha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+  "class": "DUPLICATE",
+  "relation": "IDENTICAL"
+ },
+ "duplicateCheck": {
+  "by": "sha256",
+  "confirmed": true,
+  "original": "UMBRELLA-BUNDLE.zip"
  },
  "eligibilityBlockers": [
-  "Track-2 material goes through the TRACK2_INTAKE lane, never product onboarding"
+  "class DUPLICATE is preserved, not onboarded"
  ],
  "externalAnchors": [
   {

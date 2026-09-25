@@ -1,0 +1,82 @@
+{
+ "artifact": "da980a8afc8e9b3ca2ac744439fdd72c3d951283d39f30264e6e40d8752b7679.gz",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25/DIRECTIVE-COMPLIANCE-AUDIT.md",
+    "sha256": "26fb26fc72f3a7952572504efc699cc1b4cbc99b09b705e1762a2a85f906a13b",
+    "size": 6775
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25/REGISTER-PATCH-B.json",
+    "sha256": "b67351bed1e1a313cc250306936827224133c51463c84e619a59397f663b4a19",
+    "size": 3718
+   }
+  ],
+  "entries": [
+   {
+    "kind": "CHECKSUM",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25/SHA256SUMS.txt",
+    "sha256": "a4a001f8fe4f381bece6e2ca5775ec10022990f554e3bf788573cf3dae63c11e",
+    "size": 184
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25/REGISTER-PATCH-B.json",
+    "sha256": "b67351bed1e1a313cc250306936827224133c51463c84e619a59397f663b4a19",
+    "size": 3718
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25/DIRECTIVE-COMPLIANCE-AUDIT.md",
+    "sha256": "26fb26fc72f3a7952572504efc699cc1b4cbc99b09b705e1762a2a85f906a13b",
+    "size": 6775
+   }
+  ],
+  "kind": "TAR",
+  "nested": {},
+  "sha256": "da980a8afc8e9b3ca2ac744439fdd72c3d951283d39f30264e6e40d8752b7679",
+  "sidecars": [
+   {
+    "claimed": "26fb26fc72f3a7952572504efc699cc1b4cbc99b09b705e1762a2a85f906a13b",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25/SHA256SUMS.txt",
+    "target": "DIRECTIVE-COMPLIANCE-AUDIT.md"
+   },
+   {
+    "claimed": "b67351bed1e1a313cc250306936827224133c51463c84e619a59397f663b4a19",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25/SHA256SUMS.txt",
+    "target": "REGISTER-PATCH-B.json"
+   }
+  ],
+  "size": 4940,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/MASTER-INTAKE-BATCH-01-ADDENDUM-B-2026-09-25.tar.gz",
+ "sha256": "da980a8afc8e9b3ca2ac744439fdd72c3d951283d39f30264e6e40d8752b7679",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

@@ -1,0 +1,290 @@
+{
+ "artifact": "f5dddb89ae750c867d99e39b89411d80dcc6ab9e9bff6d3ac381ba223bd272df.zip",
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-carriage.txt",
+    "sha256": "7f1cd954242443032ca6fed11119cd39f77a6526bd631445cd0837e1124b1201",
+    "size": 1529
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ingress-recheck.txt",
+    "sha256": "c69cbd49150133be479c74433f91011b8bc8bd2c870dc3f23f2387c8e4a9f9c4",
+    "size": 249
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ingress.txt",
+    "sha256": "810e3851a28887b211346204f4b4227ec43a5d676e19ba75273af679fd0df2cf",
+    "size": 1014
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COMMAND-0-CENSUS.json",
+    "sha256": "5376183e558cbaf25550fefa3bea4ba7ebbaabb43260f05a317a5558859db867",
+    "size": 5371
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COMMAND-REVIEW-MANIFEST.json",
+    "sha256": "5c28601dfd3e03e6d4ba17890742784ca03c9868d5c18ec6bcd4c4b5f0f41270",
+    "size": 4233
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CORTEX-0-CENSUS.json",
+    "sha256": "7168418bc0ed34c2b12104c6c53ca7f38b722ce6068388273cfcec6280b975d1",
+    "size": 11144
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "ENV-I1.json",
+    "sha256": "29e383d4862d341330ffec45aa0c79a7b0d9ac6326d37c7c376b4e84bf3fef28",
+    "size": 2320
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "ENV-I2.json",
+    "sha256": "8443f000e68668860e56863bc531cc2e6e1d41cd2b6d9902c137cac57ecdb428",
+    "size": 2780
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "GATE-RESULT.txt",
+    "sha256": "6fca34c77a20b2c28577ed49d5a4b079f752901e36f61f0faefd893f30f56724",
+    "size": 100
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PROGRAMME-REGISTER.json",
+    "sha256": "c3057cf5f6b83019fbfee747fc4c6f106a121175d1862403967a654fd47a95e0",
+    "size": 116643
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "THREE-BRAIN-SUPERBUILD-DIRECTIVE.txt",
+    "sha256": "e8987489406fc5e879ed2d356950db5629c3d75b3aec9d4130c4600a54b53355",
+    "size": 19514
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "TWO-HOP-RECOVERY.txt",
+    "sha256": "172b96277d440618a3155f61e423c781710f4eaf8246937711d4c358790169a7",
+    "size": 490
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-OWNERSHIP.json",
+    "sha256": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "size": 4766
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "COMMAND-0-CENSUS.json",
+    "sha256": "5376183e558cbaf25550fefa3bea4ba7ebbaabb43260f05a317a5558859db867",
+    "size": 5371
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "PROGRAMME-REGISTER.json",
+    "sha256": "c3057cf5f6b83019fbfee747fc4c6f106a121175d1862403967a654fd47a95e0",
+    "size": 116643
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ingress.txt",
+    "sha256": "810e3851a28887b211346204f4b4227ec43a5d676e19ba75273af679fd0df2cf",
+    "size": 1014
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "ENV-I1.json",
+    "sha256": "29e383d4862d341330ffec45aa0c79a7b0d9ac6326d37c7c376b4e84bf3fef28",
+    "size": 2320
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-carriage.txt",
+    "sha256": "7f1cd954242443032ca6fed11119cd39f77a6526bd631445cd0837e1124b1201",
+    "size": 1529
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "COMMAND-REVIEW-MANIFEST.json",
+    "sha256": "5c28601dfd3e03e6d4ba17890742784ca03c9868d5c18ec6bcd4c4b5f0f41270",
+    "size": 4233
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "GATE-RESULT.txt",
+    "sha256": "6fca34c77a20b2c28577ed49d5a4b079f752901e36f61f0faefd893f30f56724",
+    "size": 100
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "ENV-I2.json",
+    "sha256": "8443f000e68668860e56863bc531cc2e6e1d41cd2b6d9902c137cac57ecdb428",
+    "size": 2780
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "THREE-BRAIN-SUPERBUILD-DIRECTIVE.txt",
+    "sha256": "e8987489406fc5e879ed2d356950db5629c3d75b3aec9d4130c4600a54b53355",
+    "size": 19514
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "WRITER-OWNERSHIP.json",
+    "sha256": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "size": 4766
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CORTEX-0-CENSUS.json",
+    "sha256": "7168418bc0ed34c2b12104c6c53ca7f38b722ce6068388273cfcec6280b975d1",
+    "size": 11144
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "CAMPAIGN-ingress-recheck.txt",
+    "sha256": "c69cbd49150133be479c74433f91011b8bc8bd2c870dc3f23f2387c8e4a9f9c4",
+    "size": 249
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "CHECKSUMS.sha256",
+    "sha256": "c0297db94e2d95474f79117b644a5ea0cf4db70d3139693f8e58c8231baa95bf",
+    "size": 1146
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "TWO-HOP-RECOVERY.txt",
+    "sha256": "172b96277d440618a3155f61e423c781710f4eaf8246937711d4c358790169a7",
+    "size": 490
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {},
+  "sha256": "f5dddb89ae750c867d99e39b89411d80dcc6ab9e9bff6d3ac381ba223bd272df",
+  "sidecars": [
+   {
+    "claimed": "7f1cd954242443032ca6fed11119cd39f77a6526bd631445cd0837e1124b1201",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-carriage.txt"
+   },
+   {
+    "claimed": "c69cbd49150133be479c74433f91011b8bc8bd2c870dc3f23f2387c8e4a9f9c4",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-ingress-recheck.txt"
+   },
+   {
+    "claimed": "810e3851a28887b211346204f4b4227ec43a5d676e19ba75273af679fd0df2cf",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CAMPAIGN-ingress.txt"
+   },
+   {
+    "claimed": "5376183e558cbaf25550fefa3bea4ba7ebbaabb43260f05a317a5558859db867",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "COMMAND-0-CENSUS.json"
+   },
+   {
+    "claimed": "5c28601dfd3e03e6d4ba17890742784ca03c9868d5c18ec6bcd4c4b5f0f41270",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "COMMAND-REVIEW-MANIFEST.json"
+   },
+   {
+    "claimed": "7168418bc0ed34c2b12104c6c53ca7f38b722ce6068388273cfcec6280b975d1",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "CORTEX-0-CENSUS.json"
+   },
+   {
+    "claimed": "29e383d4862d341330ffec45aa0c79a7b0d9ac6326d37c7c376b4e84bf3fef28",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "ENV-I1.json"
+   },
+   {
+    "claimed": "8443f000e68668860e56863bc531cc2e6e1d41cd2b6d9902c137cac57ecdb428",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "ENV-I2.json"
+   },
+   {
+    "claimed": "6fca34c77a20b2c28577ed49d5a4b079f752901e36f61f0faefd893f30f56724",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "GATE-RESULT.txt"
+   },
+   {
+    "claimed": "c3057cf5f6b83019fbfee747fc4c6f106a121175d1862403967a654fd47a95e0",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "PROGRAMME-REGISTER.json"
+   },
+   {
+    "claimed": "e8987489406fc5e879ed2d356950db5629c3d75b3aec9d4130c4600a54b53355",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "THREE-BRAIN-SUPERBUILD-DIRECTIVE.txt"
+   },
+   {
+    "claimed": "172b96277d440618a3155f61e423c781710f4eaf8246937711d4c358790169a7",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "TWO-HOP-RECOVERY.txt"
+   },
+   {
+    "claimed": "74229972d104ceb934af0fd247584b4c92543af3e21c44317fc3eb598cfab087",
+    "ok": true,
+    "present": true,
+    "sidecar": "CHECKSUMS.sha256",
+    "target": "WRITER-OWNERSHIP.json"
+   }
+  ],
+  "size": 60976,
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/WHITEBOXX-COMMAND-LAYER3-REVIEW-HANDOFF.zip",
+ "sha256": "f5dddb89ae750c867d99e39b89411d80dcc6ab9e9bff6d3ac381ba223bd272df",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

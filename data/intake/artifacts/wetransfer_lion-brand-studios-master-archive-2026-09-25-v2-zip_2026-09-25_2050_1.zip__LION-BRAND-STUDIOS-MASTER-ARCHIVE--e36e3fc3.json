@@ -1,0 +1,1185 @@
+{
+ "artifact": "81140f2ca19a547eac6d2fb9bf87e9e013eae35ab62be6597ffb511214fcbd0a.gz",
+ "collapse": {
+  "contains": [
+   "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz"
+  ],
+  "relation": "CONTAINS"
+ },
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inheritedAnchor": true,
+ "inspection": {
+  "absentReferences": [
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "ADOPTION-RECORD.pdf",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "CYBERKIDZ-FRYST-ALLT-e0803da.zip",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "CYBERKIDZ-FRYST-ALLT-e0803da_1.zip",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "CYBERKIDZ-FRYST-ALLT-e0803da_zip.sha256",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "LION-BEAT-TOTAL-HANDOFF-2026-09-24_tar_gz.oplusdownload",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "LION-BRAND-PORTFOLIO-DOSSIER.zip",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "LION-EMPIRE-CORE-01-ALL-FILES.zip",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "LION-EMPIRE-CORE-01-ALL-FILES_zip.sha256",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "LION-EMPIRE-CORE-01-HANDOFF_tar.gz",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "LION-EMPIRE-CORE-01-HANDOFF_tar_gz.sha256",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "Lion-Brand-Studios-ALL-PROJECTS.zip",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "Lion-Empire-Core-Bundle-Register-2.docx",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "Lion-Empire-Core-Bundle-Register-3.docx",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "Lion-Empire-Core-Bundle-Register.docx",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "UMBRELLA_CASTLE_FABEL_DIRECTIVE_RESEND.docx",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   },
+   {
+    "at": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "names": "WHITEBOXX-KOMPLETT_zip.oplusdownload",
+    "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256"
+   }
+  ],
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/BATCH-01-SUMMARY.md",
+    "sha256": "e45f8909bc6d25d6624920039383b5dde19ba3efe9e91854d073791b46e87691",
+    "size": 2798
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-ARTIFACT-REGISTER.json",
+    "sha256": "eba2bb0870f5197037271d63f789b4e34f767a965a258d87b5583cc01b94f3c4",
+    "size": 18044
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-ARTIFACT-REGISTER.md",
+    "sha256": "4288d58847ed61bb686c0de5a8a55802e5bc78ad20066b1c4a6009c4243890c9",
+    "size": 4141
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-ASSURANCE-REGISTER.md",
+    "sha256": "4de217c683ab146400075ee370f36d363c0c72cd75300efdbd948c91ce481a16",
+    "size": 1627
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-CLAIM-REGISTER.md",
+    "sha256": "b23bd7f6368a96c3feb4c8bd7fbbae97e9c779295c876475cd9fb264b6f6a15a",
+    "size": 4303
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-EXTERNAL-DEPENDENCIES.md",
+    "sha256": "746248f2afed825cae3cba6b2153fd60b4cf888b9f60b0d59b66e696759627e8",
+    "size": 2500
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-PORTFOLIO-REGISTER.json",
+    "sha256": "e05a649e69956aaaf0321aaf79c20a359cbafc1e78b871721f2d2a6a5bd1d1b3",
+    "size": 43396
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-PORTFOLIO-REGISTER.md",
+    "sha256": "56c6d5b783f91d4d41df6f8910908693313487914825acb5cc019558adf4342d",
+    "size": 43540
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-PRESERVATION-REGISTER.md",
+    "sha256": "76753d3cc18f9c86296cd845e230c4f3818336312e884bb658eb08d9adde5cb6",
+    "size": 5086
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-TRUTH-CEILINGS.md",
+    "sha256": "3d3b77d69bd2a4b54045d0e1270bd4aabfa2fba388da4fb339d5e57ff075f0a7",
+    "size": 2673
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-CONFLICTS.json",
+    "sha256": "c590da52612883d36e459be390f6b0a572b8a386b3919579f6a22eb21b8ce0d7",
+    "size": 2303
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-CONFLICTS.md",
+    "sha256": "35eab4b331fe50d3caf988f0ed56fdbac5121c2e1416c453774653a2b142e198",
+    "size": 2119
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-LINEAGE.json",
+    "sha256": "1e332bf6133400c5ad1d42f33501ac99113c229cb3a6ad623bd4f626e8d8d8dd",
+    "size": 11870
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-LINEAGE.md",
+    "sha256": "57d2e2c9f7501fc2822a0ce74501222cceb81975591fa0086b239da90b730954",
+    "size": 8187
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-RELATIONSHIP-GRAPH.json",
+    "sha256": "767f8ce77f970dbd99aa4077093e639f37d814397528722adb028debebdb030a",
+    "size": 10000
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-SERENDIPITY.md",
+    "sha256": "d231d340377413e2d0cfeeb1c619ad3d39d47dad553c24d250d565213b4e937a",
+    "size": 1718
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-TECHNOLOGY-TRANSFER.md",
+    "sha256": "e4281d993a28525f2845883016cb60bafc40396802f4f7e492e8730213865b31",
+    "size": 3953
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/README-START-HERE.md",
+    "sha256": "eed3be07028f38839e6ab25c2975ef845718783e543d8a55d72184b09d2b631a",
+    "size": 955
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/UMBRELLA-INTAKE-MAP.md",
+    "sha256": "b5323d7aebbfa79c93b9a343d63d2b13c53d7cb96c774886d27cd35cb4736b86",
+    "size": 2104
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25-ADDENDUM-01.md",
+    "sha256": "e08493ca39711ea66ad3efdc6469d2db25b1f75984e30023874cc0f3751c5a33",
+    "size": 2906
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25-ADDENDUM-02.md",
+    "sha256": "47e445a8b1198b220926c8b7050324b83c95c2148c4517164ef0d7078de5ea73",
+    "size": 5707
+   }
+  ],
+  "entries": [
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-TECHNOLOGY-TRANSFER.md",
+    "sha256": "e4281d993a28525f2845883016cb60bafc40396802f4f7e492e8730213865b31",
+    "size": 3953
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-PORTFOLIO-REGISTER.md",
+    "sha256": "56c6d5b783f91d4d41df6f8910908693313487914825acb5cc019558adf4342d",
+    "size": 43540
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-ARTIFACT-REGISTER.md",
+    "sha256": "4288d58847ed61bb686c0de5a8a55802e5bc78ad20066b1c4a6009c4243890c9",
+    "size": 4141
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-RELATIONSHIP-GRAPH.json",
+    "sha256": "767f8ce77f970dbd99aa4077093e639f37d814397528722adb028debebdb030a",
+    "size": 10000
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-PRESERVATION-REGISTER.md",
+    "sha256": "76753d3cc18f9c86296cd845e230c4f3818336312e884bb658eb08d9adde5cb6",
+    "size": 5086
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "sha256": "b8ff44f48a261199b986aeafa5af54f98a01288dcd7d5b76b70749fcdb5d9c88",
+    "size": 2278
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/README-START-HERE.md",
+    "sha256": "eed3be07028f38839e6ab25c2975ef845718783e543d8a55d72184b09d2b631a",
+    "size": 955
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-SERENDIPITY.md",
+    "sha256": "d231d340377413e2d0cfeeb1c619ad3d39d47dad553c24d250d565213b4e937a",
+    "size": 1718
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-LINEAGE.json",
+    "sha256": "1e332bf6133400c5ad1d42f33501ac99113c229cb3a6ad623bd4f626e8d8d8dd",
+    "size": 11870
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/BATCH-01-SUMMARY.md",
+    "sha256": "e45f8909bc6d25d6624920039383b5dde19ba3efe9e91854d073791b46e87691",
+    "size": 2798
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-CLAIM-REGISTER.md",
+    "sha256": "b23bd7f6368a96c3feb4c8bd7fbbae97e9c779295c876475cd9fb264b6f6a15a",
+    "size": 4303
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-PORTFOLIO-REGISTER.json",
+    "sha256": "e05a649e69956aaaf0321aaf79c20a359cbafc1e78b871721f2d2a6a5bd1d1b3",
+    "size": 43396
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/UMBRELLA-INTAKE-MAP.md",
+    "sha256": "b5323d7aebbfa79c93b9a343d63d2b13c53d7cb96c774886d27cd35cb4736b86",
+    "size": 2104
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-TRUTH-CEILINGS.md",
+    "sha256": "3d3b77d69bd2a4b54045d0e1270bd4aabfa2fba388da4fb339d5e57ff075f0a7",
+    "size": 2673
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-CONFLICTS.md",
+    "sha256": "35eab4b331fe50d3caf988f0ed56fdbac5121c2e1416c453774653a2b142e198",
+    "size": 2119
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25-ADDENDUM-02.md",
+    "sha256": "47e445a8b1198b220926c8b7050324b83c95c2148c4517164ef0d7078de5ea73",
+    "size": 5707
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz.sha256",
+    "sha256": "11df00d29e8a7eba827a0984039dc7962d598b74710920266b3a027b75740b29",
+    "size": 108
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25-ADDENDUM-01.md",
+    "sha256": "e08493ca39711ea66ad3efdc6469d2db25b1f75984e30023874cc0f3751c5a33",
+    "size": 2906
+   },
+   {
+    "kind": "ARCHIVE",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz",
+    "sha256": "e5db6c9b6d839c614ae3d452d2df2a693e63a8e9ebec7c048c42d0f3011ddf40",
+    "size": 61253
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-ARTIFACT-REGISTER.json",
+    "sha256": "eba2bb0870f5197037271d63f789b4e34f767a965a258d87b5583cc01b94f3c4",
+    "size": 18044
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-ASSURANCE-REGISTER.md",
+    "sha256": "4de217c683ab146400075ee370f36d363c0c72cd75300efdbd948c91ce481a16",
+    "size": 1627
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/MASTER-EXTERNAL-DEPENDENCIES.md",
+    "sha256": "746248f2afed825cae3cba6b2153fd60b4cf888b9f60b0d59b66e696759627e8",
+    "size": 2500
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-CONFLICTS.json",
+    "sha256": "c590da52612883d36e459be390f6b0a572b8a386b3919579f6a22eb21b8ce0d7",
+    "size": 2303
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MASTER-INTAKE-BATCH-01-2026-09-25/PORTFOLIO-LINEAGE.md",
+    "sha256": "57d2e2c9f7501fc2822a0ce74501222cceb81975591fa0086b239da90b730954",
+    "size": 8187
+   }
+  ],
+  "kind": "TAR",
+  "nested": {
+   "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz": {
+    "documents": [
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/ALL-PROJECTS-INDEX-v2.json",
+      "sha256": "d809e74c5d843d611f885ce3c823a19a1b667ac5eb4446f4134e6b377f8022a5",
+      "size": 2594
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/ALL-PROJECTS-INDEX-v2.md",
+      "sha256": "829cb368eaffa4a4390a24ad1488e89fdbe15920aeb21adc1e54ebf383a3af9f",
+      "size": 1843
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/CYBERKIDZ-ONBOARDING-IDENTITY.json",
+      "sha256": "09f74ffe60ca061f8ad0573344a4ce6a71b63f7be43bf9c106d088aa5e00235c",
+      "size": 2067
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/FINDINGS-REGISTER.json",
+      "sha256": "c991338df835809dad2ad2eb8bb167d7bb1eb23871006753bc57251afc51c56e",
+      "size": 2571
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/FOUNDER-RULINGS-FD-1-6.md",
+      "sha256": "a49e5ada42433ae442b756bbe427251b6977d11b4fe865a578aa596785a0585d",
+      "size": 7984
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/FROZEN-IDENTITY-REGISTER.json",
+      "sha256": "b1272b229658ad1e2af1cfa2df6c52f98d706a7f4394a573000e9e7130da7197",
+      "size": 6476
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/INTAKE-QUEUE.json",
+      "sha256": "105b0c206c1cf23a83330f494a6fbf0d74fdc8ade800be4862c42138c9faf196",
+      "size": 1696
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/LION-BEAT-9a5f2df-RECOVERED-WIP.md",
+      "sha256": "998e21427dfb6901902a61873bf08003c10dec309f9d39feac0ad505b4dc2c35",
+      "size": 2200
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/MASTER-PROJECT-CENSUS.json",
+      "sha256": "473d654d22ef4e2a14e9bea463be5049f0553004573a93b36683a2dab1fd4cd5",
+      "size": 24309
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/MASTER-PROJECT-CENSUS.md",
+      "sha256": "7d0e45b7bd4f949046a25a46a7f51f240d1e1edd5f992379cf44af04f90b36fb",
+      "size": 10562
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/README-START-HERE.md",
+      "sha256": "7ee28027e7f334458bd1f7c0ad1be05462e1d5704ff1d8cb606a5e070ed1fc84",
+      "size": 1999
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/STALE-INCOMPLETE-UNRESOLVED.json",
+      "sha256": "99bd1e3e0e6792564ac3c70dfa2f8d31efe75db84d32235315b17c1276fe4fb7",
+      "size": 1939
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/TRANSPORT-REGISTER.json",
+      "sha256": "9cee0c5fe50dd3ad56b692aa616a699a3bb98e7a1a924a0ef54f06f02c961da1",
+      "size": 3830
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/VERIFIED-NOT-CONNECTED.json",
+      "sha256": "3df7b4609df585aff88b774f2c97b87fe49f8d2295925488978a4c245271ccec",
+      "size": 1095
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/WHITEBOXX-INTEGRATION-NOTES-AND-ERRATA.md",
+      "sha256": "7f1f504572651e979e46adb7bad168b92b7f74cc5a0f6f900671fec44abab073",
+      "size": 3112
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/PROVENANCE.json",
+      "sha256": "4fff06acbd688d1b6ab42aa758845925142cfd8d7b0ae39eadb513a0dbc906e8",
+      "size": 2273
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/all-projects-v1-SHA256SUMS.txt",
+      "sha256": "6cc80279f6774568f7ebba4184ae7c1c282c2a9eaf0c05d9eeb2c3b43caee4ea",
+      "size": 36158
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/cyberkidz-REVIEW-PACKAGE.md",
+      "sha256": "d2507fe383df37fd704fce8f5e1b1c0d11adde0fbef9358e26eebde61c897829",
+      "size": 5748
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/cyberkidz-final-review-freeze-e0803da-identity.json",
+      "sha256": "b2c631e03961a933b06c7c91a043f1b109494b49f2a9f5c5f8d61291a3457eec",
+      "size": 1530
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lion-empire-ADOPTION-RECORD.json",
+      "sha256": "a9f0a6ca8f6113adfcc6fc9f1c1701bdd73f5505585bdca13c4ad152b7c6393e",
+      "size": 20858
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lion-empire-COMPOSITION-MANIFEST.json",
+      "sha256": "c04f5a9b4b697a700a909bbb7c8d5cef0f5fe93e40cbdb41baa9c30a58a714db",
+      "size": 3867
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lionbeat-C18-CANDIDATE-18-RECEIPT.txt",
+      "sha256": "2ae7f924db66e46dceee6f7d093d8384db52e0fdbbef5be3908c29f62c8bf585",
+      "size": 2040
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lionbeat-C18-LION-BEAT-FINGERPRINT.json",
+      "sha256": "c92eec05c9e6f4829f8f704285cd0a28ec6cdb95d1c4682aa8507da6a52b31de",
+      "size": 5717
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lionbeat-C18-ORDER-02-LION-BEAT-CORRECTIONS.md",
+      "sha256": "c4ec821b0e99bae9b469ba45bc39f1428e0a487ce8248042efbc32afdcf60f37",
+      "size": 3470
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/whiteboxx-CANONICAL-INDEX.json",
+      "sha256": "14d8281f8268a9ba5e07a0ca8f30f296b0a4e906672322b04c11ef99dbd395c8",
+      "size": 18126
+     }
+    ],
+    "entries": [
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/MASTER-PROJECT-CENSUS.json",
+      "sha256": "473d654d22ef4e2a14e9bea463be5049f0553004573a93b36683a2dab1fd4cd5",
+      "size": 24309
+     },
+     {
+      "kind": "CHECKSUM",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "sha256": "27c719b32718fca58d88ea6bcf4b1eff67fbdef8903013691e302997eaae0714",
+      "size": 2618
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/README-START-HERE.md",
+      "sha256": "7ee28027e7f334458bd1f7c0ad1be05462e1d5704ff1d8cb606a5e070ed1fc84",
+      "size": 1999
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/INTAKE-QUEUE.json",
+      "sha256": "105b0c206c1cf23a83330f494a6fbf0d74fdc8ade800be4862c42138c9faf196",
+      "size": 1696
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/ALL-PROJECTS-INDEX-v2.json",
+      "sha256": "d809e74c5d843d611f885ce3c823a19a1b667ac5eb4446f4134e6b377f8022a5",
+      "size": 2594
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/FOUNDER-RULINGS-FD-1-6.md",
+      "sha256": "a49e5ada42433ae442b756bbe427251b6977d11b4fe865a578aa596785a0585d",
+      "size": 7984
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/FINDINGS-REGISTER.json",
+      "sha256": "c991338df835809dad2ad2eb8bb167d7bb1eb23871006753bc57251afc51c56e",
+      "size": 2571
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/WHITEBOXX-INTEGRATION-NOTES-AND-ERRATA.md",
+      "sha256": "7f1f504572651e979e46adb7bad168b92b7f74cc5a0f6f900671fec44abab073",
+      "size": 3112
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/MASTER-PROJECT-CENSUS.md",
+      "sha256": "7d0e45b7bd4f949046a25a46a7f51f240d1e1edd5f992379cf44af04f90b36fb",
+      "size": 10562
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/STALE-INCOMPLETE-UNRESOLVED.json",
+      "sha256": "99bd1e3e0e6792564ac3c70dfa2f8d31efe75db84d32235315b17c1276fe4fb7",
+      "size": 1939
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/FROZEN-IDENTITY-REGISTER.json",
+      "sha256": "b1272b229658ad1e2af1cfa2df6c52f98d706a7f4394a573000e9e7130da7197",
+      "size": 6476
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/LION-BEAT-9a5f2df-RECOVERED-WIP.md",
+      "sha256": "998e21427dfb6901902a61873bf08003c10dec309f9d39feac0ad505b4dc2c35",
+      "size": 2200
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/VERIFIED-NOT-CONNECTED.json",
+      "sha256": "3df7b4609df585aff88b774f2c97b87fe49f8d2295925488978a4c245271ccec",
+      "size": 1095
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/ALL-PROJECTS-INDEX-v2.md",
+      "sha256": "829cb368eaffa4a4390a24ad1488e89fdbe15920aeb21adc1e54ebf383a3af9f",
+      "size": 1843
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/cyberkidz-final-review-freeze-e0803da-identity.json",
+      "sha256": "b2c631e03961a933b06c7c91a043f1b109494b49f2a9f5c5f8d61291a3457eec",
+      "size": 1530
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lion-empire-COMPOSITION-MANIFEST.json",
+      "sha256": "c04f5a9b4b697a700a909bbb7c8d5cef0f5fe93e40cbdb41baa9c30a58a714db",
+      "size": 3867
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lionbeat-C18-ORDER-02-LION-BEAT-CORRECTIONS.md",
+      "sha256": "c4ec821b0e99bae9b469ba45bc39f1428e0a487ce8248042efbc32afdcf60f37",
+      "size": 3470
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/cyberkidz-REVIEW-PACKAGE.md",
+      "sha256": "d2507fe383df37fd704fce8f5e1b1c0d11adde0fbef9358e26eebde61c897829",
+      "size": 5748
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/PROVENANCE.json",
+      "sha256": "4fff06acbd688d1b6ab42aa758845925142cfd8d7b0ae39eadb513a0dbc906e8",
+      "size": 2273
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/whiteboxx-CANONICAL-INDEX.json",
+      "sha256": "14d8281f8268a9ba5e07a0ca8f30f296b0a4e906672322b04c11ef99dbd395c8",
+      "size": 18126
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lion-empire-ADOPTION-RECORD.json",
+      "sha256": "a9f0a6ca8f6113adfcc6fc9f1c1701bdd73f5505585bdca13c4ad152b7c6393e",
+      "size": 20858
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lionbeat-C18-CANDIDATE-18-RECEIPT.txt",
+      "sha256": "2ae7f924db66e46dceee6f7d093d8384db52e0fdbbef5be3908c29f62c8bf585",
+      "size": 2040
+     },
+     {
+      "kind": "CHECKSUM",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "sha256": "76b033af1907d6ff83ab0a657b594ab963019f74055cdd6e2576d198d7e19a3c",
+      "size": 1660
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/lionbeat-C18-LION-BEAT-FINGERPRINT.json",
+      "sha256": "c92eec05c9e6f4829f8f704285cd0a28ec6cdb95d1c4682aa8507da6a52b31de",
+      "size": 5717
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/all-projects-v1-SHA256SUMS.txt",
+      "sha256": "6cc80279f6774568f7ebba4184ae7c1c282c2a9eaf0c05d9eeb2c3b43caee4ea",
+      "size": 36158
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/TRANSPORT-REGISTER.json",
+      "sha256": "9cee0c5fe50dd3ad56b692aa616a699a3bb98e7a1a924a0ef54f06f02c961da1",
+      "size": 3830
+     },
+     {
+      "kind": "DOCUMENT",
+      "name": "CASTLE-PHASE-A-TRANSFER-2026-09-25/CYBERKIDZ-ONBOARDING-IDENTITY.json",
+      "sha256": "09f74ffe60ca061f8ad0573344a4ce6a71b63f7be43bf9c106d088aa5e00235c",
+      "size": 2067
+     }
+    ],
+    "kind": "TAR",
+    "nested": {},
+    "sha256": "e5db6c9b6d839c614ae3d452d2df2a693e63a8e9ebec7c048c42d0f3011ddf40",
+    "sidecars": [
+     {
+      "claimed": "d809e74c5d843d611f885ce3c823a19a1b667ac5eb4446f4134e6b377f8022a5",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "ALL-PROJECTS-INDEX-v2.json"
+     },
+     {
+      "claimed": "829cb368eaffa4a4390a24ad1488e89fdbe15920aeb21adc1e54ebf383a3af9f",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "ALL-PROJECTS-INDEX-v2.md"
+     },
+     {
+      "claimed": "09f74ffe60ca061f8ad0573344a4ce6a71b63f7be43bf9c106d088aa5e00235c",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "CYBERKIDZ-ONBOARDING-IDENTITY.json"
+     },
+     {
+      "claimed": "c991338df835809dad2ad2eb8bb167d7bb1eb23871006753bc57251afc51c56e",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "FINDINGS-REGISTER.json"
+     },
+     {
+      "claimed": "a49e5ada42433ae442b756bbe427251b6977d11b4fe865a578aa596785a0585d",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "FOUNDER-RULINGS-FD-1-6.md"
+     },
+     {
+      "claimed": "b1272b229658ad1e2af1cfa2df6c52f98d706a7f4394a573000e9e7130da7197",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "FROZEN-IDENTITY-REGISTER.json"
+     },
+     {
+      "claimed": "105b0c206c1cf23a83330f494a6fbf0d74fdc8ade800be4862c42138c9faf196",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "INTAKE-QUEUE.json"
+     },
+     {
+      "claimed": "998e21427dfb6901902a61873bf08003c10dec309f9d39feac0ad505b4dc2c35",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "LION-BEAT-9a5f2df-RECOVERED-WIP.md"
+     },
+     {
+      "claimed": "473d654d22ef4e2a14e9bea463be5049f0553004573a93b36683a2dab1fd4cd5",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "MASTER-PROJECT-CENSUS.json"
+     },
+     {
+      "claimed": "7d0e45b7bd4f949046a25a46a7f51f240d1e1edd5f992379cf44af04f90b36fb",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "MASTER-PROJECT-CENSUS.md"
+     },
+     {
+      "claimed": "7ee28027e7f334458bd1f7c0ad1be05462e1d5704ff1d8cb606a5e070ed1fc84",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "README-START-HERE.md"
+     },
+     {
+      "claimed": "99bd1e3e0e6792564ac3c70dfa2f8d31efe75db84d32235315b17c1276fe4fb7",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "STALE-INCOMPLETE-UNRESOLVED.json"
+     },
+     {
+      "claimed": "9cee0c5fe50dd3ad56b692aa616a699a3bb98e7a1a924a0ef54f06f02c961da1",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "TRANSPORT-REGISTER.json"
+     },
+     {
+      "claimed": "3df7b4609df585aff88b774f2c97b87fe49f8d2295925488978a4c245271ccec",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "VERIFIED-NOT-CONNECTED.json"
+     },
+     {
+      "claimed": "7f1f504572651e979e46adb7bad168b92b7f74cc5a0f6f900671fec44abab073",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "WHITEBOXX-INTEGRATION-NOTES-AND-ERRATA.md"
+     },
+     {
+      "claimed": "4fff06acbd688d1b6ab42aa758845925142cfd8d7b0ae39eadb513a0dbc906e8",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "PROVENANCE.json"
+     },
+     {
+      "claimed": "6cc80279f6774568f7ebba4184ae7c1c282c2a9eaf0c05d9eeb2c3b43caee4ea",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "all-projects-v1-SHA256SUMS.txt"
+     },
+     {
+      "claimed": "d2507fe383df37fd704fce8f5e1b1c0d11adde0fbef9358e26eebde61c897829",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "cyberkidz-REVIEW-PACKAGE.md"
+     },
+     {
+      "claimed": "b2c631e03961a933b06c7c91a043f1b109494b49f2a9f5c5f8d61291a3457eec",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "cyberkidz-final-review-freeze-e0803da-identity.json"
+     },
+     {
+      "claimed": "76b033af1907d6ff83ab0a657b594ab963019f74055cdd6e2576d198d7e19a3c",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "intake-session-uploads.sha256"
+     },
+     {
+      "claimed": "a9f0a6ca8f6113adfcc6fc9f1c1701bdd73f5505585bdca13c4ad152b7c6393e",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "lion-empire-ADOPTION-RECORD.json"
+     },
+     {
+      "claimed": "c04f5a9b4b697a700a909bbb7c8d5cef0f5fe93e40cbdb41baa9c30a58a714db",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "lion-empire-COMPOSITION-MANIFEST.json"
+     },
+     {
+      "claimed": "2ae7f924db66e46dceee6f7d093d8384db52e0fdbbef5be3908c29f62c8bf585",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "lionbeat-C18-CANDIDATE-18-RECEIPT.txt"
+     },
+     {
+      "claimed": "c92eec05c9e6f4829f8f704285cd0a28ec6cdb95d1c4682aa8507da6a52b31de",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "lionbeat-C18-LION-BEAT-FINGERPRINT.json"
+     },
+     {
+      "claimed": "c4ec821b0e99bae9b469ba45bc39f1428e0a487ce8248042efbc32afdcf60f37",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "lionbeat-C18-ORDER-02-LION-BEAT-CORRECTIONS.md"
+     },
+     {
+      "claimed": "14d8281f8268a9ba5e07a0ca8f30f296b0a4e906672322b04c11ef99dbd395c8",
+      "ok": true,
+      "present": true,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/SHA256SUMS.txt",
+      "target": "whiteboxx-CANONICAL-INDEX.json"
+     },
+     {
+      "claimed": "289628eb5ea739b10ddf4f2542521d59b1b5f73f1b7d31b96c9998237048bc8a",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "ADOPTION-RECORD.pdf"
+     },
+     {
+      "claimed": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "CYBERKIDZ-FRYST-ALLT-e0803da.zip"
+     },
+     {
+      "claimed": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "CYBERKIDZ-FRYST-ALLT-e0803da_1.zip"
+     },
+     {
+      "claimed": "ce5bdf0f135e59c8728c0a2d6e92b2f723b1a9c873e040f8d10ed9217464a3dd",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "CYBERKIDZ-FRYST-ALLT-e0803da_zip.sha256"
+     },
+     {
+      "claimed": "027106b0d96221478e7de147d6c37a63f74e6317d7ea9d2a07d964c4c93e383e",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "LION-BEAT-TOTAL-HANDOFF-2026-09-24_tar_gz.oplusdownload"
+     },
+     {
+      "claimed": "668402e2d65737beafbde64b13d0a66fcf6da11374a9930b9a2de8947f336df8",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "LION-BRAND-PORTFOLIO-DOSSIER.zip"
+     },
+     {
+      "claimed": "53e8fd26a7d6de75fc4409da26604c4bc107572c99b15525aeb3a0a39dd7692c",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "LION-EMPIRE-CORE-01-ALL-FILES.zip"
+     },
+     {
+      "claimed": "90cb9ada749c2ec7d875d0d5cf0219d8add45f5dea9742a4df553025faa08c77",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "LION-EMPIRE-CORE-01-ALL-FILES_zip.sha256"
+     },
+     {
+      "claimed": "23551a23f0f3853eb814f9b342a3e5271cb7d26ebed7aa151bc715d8a660c2d9",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "LION-EMPIRE-CORE-01-HANDOFF_tar.gz"
+     },
+     {
+      "claimed": "a94ff35c80429868e591a02e210d589cc236b96ef8c53e0ddea9c39dad52a913",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "LION-EMPIRE-CORE-01-HANDOFF_tar_gz.sha256"
+     },
+     {
+      "claimed": "99ae54121b4def839d1d639f40b56cf9a328418aea3f86cfb4fcab5c0f7a99a9",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "Lion-Brand-Studios-ALL-PROJECTS.zip"
+     },
+     {
+      "claimed": "53932d999c658de6613ba6b23c843494af47f1bff410581982475e0603f55cce",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "Lion-Empire-Core-Bundle-Register-2.docx"
+     },
+     {
+      "claimed": "53932d999c658de6613ba6b23c843494af47f1bff410581982475e0603f55cce",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "Lion-Empire-Core-Bundle-Register-3.docx"
+     },
+     {
+      "claimed": "53932d999c658de6613ba6b23c843494af47f1bff410581982475e0603f55cce",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "Lion-Empire-Core-Bundle-Register.docx"
+     },
+     {
+      "claimed": "426b085cec9f3ea8ce1e962cde28357fa377334ad697f322c708c7e20e02104c",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "UMBRELLA_CASTLE_FABEL_DIRECTIVE_RESEND.docx"
+     },
+     {
+      "claimed": "d50e23a5b5633e16f1e42235502c13138a71299cae843d5cd8d8cc1b506d4fc9",
+      "ok": false,
+      "present": false,
+      "sidecar": "CASTLE-PHASE-A-TRANSFER-2026-09-25/evidence/intake-session-uploads.sha256",
+      "target": "WHITEBOXX-KOMPLETT_zip.oplusdownload"
+     }
+    ],
+    "size": 61253,
+    "specialMembers": [],
+    "unsafeMembers": []
+   }
+  },
+  "sha256": "81140f2ca19a547eac6d2fb9bf87e9e013eae35ab62be6597ffb511214fcbd0a",
+  "sidecars": [
+   {
+    "claimed": "e45f8909bc6d25d6624920039383b5dde19ba3efe9e91854d073791b46e87691",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "BATCH-01-SUMMARY.md"
+   },
+   {
+    "claimed": "eba2bb0870f5197037271d63f789b4e34f767a965a258d87b5583cc01b94f3c4",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-ARTIFACT-REGISTER.json"
+   },
+   {
+    "claimed": "4288d58847ed61bb686c0de5a8a55802e5bc78ad20066b1c4a6009c4243890c9",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-ARTIFACT-REGISTER.md"
+   },
+   {
+    "claimed": "4de217c683ab146400075ee370f36d363c0c72cd75300efdbd948c91ce481a16",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-ASSURANCE-REGISTER.md"
+   },
+   {
+    "claimed": "b23bd7f6368a96c3feb4c8bd7fbbae97e9c779295c876475cd9fb264b6f6a15a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-CLAIM-REGISTER.md"
+   },
+   {
+    "claimed": "746248f2afed825cae3cba6b2153fd60b4cf888b9f60b0d59b66e696759627e8",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-EXTERNAL-DEPENDENCIES.md"
+   },
+   {
+    "claimed": "e05a649e69956aaaf0321aaf79c20a359cbafc1e78b871721f2d2a6a5bd1d1b3",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-PORTFOLIO-REGISTER.json"
+   },
+   {
+    "claimed": "56c6d5b783f91d4d41df6f8910908693313487914825acb5cc019558adf4342d",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-PORTFOLIO-REGISTER.md"
+   },
+   {
+    "claimed": "76753d3cc18f9c86296cd845e230c4f3818336312e884bb658eb08d9adde5cb6",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-PRESERVATION-REGISTER.md"
+   },
+   {
+    "claimed": "3d3b77d69bd2a4b54045d0e1270bd4aabfa2fba388da4fb339d5e57ff075f0a7",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "MASTER-TRUTH-CEILINGS.md"
+   },
+   {
+    "claimed": "c590da52612883d36e459be390f6b0a572b8a386b3919579f6a22eb21b8ce0d7",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-CONFLICTS.json"
+   },
+   {
+    "claimed": "35eab4b331fe50d3caf988f0ed56fdbac5121c2e1416c453774653a2b142e198",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-CONFLICTS.md"
+   },
+   {
+    "claimed": "1e332bf6133400c5ad1d42f33501ac99113c229cb3a6ad623bd4f626e8d8d8dd",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-LINEAGE.json"
+   },
+   {
+    "claimed": "57d2e2c9f7501fc2822a0ce74501222cceb81975591fa0086b239da90b730954",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-LINEAGE.md"
+   },
+   {
+    "claimed": "767f8ce77f970dbd99aa4077093e639f37d814397528722adb028debebdb030a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-RELATIONSHIP-GRAPH.json"
+   },
+   {
+    "claimed": "d231d340377413e2d0cfeeb1c619ad3d39d47dad553c24d250d565213b4e937a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-SERENDIPITY.md"
+   },
+   {
+    "claimed": "e4281d993a28525f2845883016cb60bafc40396802f4f7e492e8730213865b31",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "PORTFOLIO-TECHNOLOGY-TRANSFER.md"
+   },
+   {
+    "claimed": "eed3be07028f38839e6ab25c2975ef845718783e543d8a55d72184b09d2b631a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "README-START-HERE.md"
+   },
+   {
+    "claimed": "b5323d7aebbfa79c93b9a343d63d2b13c53d7cb96c774886d27cd35cb4736b86",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "UMBRELLA-INTAKE-MAP.md"
+   },
+   {
+    "claimed": "e08493ca39711ea66ad3efdc6469d2db25b1f75984e30023874cc0f3751c5a33",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "CASTLE-PHASE-A-TRANSFER-2026-09-25-ADDENDUM-01.md"
+   },
+   {
+    "claimed": "47e445a8b1198b220926c8b7050324b83c95c2148c4517164ef0d7078de5ea73",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "CASTLE-PHASE-A-TRANSFER-2026-09-25-ADDENDUM-02.md"
+   },
+   {
+    "claimed": "e5db6c9b6d839c614ae3d452d2df2a693e63a8e9ebec7c048c42d0f3011ddf40",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz"
+   },
+   {
+    "claimed": "11df00d29e8a7eba827a0984039dc7962d598b74710920266b3a027b75740b29",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/SHA256SUMS.txt",
+    "target": "CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz.sha256"
+   },
+   {
+    "claimed": "e5db6c9b6d839c614ae3d452d2df2a693e63a8e9ebec7c048c42d0f3011ddf40",
+    "ok": true,
+    "present": true,
+    "sidecar": "MASTER-INTAKE-BATCH-01-2026-09-25/castle-phase-a/CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz.sha256",
+    "target": "CASTLE-PHASE-A-TRANSFER-2026-09-25.tar.gz"
+   }
+  ],
+  "size": 118280,
+  "specialMembers": [],
+  "unsafeMembers": []
+ },
+ "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed",
+  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+ ],
+ "problems": [
+  "no classification supplied"
+ ],
+ "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/01-REGISTERS-AND-RULINGS/MASTER-INTAKE-BATCH-01-2026-09-25.tar.gz",
+ "sha256": "81140f2ca19a547eac6d2fb9bf87e9e013eae35ab62be6597ffb511214fcbd0a",
+ "soleContentOfWrapper": false,
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED"
+ ],
+ "stoppedAt": "CLASSIFIED"
+}

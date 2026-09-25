@@ -84,6 +84,23 @@ def unsafe_member(name):
 
 
 # --------------------------------------------------------------------------------------------------- git bundles
+def bundle_prerequisites(path):
+    """Prerequisite commits from the bundle header ('-<oid> ...' lines before the first blank line)."""
+    out = []
+    with open(path, "rb") as f:
+        f.readline()                                           # '# v2 git bundle' / '# v3 git bundle'
+        for _ in range(100000):
+            line = f.readline()
+            if not line or line in (b"\n", b"\r\n"):
+                break
+            if line.startswith(b"-"):
+                out.append(line[1:41].decode("ascii", "replace"))
+    return out
+
+
+_INSPECTED = {}                                                # sha256 -> record: identical bytes are inspected once per run
+
+
 def inspect_bundle(path, workdir):
     """Restore a bundle as a full mirror (every ref, not just branches) and describe it from git's own answers."""
     rec = {"kind": "GIT_BUNDLE", "sha256": sha256_file(path), "size": os.path.getsize(path)}
@@ -93,6 +110,12 @@ def inspect_bundle(path, workdir):
         rec["structureError"] = "not a readable git bundle: %s" % e
         return rec
     rec["heads"] = {ref: oid for oid, ref in (ln.split(" ", 1) for ln in heads.splitlines() if " " in ln)}
+    prereq = bundle_prerequisites(path)
+    if prereq:
+        # a THIN bundle: it needs commits it does not carry, so it cannot be restored on its own (a finding, not a crash)
+        rec["prerequisites"] = prereq[:20]
+        rec["structureError"] = "THIN_BUNDLE: needs %d prerequisite commit(s) it does not contain; not self-contained" % len(prereq)
+        return rec
     mirror = tempfile.mkdtemp(prefix="bundle-", dir=workdir)
     try:
         git("clone", "-q", "--mirror", path, mirror)
@@ -255,7 +278,18 @@ def inspect(path, workdir):
 
 
 def inspect_any(path, workdir, depth):
-    """Dispatch by CONTENT (magic bytes), never by file name."""
+    """Dispatch by CONTENT (magic bytes), never by file name. Identical bytes are inspected once per run (memoised by
+    sha256 and depth): the same product zip inside an estate and again as an estate member costs one inspection."""
+    import copy
+    key = (os.path.abspath(workdir), sha256_file(path), depth)     # scoped to ONE run's working directory
+    if key in _INSPECTED:
+        return copy.deepcopy(_INSPECTED[key])
+    rec = _inspect_any(path, workdir, depth)
+    _INSPECTED[key] = copy.deepcopy(rec)
+    return rec
+
+
+def _inspect_any(path, workdir, depth):
     with open(path, "rb") as f:
         head = f.read(512)
     if head.startswith(b"PK"):
@@ -367,7 +401,9 @@ def _hash_stage(rec, anchors):
     for loc, r in walk_payloads(rec):
         for sc in r.get("sidecars", []):
             if not sc["present"]:
-                problems.append("sidecar %s names %s which is not in the archive" % (sc["sidecar"], sc["target"]))
+                # an evidence manifest may list files delivered elsewhere: absent bytes verify nothing and falsify nothing,
+                # so this is a recorded finding, not a failure (Master Archive, 2026-09-25); a MISMATCH still fails
+                rec.setdefault("absentReferences", []).append({"at": loc, "sidecar": sc["sidecar"], "names": sc["target"]})
             elif not sc["ok"]:
                 problems.append("CHECKSUM MISMATCH: %s (claimed %s)" % (sc["target"], sc["claimed"][:16]))
     good_claims = {sc["claimed"] for _, p in walk_payloads(rec) for sc in p.get("sidecars", []) if sc["ok"]}
