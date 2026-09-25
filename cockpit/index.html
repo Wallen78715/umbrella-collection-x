@@ -81,6 +81,8 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <div class="q"><h2>What works?</h2><div><ul>
 <li><span class="chip">Observed</span><span>Captain Commander / Captain Mind: 1 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured.</span></li>
 <li><span class="chip">Observed</span><span>MIND: 12 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured.</span></li>
+<li><span class="chip">Observed</span><span>MIND mind-v31-closure-candidate-2 answered a live read-only probe on 2026-09-25: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection.</span></li>
+<li><span class="chip">Observed</span><span>MIND mind-d54de94-review-candidate answered a live read-only probe on 2026-09-25: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection.</span></li>
 </ul>
 <p class="synth">MIND synthesis: MIND has no general-reasoning capability (NOT_IMPLEMENTED); the brief above is raw machine state, not a MIND synthesis.</p>
 </div></div>
@@ -161,6 +163,12 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <div class="inc MEDIUM"><b>INC-007</b> 8 Empire systems have no artifact in Track 1 <span style="color:var(--muted)">(missing artifact, medium)</span></div>
 <div class="inc MEDIUM"><b>INC-008</b> Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied <span style="color:var(--muted)">(missing bundle, medium)</span></div>
 <div class="inc LOW"><b>INC-009</b> MIND battery hygiene guard (scripts/battery.sh) matches only open(...).read/write chains; tests/test_mind_next_02_corrupt_store.py:95 uses json.load(open(path)) and json.dump(d, open(path, &#x27;w&#x27;)), which the guard does not catch (ResourceWarning: unclosed file during the d54de94 battery) <span style="color:var(--muted)">(owning system finding, low)</span></div>
+</section><section class="block"><h2>Ask the portfolio</h2><p>Standard questions, answered from machine state. Questions outside this set are refused rather than guessed.</p>
+<div class="q"><h2>Where is Captain used?</h2><div><p style="margin:0">Owned by CAPTAIN_MIND. Mentioned by CYBERKIDZ, LION_BEAT, LION_LAND. May be asked by contract by MIND.</p></div></div>
+<div class="q"><h2>Which products depend on MIND?</h2><div><p style="margin:0">By contract: CAPTAIN_MIND. Also pinned by the Track-2 line: yes.</p></div></div>
+<div class="q"><h2>What still lacks independent assurance?</h2><div><p style="margin:0">CAPTAIN_MIND, CYBERKIDZ, HEALTHKIDZ, HOLLYWOOD_ZERO, LION_BEAT, LION_EMPIRE_HQ, LION_LAND, LION_PAWS, MIND, UMBRELLA_TRACK2, WHITEBOXX.</p></div></div>
+<div class="q"><h2>Which systems share My Lion?</h2><div><p style="margin:0">LION_BEAT, LION_LAND. stated capabilities are ARTIFACT_MISSING until an artifact proves them</p></div></div>
+<p class="synth" style="margin-top:22px">Attack campaign: 16/16 hostile attacks refused (all 10 directive items covered). Disconnecting each system in turn: 11/11 held. Sovereignty: Captain Mind cannot yet be restored without MIND's bundle.</p>
 </section><section class="block"><h2>Lab</h2><p>Experiments across systems. Maturity runs from idea (X0) to foundation (X7).</p>
 <details><summary>X2 SIMULATED: Lion Land discovery unlocks a Lion Beat mission through a signed claim</summary><dl>
 <dt>What works</dt><dd>claim issue/verify contract, replay/forgery/extra-field refusal, pairing requirement, disconnect/reconnect</dd>
@@ -188,6 +196,15 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <dt>What failed</dt><dd>nothing yet</dd>
 <dt>What it may enable</dt><dd>a child- or Founder-facing Captain that never overstates what MIND knows</dd>
 <dt>Must not be claimed</dt><dd>that Captain is connected to MIND</dd>
+</dl></details>
+<details><summary>X4 TESTED: Live self-law verification: the Empire checks what MIND says about itself against what MIND does</summary><dl>
+<dt>What works</dt><dd>restore at a pinned commit+tree, read-only probe in a disposable runtime root, 10 self-described laws checked; both MIND candidates VERIFIED</dd>
+<dt>What is simulated</dt><dd>nothing for MIND; the hostile peers in tests are stubs</dd>
+<dt>What is missing</dt><dd>a standing connection; any other system to probe</dd>
+<dt>What was tested</dt><dd>honest, lying, law-breaking, incompatible, crashing and tree-writing peers; identity mismatch; no bundle</dd>
+<dt>What failed</dt><dd>first version of the probe could not tell a lying MIND from an honest one (see FAIL-002)</dd>
+<dt>What it may enable</dt><dd>continuous trust in every sovereign system&#x27;s passport, without trusting its prose</dd>
+<dt>Must not be claimed</dt><dd>that MIND is connected to the Empire, or that a probe proves anything beyond the moment it ran</dd>
 </dl></details>
 <details><summary>X4 TESTED: Founder brief from machine state</summary><dl>
 <dt>What works</dt><dd>eleven No-Tech answers, each line with its epistemic state and source</dd>

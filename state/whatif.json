@@ -1,0 +1,162 @@
+{
+ "disconnect": {
+  "CAPTAIN_MIND": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-CS-01",
+    "EXP-TI-01"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [
+    "CAPTAIN_MIND -> mind.doctor",
+    "CAPTAIN_MIND -> mind.report",
+    "CAPTAIN_MIND -> mind.resolve_evidence",
+    "CAPTAIN_MIND -> mind.to_json",
+    "CAPTAIN_MIND -> mind.validate_bridge_request",
+    "CAPTAIN_MIND -> mind.validate_bridge_response",
+    "CAPTAIN_MIND -> mind.validate_hz_output",
+    "MIND -> captain_mind.status"
+   ],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "CAPTAIN_MIND is disconnected"
+  },
+  "CYBERKIDZ": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-CS-01"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "CYBERKIDZ is disconnected"
+  },
+  "HEALTHKIDZ": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-WP-01"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "HEALTHKIDZ is disconnected"
+  },
+  "HOLLYWOOD_ZERO": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-CW-01"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "HOLLYWOOD_ZERO is disconnected"
+  },
+  "LION_BEAT": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-SU-01",
+    "EXP-SU-02",
+    "EXP-WP-01"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "LION_BEAT is disconnected"
+  },
+  "LION_EMPIRE_HQ": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-CEO-01"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "LION_EMPIRE_HQ is disconnected"
+  },
+  "LION_LAND": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-SU-01",
+    "EXP-SU-02"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "LION_LAND is disconnected"
+  },
+  "LION_PAWS": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-SU-02"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "LION_PAWS is disconnected"
+  },
+  "MIND": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [
+    "EXP-CW-01",
+    "EXP-TI-01",
+    "EXP-TI-02"
+   ],
+   "label": "SIMULATION",
+   "lostContractEdges": [
+    "CAPTAIN_MIND -> mind.doctor",
+    "CAPTAIN_MIND -> mind.report",
+    "CAPTAIN_MIND -> mind.resolve_evidence",
+    "CAPTAIN_MIND -> mind.to_json",
+    "CAPTAIN_MIND -> mind.validate_bridge_request",
+    "CAPTAIN_MIND -> mind.validate_bridge_response",
+    "CAPTAIN_MIND -> mind.validate_hz_output",
+    "MIND -> captain_mind.status"
+   ],
+   "mindSynthesis": "unchanged: NOT_AVAILABLE either way",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "MIND is disconnected"
+  },
+  "UMBRELLA_TRACK2": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "UMBRELLA_TRACK2 is disconnected"
+  },
+  "WHITEBOXX": {
+   "gainedContractEdges": [],
+   "labExperimentsAffected": [],
+   "label": "SIMULATION",
+   "lostContractEdges": [],
+   "mindSynthesis": "n/a",
+   "otherSystemsRecordsUnchanged": true,
+   "whatIf": "WHITEBOXX is disconnected"
+  }
+ },
+ "label": "SIMULATION",
+ "upgrade": [
+  {
+   "empireCallersAt1.4.0": "ACCEPTED",
+   "label": "SIMULATION",
+   "policy": "MAJOR match, caller MINOR <= platform MINOR, fail closed",
+   "track2PinnedCallerAt1.3.0": "ACCEPTED",
+   "whatIf": "MIND platform API 1.4.0 -> 1.5.0"
+  },
+  {
+   "empireCallersAt1.4.0": "REFUSED",
+   "label": "SIMULATION",
+   "policy": "MAJOR match, caller MINOR <= platform MINOR, fail closed",
+   "track2PinnedCallerAt1.3.0": "REFUSED",
+   "whatIf": "MIND platform API 1.4.0 -> 2.0.0"
+  }
+ ]
+}

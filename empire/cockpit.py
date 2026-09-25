@@ -5,6 +5,24 @@ It is an OFFLINE SNAPSHOT and says so on its first line. It never shows a live s
 from html import escape as e
 
 from .journeys import founder_brief, founder_decisions
+from .query import ask
+from .campaigns import run_all
+
+QUESTIONS = ("Where is Captain used?", "Which products depend on MIND?", "What still lacks independent assurance?",
+             "Which systems share My Lion?")
+
+
+def _answer_text(a):
+    if "owners" in a:
+        return "Owned by %s. Mentioned by %s. May be asked by contract by %s." % (
+            ", ".join(a["owners"]) or "nobody", ", ".join(a["mentionedBy"]) or "nobody",
+            ", ".join(a["mayRequestByContract"]) or "nobody")
+    if "byContract" in a:
+        return "By contract: %s. Also pinned by the Track-2 line: %s." % (", ".join(a["byContract"]) or "none",
+                                                                         "yes" if a["pinnedByTrack2"] else "no")
+    if "systems" in a and isinstance(a["systems"], list):
+        return ", ".join(a["systems"]) + (". " + a["note"] if a.get("note") else ".")
+    return a.get("answer", "")
 
 STATE_LABEL = {"OBSERVED": "Observed", "UNKNOWN": "Unknown", "REPORTED": "Reported", "MODEL_OUTPUT": "Model output"}
 
@@ -108,6 +126,15 @@ def render(state):
     for i in state["incidents"]:
         out.append('<div class="inc %s"><b>%s</b> %s <span style="color:var(--muted)">(%s, %s)</span></div>'
                    % (e(i["severity"]), e(i["id"]), e(i["summary"]), e(i["kind"].replace("_", " ").lower()), e(i["severity"].lower())))
+    out.append('</section><section class="block"><h2>Ask the portfolio</h2><p>Standard questions, answered from machine '
+               'state. Questions outside this set are refused rather than guessed.</p>')
+    for q in QUESTIONS:
+        out.append('<div class="q"><h2>%s</h2><div><p style="margin:0">%s</p></div></div>' % (e(q), e(_answer_text(ask(state, q)))))
+    camp = run_all(state)["summary"]
+    out.append('<p class="synth" style="margin-top:22px">Attack campaign: %s hostile attacks refused (all %s directive '
+               'items covered). Disconnecting each system in turn: %s held. Sovereignty: Captain Mind cannot yet be '
+               'restored without MIND\'s bundle.</p>' % (e(camp["hostileRefused"]), e(camp["directiveHostileItemsCovered"].split("/")[1]),
+                                                          e(camp["degradeHeld"])))
     out.append('</section><section class="block"><h2>Lab</h2><p>Experiments across systems. Maturity runs from idea (X0) '
                'to foundation (X7).</p>')
     for x in state["lab"]["experiments"]:

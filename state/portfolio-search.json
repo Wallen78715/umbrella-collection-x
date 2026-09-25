@@ -1,0 +1,80 @@
+[
+ {
+  "mayRequestByContract": [
+   "MIND"
+  ],
+  "mentionedBy": [
+   "CYBERKIDZ",
+   "LION_BEAT",
+   "LION_LAND"
+  ],
+  "owners": [
+   "CAPTAIN_MIND"
+  ],
+  "question": "Where is Captain used?",
+  "state": "OBSERVED"
+ },
+ {
+  "byContract": [
+   "CAPTAIN_MIND"
+  ],
+  "capabilitiesRequiring": [],
+  "pinnedByTrack2": true,
+  "question": "Which systems depend on MIND?",
+  "state": "OBSERVED"
+ },
+ {
+  "question": "Which projects need external assets?",
+  "queue": [
+   "WHITEBOXX",
+   "CYBERKIDZ",
+   "HEALTHKIDZ",
+   "LION_BEAT",
+   "LION_LAND",
+   "HOLLYWOOD_ZERO",
+   "LION_EMPIRE_HQ",
+   "LION_PAWS",
+   "UMBRELLA_TRACK2 dependencies",
+   "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25"
+  ],
+  "state": "OBSERVED",
+  "systems": {
+   "CYBERKIDZ": 8,
+   "HEALTHKIDZ": 6,
+   "HOLLYWOOD_ZERO": 8,
+   "LION_BEAT": 10,
+   "LION_EMPIRE_HQ": 8,
+   "LION_LAND": 6,
+   "LION_PAWS": 9,
+   "MIND": 1,
+   "WHITEBOXX": 4
+  }
+ },
+ {
+  "question": "What still lacks independent assurance?",
+  "state": "OBSERVED",
+  "systems": [
+   "CAPTAIN_MIND",
+   "CYBERKIDZ",
+   "HEALTHKIDZ",
+   "HOLLYWOOD_ZERO",
+   "LION_BEAT",
+   "LION_EMPIRE_HQ",
+   "LION_LAND",
+   "LION_PAWS",
+   "MIND",
+   "UMBRELLA_TRACK2",
+   "WHITEBOXX"
+  ],
+  "track1": "this repository itself (builder-tested only)"
+ },
+ {
+  "note": "stated capabilities are ARTIFACT_MISSING until an artifact proves them",
+  "question": "Which systems share My Lion?",
+  "state": "OBSERVED",
+  "systems": [
+   "LION_BEAT",
+   "LION_LAND"
+  ]
+ }
+]

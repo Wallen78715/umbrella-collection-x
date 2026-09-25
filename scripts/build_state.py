@@ -13,6 +13,11 @@ sys.path.insert(0, ROOT)
 from empire.state import build_state  # noqa: E402
 from empire.cockpit import render  # noqa: E402
 from empire.journeys import founder_brief, founder_decisions  # noqa: E402
+from empire.query import ask, whatif_disconnect, whatif_upgrade  # noqa: E402
+from empire.campaigns import run_all  # noqa: E402
+
+STANDARD_QUESTIONS = ("Where is Captain used?", "Which products depend on MIND?", "Which projects need external assets?",
+                      "What still lacks independent assurance?", "Which systems share My Lion?")
 
 
 def j(obj):
@@ -43,7 +48,12 @@ def outputs():
         "state/missing-queue.json": j(s["missingQueue"]), "state/track2-intake.json": j(s["track2Intake"]),
         "state/founder-brief.json": j(brief), "state/founder-decisions.json": j(founder_decisions(s)),
         "state/snapshot.json": j(s["snapshot"]), "docs/PORTFOLIO-TRUTH-TABLE.md": truth_table_md(s),
-        "docs/EMPIRE-GRAPH.mermaid": s["mermaid"], "cockpit/index.html": render(s),
+        "docs/EMPIRE-GRAPH.mermaid": s["mermaid"],
+        "state/portfolio-search.json": j([ask(s, q) for q in STANDARD_QUESTIONS]),
+        "state/whatif.json": j({"label": "SIMULATION", "disconnect": {sid: whatif_disconnect(s, sid) for sid in s["systems"]},
+                                "upgrade": [whatif_upgrade(s, "MIND", v) for v in ("1.5.0", "2.0.0")]}),
+        "state/campaigns.json": j(run_all(s)),
+        "cockpit/index.html": render(s),
     }
 
 

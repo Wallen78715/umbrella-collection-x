@@ -1,78 +1,346 @@
 {
  "_about": "UMBRELLA-X EMPIRE LAB (directive 043-053, 090, 094). Maturity uses X0..X7. Every experiment carries a truth card; 'evidence' names the tests or records that back the maturity claimed, and tests/test_lab.py checks those tests exist.",
  "experiments": [
-  {"id": "EXP-SU-01", "family": "EMBODIED UNIVERSE", "title": "Lion Land discovery unlocks a Lion Beat mission through a signed claim",
-   "systems": ["LION_LAND", "LION_BEAT"], "maturity": "X2_SIMULATED", "layer": "LAB",
-   "evidence": ["tests/test_universe.py::test_cross_game_unlock_journey", "tests/test_universe.py::test_disconnect_reconnect_leaves_no_residue"],
-   "truthCard": {"works": "claim issue/verify contract, replay/forgery/extra-field refusal, pairing requirement, disconnect/reconnect",
-     "simulated": "both games, their keys and the player", "missing": "Lion Beat and Lion Land artifacts; real issuer keys; canon achievement list",
-     "tested": "hostile claims (forged, replayed, unknown issuer, extra DB fields, unpaired player)", "failed": "nothing yet",
-     "mayEnable": "cross-game progression without either game reading the other's database",
-     "mustNotClaim": "that Lion Beat and Lion Land are connected"}},
-  {"id": "EXP-SU-02", "family": "EMBODIED UNIVERSE", "title": "One Paws action language, interpreted differently by each game",
-   "systems": ["LION_PAWS", "LION_BEAT", "LION_LAND"], "maturity": "X2_SIMULATED", "layer": "LAB",
-   "evidence": ["tests/test_universe.py::test_paws_actions_interpreted_per_game"],
-   "truthCard": {"works": "15-action vocabulary, protocol check, calibration and safety gating, per-game maps",
-     "simulated": "the device and all sensing", "missing": "Lion Paws hardware and firmware", "tested": "unknown action, unsafe device, uncalibrated device",
-     "failed": "nothing yet", "mayEnable": "the same physical move meaning something in every Lion world",
-     "mustNotClaim": "that any movement was sensed"}},
-  {"id": "EXP-TI-01", "family": "TRUSTED INTELLIGENCE", "title": "Captain relays MIND output without strengthening it",
-   "systems": ["CAPTAIN_MIND", "MIND"], "maturity": "X4_TESTED", "layer": "LAB",
-   "evidence": ["tests/test_journeys.py::test_captain_cannot_strengthen_mind", "tests/test_journeys.py::test_captain_needs_provenance"],
-   "truthCard": {"works": "relay wording by epistemic state; strengthening and provenance-less relay refused",
-     "simulated": "the MIND result (no live MIND call)", "missing": "a live transport to MIND and to Captain Mind",
-     "tested": "every upward state change is refused", "failed": "nothing yet",
-     "mayEnable": "a child- or Founder-facing Captain that never overstates what MIND knows", "mustNotClaim": "that Captain is connected to MIND"}},
-  {"id": "EXP-CEO-01", "family": "CEO INTELLIGENCE", "title": "Founder brief from machine state",
-   "systems": ["LION_EMPIRE_HQ"], "maturity": "X4_TESTED", "layer": "FRONTIER",
-   "evidence": ["tests/test_journeys.py::test_brief_answers_every_no_tech_question", "tests/test_journeys.py::test_brief_does_not_fake_mind_synthesis"],
-   "truthCard": {"works": "eleven No-Tech answers, each line with its epistemic state and source",
-     "simulated": "nothing", "missing": "MIND synthesis (MIND is a screenplay engine), cost records, Lion Empire HQ artifact",
-     "tested": "degraded peers, a broken record, synthesis honesty", "failed": "planned MIND synthesis: not possible on this MIND",
-     "mayEnable": "the Founder cockpit", "mustNotClaim": "that the brief is live or synthesised by MIND"}},
-  {"id": "EXP-CW-01", "family": "CINEMATIC WORLD", "title": "MIND x Hollywood Zero: MIND's HZ output kinds as the first real bridge",
-   "systems": ["MIND", "HOLLYWOOD_ZERO"], "maturity": "X1_CONTRACT", "layer": "LAB",
-   "evidence": ["capability mind.hz_exchange (BLOCKED_EXTERNAL)", "MIND passport hz_output_kinds + validate_hz_output"],
-   "truthCard": {"works": "MIND already validates the shape of seven HZ output kinds", "simulated": "nothing", "missing": "Hollywood Zero artifact",
-     "tested": "nothing in Track 1", "failed": "nothing", "mayEnable": "continuity-aware cinematic worlds grounded in HZ canon",
-     "mustNotClaim": "that MIND and Hollywood Zero are connected"}},
-  {"id": "EXP-CS-01", "family": "CHILD-SAFE AI UNIVERSE", "title": "Child data never crosses a gate without a parent grant",
-   "systems": ["CYBERKIDZ", "CAPTAIN_MIND"], "maturity": "X1_CONTRACT", "layer": "LAB",
-   "evidence": ["tests/test_gates.py::test_child_data_needs_grant_and_child_class"],
-   "truthCard": {"works": "gate refusal of CHILD_DATA by default", "simulated": "requests", "missing": "CyberKidz artifact; any parent-grant mechanism",
-     "tested": "cross-product child-data leakage refused", "failed": "nothing", "mayEnable": "a safe child-facing Captain",
-     "mustNotClaim": "that CyberKidz protects anything through the Empire yet"}},
-  {"id": "EXP-WP-01", "family": "WELLNESS PLAY", "title": "Movement rewards without medical inference",
-   "systems": ["HEALTHKIDZ", "LION_BEAT"], "maturity": "X0_IDEA", "layer": "LAB", "evidence": [],
-   "truthCard": {"works": "nothing yet", "simulated": "nothing", "missing": "HealthKidz and Lion Beat artifacts", "tested": "nothing", "failed": "nothing",
-     "mayEnable": "healthy-play loops", "mustNotClaim": "any health or medical outcome"}}
+  {
+   "id": "EXP-SU-01",
+   "family": "EMBODIED UNIVERSE",
+   "title": "Lion Land discovery unlocks a Lion Beat mission through a signed claim",
+   "systems": [
+    "LION_LAND",
+    "LION_BEAT"
+   ],
+   "maturity": "X2_SIMULATED",
+   "layer": "LAB",
+   "evidence": [
+    "tests/test_universe.py::test_cross_game_unlock_journey",
+    "tests/test_universe.py::test_disconnect_reconnect_leaves_no_residue"
+   ],
+   "truthCard": {
+    "works": "claim issue/verify contract, replay/forgery/extra-field refusal, pairing requirement, disconnect/reconnect",
+    "simulated": "both games, their keys and the player",
+    "missing": "Lion Beat and Lion Land artifacts; real issuer keys; canon achievement list",
+    "tested": "hostile claims (forged, replayed, unknown issuer, extra DB fields, unpaired player)",
+    "failed": "nothing yet",
+    "mayEnable": "cross-game progression without either game reading the other's database",
+    "mustNotClaim": "that Lion Beat and Lion Land are connected"
+   }
+  },
+  {
+   "id": "EXP-SU-02",
+   "family": "EMBODIED UNIVERSE",
+   "title": "One Paws action language, interpreted differently by each game",
+   "systems": [
+    "LION_PAWS",
+    "LION_BEAT",
+    "LION_LAND"
+   ],
+   "maturity": "X2_SIMULATED",
+   "layer": "LAB",
+   "evidence": [
+    "tests/test_universe.py::test_paws_actions_interpreted_per_game"
+   ],
+   "truthCard": {
+    "works": "15-action vocabulary, protocol check, calibration and safety gating, per-game maps",
+    "simulated": "the device and all sensing",
+    "missing": "Lion Paws hardware and firmware",
+    "tested": "unknown action, unsafe device, uncalibrated device",
+    "failed": "nothing yet",
+    "mayEnable": "the same physical move meaning something in every Lion world",
+    "mustNotClaim": "that any movement was sensed"
+   }
+  },
+  {
+   "id": "EXP-TI-01",
+   "family": "TRUSTED INTELLIGENCE",
+   "title": "Captain relays MIND output without strengthening it",
+   "systems": [
+    "CAPTAIN_MIND",
+    "MIND"
+   ],
+   "maturity": "X4_TESTED",
+   "layer": "LAB",
+   "evidence": [
+    "tests/test_journeys.py::test_captain_cannot_strengthen_mind",
+    "tests/test_journeys.py::test_captain_needs_provenance"
+   ],
+   "truthCard": {
+    "works": "relay wording by epistemic state; strengthening and provenance-less relay refused",
+    "simulated": "the MIND result (no live MIND call)",
+    "missing": "a live transport to MIND and to Captain Mind",
+    "tested": "every upward state change is refused",
+    "failed": "nothing yet",
+    "mayEnable": "a child- or Founder-facing Captain that never overstates what MIND knows",
+    "mustNotClaim": "that Captain is connected to MIND"
+   }
+  },
+  {
+   "id": "EXP-TI-02",
+   "family": "TRUSTED INTELLIGENCE",
+   "title": "Live self-law verification: the Empire checks what MIND says about itself against what MIND does",
+   "systems": [
+    "MIND"
+   ],
+   "maturity": "X4_TESTED",
+   "layer": "FRONTIER",
+   "evidence": [
+    "tests/test_mind_live.py::test_honest_mind_is_verified",
+    "tests/test_mind_live.py::test_lying_validators_are_caught",
+    "tests/test_mind_live.py::test_probe_that_changes_mind_tree_is_error",
+    "data/probes/mind.json"
+   ],
+   "truthCard": {
+    "works": "restore at a pinned commit+tree, read-only probe in a disposable runtime root, 10 self-described laws checked; both MIND candidates VERIFIED",
+    "simulated": "nothing for MIND; the hostile peers in tests are stubs",
+    "missing": "a standing connection; any other system to probe",
+    "tested": "honest, lying, law-breaking, incompatible, crashing and tree-writing peers; identity mismatch; no bundle",
+    "failed": "first version of the probe could not tell a lying MIND from an honest one (see FAIL-002)",
+    "mayEnable": "continuous trust in every sovereign system's passport, without trusting its prose",
+    "mustNotClaim": "that MIND is connected to the Empire, or that a probe proves anything beyond the moment it ran"
+   }
+  },
+  {
+   "id": "EXP-CEO-01",
+   "family": "CEO INTELLIGENCE",
+   "title": "Founder brief from machine state",
+   "systems": [
+    "LION_EMPIRE_HQ"
+   ],
+   "maturity": "X4_TESTED",
+   "layer": "FRONTIER",
+   "evidence": [
+    "tests/test_journeys.py::test_brief_answers_every_no_tech_question",
+    "tests/test_journeys.py::test_brief_does_not_fake_mind_synthesis"
+   ],
+   "truthCard": {
+    "works": "eleven No-Tech answers, each line with its epistemic state and source",
+    "simulated": "nothing",
+    "missing": "MIND synthesis (MIND is a screenplay engine), cost records, Lion Empire HQ artifact",
+    "tested": "degraded peers, a broken record, synthesis honesty",
+    "failed": "planned MIND synthesis: not possible on this MIND",
+    "mayEnable": "the Founder cockpit",
+    "mustNotClaim": "that the brief is live or synthesised by MIND"
+   }
+  },
+  {
+   "id": "EXP-CW-01",
+   "family": "CINEMATIC WORLD",
+   "title": "MIND x Hollywood Zero: MIND's HZ output kinds as the first real bridge",
+   "systems": [
+    "MIND",
+    "HOLLYWOOD_ZERO"
+   ],
+   "maturity": "X1_CONTRACT",
+   "layer": "LAB",
+   "evidence": [
+    "capability mind.hz_exchange (BLOCKED_EXTERNAL)",
+    "MIND passport hz_output_kinds + validate_hz_output"
+   ],
+   "truthCard": {
+    "works": "MIND already validates the shape of seven HZ output kinds",
+    "simulated": "nothing",
+    "missing": "Hollywood Zero artifact",
+    "tested": "nothing in Track 1",
+    "failed": "nothing",
+    "mayEnable": "continuity-aware cinematic worlds grounded in HZ canon",
+    "mustNotClaim": "that MIND and Hollywood Zero are connected"
+   }
+  },
+  {
+   "id": "EXP-CS-01",
+   "family": "CHILD-SAFE AI UNIVERSE",
+   "title": "Child data never crosses a gate without a parent grant",
+   "systems": [
+    "CYBERKIDZ",
+    "CAPTAIN_MIND"
+   ],
+   "maturity": "X1_CONTRACT",
+   "layer": "LAB",
+   "evidence": [
+    "tests/test_gates.py::test_child_data_needs_grant_and_child_class"
+   ],
+   "truthCard": {
+    "works": "gate refusal of CHILD_DATA by default",
+    "simulated": "requests",
+    "missing": "CyberKidz artifact; any parent-grant mechanism",
+    "tested": "cross-product child-data leakage refused",
+    "failed": "nothing",
+    "mayEnable": "a safe child-facing Captain",
+    "mustNotClaim": "that CyberKidz protects anything through the Empire yet"
+   }
+  },
+  {
+   "id": "EXP-WP-01",
+   "family": "WELLNESS PLAY",
+   "title": "Movement rewards without medical inference",
+   "systems": [
+    "HEALTHKIDZ",
+    "LION_BEAT"
+   ],
+   "maturity": "X0_IDEA",
+   "layer": "LAB",
+   "evidence": [],
+   "truthCard": {
+    "works": "nothing yet",
+    "simulated": "nothing",
+    "missing": "HealthKidz and Lion Beat artifacts",
+    "tested": "nothing",
+    "failed": "nothing",
+    "mayEnable": "healthy-play loops",
+    "mustNotClaim": "any health or medical outcome"
+   }
+  }
  ],
  "serendipity": [
-  {"id": "SER-001", "systems": ["MIND", "HOLLYWOOD_ZERO"], "capabilities": ["mind.validate_hz_output", "mind.hz_exchange"],
+  {
+   "id": "SER-001",
+   "systems": [
+    "MIND",
+    "HOLLYWOOD_ZERO"
+   ],
+   "capabilities": [
+    "mind.validate_hz_output",
+    "mind.hz_exchange"
+   ],
    "observed": "MIND is not a general brain: its passport says it is cinematic reasoning, and it already ships validators for seven Hollywood Zero output kinds.",
    "evidence": "MIND passport identity.brain, public_callable_surfaces.hz_output_kinds",
    "value": "The first REAL cross-product bridge in the Empire is MIND x Hollywood Zero, not MIND x portfolio.",
-   "risk": "HZ must keep canon ownership (directive 041)", "cheapestNext": "Supply the Hollywood Zero bundle; build the HZ Edge Gate from its own manifest."},
-  {"id": "SER-002", "systems": ["CAPTAIN_MIND", "MIND"], "capabilities": ["captain_mind.status"],
+   "risk": "HZ must keep canon ownership (directive 041)",
+   "cheapestNext": "Supply the Hollywood Zero bundle; build the HZ Edge Gate from its own manifest."
+  },
+  {
+   "id": "SER-002",
+   "systems": [
+    "CAPTAIN_MIND",
+    "MIND"
+   ],
+   "capabilities": [
+    "captain_mind.status"
+   ],
    "observed": "Captain Mind's code lives inside MIND's repository history (origin/master 3018537) and its own 707-test battery still passes there.",
    "evidence": "reproductions.json captain-mind@3018537",
-   "value": "Captain is real and testable today, not a slide.", "risk": "Captain's recovery depends on MIND's bundle (INC SOVEREIGNTY_DEPENDENCY).",
-   "cheapestNext": "Cut a standalone Captain Mind bundle so Captain becomes independently restorable."}
+   "value": "Captain is real and testable today, not a slide.",
+   "risk": "Captain's recovery depends on MIND's bundle (INC SOVEREIGNTY_DEPENDENCY).",
+   "cheapestNext": "Cut a standalone Captain Mind bundle so Captain becomes independently restorable."
+  },
+  {
+   "id": "SER-003",
+   "systems": [
+    "MIND"
+   ],
+   "capabilities": [
+    "mind.doctor",
+    "mind.validate_bridge_request",
+    "mind.validate_bridge_response"
+   ],
+   "observed": "MIND's passport, its doctor() and its bridge validators together form a machine-checkable self-description: the Empire can test every law MIND claims about itself in about a second, from its bundle alone.",
+   "evidence": "data/probes/mind.json (both candidates VERIFIED, 10/10 laws)",
+   "value": "A generic 'passport probe' pattern: any sovereign system that ships a passport and a non-mutating doctor can be onboarded as VERIFIED-at-probe without a live link.",
+   "risk": "a probe is a moment; treating it as a connection would break CONNECTED != AUTHORIZED",
+   "cheapestNext": "Ask each product team to ship a passport + doctor(); reuse empire/mind_live.py as the template when WHITEBOXX or Hollywood Zero arrives."
+  }
  ],
  "failures": [
-  {"id": "FAIL-001", "thought": "The Founder brief would be synthesised by MIND (directive 034).",
+  {
+   "id": "FAIL-001",
+   "thought": "The Founder brief would be synthesised by MIND (directive 034).",
    "happened": "MIND's own passport shows it reasons over screenplays; no model provider; no general reasoning.",
-   "why": "Role prose was broader than the machine.", "retry": "Only if a system with a general-reasoning capability is supplied, or MIND's scope is changed by the Founder.",
-   "evidenceToRetry": "a capability census entry for general reasoning in IMPLEMENTED state with its own tests"}
+   "why": "Role prose was broader than the machine.",
+   "retry": "Only if a system with a general-reasoning capability is supplied, or MIND's scope is changed by the Founder.",
+   "evidenceToRetry": "a capability census entry for general reasoning in IMPLEMENTED state with its own tests"
+  },
+  {
+   "id": "FAIL-002",
+   "thought": "The probe checked MIND's bridge validators by truthiness of their return value.",
+   "happened": "MindPlatform wraps results as {'valid', 'violations'}; bool(dict) is always True, so the three 'refused' checks were vacuous and a MIND that accepted every request would have been VERIFIED.",
+   "why": "Assumed the façade returned the inner list instead of reading it.",
+   "retry": "Done: the probe now reads 'valid' explicitly; a lying stub proves it (tests/test_mind_live.py::test_lying_validators_are_caught) and mutant M33 is killed.",
+   "evidenceToRetry": "n/a (repaired)"
+  }
  ],
  "opportunities": [
-  {"id": "OPP-001", "systems": ["MIND", "HOLLYWOOD_ZERO"], "intersection": "HZ output kinds validated by MIND", "potential": "HIGH", "prerequisites": ["Hollywood Zero artifact"],
-   "risks": ["canon ownership"], "externalBlockers": ["HZ bundle"], "stage": "X1_CONTRACT", "leverage": "first real bridge; unlocks Cinematic World family"},
-  {"id": "OPP-002", "systems": ["LION_BEAT", "LION_LAND", "LION_PAWS"], "intersection": "trilogy worlds, My Lion, Paws actions", "potential": "HIGH",
-   "prerequisites": ["both game artifacts", "canon achievement and cosmetic catalogs"], "risks": ["child data", "shared-DB temptation"],
-   "externalBlockers": ["Lion Paws hardware"], "stage": "X2_SIMULATED", "leverage": "contract is ready before the games arrive"},
-  {"id": "OPP-003", "systems": ["CAPTAIN_MIND", "CYBERKIDZ"], "intersection": "communication role + child protection", "potential": "MEDIUM",
-   "prerequisites": ["CyberKidz artifact", "parent grant mechanism"], "risks": ["secret-keeping AI", "unsupported risk claims"],
-   "externalBlockers": [], "stage": "X1_CONTRACT", "leverage": "safe child-facing assistant"}
+  {
+   "id": "OPP-001",
+   "systems": [
+    "MIND",
+    "HOLLYWOOD_ZERO"
+   ],
+   "intersection": "HZ output kinds validated by MIND",
+   "potential": "HIGH",
+   "prerequisites": [
+    "Hollywood Zero artifact"
+   ],
+   "risks": [
+    "canon ownership"
+   ],
+   "externalBlockers": [
+    "HZ bundle"
+   ],
+   "stage": "X1_CONTRACT",
+   "leverage": "first real bridge; unlocks Cinematic World family"
+  },
+  {
+   "id": "OPP-002",
+   "systems": [
+    "LION_BEAT",
+    "LION_LAND",
+    "LION_PAWS"
+   ],
+   "intersection": "trilogy worlds, My Lion, Paws actions",
+   "potential": "HIGH",
+   "prerequisites": [
+    "both game artifacts",
+    "canon achievement and cosmetic catalogs"
+   ],
+   "risks": [
+    "child data",
+    "shared-DB temptation"
+   ],
+   "externalBlockers": [
+    "Lion Paws hardware"
+   ],
+   "stage": "X2_SIMULATED",
+   "leverage": "contract is ready before the games arrive"
+  },
+  {
+   "id": "OPP-003",
+   "systems": [
+    "CAPTAIN_MIND",
+    "CYBERKIDZ"
+   ],
+   "intersection": "communication role + child protection",
+   "potential": "MEDIUM",
+   "prerequisites": [
+    "CyberKidz artifact",
+    "parent grant mechanism"
+   ],
+   "risks": [
+    "secret-keeping AI",
+    "unsupported risk claims"
+   ],
+   "externalBlockers": [],
+   "stage": "X1_CONTRACT",
+   "leverage": "safe child-facing assistant"
+  },
+  {
+   "id": "OPP-004",
+   "systems": [
+    "WHITEBOXX",
+    "HOLLYWOOD_ZERO",
+    "CYBERKIDZ"
+   ],
+   "intersection": "passport + doctor() probe pattern",
+   "potential": "HIGH",
+   "prerequisites": [
+    "each product ships a passport and a non-mutating health call"
+   ],
+   "risks": [
+    "probe mistaken for connection"
+   ],
+   "externalBlockers": [
+    "artifacts"
+   ],
+   "stage": "X4_TESTED (on MIND)",
+   "leverage": "turns onboarding from reading prose into running checks"
+  }
  ]
 }

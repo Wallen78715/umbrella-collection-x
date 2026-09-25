@@ -50,6 +50,15 @@ def founder_brief(state, available=None):
         answers["WHAT WORKS?"].append(_line("%s: %d capabilities implemented and builder-tested (its own battery reproduced "
                                             "green by Track 1). Nothing is independently assured." % (name, len(ids)),
                                             "OBSERVED", "census"))
+    for sid, s in sorted(state["systems"].items()):
+        for c in s["candidates"]:
+            lp = c.get("lastProbe")
+            if lp and lp["state"] == "VERIFIED":
+                answers["WHAT WORKS?"].append(_line(
+                    "%s %s answered a live read-only probe on %s: identity, platform API and %d of its own laws held. "
+                    "A probe is a moment, not a standing connection." % (s["name"], c["candidateId"], lp["at"][:10],
+                                                                          sum(1 for v in lp["laws"].values() if v)),
+                    "OBSERVED", "data/probes"))
     sim = [c for c in caps if c["state"] == "SIMULATED"]
     answers["WHAT IS STILL FAKE / SIMULATED?"] = [
         _line("No live connection exists between any two systems. Every Edge Gate is a contract only; requests it would "

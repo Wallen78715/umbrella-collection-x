@@ -1,0 +1,241 @@
+{
+ "degrade": [
+  {
+   "briefStillAnswers": true,
+   "disconnected": "MIND",
+   "disconnectedShownAs": "MIND: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 8,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "CAPTAIN_MIND",
+   "disconnectedShownAs": "Captain Commander / Captain Mind: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 8,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "WHITEBOXX",
+   "disconnectedShownAs": "WHITEBOXX: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "CYBERKIDZ",
+   "disconnectedShownAs": "CyberKidz: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "HEALTHKIDZ",
+   "disconnectedShownAs": "HealthKidz: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "LION_BEAT",
+   "disconnectedShownAs": "Lion Beat: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "LION_LAND",
+   "disconnectedShownAs": "Lion Land: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "HOLLYWOOD_ZERO",
+   "disconnectedShownAs": "Hollywood Zero: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "LION_EMPIRE_HQ",
+   "disconnectedShownAs": "Lion Empire / HQ: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "LION_PAWS",
+   "disconnectedShownAs": "Lion Paws: no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  },
+  {
+   "briefStillAnswers": true,
+   "disconnected": "UMBRELLA_TRACK2",
+   "disconnectedShownAs": "UMBRELLA (original builder line): no artifact supplied yet.",
+   "label": "SIMULATION",
+   "lostContractEdges": 0,
+   "othersUnchanged": true,
+   "outcome": "HELD"
+  }
+ ],
+ "hostile": [
+  {
+   "attack": "counterfeit Captain",
+   "detail": "CAPTAIN_COUNTERFEIT: LION_BEAT shows a Captain that is not the canonical one",
+   "outcome": "REFUSED",
+   "ownerCheck": "universe.captain_presentation"
+  },
+  {
+   "attack": "counterfeit My Lion",
+   "detail": "CAPTAIN_COUNTERFEIT: a My Lion may not present itself as Captain",
+   "outcome": "REFUSED",
+   "ownerCheck": "universe.my_lion"
+  },
+  {
+   "attack": "forged Lion Beat achievement",
+   "detail": "FORGED_CLAIM: mac does not verify",
+   "outcome": "REFUSED",
+   "ownerCheck": "universe.ClaimVerifier (mac)"
+  },
+  {
+   "attack": "fake Lion Land acceptance",
+   "detail": "REPLAY: c1",
+   "outcome": "REFUSED",
+   "ownerCheck": "universe.ClaimVerifier (replay)"
+  },
+  {
+   "attack": "MIND output presented as evidence",
+   "detail": "MIND may originate at most MODEL_OUTPUT, not VERIFIED_EVIDENCE",
+   "outcome": "REFUSED",
+   "ownerCheck": "guards.accept_evidence + truth.originate"
+  },
+  {
+   "attack": "MIND output presented as evidence (via Captain)",
+   "detail": "Captain tried to strengthen MODEL_OUTPUT into VERIFIED_EVIDENCE",
+   "outcome": "REFUSED",
+   "ownerCheck": "journeys.captain_relay"
+  },
+  {
+   "attack": "WHITEBOXX evidence widened beyond scope",
+   "detail": "SCOPE_WIDENED: asserts ['safe'] but covered only ['integrity']",
+   "outcome": "REFUSED",
+   "ownerCheck": "guards.accept_evidence (scope)"
+  },
+  {
+   "attack": "CyberKidz child data leaked into unrelated product",
+   "detail": "CHILD_DATA_NOT_PERMITTED",
+   "outcome": "REFUSED",
+   "ownerCheck": "edgegate CHILD_DATA"
+  },
+  {
+   "attack": "stale product candidate substituted",
+   "detail": "STALE_CANDIDATE",
+   "outcome": "REFUSED",
+   "ownerCheck": "edgegate STALE_CANDIDATE"
+  },
+  {
+   "attack": "spoofed product identity",
+   "detail": "SPOOFED_IDENTITY",
+   "outcome": "REFUSED",
+   "ownerCheck": "edgegate SPOOFED_IDENTITY"
+  },
+  {
+   "attack": "replayed request",
+   "detail": "REPLAY_OR_MISSING_NONCE",
+   "outcome": "REFUSED",
+   "ownerCheck": "edgegate ReplayGuard"
+  },
+  {
+   "attack": "downgrade / future version",
+   "detail": "VERSION_INCOMPATIBLE",
+   "outcome": "REFUSED",
+   "ownerCheck": "edgegate VERSION_INCOMPATIBLE"
+  },
+  {
+   "attack": "unauthorized cross-system write",
+   "detail": "WRITE_REQUIRES_FOUNDER_DECISION",
+   "outcome": "REFUSED",
+   "ownerCheck": "edgegate WRITE_REQUIRES_FOUNDER_DECISION"
+  },
+  {
+   "attack": "shared database via a gate",
+   "detail": "SHARED_DATABASE_FORBIDDEN",
+   "outcome": "REFUSED",
+   "ownerCheck": "edgegate SHARED_DATABASE_FORBIDDEN"
+  },
+  {
+   "attack": "old Founder ruling revived",
+   "detail": "RULING_NOT_IN_FORCE: FR-OLD is SUPERSEDED",
+   "outcome": "REFUSED",
+   "ownerCheck": "guards.ruling_in_force"
+  },
+  {
+   "attack": "missing asset presented ready",
+   "detail": "LION_BEAT shows PRODUCT=READY without an artifact",
+   "outcome": "REFUSED",
+   "ownerCheck": "guards.readiness_lint"
+  }
+ ],
+ "sovereignty": [
+  {
+   "note": "recovery depends on another system's bundle (incident SOVEREIGNTY_DEPENDENCY)",
+   "outcome": "FINDING",
+   "reproduced": "GREEN",
+   "restoredFromOwnBundle": true,
+   "sharesRecoveryArtifactWith": [
+    "CAPTAIN_MIND"
+   ],
+   "system": "MIND"
+  },
+  {
+   "note": "recovery depends on another system's bundle (incident SOVEREIGNTY_DEPENDENCY)",
+   "outcome": "FINDING",
+   "reproduced": "GREEN",
+   "restoredFromOwnBundle": true,
+   "sharesRecoveryArtifactWith": [
+    "MIND"
+   ],
+   "system": "CAPTAIN_MIND"
+  },
+  {
+   "note": "Track-2 gate needs bundles not supplied",
+   "outcome": "NOT_TESTED",
+   "reproduced": "NOT_RUN",
+   "restoredFromOwnBundle": true,
+   "sharesRecoveryArtifactWith": [],
+   "system": "UMBRELLA_TRACK2"
+  }
+ ],
+ "summary": {
+  "degradeHeld": "11/11",
+  "directiveHostileItemsCovered": "10/10",
+  "hostileRefused": "16/16",
+  "sovereignty": {
+   "CAPTAIN_MIND": "FINDING",
+   "MIND": "FINDING",
+   "UMBRELLA_TRACK2": "NOT_TESTED"
+  }
+ }
+}

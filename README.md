@@ -7,12 +7,13 @@ Portfolio federation for Lion Brand Studios, built by the collection account und
 
 ```sh
 git clone umbrella-empire-track1.bundle empire && cd empire
-git checkout track1-empire-01-candidate-1
+git checkout track1-empire-01-candidate-2
 python3 scripts/battery.py --strict      # expect: Ran N tests / OK, DERIVED STATE MATCHES, TRACK-1 BATTERY: GREEN
-python3 scripts/mutation.py              # expect: MUTATION: 28/28 KILLED
+python3 scripts/mutation.py              # expect: MUTATION: 38/38 KILLED
 ```
 
-Re-running intake needs the original uploads: `python3 scripts/intake_uploads.py --uploads DIR --reproduce`.
+Re-running intake or the live MIND probe needs the original uploads:
+`python3 scripts/intake_uploads.py --uploads DIR --reproduce` and `python3 scripts/probe_mind.py --uploads DIR`.
 Everything else is derived from the committed evidence in `data/`, so the repository restores without this chat.
 
 ## Layout
@@ -22,6 +23,7 @@ Everything else is derived from the committed evidence in `data/`, so the reposi
 | `data/intake/` | Machine evidence: one record per upload, reproduction results, facts read from bundles (with bundle sha, ref, path) |
 | `data/seed/` | Which evidence belongs to which system; Founder-stated roles; builder observations |
 | `data/founder/` | Founder ruling register (exact wording) and decision register (empty: nothing authorised) |
+| `data/probes/` | Dated read-only live probes of MIND (a probe is a moment, not a connection) |
 | `data/lab/` | UMBRELLA-X Lab: experiments with truth cards, serendipity, failures, opportunities |
 | `empire/` | intake, identity, lock, reproduce, census, edgegate, fabric (graph/incidents/timeline), journeys, universe, state, cockpit |
 | `state/`, `docs/`, `cockpit/` | Derived. Never edited by hand; `scripts/build_state.py --check` fails on drift |

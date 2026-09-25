@@ -79,6 +79,17 @@ class CensusTests(unittest.TestCase):
         for s in S["systems"].values():
             self.assertNotIn(s["connectionState"], ("CONNECTED", "VERIFIED"))
 
+    def test_federation_readiness_needs_a_verified_probe(self):
+        import copy
+        from empire.census import load_inputs, build_registry
+        inp = load_inputs()
+        self.assertEqual(build_registry(inp)["MIND"]["readiness"]["FEDERATION"], "PARTIAL")
+        for p in inp["probes"]:
+            p["state"] = "ERROR"
+        self.assertEqual(build_registry(inp)["MIND"]["readiness"]["FEDERATION"], "NONE")
+        inp["probes"] = []
+        self.assertEqual(build_registry(inp)["MIND"]["readiness"]["FEDERATION"], "NONE")
+
     def test_track2_reports_stay_reported(self):
         self.assertEqual(S["systems"]["WHITEBOXX"]["pinnedByTrack2"]["state"], "REPORTED")
         for c in S["capabilities"]:

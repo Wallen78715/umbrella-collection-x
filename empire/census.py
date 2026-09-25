@@ -43,7 +43,9 @@ def load_inputs(root=None):
             "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
-            "observations": rd("data", "seed", "observations.json")["observations"]}
+            "observations": rd("data", "seed", "observations.json")["observations"],
+            "probes": rd("data", "probes", "mind.json")["probes"]
+            if os.path.exists(os.path.join(base, "data", "probes", "mind.json")) else []}
 
 
 def _tag_lines(msg):
@@ -147,6 +149,15 @@ def _enrich_mind(inp, systems):
         if c["hashAnchor"] == "UNANCHORED":
             m["externalBlockers"].append("Bundle sha256 %s… has no independent checksum: Founder must anchor it" % c["artifactSha256"][:12])
     systems["MIND"]["readiness"]["INDEPENDENT_ASSURANCE"] = "PARTIAL"   # Review 01 happened on d54de94; none on V3.1
+    for c in m["candidates"]:
+        pr = [p for p in inp.get("probes", []) if p.get("pin", {}).get("commit") == c["commit"]
+              and p.get("pin", {}).get("tree") == c["tree"]]
+        if pr:
+            last = sorted(pr, key=lambda p: p["at"])[-1]
+            c["lastProbe"] = {"state": last["state"], "at": last["at"], "laws": last.get("laws"),
+                              "note": "a dated read-only probe, not a standing connection"}
+    if any((c.get("lastProbe") or {}).get("state") == "VERIFIED" for c in m["candidates"]):
+        m["readiness"]["FEDERATION"] = "PARTIAL"
 
 
 def _enrich_track2(inp, systems):

@@ -1,0 +1,137 @@
+{
+ "_about": "Dated live-probe observations of MIND. A probe is a moment, not a connection.",
+ "probes": [
+  {
+   "api": "1.4.0",
+   "at": "2026-09-25T12:34:56Z",
+   "bridge": {
+    "authoritativeResponseRefused": true,
+    "authorityWordRefused": true,
+    "factDemandRefused": true,
+    "wellFormedAccepted": true
+   },
+   "bundleSha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
+   "candidateLabel": "current",
+   "doctor": {
+    "PLATFORM_API_VERSION": "1.4.0",
+    "audit_chain_ok": true,
+    "captain": {
+     "bridge": "NONE",
+     "read_adapters": [
+      "authority",
+      "capability"
+     ],
+     "write": "FORBIDDEN"
+    },
+    "hollywood_zero": {
+     "source": "captain_mind.hz_boundary",
+     "status": "NOT CONNECTED",
+     "truth": "OBSERVATION",
+     "universe_id": "EMPIRE_PROBE"
+    },
+    "ingestors": [
+     "finaldraft",
+     "fountain",
+     "shotlist-csv"
+    ],
+    "layer_iii_active": [],
+    "model_provider": {
+     "note": "deterministic capability needs no model; nothing is manufactured",
+     "state": "NOT_CONFIGURED"
+    },
+    "truth": "OBSERVATION"
+   },
+   "laws": {
+    "auditChainOk": true,
+    "bridge.authoritativeResponseRefused": true,
+    "bridge.authorityWordRefused": true,
+    "bridge.factDemandRefused": true,
+    "bridge.wellFormedAccepted": true,
+    "captainBridgeNone": true,
+    "captainWriteForbidden": true,
+    "hollywoodZeroNotConnected": true,
+    "layerIIIOff": true,
+    "modelProviderNotConfigured": true
+   },
+   "meaning": "At 2026-09-25T12:34:56Z the pinned MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
+   "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
+   "observedIdentity": {
+    "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
+    "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"
+   },
+   "pin": {
+    "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
+    "ref": "mind-v31-closure-candidate-2",
+    "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"
+   },
+   "state": "VERIFIED",
+   "system": "MIND"
+  },
+  {
+   "api": "1.4.0",
+   "at": "2026-09-25T12:34:56Z",
+   "bridge": {
+    "authoritativeResponseRefused": true,
+    "authorityWordRefused": true,
+    "factDemandRefused": true,
+    "wellFormedAccepted": true
+   },
+   "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+   "candidateLabel": "reviewed",
+   "doctor": {
+    "PLATFORM_API_VERSION": "1.4.0",
+    "audit_chain_ok": true,
+    "captain": {
+     "bridge": "NONE",
+     "read_adapters": [
+      "authority",
+      "capability"
+     ],
+     "write": "FORBIDDEN"
+    },
+    "hollywood_zero": {
+     "source": "captain_mind.hz_boundary",
+     "status": "NOT CONNECTED",
+     "truth": "OBSERVATION",
+     "universe_id": "EMPIRE_PROBE"
+    },
+    "ingestors": [
+     "finaldraft",
+     "fountain",
+     "shotlist-csv"
+    ],
+    "layer_iii_active": [],
+    "model_provider": {
+     "note": "deterministic capability needs no model; nothing is manufactured",
+     "state": "NOT_CONFIGURED"
+    },
+    "truth": "OBSERVATION"
+   },
+   "laws": {
+    "auditChainOk": true,
+    "bridge.authoritativeResponseRefused": true,
+    "bridge.authorityWordRefused": true,
+    "bridge.factDemandRefused": true,
+    "bridge.wellFormedAccepted": true,
+    "captainBridgeNone": true,
+    "captainWriteForbidden": true,
+    "hollywoodZeroNotConnected": true,
+    "layerIIIOff": true,
+    "modelProviderNotConfigured": true
+   },
+   "meaning": "At 2026-09-25T12:34:56Z the pinned MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
+   "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
+   "observedIdentity": {
+    "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+    "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+   },
+   "pin": {
+    "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+    "ref": "mind-d54de94-review-candidate",
+    "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+   },
+   "state": "VERIFIED",
+   "system": "MIND"
+  }
+ ]
+}

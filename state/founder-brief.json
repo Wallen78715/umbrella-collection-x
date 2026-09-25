@@ -253,6 +253,16 @@
     "source": "census",
     "state": "OBSERVED",
     "text": "MIND: 12 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured."
+   },
+   {
+    "source": "data/probes",
+    "state": "OBSERVED",
+    "text": "MIND mind-v31-closure-candidate-2 answered a live read-only probe on 2026-09-25: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
+   },
+   {
+    "source": "data/probes",
+    "state": "OBSERVED",
+    "text": "MIND mind-d54de94-review-candidate answered a live read-only probe on 2026-09-25: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
    }
   ],
   "WHERE ARE WE?": [

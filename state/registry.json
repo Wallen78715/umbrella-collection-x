@@ -422,6 +422,23 @@
     "identityKey": "e0fbc1e682986d2e56b03d4d",
     "identityState": "OBSERVED",
     "label": "current",
+    "lastProbe": {
+     "at": "2026-09-25T12:34:56Z",
+     "laws": {
+      "auditChainOk": true,
+      "bridge.authoritativeResponseRefused": true,
+      "bridge.authorityWordRefused": true,
+      "bridge.factDemandRefused": true,
+      "bridge.wellFormedAccepted": true,
+      "captainBridgeNone": true,
+      "captainWriteForbidden": true,
+      "hollywoodZeroNotConnected": true,
+      "layerIIIOff": true,
+      "modelProviderNotConfigured": true
+     },
+     "note": "a dated read-only probe, not a standing connection",
+     "state": "VERIFIED"
+    },
     "repositoryId": "mind",
     "reproduced": "GREEN",
     "systemId": "MIND",
@@ -438,6 +455,23 @@
     "identityKey": "981f56d691bdb78c1da4919d",
     "identityState": "CONFIRMED",
     "label": "reviewed",
+    "lastProbe": {
+     "at": "2026-09-25T12:34:56Z",
+     "laws": {
+      "auditChainOk": true,
+      "bridge.authoritativeResponseRefused": true,
+      "bridge.authorityWordRefused": true,
+      "bridge.factDemandRefused": true,
+      "bridge.wellFormedAccepted": true,
+      "captainBridgeNone": true,
+      "captainWriteForbidden": true,
+      "hollywoodZeroNotConnected": true,
+      "layerIIIOff": true,
+      "modelProviderNotConfigured": true
+     },
+     "note": "a dated read-only probe, not a standing connection",
+     "state": "VERIFIED"
+    },
     "repositoryId": "mind",
     "reproduced": "GREEN",
     "systemId": "MIND",
@@ -505,7 +539,7 @@
    "COMMERCIAL": "NOT_ASSESSED",
    "CONTENT": "NOT_ASSESSED",
    "EXTERNAL_PARTNERS": "NOT_ASSESSED",
-   "FEDERATION": "NONE",
+   "FEDERATION": "PARTIAL",
    "HARDWARE": "NOT_ASSESSED",
    "INDEPENDENT_ASSURANCE": "PARTIAL",
    "LEGAL_IP": "NOT_ASSESSED",
