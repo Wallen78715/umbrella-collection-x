@@ -1,6 +1,6 @@
 {
  "artifact": "c4f851c784660f9d8aef42f3167490c205b718cabf3842ebbd8da585cfa600a7.gz",
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
@@ -402,6 +402,7 @@
     "kind": "TAR",
     "nested": {
      "home/claude/hollywood-zero-transfer-12cd2b2.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
@@ -597,6 +598,7 @@
     "kind": "TAR",
     "nested": {
      "home/claude/hollywood-zero-transfer-365c755.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "365c7550be2c347e52d96c7c348b47105c060a31",
@@ -804,6 +806,7 @@
     "kind": "TAR",
     "nested": {
      "home/claude/hollywood-zero-transfer-5b3d3ba.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "5b3d3bac6760ea067ea6e066802161641561f3a5",
@@ -1210,6 +1213,7 @@
     "kind": "TAR",
     "nested": {
      "handoff/hollywood-zero-018-candidate-84f4541.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/hz-mega-017b": {
         "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
@@ -1604,6 +1608,7 @@
     "kind": "TAR",
     "nested": {
      "handoff/hollywood-zero-020-candidate-93876c0.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/hz-mega-018": {
         "commit": "84f45417ae4551f14d3e2dc91524e870340488bb",
@@ -1832,6 +1837,7 @@
     "unsafeMembers": []
    },
    "HOLLYWOOD-ZERO-ALLT/hollywood-zero-017-candidate-aa7c4ac.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/hz-mega-017b": {
       "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
@@ -1941,6 +1947,7 @@
     }
    },
    "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-12cd2b2.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/master": {
       "commit": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
@@ -2044,6 +2051,7 @@
     }
    },
    "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-1d37b89.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/master": {
       "commit": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
@@ -2147,6 +2155,7 @@
     }
    },
    "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-365c755.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/master": {
       "commit": "365c7550be2c347e52d96c7c348b47105c060a31",
@@ -2250,6 +2259,7 @@
     }
    },
    "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-5b3d3ba.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/master": {
       "commit": "5b3d3bac6760ea067ea6e066802161641561f3a5",
@@ -2361,6 +2371,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['59bb708b166fd048', '05319354279a72a9', '205bcee5bec48985', '4e164a362043f93e', '73b32e843c6d9279', '205bcee5bec48985', '73b32e843c6d9279', '59bb708b166fd048']",
   "no identity claim to check against: identity is OBSERVED, not confirmed",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
@@ -2372,7 +2383,7 @@
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "STRUCTURE_VERIFIED",
   "IDENTITY_OBSERVED"
  ],

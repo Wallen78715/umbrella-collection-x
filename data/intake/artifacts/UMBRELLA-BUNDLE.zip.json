@@ -61,6 +61,7 @@
   "kind": "ZIP",
   "nested": {
    "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/job/JOB-0001": {
       "commit": "309962c4ac3cfe5b841a5431cc4eace8573b56de",

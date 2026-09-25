@@ -1,6 +1,6 @@
 {
  "artifact": "390e6723318d4aec07b7aa9c7a9825eef752b9676db65f71bae595be310ac0f6.zip",
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
@@ -77,6 +77,7 @@
   "kind": "ZIP",
   "nested": {
    "whiteboxx-commercial-01.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/master": {
       "commit": "0a841fa9a5f77a5d53fab0d792b2f64003e30398",
@@ -118,6 +119,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['b5636cbd40b812e3']",
   "no identity claim to check against: identity is OBSERVED, not confirmed",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
@@ -129,7 +131,7 @@
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "STRUCTURE_VERIFIED",
   "IDENTITY_OBSERVED"
  ],

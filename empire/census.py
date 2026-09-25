@@ -52,7 +52,8 @@ def load_inputs(root=None):
             "capabilityProbes": [pr for n in sorted(os.listdir(os.path.join(base, "data", "capabilities")))
                                  if n.endswith(".json") for pr in rd("data", "capabilities", n)["probes"]]
             if os.path.isdir(os.path.join(base, "data", "capabilities")) else [],
-            "intakeRun": rd("data", "intake", "RUN.json")
+            "intakeRun": rd("data", "intake", "RUN.json"),
+            "anchorClaims": {a["sha256"] for a in rd("data", "intake", "ANCHORS.json").get("anchors", [])}
             if os.path.exists(os.path.join(base, "data", "intake", "RUN.json")) else None,
             "track2Suite": rd("data", "intake", "track2-suite.json")
             if os.path.exists(os.path.join(base, "data", "intake", "track2-suite.json")) else None,
@@ -83,10 +84,13 @@ def _bundle_hash_state(inp, bundle_sha):
             if r.get("sha256") == bundle_sha and r.get("kind") == "GIT_BUNDLE":
                 anchored = any(s["ok"] for _, p in _walk(art["inspection"]) for s in p.get("sidecars", [])
                                if s["claimed"] == bundle_sha)
-                ext = bool(inp["index"].get(name, {}).get("externalAnchors"))
-                return {"artifact": name, "anchor": ("SIDECAR_AND_EXTERNAL_VERIFIED" if anchored and ext else
+                ext = bool(inp["index"].get(name, {}).get("externalAnchors"))      # the CONTAINER's own checksum
+                ext_own = bundle_sha in inp.get("anchorClaims", ())               # an uploaded checksum naming THIS bundle
+                return {"artifact": name, "anchor": ("SIDECAR_AND_EXTERNAL_VERIFIED" if anchored and (ext or ext_own) else
                                                      "SIDECAR_VERIFIED" if anchored else
-                                                     "EXTERNAL_VERIFIED" if ext else "CHECKSUM_PENDING_VERIFICATION")}
+                                                     "EXTERNAL_VERIFIED" if ext_own else
+                                                     "CONTAINER_ANCHORED" if ext else   # FR-T1-038: not admissible
+                                                     "CHECKSUM_PENDING_VERIFICATION")}
     return {"artifact": None, "anchor": "NOT_IN_INTAKE"}
 
 

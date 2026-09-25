@@ -1,6 +1,6 @@
 {
  "artifact": "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0.gz",
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
@@ -77,6 +77,7 @@
   "kind": "TAR",
   "nested": {
    "A/lionbeat-candidate-18.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/lbx-candidate-8-promotion": {
       "commit": "bd2ac28766135539f8defc9c59b8bfc71080c122",
@@ -408,6 +409,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['653ed6350c5c391c']",
   "no identity claim to check against: identity is OBSERVED, not confirmed",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
@@ -419,7 +421,7 @@
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "STRUCTURE_VERIFIED",
   "IDENTITY_OBSERVED"
  ],

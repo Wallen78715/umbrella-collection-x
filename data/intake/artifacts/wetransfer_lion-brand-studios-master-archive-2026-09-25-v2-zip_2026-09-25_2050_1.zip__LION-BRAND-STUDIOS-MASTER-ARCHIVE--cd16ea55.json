@@ -155,6 +155,7 @@
   "kind": "ZIP",
   "nested": {
    "whiteboxx-b4d69a5c73f1.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/pf-hermetic": {
       "commit": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",

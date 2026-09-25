@@ -3,6 +3,7 @@
  "hashState": "VERIFIED_AGAINST_ANCHOR",
  "inheritedAnchor": true,
  "inspection": {
+  "anchorBasis": "OWN_HASH",
   "heads": {
    "HEAD": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
    "refs/heads/wbc-mega-003-repair": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",

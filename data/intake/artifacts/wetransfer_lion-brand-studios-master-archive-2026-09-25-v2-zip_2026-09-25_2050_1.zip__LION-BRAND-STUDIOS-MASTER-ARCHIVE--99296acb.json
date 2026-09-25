@@ -71,6 +71,7 @@
   "kind": "ZIP",
   "nested": {
    "whiteboxx-f907b5b94db8.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/head-dragon-01": {
       "commit": "f907b5b94db892a95dc5cdf3db63bf2a28be2b1e",

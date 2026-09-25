@@ -391,9 +391,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "39edab84df2b1688d42bf0e0420fd38cfb78e6085fffdf35b8de77be2e86b481",
+  "evidenceDigest": "238e385950cc354827eacef532eccb4d8d5365d33bdf5b3b5e8e12c6c12678f0",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T21:21:54Z",
+  "latestEvent": "2026-09-25T21:35:04Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

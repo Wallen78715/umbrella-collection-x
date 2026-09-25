@@ -107,11 +107,12 @@ def _explode_one(records, name, pre, seed, claims, workdir):
             msha = r["sha256"]
             s = seed.get(msha) or track1_self(r["_path"], workdir)
             anchors = dict(claims, **((s or {}).get("anchors") or {}))
-            if estate_anchored or msha in side_ok:
-                anchors[msha] = msha
+            if msha in side_ok:
+                anchors[msha] = msha                  # the estate's checksum list names THIS member: its own hash
             anchored_here = estate_anchored or msha in side_ok
             mrec = run_intake(r["_path"], workdir, anchors=anchors, expectations=(s or {}).get("expectations"),
-                              classification=(s or {}).get("classification"), register=s is not None)
+                              classification=(s or {}).get("classification"), register=s is not None,
+                              container_anchored=estate_anchored and msha not in side_ok)
             if s is None:
                 mrec["notes"].append("no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)")
             mrec["memberOf"], mrec["_raw"] = name, mrec["inspection"]

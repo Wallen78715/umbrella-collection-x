@@ -1391,6 +1391,7 @@
   "kind": "ZIP",
   "nested": {
    "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/repo.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/wbc-mega-003-repair": {
       "commit": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",

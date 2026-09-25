@@ -115,13 +115,20 @@ class IntakeTests(unittest.TestCase):
         self.assertFalse(out[0]["nameMatches"])
         self.assertEqual([u["name"] for u in unmatched], ["ghost.zip"])
 
-    def test_anchoring_a_container_anchors_what_is_inside(self):
+    def test_a_container_checksum_is_catalogued_not_bundle_authentication(self):
+        # FR-T1-038: a checksum of a ZIP proves the ZIP; a bundle inside is authenticated only by its OWN recorded hash
         z = make_zip(os.path.join(self.d, "v31.zip"), {"x.bundle": self.bundle})          # no inner sidecar
         self.assertEqual(run_intake(z, self.d, classification=self.cls, register=True)["hashState"], "RECORDED_UNANCHORED")
         r = run_intake(z, self.d, anchors={sha(z): sha(z)}, expectations=self.exp, classification=self.cls, register=True)
-        self.assertEqual(r["hashState"], "VERIFIED_AGAINST_ANCHOR")                        # the zip's checksum file closes it
+        self.assertEqual(r["hashState"], "CONTAINER_ANCHORED")
+        self.assertEqual(r["inspection"]["nested"]["x.bundle"]["anchorBasis"], "CONTAINER")
+        self.assertIn("FR-T1-038", " ".join(r.get("eligibilityBlockers", [])))
+        own = run_intake(z, self.d, anchors={sha(self.bundle): sha(self.bundle)}, expectations=self.exp,
+                         classification=self.cls, register=True)
+        self.assertEqual(own["hashState"], "VERIFIED_AGAINST_ANCHOR")                   # the bundle's own hash
+        self.assertEqual(own["inspection"]["nested"]["x.bundle"]["anchorBasis"], "OWN_HASH")
         estate = make_zip(os.path.join(self.d, "estate.zip"), {"v31.zip": z, "v31.zip.sha256": ("%s  v31.zip\n" % sha(z)).encode()})
-        self.assertEqual(run_intake(estate, self.d, classification=self.cls, register=True)["hashState"], "VERIFIED_AGAINST_ANCHOR")
+        self.assertEqual(run_intake(estate, self.d, classification=self.cls, register=True)["hashState"], "CONTAINER_ANCHORED")
         other = make_zip(os.path.join(self.d, "o.zip"), {"x.bundle": self.bundle, "pad.txt": b"1"})
         self.assertEqual(run_intake(other, self.d, anchors={sha(z): sha(z)}, classification=self.cls,
                                     register=True)["hashState"], "RECORDED_UNANCHORED")    # an anchor for OTHER bytes

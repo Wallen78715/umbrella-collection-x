@@ -277,7 +277,7 @@
   "sha256": "2274fbcf7c81c4a5912c1d25baa047338b9156ff539f8307927ec69d8d8517fa",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "CLASSIFIED",
    "REGISTERED"
   ],
@@ -295,7 +295,7 @@
   "sha256": "0775d87e63355d469db1fe11ce5df9f964149497f051cf20ed579bf2f4773a6e",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "CLASSIFIED",
    "REGISTERED"
   ],
@@ -409,7 +409,7 @@
   "sha256": "d6ff71070b93619a48ddfac28b0cee1c00628c67364c6491c782a313f5a14e48",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED"
   ],
   "stoppedAt": "IDENTITY_VERIFIED"
@@ -479,7 +479,7 @@
   "sha256": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED",
    "IDENTITY_OBSERVED"
   ],
@@ -497,7 +497,7 @@
   "sha256": "a22ab633246533f385412d7eea872e4198525401f94743dee2ef42a815eac1c2",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED"
   ],
   "stoppedAt": "IDENTITY_VERIFIED"
@@ -560,7 +560,7 @@
   "sha256": "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED",
    "IDENTITY_OBSERVED"
   ],
@@ -655,7 +655,7 @@
   "sha256": "bbe3517b0011615d33bda8ab8d361d1b035f41b1ae482c62d2c66f5f9112d371",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED"
   ],
   "stoppedAt": "IDENTITY_VERIFIED"
@@ -686,7 +686,7 @@
   "sha256": "61609b04c7ea9c2152e9b7ca275722b9e7d02a904739efb62417d2fbb640bde0",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED",
    "IDENTITY_OBSERVED"
   ],
@@ -750,7 +750,7 @@
   "sha256": "390e6723318d4aec07b7aa9c7a9825eef752b9676db65f71bae595be310ac0f6",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED",
    "IDENTITY_OBSERVED"
   ],
@@ -814,7 +814,7 @@
   "sha256": "3475e22112654666f13aaff3c8aff382531bfc185a8ce1710efce3bc4da0e4fe",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED",
    "IDENTITY_OBSERVED"
   ],
@@ -892,7 +892,7 @@
   "sha256": "c4f851c784660f9d8aef42f3167490c205b718cabf3842ebbd8da585cfa600a7",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED",
    "IDENTITY_OBSERVED"
   ],
@@ -910,7 +910,7 @@
   "sha256": "99ae54121b4def839d1d639f40b56cf9a328418aea3f86cfb4fcab5c0f7a99a9",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_VERIFIED",
+   "HASH_RECORDED",
    "STRUCTURE_VERIFIED"
   ],
   "stoppedAt": "IDENTITY_VERIFIED"

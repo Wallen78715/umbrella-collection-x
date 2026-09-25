@@ -50,7 +50,7 @@
  "eligibilityBlockers": [
   "estate archive: a preservation/intake estate, never a live repository (FR-T1-029)"
  ],
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "inheritedAnchor": true,
  "inspection": {
   "absentReferences": [
@@ -5298,6 +5298,7 @@
       "kind": "TAR",
       "nested": {
        "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/healthkidz-lionland-v5.6.0-transfer-983dca2.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/healthkidz-master-completion": {
           "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -5576,6 +5577,7 @@
       "unsafeMembers": []
      },
      "WRITER-TRANSFER-01-2026-09-25/03-ARTEFACTS/historical/lionbeat-complete02-wip-9a5f2df.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/lbx-complete-02": {
         "commit": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
@@ -5743,6 +5745,7 @@
       "kind": "ZIP",
       "nested": {
        "HZ-PRESERVATION-SET-66153f6/hollywood-zero-frontier-001-FREEZE-66153f6.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/build/hz-frontier-001-s2": {
           "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
@@ -6040,6 +6043,7 @@
       "kind": "TAR",
       "nested": {
        "A/lionbeat-candidate-18.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/lbx-candidate-8-promotion": {
           "commit": "bd2ac28766135539f8defc9c59b8bfc71080c122",
@@ -20884,6 +20888,7 @@
       "kind": "TAR",
       "nested": {
        "./lionland.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/ll-arena-001": {
           "commit": "2be8af756068731474c33d9ac81aa211ce9ae885",
@@ -23173,6 +23178,7 @@
       "kind": "ZIP",
       "nested": {
        "whiteboxx-commercial.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/master": {
           "commit": "300113799258f906e8f779bb13fbbb8c0901db0e",
@@ -23216,6 +23222,7 @@
         }
        },
        "whiteboxx-engineering.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/asr-repair-01": {
           "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -23733,6 +23740,7 @@
         }
        },
        "whiteboxx-physical-and-preflight.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/master": {
           "commit": "ff75e94c32f44cdfe36f6ed2b4c38ba28421ae9f",
@@ -31842,6 +31850,7 @@
         "unsafeMembers": []
        },
        "02_SOURCE/whiteboxx-pre-external-01.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/asr-repair-01": {
           "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -35037,6 +35046,7 @@
     "kind": "ZIP",
     "nested": {
      "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/job/JOB-0001": {
         "commit": "309962c4ac3cfe5b841a5431cc4eace8573b56de",
@@ -45314,6 +45324,7 @@
     "kind": "TAR",
     "nested": {
      "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/healthkidz-lionland-v5.6.0-transfer-983dca2.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/healthkidz-master-completion": {
         "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -46062,6 +46073,7 @@
       "kind": "TAR",
       "nested": {
        "healthkidz-transfer/healthkidz-universe.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -46273,6 +46285,7 @@
         }
        },
        "healthkidz-transfer/v51src-provenance.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "4105158e5bca31c78b0355b34ef57ade8fd64da9",
@@ -50382,6 +50395,7 @@
       "kind": "TAR",
       "nested": {
        "HEALTHKIDZ-v5.6.0-COMPLETE/healthkidz-full-history-v5.6.0.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/healthkidz-master-completion": {
           "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -50922,6 +50936,7 @@
       "kind": "TAR",
       "nested": {
        "HEALTHKIDZ-v5.6.0-FINAL-HANDOFF/healthkidz-lionland-v5.6.0-6c9fd3a.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/healthkidz-master-completion": {
           "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -51624,6 +51639,7 @@
       "kind": "TAR",
       "nested": {
        "healthkidz-pack3-rc1/healthkidz-universe-pack3.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -52921,6 +52937,7 @@
     "kind": "TAR",
     "nested": {
      "./lionland.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/ll-arena-001": {
         "commit": "2be8af756068731474c33d9ac81aa211ce9ae885",
@@ -55173,6 +55190,7 @@
     "unsafeMembers": []
    },
    "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/historical/lionbeat-FINAL-candidate-1.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/master": {
       "commit": "60b4eaa41eb08058bdc881caab846d7a16e3e444",
@@ -55207,6 +55225,7 @@
     }
    },
    "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/historical/lionbeat-complete02-wip-9a5f2df.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/lbx-complete-02": {
       "commit": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
@@ -55320,6 +55339,7 @@
     "kind": "TAR",
     "nested": {
      "A/lionbeat-candidate-18.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/lbx-candidate-8-promotion": {
         "commit": "bd2ac28766135539f8defc9c59b8bfc71080c122",
@@ -102866,6 +102886,7 @@
       "unsafeMembers": []
      },
      "02_SOURCE/whiteboxx-pre-external-01.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/asr-repair-01": {
         "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -103495,6 +103516,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-commercial.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "300113799258f906e8f779bb13fbbb8c0901db0e",
@@ -103538,6 +103560,7 @@
       }
      },
      "whiteboxx-engineering.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/asr-repair-01": {
         "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -104055,6 +104078,7 @@
       }
      },
      "whiteboxx-physical-and-preflight.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "ff75e94c32f44cdfe36f6ed2b4c38ba28421ae9f",
@@ -105509,6 +105533,7 @@
     "kind": "ZIP",
     "nested": {
      "WBC-MEGA-PROJECT-FULL/02-WBC-MEGA-003-repair-and-review/repo.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/wbc-mega-003-repair": {
         "commit": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
@@ -112686,6 +112711,7 @@
       "unsafeMembers": []
      },
      "02_EXACT_SOURCE/whiteboxx-asr-repair-01.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/asr-repair-01": {
         "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -113312,6 +113338,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-370ec2e923c0.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/founder-cockpit-ultra": {
         "commit": "370ec2e923c0ecfcc480bafe4513b65c12da10a6",
@@ -114486,6 +114513,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-commercial-01.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "0a841fa9a5f77a5d53fab0d792b2f64003e30398",
@@ -115353,6 +115381,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-f907b5b94db8.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/head-dragon-01": {
         "commit": "f907b5b94db892a95dc5cdf3db63bf2a28be2b1e",
@@ -115673,6 +115702,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-9fc08c7a945a.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/founder-cockpit-ultra": {
         "commit": "f49cb2aac15442de09761fcba036c57a4d4e769a",
@@ -115996,6 +116026,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-physical-01.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "2e958cc4d9752c6006e4e0a436b1178bb60ae83d",
@@ -116187,6 +116218,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-b4d69a5c73f1.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/pf-hermetic": {
         "commit": "b4d69a5c73f1575b8415b3af56f84ff7e9ffe7a0",
@@ -116661,6 +116693,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-e875fc9e496f.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/sv-repair-01": {
         "commit": "e875fc9e496fc2f16922537b106fe07c5d12094c",
@@ -116843,6 +116876,7 @@
     "unsafeMembers": []
    },
    "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/08-WHITEBOXX/recovered-from-incomplete-transport/3-HISTORIK/wbc-mega-003-repair.bundle": {
+    "anchorBasis": "OWN_HASH",
     "heads": {
      "HEAD": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
      "refs/heads/wbc-mega-003-repair": "89ff089f3c16fac2c62e8765a4750c43fb70dea1",
@@ -117087,6 +117121,7 @@
       "kind": "ZIP",
       "nested": {
        "HZ-PRESERVATION-SET-66153f6/hollywood-zero-frontier-001-FREEZE-66153f6.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/build/hz-frontier-001-s2": {
           "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
@@ -117311,6 +117346,7 @@
       "unsafeMembers": []
      },
      "HOLLYWOOD-ZERO-CHAT-ARCHIVE/HISTORICAL-DO-NOT-SEND/hollywood-zero-frontier-001-closure-66153f6.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/build/hz-frontier-001-s2": {
         "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
@@ -117449,6 +117485,7 @@
       }
      },
      "HOLLYWOOD-ZERO-CHAT-ARCHIVE/HISTORICAL-DO-NOT-SEND/hollywood-zero-frontier-001-s2a-c586333.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/build/hz-frontier-001-s2": {
         "commit": "c5863330baec3ba38b8aa8838837eab1499d182e",
@@ -117550,6 +117587,7 @@
       }
      },
      "HOLLYWOOD-ZERO-CHAT-ARCHIVE/HISTORICAL-DO-NOT-SEND/hollywood-zero-frontier-001c-aac4173.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/frontier/hz-frontier-001": {
         "commit": "aac4173f78f5eb89c36060731103ea0f04fcd9fa",
@@ -118141,6 +118179,7 @@
       "kind": "TAR",
       "nested": {
        "home/claude/hollywood-zero-transfer-12cd2b2.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/master": {
           "commit": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
@@ -118336,6 +118375,7 @@
       "kind": "TAR",
       "nested": {
        "home/claude/hollywood-zero-transfer-365c755.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/master": {
           "commit": "365c7550be2c347e52d96c7c348b47105c060a31",
@@ -118543,6 +118583,7 @@
       "kind": "TAR",
       "nested": {
        "home/claude/hollywood-zero-transfer-5b3d3ba.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/master": {
           "commit": "5b3d3bac6760ea067ea6e066802161641561f3a5",
@@ -118949,6 +118990,7 @@
       "kind": "TAR",
       "nested": {
        "handoff/hollywood-zero-018-candidate-84f4541.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/hz-mega-017b": {
           "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
@@ -119343,6 +119385,7 @@
       "kind": "TAR",
       "nested": {
        "handoff/hollywood-zero-020-candidate-93876c0.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/hz-mega-018": {
           "commit": "84f45417ae4551f14d3e2dc91524e870340488bb",
@@ -119571,6 +119614,7 @@
       "unsafeMembers": []
      },
      "HOLLYWOOD-ZERO-ALLT/hollywood-zero-017-candidate-aa7c4ac.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/hz-mega-017b": {
         "commit": "aa7c4ac16a7a8691b5cbae4a23e8572e9388b8f5",
@@ -119680,6 +119724,7 @@
       }
      },
      "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-12cd2b2.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "12cd2b2ada240998b6be1d1839b866fdb98c54a2",
@@ -119783,6 +119828,7 @@
       }
      },
      "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-1d37b89.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "1d37b89016cff1d781b1f0fda79a5e029d1150a2",
@@ -119886,6 +119932,7 @@
       }
      },
      "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-365c755.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "365c7550be2c347e52d96c7c348b47105c060a31",
@@ -119989,6 +120036,7 @@
       }
      },
      "HOLLYWOOD-ZERO-ALLT/hollywood-zero-transfer-5b3d3ba.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "5b3d3bac6760ea067ea6e066802161641561f3a5",
@@ -126072,6 +126120,7 @@
         "kind": "TAR",
         "nested": {
          "healthkidz-transfer/healthkidz-universe.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -126283,6 +126332,7 @@
           }
          },
          "healthkidz-transfer/v51src-provenance.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "4105158e5bca31c78b0355b34ef57ade8fd64da9",
@@ -130392,6 +130442,7 @@
         "kind": "TAR",
         "nested": {
          "HEALTHKIDZ-v5.6.0-COMPLETE/healthkidz-full-history-v5.6.0.bundle": {
+          "anchorBasis": "CONTAINER",
           "branches": {
            "heads/healthkidz-master-completion": {
             "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -130932,6 +130983,7 @@
         "kind": "TAR",
         "nested": {
          "HEALTHKIDZ-v5.6.0-FINAL-HANDOFF/healthkidz-lionland-v5.6.0-6c9fd3a.bundle": {
+          "anchorBasis": "CONTAINER",
           "branches": {
            "heads/healthkidz-master-completion": {
             "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -132324,6 +132376,7 @@
         "kind": "ZIP",
         "nested": {
          "HOLLYWOOD-ZERO-HANDOFF/hollywood-zero-full-history.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "9a151357baef8982272613ef82ca49543bf59106",
@@ -133158,6 +133211,7 @@
         "kind": "TAR",
         "nested": {
          "healthkidz-pack3-rc1/healthkidz-universe-pack3.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -133646,6 +133700,7 @@
         "unsafeMembers": []
        },
        "./hollywood-zero-full-history.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "9a151357baef8982272613ef82ca49543bf59106",
@@ -141991,6 +142046,7 @@
         "kind": "TAR",
         "nested": {
          "healthkidz-transfer/healthkidz-universe.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -142202,6 +142258,7 @@
           }
          },
          "healthkidz-transfer/v51src-provenance.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "4105158e5bca31c78b0355b34ef57ade8fd64da9",
@@ -146311,6 +146368,7 @@
         "kind": "TAR",
         "nested": {
          "HEALTHKIDZ-v5.6.0-COMPLETE/healthkidz-full-history-v5.6.0.bundle": {
+          "anchorBasis": "CONTAINER",
           "branches": {
            "heads/healthkidz-master-completion": {
             "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -146851,6 +146909,7 @@
         "kind": "TAR",
         "nested": {
          "HEALTHKIDZ-v5.6.0-FINAL-HANDOFF/healthkidz-lionland-v5.6.0-6c9fd3a.bundle": {
+          "anchorBasis": "CONTAINER",
           "branches": {
            "heads/healthkidz-master-completion": {
             "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -147553,6 +147612,7 @@
         "kind": "TAR",
         "nested": {
          "healthkidz-pack3-rc1/healthkidz-universe-pack3.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -148148,6 +148208,7 @@
       "kind": "TAR",
       "nested": {
        "healthkidz-transfer/healthkidz-universe.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -148359,6 +148420,7 @@
         }
        },
        "healthkidz-transfer/v51src-provenance.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "4105158e5bca31c78b0355b34ef57ade8fd64da9",
@@ -148868,6 +148930,7 @@
       "kind": "TAR",
       "nested": {
        "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/healthkidz-lionland-v5.6.0-transfer-983dca2.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/healthkidz-master-completion": {
           "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -149573,6 +149636,7 @@
       "kind": "TAR",
       "nested": {
        "healthkidz-pack3-rc1/healthkidz-universe-pack3.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "fe90a3a8c8cdcc6f3aaf4d2a8f99c851a95eb947",
@@ -153890,6 +153954,7 @@
       "kind": "TAR",
       "nested": {
        "HEALTHKIDZ-v5.6.0-COMPLETE/healthkidz-full-history-v5.6.0.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/healthkidz-master-completion": {
           "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -154430,6 +154495,7 @@
       "kind": "TAR",
       "nested": {
        "HEALTHKIDZ-v5.6.0-FINAL-HANDOFF/healthkidz-lionland-v5.6.0-6c9fd3a.bundle": {
+        "anchorBasis": "CONTAINER",
         "branches": {
          "heads/healthkidz-master-completion": {
           "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -158643,6 +158709,7 @@
         "kind": "ZIP",
         "nested": {
          "HOLLYWOOD-ZERO-HANDOFF/hollywood-zero-full-history.bundle": {
+          "anchorBasis": "OWN_HASH",
           "branches": {
            "heads/master": {
             "commit": "9a151357baef8982272613ef82ca49543bf59106",
@@ -158713,6 +158780,7 @@
         "unsafeMembers": []
        },
        "HOLLYWOOD-ZERO/hollywood-zero-full-history.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "9a151357baef8982272613ef82ca49543bf59106",
@@ -167329,6 +167397,7 @@
       "kind": "ZIP",
       "nested": {
        "HOLLYWOOD-ZERO-HANDOFF/hollywood-zero-full-history.bundle": {
+        "anchorBasis": "OWN_HASH",
         "branches": {
          "heads/master": {
           "commit": "9a151357baef8982272613ef82ca49543bf59106",
@@ -167399,6 +167468,7 @@
       "unsafeMembers": []
      },
      "Lion-Brand-Studios-ALL-PROJECTS/04-Hollywood-Zero/hollywood-zero-full-history.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/master": {
         "commit": "9a151357baef8982272613ef82ca49543bf59106",
@@ -174891,6 +174961,7 @@
       "unsafeMembers": []
      },
      "Lion-Brand-Studios-ALL-PROJECTS/06-Lion-Beat/lionbeat-FINAL-candidate-1.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/master": {
         "commit": "60b4eaa41eb08058bdc881caab846d7a16e3e444",
@@ -174925,6 +174996,7 @@
       }
      },
      "Lion-Brand-Studios-ALL-PROJECTS/06-Lion-Beat/lionbeat-complete02-wip-9a5f2df.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/lbx-complete-02": {
         "commit": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
@@ -174965,6 +175037,7 @@
       }
      },
      "Lion-Brand-Studios-ALL-PROJECTS/99-Founder-Inputs-originals/lionland.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/ll-arena-001": {
         "commit": "2be8af756068731474c33d9ac81aa211ce9ae885",
@@ -179861,6 +179934,7 @@
   "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/10-CROSS-PROJECT/Lion-Brand-Studios-ALL-PROJECTS.zip"
  ],
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['d086fe75e223af8a', 'a7e88b86e32f1816', '8dd9604e0130b0b0', 'b00caa35a478ee10', '653ed6350c5c391c', 'b00caa35a478ee10', '3f09ad3a4e2b68ad', '3f09ad3a4e2b68ad', '653ed6350c5c391c', 'd086fe75e223af8a', 'a7e88b86e32f1816', '8dd9604e0130b0b0', 'd0847019a2d158a9', 'b5636cbd40b812e3', 'f5d26b2858ddeb30', '59bb708b166fd048', '05319354279a72a9', '205bcee5bec48985', '4e164a362043f93e', '73b32e843c6d9279', '205bcee5bec48985', '73b32e843c6d9279', '59bb708b166fd048', 'b00caa35a478ee10', '3f09ad3a4e2b68ad', '3f09ad3a4e2b68ad', '3f09ad3a4e2b68ad', '3f09ad3a4e2b68ad', '3f09ad3a4e2b68ad', '3f09ad3a4e2b68ad']",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
  "problems": [
@@ -179871,7 +179945,7 @@
  "soleContentOfWrapper": true,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "CLASSIFIED",
   "REGISTERED"
  ],

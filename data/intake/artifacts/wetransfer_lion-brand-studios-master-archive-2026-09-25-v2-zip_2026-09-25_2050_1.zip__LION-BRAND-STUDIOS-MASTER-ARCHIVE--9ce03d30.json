@@ -4,6 +4,7 @@
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
+  "anchorBasis": "OWN_HASH",
   "branches": {
    "heads/lbx-complete-02": {
     "commit": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",

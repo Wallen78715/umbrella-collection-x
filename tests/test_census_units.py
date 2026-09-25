@@ -123,7 +123,10 @@ class HashStateTests(unittest.TestCase):
         f = C._bundle_hash_state
         self.assertEqual(f(self.inp(True, True), "b" * 64)["anchor"], "SIDECAR_AND_EXTERNAL_VERIFIED")
         self.assertEqual(f(self.inp(True, False), "b" * 64)["anchor"], "SIDECAR_VERIFIED")
-        self.assertEqual(f(self.inp(False, True), "b" * 64)["anchor"], "EXTERNAL_VERIFIED")
+        self.assertEqual(f(self.inp(False, True), "b" * 64)["anchor"], "CONTAINER_ANCHORED")    # FR-T1-038
+        own = self.inp(False, False)
+        own["anchorClaims"] = {"b" * 64}                                                # a checksum naming the bundle
+        self.assertEqual(f(own, "b" * 64)["anchor"], "EXTERNAL_VERIFIED")
         self.assertEqual(f(self.inp(False, False), "b" * 64)["anchor"], "CHECKSUM_PENDING_VERIFICATION")
 
     def test_canonical_copies_are_consulted_before_duplicates(self):

@@ -155,6 +155,7 @@
   "kind": "ZIP",
   "nested": {
    "whiteboxx-370ec2e923c0.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/founder-cockpit-ultra": {
       "commit": "370ec2e923c0ecfcc480bafe4513b65c12da10a6",

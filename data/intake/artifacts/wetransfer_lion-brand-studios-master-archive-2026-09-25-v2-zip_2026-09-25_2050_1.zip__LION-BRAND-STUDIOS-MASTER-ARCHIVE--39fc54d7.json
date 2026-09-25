@@ -1,6 +1,6 @@
 {
  "artifact": "61609b04c7ea9c2152e9b7ca275722b9e7d02a904739efb62417d2fbb640bde0.zip",
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
@@ -7056,6 +7056,7 @@
     "unsafeMembers": []
    },
    "02_EXACT_SOURCE/whiteboxx-asr-repair-01.bundle": {
+    "anchorBasis": "CONTAINER",
     "branches": {
      "heads/asr-repair-01": {
       "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -7532,6 +7533,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['d0847019a2d158a9']",
   "no identity claim to check against: identity is OBSERVED, not confirmed",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
@@ -7543,7 +7545,7 @@
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "STRUCTURE_VERIFIED",
   "IDENTITY_OBSERVED"
  ],

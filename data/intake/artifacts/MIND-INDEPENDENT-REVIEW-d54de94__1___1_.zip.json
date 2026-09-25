@@ -138,6 +138,7 @@
   "kind": "ZIP",
   "nested": {
    "MIND-FINAL-CLOSURE-d54de94.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/forge/mind-rehearsal-02": {
       "commit": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
@@ -1093,6 +1094,7 @@
     }
    },
    "MIND-INDEPENDENT-REVIEW-d54de94.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/forge/mind-rehearsal-02": {
       "commit": "7c2c6038851dc1b93c4f0ec7917342e227e122be",

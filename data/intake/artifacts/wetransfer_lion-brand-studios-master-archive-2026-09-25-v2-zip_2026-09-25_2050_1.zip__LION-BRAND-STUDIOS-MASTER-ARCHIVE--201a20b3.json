@@ -47,6 +47,7 @@
   "kind": "ZIP",
   "nested": {
    "whiteboxx-e875fc9e496f.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/sv-repair-01": {
       "commit": "e875fc9e496fc2f16922537b106fe07c5d12094c",

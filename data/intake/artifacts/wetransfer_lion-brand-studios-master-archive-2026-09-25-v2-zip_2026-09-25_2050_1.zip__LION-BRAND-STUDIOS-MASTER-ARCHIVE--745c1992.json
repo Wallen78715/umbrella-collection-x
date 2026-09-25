@@ -234,6 +234,7 @@
     "kind": "ZIP",
     "nested": {
      "HZ-PRESERVATION-SET-66153f6/hollywood-zero-frontier-001-FREEZE-66153f6.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/build/hz-frontier-001-s2": {
         "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
@@ -458,6 +459,7 @@
     "unsafeMembers": []
    },
    "HOLLYWOOD-ZERO-CHAT-ARCHIVE/HISTORICAL-DO-NOT-SEND/hollywood-zero-frontier-001-closure-66153f6.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/build/hz-frontier-001-s2": {
       "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
@@ -596,6 +598,7 @@
     }
    },
    "HOLLYWOOD-ZERO-CHAT-ARCHIVE/HISTORICAL-DO-NOT-SEND/hollywood-zero-frontier-001-s2a-c586333.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/build/hz-frontier-001-s2": {
       "commit": "c5863330baec3ba38b8aa8838837eab1499d182e",
@@ -697,6 +700,7 @@
     }
    },
    "HOLLYWOOD-ZERO-CHAT-ARCHIVE/HISTORICAL-DO-NOT-SEND/hollywood-zero-frontier-001c-aac4173.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/frontier/hz-frontier-001": {
       "commit": "aac4173f78f5eb89c36060731103ea0f04fcd9fa",

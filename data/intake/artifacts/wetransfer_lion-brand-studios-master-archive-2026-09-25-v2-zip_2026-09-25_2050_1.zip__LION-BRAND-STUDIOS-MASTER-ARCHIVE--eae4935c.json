@@ -4,6 +4,7 @@
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
+  "anchorBasis": "OWN_HASH",
   "branches": {
    "heads/master": {
     "commit": "60b4eaa41eb08058bdc881caab846d7a16e3e444",

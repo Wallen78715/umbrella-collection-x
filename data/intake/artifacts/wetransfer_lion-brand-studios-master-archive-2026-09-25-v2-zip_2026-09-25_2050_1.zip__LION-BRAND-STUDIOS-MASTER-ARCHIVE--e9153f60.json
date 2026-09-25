@@ -791,6 +791,7 @@
   "kind": "TAR",
   "nested": {
    "./lionland.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/ll-arena-001": {
       "commit": "2be8af756068731474c33d9ac81aa211ce9ae885",

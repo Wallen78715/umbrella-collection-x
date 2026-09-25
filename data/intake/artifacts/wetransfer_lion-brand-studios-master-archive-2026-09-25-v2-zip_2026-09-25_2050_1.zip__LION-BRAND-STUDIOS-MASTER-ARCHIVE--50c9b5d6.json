@@ -8046,6 +8046,7 @@
     "unsafeMembers": []
    },
    "02_SOURCE/whiteboxx-pre-external-01.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/asr-repair-01": {
       "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",

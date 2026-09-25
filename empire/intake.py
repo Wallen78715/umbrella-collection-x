@@ -394,7 +394,7 @@ def walk_payloads(rec, prefix=""):
 
 
 # --------------------------------------------------------------------------------------------------- stages
-def _hash_stage(rec, anchors):
+def _hash_stage(rec, anchors, container_anchored=False):
     """Every git bundle in the artifact needs an external anchor that matches: a sidecar in the same archive, or an
     expectation supplied from a separately-sourced document. A mismatch anywhere FAILS; absence stops advancement."""
     problems, unanchored = [], []
@@ -411,20 +411,27 @@ def _hash_stage(rec, anchors):
         if exp != sha_ and sha_ in {r.get("sha256") for _, r in walk_payloads(rec)}:
             problems.append("CHECKSUM MISMATCH: %s expected %s" % (sha_[:16], exp[:16]))
 
-    def visit(node, inherited):
-        # bytes anchored at a container fix every byte inside it: anchoring is inherited downward (rehearsal R2)
-        here = inherited or node.get("sha256") in good_claims or anchors.get(node.get("sha256")) == node.get("sha256")
-        if node.get("kind") == "GIT_BUNDLE" and not here:
-            unanchored.append(node["sha256"][:16])
-        for sub in (node.get("nested") or {}).values():
-            visit(sub, here)
+    container_only = []
 
-    visit(rec, False)
+    def visit(node, inherited):
+        # FR-T1-038: a bundle is authenticated only by its OWN independently recorded hash; a container's checksum proves
+        # the container's transfer and is catalogued as a relationship (R2's downward inheritance no longer authenticates)
+        own = node.get("sha256") in good_claims or anchors.get(node.get("sha256")) == node.get("sha256")
+        if node.get("kind") == "GIT_BUNDLE":
+            node["anchorBasis"] = "OWN_HASH" if own else "CONTAINER" if inherited else None
+            if not own and not inherited:
+                unanchored.append(node["sha256"][:16])
+            elif not own:
+                container_only.append(node["sha256"][:16])
+        for sub in (node.get("nested") or {}).values():
+            visit(sub, inherited or own)
+
+    visit(rec, container_anchored)
     has_bundle = any(r.get("kind") == "GIT_BUNDLE" for _, r in walk_payloads(rec))
     if not has_bundle and anchors.get(rec.get("sha256")) != rec.get("sha256") and rec.get("sha256") not in good_claims:
         # no bundle to anchor and no anchor for the artifact itself: its bytes are recorded, not verified (hardening H4)
-        unanchored.append("artifact " + str(rec.get("sha256"))[:16])
-    return problems, unanchored
+        (container_only if container_anchored else unanchored).append("artifact " + str(rec.get("sha256"))[:16])
+    return problems, unanchored, container_only
 
 
 def _identity_stage(rec, expectations):
@@ -460,7 +467,8 @@ def _identity_stage(rec, expectations):
     return problems, confirmed
 
 
-def run_intake(path, workdir, anchors=None, expectations=None, classification=None, register=False):
+def run_intake(path, workdir, anchors=None, expectations=None, classification=None, register=False,
+               container_anchored=False):
     """Advance an artifact through the stages. Returns a record; never raises for a bad artifact (that is data)."""
     anchors, expectations = anchors or {}, expectations or []
     rec = {"artifact": os.path.basename(path), "stagesPassed": ["RECEIVED"], "stoppedAt": None, "problems": [],
@@ -472,15 +480,18 @@ def run_intake(path, workdir, anchors=None, expectations=None, classification=No
         rec["stoppedAt"], rec["problems"] = stage, problems
         return rec
 
-    hash_problems, unanchored = _hash_stage(art, anchors)
+    hash_problems, unanchored, container_only = _hash_stage(art, anchors, container_anchored)
     if hash_problems:
         return stop("HASH_VERIFIED", hash_problems)
     if unanchored:
         rec["notes"].append("hash recorded but UNANCHORED (no independent checksum): %s" % unanchored)
         rec["hashState"] = "RECORDED_UNANCHORED"
+    elif container_only:
+        rec["notes"].append("anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): %s" % container_only)
+        rec["hashState"] = "CONTAINER_ANCHORED"
     else:
         rec["hashState"] = "VERIFIED_AGAINST_ANCHOR"
-    rec["stagesPassed"].append("HASH_VERIFIED" if not unanchored else "HASH_RECORDED")
+    rec["stagesPassed"].append("HASH_VERIFIED" if rec["hashState"] == "VERIFIED_AGAINST_ANCHOR" else "HASH_RECORDED")
 
     structure = [("%s: %s" % (loc, r["structureError"])) for loc, r in walk_payloads(art) if r.get("structureError")]
     if structure:
@@ -505,6 +516,8 @@ def run_intake(path, workdir, anchors=None, expectations=None, classification=No
     blockers = []
     if rec["hashState"] != "VERIFIED_AGAINST_ANCHOR":
         blockers.append("no independent checksum anchor")
+    if rec["hashState"] == "CONTAINER_ANCHORED":
+        blockers.append("authenticated only through a container checksum; its own hash is not recorded (FR-T1-038)")
     if not expectations:
         blockers.append("no identity claim confirmed")
     if classification.get("class") in ("DUPLICATE", "SUPERSEDED", "HISTORICAL"):

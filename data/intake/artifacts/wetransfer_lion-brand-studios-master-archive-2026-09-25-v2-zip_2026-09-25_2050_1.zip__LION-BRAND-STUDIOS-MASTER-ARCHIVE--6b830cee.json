@@ -17,7 +17,7 @@
   ],
   "relation": "CONTAINS"
  },
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
@@ -730,6 +730,7 @@
     "kind": "TAR",
     "nested": {
      "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/healthkidz-lionland-v5.6.0-transfer-983dca2.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/healthkidz-master-completion": {
         "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -1008,6 +1009,7 @@
     "unsafeMembers": []
    },
    "WRITER-TRANSFER-01-2026-09-25/03-ARTEFACTS/historical/lionbeat-complete02-wip-9a5f2df.bundle": {
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/lbx-complete-02": {
       "commit": "9a5f2df7c6689beab9b15a11f40c57e43a083cc5",
@@ -1175,6 +1177,7 @@
     "kind": "ZIP",
     "nested": {
      "HZ-PRESERVATION-SET-66153f6/hollywood-zero-frontier-001-FREEZE-66153f6.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/build/hz-frontier-001-s2": {
         "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
@@ -1472,6 +1475,7 @@
     "kind": "TAR",
     "nested": {
      "A/lionbeat-candidate-18.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/lbx-candidate-8-promotion": {
         "commit": "bd2ac28766135539f8defc9c59b8bfc71080c122",
@@ -16316,6 +16320,7 @@
     "kind": "TAR",
     "nested": {
      "./lionland.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/ll-arena-001": {
         "commit": "2be8af756068731474c33d9ac81aa211ce9ae885",
@@ -18605,6 +18610,7 @@
     "kind": "ZIP",
     "nested": {
      "whiteboxx-commercial.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "300113799258f906e8f779bb13fbbb8c0901db0e",
@@ -18648,6 +18654,7 @@
       }
      },
      "whiteboxx-engineering.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/asr-repair-01": {
         "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -19165,6 +19172,7 @@
       }
      },
      "whiteboxx-physical-and-preflight.bundle": {
+      "anchorBasis": "CONTAINER",
       "branches": {
        "heads/master": {
         "commit": "ff75e94c32f44cdfe36f6ed2b4c38ba28421ae9f",
@@ -27274,6 +27282,7 @@
       "unsafeMembers": []
      },
      "02_SOURCE/whiteboxx-pre-external-01.bundle": {
+      "anchorBasis": "OWN_HASH",
       "branches": {
        "heads/asr-repair-01": {
         "commit": "844829ab8d7a5bc8b451735689e71f3bd19dedea",
@@ -30362,6 +30371,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['d086fe75e223af8a', 'a7e88b86e32f1816', '8dd9604e0130b0b0', 'b00caa35a478ee10', '653ed6350c5c391c']",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
  "problems": [
@@ -30374,7 +30384,7 @@
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "STRUCTURE_VERIFIED"
  ],
  "stoppedAt": "IDENTITY_VERIFIED"

@@ -42,6 +42,7 @@
   "kind": "ZIP",
   "nested": {
    "MIND-V31-CLOSURE-CANDIDATE-2.bundle": {
+    "anchorBasis": null,
     "branches": {
      "heads/mind-closure-v3.1": {
       "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",

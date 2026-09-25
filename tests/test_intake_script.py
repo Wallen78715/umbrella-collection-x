@@ -64,7 +64,8 @@ class IntakeScriptTests(unittest.TestCase):
         self.assertFalse([x for x in os.listdir(os.path.join(self.d, "out", "artifacts"))
                           if os.path.isdir(os.path.join(self.d, "out", "artifacts", x))])        # flat evidence (R3)
         member_states = [a["hashState"] for k, a in arts.items() if a.get("memberOf")]
-        self.assertTrue(member_states and all(s == "VERIFIED_AGAINST_ANCHOR" for s in member_states), member_states)
+        # FR-T1-038: the estate's checksum anchors the estate; members it does not name are container-anchored only
+        self.assertTrue(member_states and all(s == "CONTAINER_ANCHORED" for s in member_states), member_states)
 
     def test_an_estate_inside_a_transfer_wrapper_is_opened_level_by_level(self):
         import zipfile
@@ -76,13 +77,13 @@ class IntakeScriptTests(unittest.TestCase):
             z.write(pb, "p.bundle")
         pkg2 = os.path.join(self.d, "OTHER.zip")
         with zipfile.ZipFile(pkg2, "w") as z:
-            z.writestr("notes.md", "other product")
-            z.write(pb, "p.bundle")
+            z.writestr("notes.md", "other product")                       # documents only: nothing nested to authenticate
         estate = os.path.join(self.d, "MASTER.zip")
         with zipfile.ZipFile(estate, "w") as z:
             z.write(pkg, "03-PRODUCT/PRODUCT.zip")
             z.write(pkg2, "04-OTHER/OTHER.zip")
             z.writestr("00-READ-ME-FIRST.md", "# estate")
+            z.writestr("SHA256SUMS.txt", "%s  04-OTHER/OTHER.zip\n" % sha(pkg2))       # names ONE member only
         wrapper = os.path.join(self.up, "wetransfer_master.zip")
         with zipfile.ZipFile(wrapper, "w") as z:
             z.write(estate, "MASTER.zip")
@@ -99,7 +100,10 @@ class IntakeScriptTests(unittest.TestCase):
                 a = json.load(f)
             arts[a["recordName"]] = a
         product = next(a for n, a in arts.items() if n.endswith("::03-PRODUCT/PRODUCT.zip"))
-        self.assertEqual(product["hashState"], "VERIFIED_AGAINST_ANCHOR")          # anchored through two levels
+        self.assertEqual(product["hashState"], "CONTAINER_ANCHORED")               # two levels of containers only
+        named = next(a for n, a in arts.items() if n.endswith("::04-OTHER/OTHER.zip"))
+        self.assertEqual(named["hashState"], "VERIFIED_AGAINST_ANCHOR")             # named in the estate's SHA256SUMS
+        # a bundle INSIDE a named package would still need its own recorded hash (FR-T1-038; see test_intake)
 
     def test_bare_bundle_upload_is_taken_in_and_recognised_as_track1(self):
         idx = self.run_intake()
