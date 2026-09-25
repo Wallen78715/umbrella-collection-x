@@ -153,8 +153,9 @@ def run_suite(track2_bundle, ref, expect, deps, workdir=None, timeout=1800):
                    attribution=dict(sorted(attribution.items())), causes=dict(sorted(causes.items())),
                    final="OK" if not o["records"] else "FAILED (failures=%d, errors=%d)" % (o["failures"], o["errors"]))
         unattributed = causes.get("UNATTRIBUTED", 0)
-        rec["result"] = ("GREEN" if not o["records"] and acc["testsRun"] > 0 else
-                         "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES" if not unattributed and acc["testsRun"] > 0
+        rec["result"] = ("NOTHING_RAN" if acc["testsRun"] == 0 else          # a run of nothing is its own verdict
+                         "GREEN" if not o["records"] else
+                         "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES" if not unattributed
                          else "NOT_GREEN_UNATTRIBUTED_FAILURES")
         return rec
     finally:
