@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import tempfile
 import lzma
+import tarfile
 import zipfile
 import zlib
 
@@ -29,6 +30,20 @@ DOC_EXT = (".md", ".txt", ".pdf", ".docx", ".doc", ".rtf", ".html", ".htm", ".js
            ".yml", ".toml")
 MEDIA_EXT = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".mp4", ".mov", ".wav", ".mp3", ".fbx", ".glb", ".gltf",
              ".blend", ".psd", ".tif", ".tiff", ".exr", ".obj", ".usdz")
+TAR_EXT = (".tar.gz", ".tgz", ".tar", ".tar.bz2", ".tar.xz")
+PACKAGE_EXT = (".zip", ".bundle") + TAR_EXT                 # members taken in and inspected recursively
+
+
+def is_package(name):
+    return name.lower().endswith(PACKAGE_EXT)
+
+
+def is_checksum_name(name):
+    """.sha256 sidecars and SHA256SUMS-style lists (the Master Archive ships SHA256SUMS.txt covering every file)."""
+    base = os.path.basename(name).lower()
+    return base.endswith((".sha256", ".sha256sum")) or base in ("sha256sums", "sha256sums.txt")
+
+
 SIDECAR = re.compile(r"^([0-9a-f]{64})\s+\*?(.+?)\s*$")
 
 
@@ -171,7 +186,7 @@ def inspect_zip(path, workdir, depth=0):
                                                      info.file_size / info.compress_size > MAX_RATIO):
                 rec["structureError"] = "member %s exceeds size/ratio limits: refused" % info.filename
                 return rec
-            keep = info.filename.endswith((".zip", ".bundle", ".sha256"))
+            keep = is_package(info.filename) or is_checksum_name(info.filename)
             h, n = hashlib.sha256(), 0
             tmp = os.path.join(workdir, "m-%d-%d" % (depth, len(payload))) if keep else None
             try:
@@ -194,8 +209,8 @@ def inspect_zip(path, workdir, depth=0):
                 return rec
             digest = h.hexdigest()
             low = info.filename.lower()
-            kind = ("ARCHIVE" if low.endswith(".zip") else "GIT_BUNDLE" if low.endswith(".bundle") else
-                    "CHECKSUM" if low.endswith(".sha256") else "DOCUMENT" if low.endswith(DOC_EXT) else
+            kind = ("ARCHIVE" if low.endswith((".zip",) + TAR_EXT) else "GIT_BUNDLE" if low.endswith(".bundle") else
+                    "CHECKSUM" if is_checksum_name(low) else "DOCUMENT" if low.endswith(DOC_EXT) else
                     "MEDIA" if low.endswith(MEDIA_EXT) else "OTHER")
             rec["entries"].append({"name": info.filename, "size": n, "sha256": digest, "kind": kind})
             if keep:
@@ -208,7 +223,7 @@ def inspect_zip(path, workdir, depth=0):
     for name, (_, digest) in payload.items():
         by_base.setdefault(os.path.basename(name), []).append((name, digest))
     for name, (path_, _) in payload.items():
-        if not name.endswith(".sha256"):
+        if not is_checksum_name(name):
             continue
         with open(path_, encoding="utf-8", errors="replace") as f:
             lines = f.read().splitlines()
@@ -226,9 +241,8 @@ def inspect_zip(path, workdir, depth=0):
     if rec["unsafeMembers"]:
         rec["structureError"] = "unsafe member paths refused: %s" % rec["unsafeMembers"][:5]
     for name, (path_, digest) in payload.items():
-        if name.endswith(".zip") or name.endswith(".bundle"):
-            rec["nested"][name] = (inspect_zip(path_, workdir, depth + 1) if name.endswith(".zip")
-                                   else inspect_bundle(path_, workdir))
+        if is_package(name):
+            rec["nested"][name] = inspect_any(path_, workdir, depth + 1)
             rec["nested"][name]["_path"] = path_
             rec["nested"][name]["sha256"] = digest
     rec["documents"] = sorted((e for e in rec["entries"] if e["kind"] in ("DOCUMENT", "MEDIA", "OTHER")),
@@ -237,13 +251,105 @@ def inspect_zip(path, workdir, depth=0):
 
 
 def inspect(path, workdir):
+    return inspect_any(path, workdir, 0)
+
+
+def inspect_any(path, workdir, depth):
+    """Dispatch by CONTENT (magic bytes), never by file name."""
     with open(path, "rb") as f:
-        magic = f.read(16)
-    if magic.startswith(b"PK"):
-        return inspect_zip(path, workdir)
-    if magic.startswith(b"# v2 git bundle") or magic.startswith(b"# v3 git bundle"):
+        head = f.read(512)
+    if head.startswith(b"PK"):
+        return inspect_zip(path, workdir, depth)
+    if head.startswith(b"# v2 git bundle") or head.startswith(b"# v3 git bundle"):
         return inspect_bundle(path, workdir)
+    if head[:2] == b"\x1f\x8b" or head[:3] == b"BZh" or head[:6] == b"\xfd7zXZ\x00" or head[257:262] == b"ustar":
+        return inspect_tar(path, workdir, depth)
     return {"kind": "UNKNOWN", "sha256": sha256_file(path), "structureError": "unrecognised format"}
+
+
+def inspect_tar(path, workdir, depth=0):
+    """A tar (gz/bz2/xz or plain), read in ONE forward pass: limits are enforced while streaming; links and devices
+    are recorded but never followed or created; nothing is extracted by member name."""
+    rec = {"kind": "TAR", "sha256": sha256_file(path), "size": os.path.getsize(path), "entries": [],
+           "sidecars": [], "nested": {}, "unsafeMembers": [], "specialMembers": []}
+    if depth > MAX_DEPTH:
+        rec["structureError"] = "nesting deeper than %d" % MAX_DEPTH
+        return rec
+    payload, seen, total = {}, set(), 0
+    try:
+        with tarfile.open(path, "r|*") as tf:
+            for m in tf:
+                if m.isdir():
+                    continue
+                if not m.isreg():
+                    rec["specialMembers"].append(m.name)            # symlink, hardlink, device: never followed
+                    continue
+                if m.name in seen:
+                    raise IntakeError("ambiguous archive: duplicate member name %s" % m.name)
+                seen.add(m.name)
+                if len(seen) > MAX_MEMBERS:
+                    raise IntakeError("archive has more than %d members: refused" % MAX_MEMBERS)
+                total += m.size
+                if m.size > MAX_MEMBER_BYTES or total > MAX_ARCHIVE_BYTES or (
+                        total > RATIO_MIN_BYTES and total / max(rec["size"], 1) > MAX_RATIO):
+                    raise IntakeError("member %s exceeds size/ratio limits: refused" % m.name)
+                if unsafe_member(m.name):
+                    rec["unsafeMembers"].append(m.name)
+                    continue
+                keep = is_package(m.name) or is_checksum_name(m.name)
+                h, n = hashlib.sha256(), 0
+                tmp = os.path.join(workdir, "t-%d-%d" % (depth, len(payload))) if keep else None
+                src = tf.extractfile(m)
+                out = open(tmp, "wb") if keep else None
+                try:
+                    for chunk in iter(lambda: src.read(1 << 20), b""):
+                        n += len(chunk)
+                        if n > m.size:
+                            raise IntakeError("member %s larger than declared" % m.name)
+                        h.update(chunk)
+                        if out:
+                            out.write(chunk)
+                finally:
+                    if out:
+                        out.close()
+                digest, low = h.hexdigest(), m.name.lower()
+                kind = ("ARCHIVE" if low.endswith((".zip",) + TAR_EXT) else "GIT_BUNDLE" if low.endswith(".bundle") else
+                        "CHECKSUM" if is_checksum_name(low) else "DOCUMENT" if low.endswith(DOC_EXT) else
+                        "MEDIA" if low.endswith(MEDIA_EXT) else "OTHER")
+                rec["entries"].append({"name": m.name, "size": n, "sha256": digest, "kind": kind})
+                if keep:
+                    final = os.path.join(workdir, digest + ("-tar" if low.endswith(TAR_EXT) else os.path.splitext(m.name)[1]))
+                    os.replace(tmp, final)
+                    payload[m.name] = (final, digest)
+                else:
+                    payload[m.name] = (None, digest)
+    except (tarfile.TarError, IntakeError, OSError, EOFError, zlib.error, lzma.LZMAError, ValueError) as e:
+        rec["structureError"] = "tar unreadable or refused: %s" % str(e)[:160]
+        return rec
+    by_base = {}
+    for name, (_, digest) in payload.items():
+        by_base.setdefault(os.path.basename(name), []).append((name, digest))
+    for name, (path_, _) in payload.items():
+        if not is_checksum_name(name):
+            continue
+        with open(path_, encoding="utf-8", errors="replace") as f:
+            for line in f.read().splitlines():
+                mm = SIDECAR.match(line.strip())
+                if mm:
+                    claimed, target = mm.group(1), os.path.basename(mm.group(2))
+                    by_content = [d for _, d in payload.values() if d == claimed]
+                    rec["sidecars"].append({"sidecar": name, "target": target, "claimed": claimed,
+                                            "present": bool(by_base.get(target)) or bool(by_content), "ok": bool(by_content)})
+    if rec["unsafeMembers"]:
+        rec["structureError"] = "unsafe member paths refused: %s" % rec["unsafeMembers"][:5]
+    for name, (path_, digest) in payload.items():
+        if is_package(name):
+            rec["nested"][name] = inspect_any(path_, workdir, depth + 1)
+            rec["nested"][name]["_path"] = path_
+            rec["nested"][name]["sha256"] = digest
+    rec["documents"] = sorted((e for e in rec["entries"] if e["kind"] in ("DOCUMENT", "MEDIA", "OTHER")),
+                              key=lambda e: e["name"])
+    return rec
 
 
 def walk_payloads(rec, prefix=""):

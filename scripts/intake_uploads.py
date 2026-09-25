@@ -71,15 +71,30 @@ def explode_estates(records, seed, claims, workdir):
     """FR-T1-029: an UNCLASSIFIED archive that directly contains other packages is a preservation/intake ESTATE, not a
     live repository. Each package inside is taken in individually, found by content (seed by its own sha256), and
     inherits the estate's anchoring: bytes fixed by the estate's checksum are fixed for everything inside."""
-    pre = collapse_duplicates(records)
-    for name in sorted(records):
+    done = set()
+    while True:                        # estates inside estates (a transfer wrapper around the Master Archive) recurse
+        todo = [n for n in sorted(records) if n not in done]
+        if not todo:
+            return
+        pre = collapse_duplicates(records)
+        for name in todo:
+            done.add(name)
+            _explode_one(records, name, pre, seed, claims, workdir)
+
+
+def _explode_one(records, name, pre, seed, claims, workdir):
+    if True:
         rec = records[name]
-        if rec.get("classification") or pre.get(name, {}).get("class") == "DUPLICATE" or rec.get("memberOf"):
-            continue
-        kids = {m: r for m, r in (rec["inspection"].get("nested") or {}).items() if r.get("kind") in ("ZIP", "GIT_BUNDLE")}
+        if rec.get("classification") or pre.get(name, {}).get("class") == "DUPLICATE":
+            return
+        if rec.get("memberOf") and not rec.get("soleContentOfWrapper"):
+            return                     # only a transfer wrapper is unwrapped; product packages inside an estate stay whole
+        kids = {m: r for m, r in (rec["inspection"].get("nested") or {}).items()
+                if r.get("kind") in ("ZIP", "GIT_BUNDLE", "TAR")}
         if not kids:
-            continue
-        estate_anchored = claims.get(rec["sha256"]) == rec["sha256"]
+            return
+        # anchored by an uploaded checksum, or by the checksum of the estate that contains it (bytes fixed above)
+        estate_anchored = claims.get(rec["sha256"]) == rec["sha256"] or bool(rec.get("inheritedAnchor"))
         side_ok = {sc["claimed"] for sc in rec["inspection"].get("sidecars", []) if sc["ok"]}
         rec["classification"] = {"class": "ESTATE_ARCHIVE",
                                  "why": "archive of %d packages, each taken in individually (FR-T1-029)" % len(kids)}
@@ -94,11 +109,14 @@ def explode_estates(records, seed, claims, workdir):
             anchors = dict(claims, **((s or {}).get("anchors") or {}))
             if estate_anchored or msha in side_ok:
                 anchors[msha] = msha
+            anchored_here = estate_anchored or msha in side_ok
             mrec = run_intake(r["_path"], workdir, anchors=anchors, expectations=(s or {}).get("expectations"),
                               classification=(s or {}).get("classification"), register=s is not None)
             if s is None:
                 mrec["notes"].append("no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)")
             mrec["memberOf"], mrec["_raw"] = name, mrec["inspection"]
+            mrec["inheritedAnchor"] = anchored_here
+            mrec["soleContentOfWrapper"] = len(kids) == 1
             if mrec["inspection"].get("kind") == "GIT_BUNDLE":
                 mrec["inspection"]["_path"] = r["_path"]
             mname = "%s::%s" % (name, m)

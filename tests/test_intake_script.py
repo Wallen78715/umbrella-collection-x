@@ -66,6 +66,41 @@ class IntakeScriptTests(unittest.TestCase):
         member_states = [a["hashState"] for k, a in arts.items() if a.get("memberOf")]
         self.assertTrue(member_states and all(s == "VERIFIED_AGAINST_ANCHOR" for s in member_states), member_states)
 
+    def test_an_estate_inside_a_transfer_wrapper_is_opened_level_by_level(self):
+        import zipfile
+        o = os.path.join(self.d, "p")
+        make_repo(o, tag="p1")
+        pb = make_bundle(o, os.path.join(self.d, "p.bundle"))
+        pkg = os.path.join(self.d, "PRODUCT.zip")
+        with zipfile.ZipFile(pkg, "w") as z:
+            z.write(pb, "p.bundle")
+        pkg2 = os.path.join(self.d, "OTHER.zip")
+        with zipfile.ZipFile(pkg2, "w") as z:
+            z.writestr("notes.md", "other product")
+            z.write(pb, "p.bundle")
+        estate = os.path.join(self.d, "MASTER.zip")
+        with zipfile.ZipFile(estate, "w") as z:
+            z.write(pkg, "03-PRODUCT/PRODUCT.zip")
+            z.write(pkg2, "04-OTHER/OTHER.zip")
+            z.writestr("00-READ-ME-FIRST.md", "# estate")
+        wrapper = os.path.join(self.up, "wetransfer_master.zip")
+        with zipfile.ZipFile(wrapper, "w") as z:
+            z.write(estate, "MASTER.zip")
+            z.writestr("MASTER.zip.sha256", "%s  MASTER.zip\n" % sha(estate))
+        idx = self.run_intake()
+        classes = {n.split("::")[-1]: i["class"] for n, i in idx.items() if n.startswith("wetransfer")}
+        self.assertEqual(classes["wetransfer_master.zip"], "DUPLICATE")             # transport: a wrapper of the estate
+        self.assertEqual(classes["MASTER.zip"], "ESTATE_ARCHIVE")                    # the estate inside was opened too
+        self.assertIn("03-PRODUCT/PRODUCT.zip", classes)
+        self.assertFalse([n for n in idx if n.endswith("PRODUCT.zip::p.bundle")])     # product packages stay whole
+        arts = {}
+        for fn in os.listdir(os.path.join(self.d, "out", "artifacts")):
+            with open(os.path.join(self.d, "out", "artifacts", fn), encoding="utf-8") as f:
+                a = json.load(f)
+            arts[a["recordName"]] = a
+        product = next(a for n, a in arts.items() if n.endswith("::03-PRODUCT/PRODUCT.zip"))
+        self.assertEqual(product["hashState"], "VERIFIED_AGAINST_ANCHOR")          # anchored through two levels
+
     def test_bare_bundle_upload_is_taken_in_and_recognised_as_track1(self):
         idx = self.run_intake()
         self.assertEqual([i["class"] for i in idx.values()], ["TRACK1_SELF"])
