@@ -12,6 +12,7 @@ import time
 
 from .intake import git
 from .child_env import child_env
+from .child_run import run_limited
 from .lock import SourceGuard, SourceMoved
 
 RAN = re.compile(r"^Ran (\d+) tests? in ([0-9.]+)s", re.M)
@@ -41,8 +42,7 @@ def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout
                 # bytecode caches are not source; keep them out rather than loosen the guard
                 env = child_env(os.path.join(workdir, "home-" + os.path.basename(root)))   # H15
                 os.makedirs(env["HOME"], exist_ok=True)
-                p = subprocess.run(command, cwd=root, shell=True, capture_output=True, text=True, timeout=timeout,
-                                   env=env)
+                p = run_limited(command, root, env, timeout, shell=True)                        # bounded (H18)
             rec["sourceUnchanged"] = True
         except SourceMoved as e:
             rec.update(result="VOID_SOURCE_MOVED", detail=str(e)[:400])

@@ -105,9 +105,12 @@
   },
   "empire/atomic.py": {
    "KILLED": 1
+  },
+  "empire/child_run.py": {
+   "KILLED": 5
   }
  },
- "totalSites": 827,
+ "totalSites": 832,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -133,7 +136,8 @@
   "empire/track2.py#RUNNER": 1,
   "empire/capability_probe.py#CAPTAIN_CHILD": 3,
   "empire/cockpit.py#SEARCH_JS": 1,
-  "empire/atomic.py": 1
+  "empire/atomic.py": 1,
+  "empire/child_run.py": 1
  },
  "equivalentSurvivors": {
   "empire/intake.py": {

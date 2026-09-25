@@ -2,7 +2,7 @@
  "_about": "Dated capability probes: what the admitted MIND DID on synthetic input in a disposable workspace. 'Exercised' means it ran and behaved as it says; quality is not judged.",
  "probes": [
   {
-   "at": "2026-09-25T19:09:08Z",
+   "at": "2026-09-25T19:40:02Z",
    "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
    "candidateId": "mind-d54de94-review-candidate",
    "discrepancies": [],
@@ -51,7 +51,7 @@
     },
     "report.scenes": {
      "ok": true,
-     "size": 2407,
+     "size": 2404,
      "truth": "DERIVED_VIEW"
     },
     "report.scorecard": {

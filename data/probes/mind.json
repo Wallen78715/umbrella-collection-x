@@ -3,7 +3,7 @@
  "probes": [
   {
    "api": "1.4.0",
-   "at": "2026-09-25T19:09:06Z",
+   "at": "2026-09-25T19:40:00Z",
    "bridge": {
     "authoritativeResponseRefused": true,
     "authorityWordRefused": true,
@@ -53,7 +53,7 @@
     "layerIIIOff": true,
     "modelProviderNotConfigured": true
    },
-   "meaning": "At 2026-09-25T19:09:06Z the pinned MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
+   "meaning": "At 2026-09-25T19:40:00Z the pinned MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
    "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
    "observedIdentity": {
     "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
@@ -69,7 +69,7 @@
   },
   {
    "api": "1.4.0",
-   "at": "2026-09-25T19:09:07Z",
+   "at": "2026-09-25T19:40:00Z",
    "bridge": {
     "authoritativeResponseRefused": true,
     "authorityWordRefused": true,
@@ -119,7 +119,7 @@
     "layerIIIOff": true,
     "modelProviderNotConfigured": true
    },
-   "meaning": "At 2026-09-25T19:09:07Z the pinned MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
+   "meaning": "At 2026-09-25T19:40:00Z the pinned MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
    "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
    "observedIdentity": {
     "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",

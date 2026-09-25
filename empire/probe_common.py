@@ -15,6 +15,7 @@ import time
 
 from .intake import git, IntakeError
 from .child_env import child_env
+from .child_run import run_limited
 from .lock import SourceGuard, SourceMoved
 
 MARK = "EMPIRE_PROBE_JSON="
@@ -46,8 +47,7 @@ def run_pinned(system, bundle, pin, code, workdir=None, timeout=300, now=None):
         os.makedirs(env["HOME"], exist_ok=True)
         try:
             with SourceGuard(tree_root):
-                p = subprocess.run([sys.executable, "-I", "-B", "-c", code], cwd=tree_root, capture_output=True,
-                                   text=True, timeout=timeout, env=env)
+                p = run_limited([sys.executable, "-I", "-B", "-c", code], tree_root, env, timeout)   # bounded (H18)
         except SourceMoved as e:
             rec.update(state="ERROR", why="the probe changed the system's source tree: %s" % str(e)[:200])
             return rec, None

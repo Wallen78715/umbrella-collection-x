@@ -2,7 +2,7 @@
  "_about": "Dated live-probe observations of CAPTAIN_MIND. A probe is a moment, not a connection.",
  "probes": [
   {
-   "at": "2026-09-25T19:09:07Z",
+   "at": "2026-09-25T19:40:01Z",
    "brain": {
     "reasoning": "local-deterministic-planner-v1"
    },
@@ -113,7 +113,7 @@
     "CAPTAIN_VAULT": "NOT CONNECTED",
     "CAPTAIN_VOICE": "NOT CONNECTED"
    },
-   "meaning": "At 2026-09-25T19:09:07Z the pinned CAPTAIN_MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
+   "meaning": "At 2026-09-25T19:40:01Z the pinned CAPTAIN_MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
    "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
    "mindVersion": "0.1.0-CM01A",
    "observedIdentity": {

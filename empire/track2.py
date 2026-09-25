@@ -16,6 +16,7 @@ import tempfile
 
 from .intake import git
 from .child_env import child_env
+from .child_run import run_limited
 from .lock import SourceGuard, SourceMoved
 
 CAUSES = ("WHITEBOXX_ABSENT_DIRECT", "WHITEBOXX_ABSENT_WORKER_IMPORT", "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
@@ -135,8 +136,7 @@ def run_suite(track2_bundle, ref, expect, deps, workdir=None, timeout=1800):
             return rec
         try:
             with SourceGuard(src):
-                p = subprocess.run(["python3", "-c", RUNNER], cwd=src, env=env,
-                                   capture_output=True, text=True, timeout=timeout)
+                p = run_limited(["python3", "-c", RUNNER], src, env, timeout)                   # bounded (H18)
         except SourceMoved as e:
             rec.update(result="VOID_SOURCE_MOVED", detail=str(e)[:300])
             return rec

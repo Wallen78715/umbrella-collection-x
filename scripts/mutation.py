@@ -224,6 +224,10 @@ MUTANTS = [
      "a failed write leaves a temporary file behind (H16)"),
     ("M100", "empire/census.py", '        if n.endswith(".json"):                            # a stray temporary file is never read as a fact (H16)',
      "        if True:", "tests.test_atomic", "a stray temporary file is read as a fact (H16)"),
+    ("M101", "empire/child_run.py", "    f.seek(max(0, size - keep))", "    f.seek(0)", "tests.test_child_run",
+     "a product's whole output is read back into the builder (H18)"),
+    ("M102", "empire/child_run.py", '    return apply if resource is not None else None       # the resource module exists only on POSIX systems',
+     "    return None", "tests.test_child_run", "product code runs without memory or file-size limits (H18)"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]
