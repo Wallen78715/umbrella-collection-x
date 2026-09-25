@@ -228,6 +228,10 @@ MUTANTS = [
      "a product's whole output is read back into the builder (H18)"),
     ("M102", "empire/child_run.py", '    return apply if resource is not None else None       # the resource module exists only on POSIX systems',
      "    return None", "tests.test_child_run", "product code runs without memory or file-size limits (H18)"),
+    ("M103", "empire/child_run.py", "            _kill_group(proc)                     # leftovers of a normal exit die too",
+     "            pass", "tests.test_child_run", "processes a product started outlive a normal run (H19)"),
+    ("M104", "empire/child_run.py", "            _kill_group(proc)\n            proc.wait()\n            raise",
+     "            proc.wait()\n            raise", "tests.test_child_run", "a timed-out product keeps running until it finishes (H19)"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

@@ -1,6 +1,6 @@
 {
  "captain-mind@3018537": {
-  "at": "2026-09-25T19:39:42Z",
+  "at": "2026-09-25T20:03:54Z",
   "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
   "command": "python3 -m unittest discover -s tests",
   "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
@@ -16,16 +16,16 @@
   "ran": 707,
   "ref": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
   "result": "GREEN",
-  "seconds": 9.7,
+  "seconds": 10.2,
   "sourceUnchanged": true,
   "tail": [
-   "Ran 707 tests in 9.275s",
+   "Ran 707 tests in 9.735s",
    "OK"
   ],
   "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
  },
  "mind-d54de94-review-candidate": {
-  "at": "2026-09-25T19:37:01Z",
+  "at": "2026-09-25T20:01:12Z",
   "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
   "command": "sh scripts/battery.sh && python3 scripts/mind_brain_passport.py --check && python3 scripts/mind_package_manifest.py --check",
   "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
@@ -40,16 +40,16 @@
   "ran": 1612,
   "ref": "mind-d54de94-review-candidate",
   "result": "GREEN",
-  "seconds": 73.9,
+  "seconds": 73.8,
   "sourceUnchanged": true,
   "tail": [
-   "Ran 1612 tests in 72.205s",
+   "Ran 1612 tests in 72.079s",
    "OK"
   ],
   "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
  },
  "mind-v31-closure-candidate-2": {
-  "at": "2026-09-25T19:38:16Z",
+  "at": "2026-09-25T20:02:26Z",
   "bundleSha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
   "command": "sh scripts/battery.sh && python3 scripts/mind_brain_passport.py --check && python3 scripts/mind_package_manifest.py --check",
   "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
@@ -64,10 +64,10 @@
   "ran": 1753,
   "ref": "mind-v31-closure-candidate-2",
   "result": "GREEN",
-  "seconds": 85.7,
+  "seconds": 87.3,
   "sourceUnchanged": true,
   "tail": [
-   "Ran 1753 tests in 83.947s",
+   "Ran 1753 tests in 85.291s",
    "OK"
   ],
   "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"

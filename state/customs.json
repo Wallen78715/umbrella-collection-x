@@ -35,7 +35,7 @@
    "exported": [
     "captain_mind.status"
    ],
-   "passport": "VERIFIED_AT_PROBE 2026-09-25T19:40:01Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-25T20:04:12Z",
    "status": "CONTRACT_ONLY"
   },
   "identity": {
@@ -51,11 +51,11 @@
     "candidate": "captain-mind@3018537",
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED_BY_PIN",
-    "passport": "VERIFIED at 2026-09-25T19:40:01Z, 9/9 laws held"
+    "passport": "VERIFIED at 2026-09-25T20:04:12Z, 9/9 laws held"
    },
    {
     "candidate": "captain-mind@3018537",
-    "capabilityProbe": "EXERCISED 5/5 at 2026-09-25T19:40:03Z; refusals held: 3/3"
+    "capabilityProbe": "EXERCISED 5/5 at 2026-09-25T20:04:13Z; refusals held: 3/3"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",
@@ -701,7 +701,7 @@
     "mind.validate_bridge_response",
     "mind.validate_hz_output"
    ],
-   "passport": "VERIFIED_AT_PROBE 2026-09-25T19:40:00Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-25T20:04:11Z",
    "status": "CONTRACT_ONLY"
   },
   "identity": {
@@ -717,18 +717,18 @@
     "candidate": "mind-v31-closure-candidate-2",
     "checksum": "CHECKSUM_PENDING_VERIFICATION",
     "identity": "OBSERVED",
-    "passport": "VERIFIED at 2026-09-25T19:40:00Z, 10/10 laws held"
+    "passport": "VERIFIED at 2026-09-25T20:04:10Z, 10/10 laws held"
    },
    {
     "battery": "GREEN (1612 tests)",
     "candidate": "mind-d54de94-review-candidate",
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "VERIFIED at 2026-09-25T19:40:00Z, 10/10 laws held"
+    "passport": "VERIFIED at 2026-09-25T20:04:11Z, 10/10 laws held"
    },
    {
     "candidate": "mind-d54de94-review-candidate",
-    "capabilityProbe": "EXERCISED 7/7 at 2026-09-25T19:40:02Z; refusals held: 1/1; declared limitations observed: 2/2"
+    "capabilityProbe": "EXERCISED 7/7 at 2026-09-25T20:04:12Z; refusals held: 1/1; declared limitations observed: 2/2"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",

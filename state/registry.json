@@ -14,7 +14,7 @@
     "identityState": "CONFIRMED_BY_PIN",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T19:40:01Z",
+     "at": "2026-09-25T20:04:12Z",
      "laws": {
       "auditChainVerifies": true,
       "bodyNotConnected": true,
@@ -475,7 +475,7 @@
     "identityState": "OBSERVED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T19:40:00Z",
+     "at": "2026-09-25T20:04:10Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -508,7 +508,7 @@
     "identityState": "CONFIRMED",
     "label": "reviewed",
     "lastProbe": {
-     "at": "2026-09-25T19:40:00Z",
+     "at": "2026-09-25T20:04:11Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,

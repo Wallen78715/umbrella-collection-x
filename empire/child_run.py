@@ -7,6 +7,7 @@ address-space limit and a file-size limit, so it cannot exhaust memory or fill t
 subprocess.TimeoutExpired still propagates to the caller.
 """
 import os
+import signal
 import subprocess
 import tempfile
 import types
@@ -32,11 +33,30 @@ def _tail(f, keep):
     return f.read().decode("utf-8", errors="replace"), size
 
 
+def _kill_group(proc):
+    """Kill the child's whole process group: nothing a product started may outlive its run (H19)."""
+    try:
+        os.killpg(proc.pid, signal.SIGKILL)
+    except (ProcessLookupError, PermissionError, AttributeError):
+        pass
+
+
 def run_limited(cmd, cwd, env, timeout, shell=False, limits=None):
     limits = dict(LIMITS, **(limits or {}))
     with tempfile.TemporaryFile() as out, tempfile.TemporaryFile() as err:
-        p = subprocess.run(cmd, cwd=cwd, env=env, shell=shell, stdout=out, stderr=err, timeout=timeout,
-                           preexec_fn=_limiter(limits))
+        # its own session and process group, so everything it spawns can be ended with it (H19); a descendant that
+        # calls setsid() itself would escape: containing that needs OS-level isolation (cgroups), recorded as residual
+        proc = subprocess.Popen(cmd, cwd=cwd, env=env, shell=shell, stdout=out, stderr=err,
+                                preexec_fn=_limiter(limits), start_new_session=(os.name == "posix"))
+        try:
+            proc.wait(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            _kill_group(proc)
+            proc.wait()
+            raise
+        finally:
+            _kill_group(proc)                     # leftovers of a normal exit die too
+        p = proc
         so, so_n = _tail(out, limits["keep_bytes"])
         se, se_n = _tail(err, limits["keep_bytes"])
     return types.SimpleNamespace(returncode=p.returncode, stdout=so, stderr=se, stdoutBytes=so_n, stderrBytes=se_n,

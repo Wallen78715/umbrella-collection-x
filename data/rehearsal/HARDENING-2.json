@@ -26,6 +26,13 @@
    "finding": "product output was captured whole into the builder's memory (one product printing 200 MB cost the builder ~572 MB) and children ran without memory or file-size limits: a noisy or hostile product could take Track 1 down or fill the disk",
    "fix": "empire/child_run.py for every probe, reproduction and Track-2 run: output to temporary files with only the last 1 MiB read back, a 4 GiB address-space limit and a 1 GiB file-size limit per child; timeouts unchanged; real batteries (1612/1753/707), all probes and the Track-2 suite re-run unchanged",
    "guard": "tests/test_child_run.py (builder memory growth < 50 MB for a 120 MB-noisy battery; disk and memory hogs stopped; truncation reported per stream), M101-M102"
+  },
+  {
+   "id": "H19",
+   "finding": "a timeout or a normal exit ended only the product's own process: anything it had started kept running and could still write after Track 1 had recorded its verdict (demonstrated: a leftover process wrote a file 1.5 s after the run ended)",
+   "fix": "every product runs in its own session and process group; the whole group is killed when the run ends, normally or by timeout; real batteries, probes and the Track-2 suite unchanged",
+   "residual": "a descendant that calls setsid() itself leaves the group; containing that needs OS-level isolation (cgroups or containers), which this environment does not provide",
+   "guard": "tests/test_child_run.py::ProcessTreeTests, M103-M104"
   }
  ]
 }

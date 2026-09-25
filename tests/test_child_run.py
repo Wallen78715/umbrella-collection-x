@@ -66,3 +66,36 @@ class ChildRunTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ProcessTreeTests(unittest.TestCase):
+    """H19: nothing a product starts may outlive its run."""
+
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        self.marker = os.path.join(self.d, "written-after-the-run")
+        with open(os.path.join(self.d, "late.py"), "w") as f:
+            f.write("import time\ntime.sleep(1.5)\nopen(%r, 'w').write('x')\n" % self.marker)
+
+    def tearDown(self):
+        shutil.rmtree(self.d, ignore_errors=True)
+
+    def product(self, tail):
+        with open(os.path.join(self.d, "product.py"), "w") as f:
+            f.write("import subprocess, sys, time\nsubprocess.Popen([sys.executable, 'late.py'])\nprint('started')\n" + tail)
+
+    def test_leftovers_of_a_normal_run_are_ended(self):
+        import time
+        self.product("")
+        p = run_limited([sys.executable, "product.py"], self.d, {"PATH": os.environ["PATH"]}, 30)
+        self.assertEqual((p.returncode, p.stdout.strip()), (0, "started"))
+        time.sleep(2.5)
+        self.assertFalse(os.path.exists(self.marker))
+
+    def test_leftovers_of_a_timed_out_run_are_ended(self):
+        import time
+        self.product("time.sleep(60)\n")
+        with self.assertRaises(subprocess.TimeoutExpired):
+            run_limited([sys.executable, "product.py"], self.d, {"PATH": os.environ["PATH"]}, 1)
+        time.sleep(2.5)
+        self.assertFalse(os.path.exists(self.marker))

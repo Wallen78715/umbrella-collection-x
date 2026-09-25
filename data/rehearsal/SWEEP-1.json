@@ -107,10 +107,10 @@
    "KILLED": 1
   },
   "empire/child_run.py": {
-   "KILLED": 5
+   "KILLED": 6
   }
  },
- "totalSites": 832,
+ "totalSites": 833,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
