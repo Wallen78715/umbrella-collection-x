@@ -87,7 +87,28 @@ class DerivationTests(unittest.TestCase):
         self.assertIn("Offline snapshot", html)
         self.assertIn("No two systems are connected yet", html)
         self.assertNotRegex(html, r'class="chip[^"]*">(Connected|Live|Online|Verified|Ready)<')
-        self.assertNotIn("<script", html)
+        # §066: exactly one inline data block and one inline script; nothing loaded, nothing sent, nothing stored
+        self.assertEqual(html.count("<script"), 2)
+        self.assertNotRegex(html, r"<script[^>]*\bsrc=")
+        for banned in ("fetch(", "XMLHttpRequest", "WebSocket", "localStorage", "sendBeacon", "eval("):
+            self.assertNotIn(banned, html)
+
+    def test_search_index_covers_the_state_and_claims_nothing_live(self):
+        import json as _json
+        from empire.cockpit import search_index
+        idx = search_index(S)
+        ids = {r["id"] for r in idx}
+        self.assertTrue(set(S["systems"]) <= ids and {r["id"] for r in S["rulings"]} <= ids)
+        self.assertFalse([r for r in idx if r["state"] in ("CONNECTED", "LIVE", "ONLINE")])
+        # every example the search box suggests must find something (a hint that leads nowhere is a false claim)
+        with open(os.path.join(ROOT, "cockpit", "index.html"), encoding="utf-8") as f:
+            hint = f.read().split('placeholder="Try: ', 1)[1].split('"', 1)[0]
+        for term in [t.strip().lower() for t in hint.split(",")]:
+            self.assertTrue([r for r in idx if term in (r["t"] + " " + r["id"] + " " + r["title"] + " " + r["state"] + " " + r["text"]).lower()], term)
+        with open(os.path.join(ROOT, "cockpit", "index.html"), encoding="utf-8") as f:
+            html = f.read()
+        blob = html.split('id="search-index">', 1)[1].split("</script>", 1)[0]
+        self.assertEqual(len(_json.loads(blob.replace("<\\/", "</"))), len(idx))
 
     def test_no_secrets_or_scratch_paths_in_evidence(self):
         pat = re.compile(r"(BEGIN [A-Z ]*PRIVATE KEY|api[_-]?key\s*[:=]|/tmp/track1-intake-|sk-[A-Za-z0-9]{20})", re.I)

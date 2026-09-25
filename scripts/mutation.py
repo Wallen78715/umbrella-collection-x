@@ -156,6 +156,8 @@ MUTANTS = [
      "tests.test_assets", "a machine creates a right (§075)"),
     ("M69", "empire/assets.py", "            if n not in dst and not (form and form.lower() in dst):", "            if False:",
      "tests.test_assets", "translation alters a canon name (§076)"),
+    ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
+     "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]
 
 

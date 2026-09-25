@@ -2,6 +2,7 @@
 
 It is an OFFLINE SNAPSHOT and says so on its first line. It never shows a live status it cannot know.
 """
+import json
 from html import escape as e
 
 from .journeys import founder_brief, founder_decisions
@@ -77,6 +78,57 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 """
 
 
+def search_index(state):
+    """§066: everything the Founder can search, as plain records; each carries its state as recorded, nothing live."""
+    idx = []
+    for sid, s in state["systems"].items():
+        idx.append({"t": "System", "id": sid, "title": s["name"], "state": s.get("admittedCandidate") and "Admitted (contract only)"
+                    or ("Artifact missing" if not s["candidates"] else "Not admitted"), "text": s["role"]})
+    for c in state["capabilities"]:
+        idx.append({"t": "Capability", "id": c["capabilityId"], "title": c["description"][:120], "state": c["state"],
+                    "text": c["owner"]})
+    for i in state["incidents"]:
+        idx.append({"t": "Incident", "id": i["id"], "title": i["summary"][:160], "state": i["severity"] +
+                    (" (answered by %s)" % i["answeredBy"] if i.get("answeredBy") else ""), "text": i["kind"]})
+    for r in state["rulings"]:
+        idx.append({"t": "Ruling", "id": r["id"], "title": r["wording"][:160], "state": r["status"], "text": r["scope"]})
+    for q in state["feedQueue"]:
+        idx.append({"t": "Needed", "id": q["id"], "title": q["title"], "state": q["status"], "text": q["detail"]})
+    for x in state["lab"]["experiments"]:
+        idx.append({"t": "Experiment", "id": x["id"], "title": x["title"], "state": x["maturity"], "text": x["family"]})
+    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):
+        idx.append({"t": "Captain asset", "id": "captain." + kind, "title": "Captain %s" % kind, "state": v["state"],
+                    "text": v.get("why", "")})
+    for sid, c in sorted((state.get("cost") or {}).items()):
+        idx.append({"t": "Cost", "id": "cost." + sid, "title": "Running cost of %s" % sid,
+                    "state": ", ".join("%s %s" % (k.lower().replace("_", " "), v) for k, v in c["dimensions"].items()),
+                    "text": "local deterministic" if c.get("localDeterministic") else ""})
+    return idx
+
+
+SEARCH_JS = r"""
+(function(){
+  var idx = JSON.parse(document.getElementById('search-index').textContent);
+  var q = document.getElementById('q'), out = document.getElementById('results'), n = document.getElementById('count');
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  q.addEventListener('input', function(){
+    var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    if (!terms.length) { out.innerHTML = ''; n.textContent = ''; return; }
+    var hits = idx.filter(function(r){
+      var hay = (r.t + ' ' + r.id + ' ' + r.title + ' ' + r.state + ' ' + r.text).toLowerCase();
+      return terms.every(function(t){ return hay.indexOf(t) !== -1; });
+    });
+    n.textContent = hits.length ? hits.length + (hits.length === 1 ? ' match' : ' matches') + (hits.length > 50 ? ', first 50 shown' : '')
+                                : 'No matches. Unknown stays unknown: nothing here was guessed.';
+    out.innerHTML = hits.slice(0, 50).map(function(r){
+      return '<li><span class="chip">' + esc(r.t) + '</span><span><b>' + esc(r.id) + '</b> ' + esc(r.title) +
+             ' <span style="color:var(--muted)">(' + esc(r.state) + ')</span></span></li>';
+    }).join('');
+  });
+})();
+"""
+
+
 def render(state):
     brief = founder_brief(state)
     decisions = founder_decisions(state)
@@ -93,6 +145,14 @@ def render(state):
     out.append('<header><h1>Where the Empire stands</h1><p>%d systems on the roster, %d with a verified artifact. '
                'No two systems are connected yet. Every line below says how it is known.</p></header>'
                % (len(state["systems"]), sum(1 for s in state["systems"].values() if s["candidates"])))
+    out.append('<section class="block" style="margin-top:28px" aria-labelledby="search-h"><h2 id="search-h">Search the '
+               'portfolio</h2><p>Systems, capabilities, incidents, rulings, what is still needed and experiments, as recorded '
+               'in this snapshot.</p><label for="q" style="display:block;margin-bottom:6px">Search</label>'
+               '<input id="q" type="search" autocomplete="off" placeholder="Try: Captain, CANON_REQUIRED, WHITEBOXX" '
+               'style="width:100%%;max-width:560px;font:inherit;padding:10px 12px;border:1px solid var(--rule);'
+               'border-radius:10px;background:var(--card);color:var(--ink)"><p id="count" aria-live="polite" '
+               'style="color:var(--muted);margin:10px 0 0"></p><div class="q" style="border:0;padding-top:6px;'
+               'grid-template-columns:1fr"><ul id="results"></ul></div></section>')
     out.append('<section class="needs" aria-labelledby="needs"><h2 id="needs">Needs you</h2><p>Only decisions that need '
                'human authority. Track 1 keeps building on the safe choice shown until you answer.</p><div class="decisions">')
     if not decisions:
@@ -163,5 +223,8 @@ def render(state):
     out.append('</section><section class="block"><h2>Contract map</h2><p>Who may ask whom for what, by contract. A dashed '
                'line is permission on paper; nothing is wired.</p><pre class="mermaid">%s</pre></section>' % e(state["mermaid"]))
     out.append('<footer>Generated by scripts/build_state.py from the committed evidence in the Track-1 repository. '
-               'Builder-tested only. Not independently reviewed.</footer></div></body></html>')
+               'Builder-tested only. Not independently reviewed.</footer></div>')
+    out.append('<script type="application/json" id="search-index">%s</script>'
+               % json.dumps(search_index(state), sort_keys=True, ensure_ascii=False).replace("</", "<\\/"))
+    out.append('<script>%s</script></body></html>' % SEARCH_JS)
     return "\n".join(out)
