@@ -65,9 +65,8 @@ def main():
         rec["absent"] = {"UMBRELLA_WBX_ROOT": "WHITEBOXX pre-external-01 (pin 469293d, bundle 81fb7ffe…) not supplied"}
         rec["nature"] = "verification evidence about Track 2, not a reproduction of Track 2's gate and not adoption"
         rec.pop("perTest", None)
-        with open(os.path.join(ROOT, "data", "intake", "track2-suite.json"), "w", encoding="utf-8") as f:
-            json.dump(rec, f, indent=1, sort_keys=True)
-            f.write("\n")
+        from empire.atomic import write_json
+        write_json(os.path.join(ROOT, "data", "intake", "track2-suite.json"), rec)          # atomic (H16)
         print(rec["result"], "ran=%s passed=%s" % (rec.get("ran"), rec.get("passed")), rec.get("final"), rec.get("causes"))
         return 0
     finally:

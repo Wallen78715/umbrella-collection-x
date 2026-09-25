@@ -33,10 +33,8 @@ def record_file(name):
 
 
 def dump(path, obj):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(obj, f, indent=1, sort_keys=True)
-        f.write("\n")
+    from empire.atomic import write_json
+    write_json(path, obj)                                  # atomic: a crash never leaves half-written evidence (H16)
 
 
 def prepare_uploads(uploads, workdir):

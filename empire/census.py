@@ -36,7 +36,8 @@ def load_inputs(root=None):
     facts = {}
     fdir = os.path.join(base, "data", "intake", "facts")
     for n in sorted(os.listdir(fdir)):
-        facts[n[:-5].replace("__", "@")] = rd("data", "intake", "facts", n)
+        if n.endswith(".json"):                            # a stray temporary file is never read as a fact (H16)
+            facts[n[:-5].replace("__", "@")] = rd("data", "intake", "facts", n)
     artifacts = {}
     adir = os.path.join(base, "data", "intake", "artifacts")
     for n in sorted(os.listdir(adir)):

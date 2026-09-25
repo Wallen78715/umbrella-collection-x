@@ -63,22 +63,32 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
+    "text": "2026-09-25 — CAPTAIN_MIND: captain-mind@3018537: GREEN (707 tests)"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
     "text": "2026-09-25 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: mind-d54de94-review-candidate: GREEN (1612 tests)"
+    "text": "2026-09-25 — MIND: MIND capabilities 7/7: EXERCISED"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: mind-v31-closure-candidate-2: GREEN (1753 tests)"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — CAPTAIN_MIND: captain-mind@3018537: GREEN (707 tests)"
+    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND capabilities 5/5: EXERCISED"
    },
    {
     "source": "timeline",
@@ -89,16 +99,6 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — *: 10 uploads, 4 checksum files, 7 duplicates collapsed by content"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND capabilities 5/5: EXERCISED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: MIND capabilities 7/7: EXERCISED"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -391,9 +391,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "1d10884183169e6e65099a0cd93d7bedbe3ff62da6ebafaf4b6be08f8777072d",
+  "evidenceDigest": "5fa6ddec06a4c67978c302b026ea0a1d8e6c512412c97526ef0e32ebe26c8262",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T18:37:22Z",
+  "latestEvent": "2026-09-25T19:13:57Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

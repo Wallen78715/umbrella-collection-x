@@ -14,6 +14,7 @@ import tempfile
 import time
 
 from .intake import git, IntakeError
+from .child_env import child_env
 from .lock import SourceGuard, SourceMoved
 
 MARK = "EMPIRE_PROBE_JSON="
@@ -41,7 +42,8 @@ def run_pinned(system, bundle, pin, code, workdir=None, timeout=300, now=None):
             rec.update(state="REFUSED_IDENTITY_MISMATCH", why="restored %s/%s, pinned %s/%s"
                        % (got["commit"][:12], got["tree"][:12], pin["commit"][:12], pin["tree"][:12]))
             return rec, None
-        env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
+        env = child_env(os.path.join(wd, "home"))            # product code never sees the builder's environment (H15)
+        os.makedirs(env["HOME"], exist_ok=True)
         try:
             with SourceGuard(tree_root):
                 p = subprocess.run([sys.executable, "-I", "-B", "-c", code], cwd=tree_root, capture_output=True,

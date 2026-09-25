@@ -1,0 +1,25 @@
+{
+ "_about": "Hardening round 2 (FR-T1-036: 'Hsrden more'): new classes of weakness, each demonstrated before it was fixed and pinned by tests and mutants.",
+ "id": "HARDENING-2",
+ "date": "2026-09-25",
+ "findings": [
+  {
+   "id": "H15",
+   "finding": "every probe, reproduction and Track-2 run executed product code with the builder's FULL environment; a planted secret was readable by a product's own test",
+   "fix": "empire/child_env.py: allow-listed variables, a disposable HOME, explicit extras only; real batteries (1612/1753/707), passport probes, capability probes and the Track-2 suite re-run unchanged",
+   "guard": "tests/test_child_env.py, M96-M98"
+  },
+  {
+   "id": "H16",
+   "finding": "evidence and derived state were written in place: a crash mid-write would leave truncated JSON; the facts loader read every file in its folder, so a leftover temporary file would crash state building",
+   "fix": "empire/atomic.py (serialise first, temp file, fsync, atomic rename, cleanup on any failure) used by every evidence and state writer; facts loader reads .json only; evidence bytes verified identical to the old writers",
+   "guard": "tests/test_atomic.py (simulated crashes before the rename and during the write), M99-M100"
+  },
+  {
+   "id": "H17",
+   "finding": "the sweep proved each gate condition is tested, but not that the conditions combine correctly",
+   "fix": "differential test: 3000 seeded random requests over the real gates checked against an independent restatement of the contract; invariants: delivery only when accepted AND connected, determinism, a shared database always refuses",
+   "guard": "tests/test_gate_properties.py (agreed on all 3000; both outcomes reached)"
+  }
+ ]
+}

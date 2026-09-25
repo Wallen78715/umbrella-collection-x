@@ -443,6 +443,19 @@
    "date": "2026-09-25",
    "source": "Founder reply in the build conversation, 2026-09-25, to the offer to extend the mutation sweep to the cockpit's JavaScript search",
    "wording": "Yes extend"
+  },
+  {
+   "id": "FR-T1-036",
+   "section": "HARDEN-MORE",
+   "scope": "hardening",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "date": "2026-09-25",
+   "source": "Founder message in the build conversation, 2026-09-25",
+   "wording": "Hsrden more",
+   "trackOneInterpretation": "Further hardening against NEW classes of weakness: (1) product code run by probes must not inherit the builder's environment (secrets); (2) evidence and state writes must be atomic (crash safety); (3) Edge Gate invariants checked over random combinations, not only per condition."
   }
  ]
 }

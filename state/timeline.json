@@ -282,69 +282,75 @@
   "what": "FR-T1-035 hardening (CURRENT)"
  },
  {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-036 hardening (CURRENT)"
+ },
+ {
   "at": "2026-09-25T02:05:28+00:00",
   "event": "LINE_ADVANCED",
   "system": "UMBRELLA_TRACK2",
   "what": "umbrella-universal-01 at cadab70"
  },
  {
-  "at": "2026-09-25T12:57:04Z",
-  "event": "PASSPORT_PROBE",
-  "system": "MIND",
-  "what": "MIND at mind-v31-closure-candidate-2: VERIFIED"
- },
- {
-  "at": "2026-09-25T12:57:05Z",
-  "event": "PASSPORT_PROBE",
-  "system": "CAPTAIN_MIND",
-  "what": "CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
- },
- {
-  "at": "2026-09-25T12:57:05Z",
-  "event": "PASSPORT_PROBE",
-  "system": "MIND",
-  "what": "MIND at mind-d54de94-review-candidate: VERIFIED"
- },
- {
-  "at": "2026-09-25T13:39:20Z",
+  "at": "2026-09-25T19:06:27Z",
   "event": "BATTERY_REPRODUCED",
   "system": "MIND",
   "what": "mind-d54de94-review-candidate: GREEN (1612 tests)"
  },
  {
-  "at": "2026-09-25T13:40:31Z",
+  "at": "2026-09-25T19:07:33Z",
   "event": "BATTERY_REPRODUCED",
   "system": "MIND",
   "what": "mind-v31-closure-candidate-2: GREEN (1753 tests)"
  },
  {
-  "at": "2026-09-25T13:41:53Z",
+  "at": "2026-09-25T19:08:51Z",
   "event": "BATTERY_REPRODUCED",
   "system": "CAPTAIN_MIND",
   "what": "captain-mind@3018537: GREEN (707 tests)"
  },
  {
-  "at": "2026-09-25T13:42:06Z",
-  "event": "TRACK2_SUITE_VERIFIED",
-  "system": "UMBRELLA_TRACK2",
-  "what": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
+  "at": "2026-09-25T19:09:06Z",
+  "event": "PASSPORT_PROBE",
+  "system": "MIND",
+  "what": "MIND at mind-v31-closure-candidate-2: VERIFIED"
  },
  {
-  "at": "2026-09-25T16:15:16Z",
-  "event": "INTAKE_RUN",
-  "system": "*",
-  "what": "10 uploads, 4 checksum files, 7 duplicates collapsed by content"
+  "at": "2026-09-25T19:09:07Z",
+  "event": "PASSPORT_PROBE",
+  "system": "CAPTAIN_MIND",
+  "what": "CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
  },
  {
-  "at": "2026-09-25T18:37:22Z",
+  "at": "2026-09-25T19:09:07Z",
+  "event": "PASSPORT_PROBE",
+  "system": "MIND",
+  "what": "MIND at mind-d54de94-review-candidate: VERIFIED"
+ },
+ {
+  "at": "2026-09-25T19:09:08Z",
+  "event": "CAPABILITY_PROBE",
+  "system": "MIND",
+  "what": "MIND capabilities 7/7: EXERCISED"
+ },
+ {
+  "at": "2026-09-25T19:09:09Z",
   "event": "CAPABILITY_PROBE",
   "system": "CAPTAIN_MIND",
   "what": "CAPTAIN_MIND capabilities 5/5: EXERCISED"
  },
  {
-  "at": "2026-09-25T18:37:22Z",
-  "event": "CAPABILITY_PROBE",
-  "system": "MIND",
-  "what": "MIND capabilities 7/7: EXERCISED"
+  "at": "2026-09-25T19:09:09Z",
+  "event": "TRACK2_SUITE_VERIFIED",
+  "system": "UMBRELLA_TRACK2",
+  "what": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
+ },
+ {
+  "at": "2026-09-25T19:13:57Z",
+  "event": "INTAKE_RUN",
+  "system": "*",
+  "what": "10 uploads, 4 checksum files, 7 duplicates collapsed by content"
  }
 ]

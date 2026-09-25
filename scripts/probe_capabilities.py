@@ -34,11 +34,11 @@ def main():
             ref = c["commit"] if c["candidateId"].startswith("captain-mind@") else c["candidateId"]
             r = fn(b, {"ref": ref, "commit": c["commit"], "tree": c["tree"]}, wd)
             r.update(candidateId=c["candidateId"], bundleSha256=c["artifactSha256"])
-            with open(os.path.join(ROOT, "data", "capabilities", sid.lower() + ".json"), "w", encoding="utf-8") as f:
-                json.dump({"_about": "Dated capability probes: what the admitted %s DID on synthetic input in a disposable "
-                                     "workspace. 'Exercised' means it ran and behaved as it says; quality is not judged." % sid,
-                           "probes": [r]}, f, indent=1, sort_keys=True)
-                f.write("\n")
+            from empire.atomic import write_json
+            write_json(os.path.join(ROOT, "data", "capabilities", sid.lower() + ".json"),
+                       {"_about": "Dated capability probes: what the admitted %s DID on synthetic input in a disposable "
+                                  "workspace. 'Exercised' means it ran and behaved as it says; quality is not judged." % sid,
+                        "probes": [r]})
             print(sid, r["state"], r.get("exercised"), "refusals=%s" % r.get("refusals"), r.get("why", ""))
     finally:
         shutil.rmtree(wd, ignore_errors=True)

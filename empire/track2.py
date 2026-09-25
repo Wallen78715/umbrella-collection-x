@@ -15,6 +15,7 @@ import subprocess
 import tempfile
 
 from .intake import git
+from .child_env import child_env
 from .lock import SourceGuard, SourceMoved
 
 CAUSES = ("WHITEBOXX_ABSENT_DIRECT", "WHITEBOXX_ABSENT_WORKER_IMPORT", "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
@@ -108,7 +109,8 @@ def run_suite(track2_bundle, ref, expect, deps, workdir=None, timeout=1800):
     rec = {"ref": ref, "expect": expect, "dependencies": {}, "result": "NOT_RUN",
            "at": _time.strftime("%Y-%m-%dT%H:%M:%SZ", _time.gmtime())}
     try:
-        env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
+        env = child_env(os.path.join(wd, "home"))            # Track-2 code never sees the builder's environment (H15)
+        os.makedirs(env["HOME"], exist_ok=True)
         for var, d in sorted(deps.items()):
             if "path" in d:
                 env[var] = d["path"]

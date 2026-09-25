@@ -42,9 +42,8 @@ def main():
     if problems:
         print("REFUSED: the Track-1 package fails EMPIRE-PACKAGE/1:\n  " + "\n  ".join(problems))
         return 2
-    with open(a.out, "w", encoding="utf-8") as f:
-        json.dump(m, f, indent=1, sort_keys=True)
-        f.write("\n")
+    from empire.atomic import write_json
+    write_json(a.out, m)                                                                  # atomic (H16)
     print("PACKAGE OK %s commit %s bundle %s" % (a.tag, identity["commit"][:12], identity["bundleSha256"][:16]))
     return 0
 

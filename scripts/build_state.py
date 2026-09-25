@@ -103,9 +103,8 @@ def main():
             except FileNotFoundError:
                 drift.append(rel + " (missing)")
         else:
-            os.makedirs(os.path.dirname(path), exist_ok=True)
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(text)
+            from empire.atomic import write_text
+            write_text(path, text)                         # atomic (H16)
     if check:
         print("DERIVED STATE MATCHES the evidence" if not drift else "DRIFT: %s" % drift)
         sys.exit(1 if drift else 0)

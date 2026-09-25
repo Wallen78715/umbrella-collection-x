@@ -60,10 +60,10 @@ def main():
                 r.update(candidateLabel=c["label"], bundleSha256=c["artifactSha256"])
                 results.append(r)
                 print("%-14s %-34s %s %s" % (sid, c["candidateId"], r["state"], r.get("why", "")))
-            with open(os.path.join(ROOT, "data", "probes", sid.lower() + ".json"), "w", encoding="utf-8") as f:
-                json.dump({"_about": "Dated live-probe observations of %s. A probe is a moment, not a connection." % sid,
-                           "probes": results}, f, indent=1, sort_keys=True)
-                f.write("\n")
+            from empire.atomic import write_json
+            write_json(os.path.join(ROOT, "data", "probes", sid.lower() + ".json"),
+                       {"_about": "Dated live-probe observations of %s. A probe is a moment, not a connection." % sid,
+                        "probes": results})
     finally:
         shutil.rmtree(wd, ignore_errors=True)
         lock.release()
