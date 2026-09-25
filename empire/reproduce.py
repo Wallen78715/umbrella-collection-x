@@ -25,8 +25,27 @@ def parse_unittest(output):
             "failed": bool(re.search(r"^FAILED \(", output, re.M))}
 
 
-def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout=3600):
+def parse_json_verdict(output, ok_verdict):
+    """A gate that prints its own verdict as a JSON line (Lion Beat: {"verdict", "tests_pass", "tests_fail", ...})."""
+    import json as _json
+    for line in reversed(output.splitlines()):
+        line = line.strip()
+        if line.startswith("{") and '"verdict"' in line:
+            try:
+                d = _json.loads(line)
+            except ValueError:
+                continue
+            ran = int(d.get("tests_pass") or 0) + int(d.get("tests_fail") or 0)
+            return {"ran": ran, "ok": d.get("verdict") == ok_verdict and not d.get("tests_fail"),
+                    "failed": bool(d.get("tests_fail")), "verdict": d.get("verdict"), "batteries": d.get("batteries")}
+    return {"ran": 0, "ok": False, "failed": False, "verdict": None}
+
+
+def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout=3600, may_write=(), parser=None):
+    """parser: None (unittest summary) or ("json-verdict", "<the gate's own success verdict>")."""
     rec = {"ref": ref, "command": command, "result": "NOT_RUN", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    if may_write:
+        rec["declaredWrites"] = list(may_write)
     root = tempfile.mkdtemp(prefix="repro-", dir=workdir)
     try:
         git("clone", "-q", bundle, root)
@@ -38,7 +57,7 @@ def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout
             return rec
         started = time.time()
         try:
-            with SourceGuard(root) as g:
+            with SourceGuard(root, may_write=may_write) as g:
                 # bytecode caches are not source; keep them out rather than loosen the guard
                 env = child_env(os.path.join(workdir, "home-" + os.path.basename(root)))   # H15
                 os.makedirs(env["HOME"], exist_ok=True)
@@ -51,7 +70,7 @@ def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout
             rec["result"] = "TIMEOUT"
             return rec
         out = p.stdout + "\n" + p.stderr
-        parsed = parse_unittest(out)
+        parsed = parse_json_verdict(out, parser[1]) if parser and parser[0] == "json-verdict" else parse_unittest(out)
         rec.update(exitStatus=p.returncode, seconds=round(time.time() - started, 1), **parsed)
         rec["tail"] = [ln for ln in out.strip().splitlines() if ln.startswith(("Ran ", "OK", "FAILED"))][-3:]
         rec["result"] = "GREEN" if (p.returncode == 0 and parsed["ran"] > 0 and parsed["ok"]) else "NOT_GREEN"

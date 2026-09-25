@@ -98,7 +98,7 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: 52 uploads, 4 checksum files, 11 duplicates collapsed by content"
+    "text": "2026-09-25 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -151,6 +151,11 @@
     "source": "incidents",
     "state": "OBSERVED",
     "text": "UNREVIEWED CODE IN FROZEN CANDIDATES 12 AND 13: 41 lines of embedded-code sweep support in scripts/sweep.py were committed in e5fb89b without review. Most likely an interrupted builder command (the embedded sweep announced just before the Founder's FR-T1-034 message) kept running and edited the file; the next turn skipped its clean-tree check, and `git add -A` committed the edit with unrelated work. Impact: tooling only (no Empire runtime code); its embedded path had never run, so no candidate evidence depended on it. Reviewed at candidate 14 (sound, with a baseline guard; two small defects fixed); scripts/commit.py now refuses any changed file that is neither named nor derived. (INC-014)"
+   },
+   {
+    "source": "incidents",
+    "state": "OBSERVED",
+    "text": "INTEGRITY_EVENT-3: an unreviewed builder command (the announced Lion Beat battery step, evidently started in a turn whose output never reached the Founder) was found RUNNING under the writer lock: it had edited data/seed/systems.json, empire/lock.py (SourceGuard may_write), empire/reproduce.py (JSON-verdict parser) and created scripts/reproduce_system.py, and was executing Lion Beat's node tools/gate.js. It was stopped before writing any evidence (the node gate survived its parent in its own process group, H19, and was killed by group id). Nothing was committed. The changes are reviewed, their product claims verified against Lion Beat's own files, and tested before anything is kept; the start-of-turn check detected it. (INC-015)"
    }
   ],
   "WHAT IS STILL FAKE / SIMULATED?": [
@@ -383,7 +388,7 @@
  "snapshot": {
   "evidenceDigest": "f58a6e8ff391c0899438cb2874f640ee661aff19c4c1c044cc403f78707ecdd8",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T21:50:48Z",
+  "latestEvent": "2026-09-25T22:13:18Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

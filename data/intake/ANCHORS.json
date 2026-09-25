@@ -47,7 +47,24 @@
    "name": "UMBRELLA-BUNDLE.zip",
    "nameMatches": true,
    "sha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b"
+  },
+  {
+   "anchorFile": "UMBRELLA-COMPLETE_zip.sha256",
+   "anchorFileSha256": "2844f749a8ec7c450bbc1bb0c001465eea97ea3af413c952e67c9580517bb5d7",
+   "matchedUploads": [],
+   "name": "UMBRELLA-COMPLETE.zip",
+   "nameMatches": false,
+   "sha256": "dc992cc0451f9bd97a38f12f47f2af67bd6e97abb864fb0e57b63588ea6c8605"
   }
  ],
- "unmatched": []
+ "unmatched": [
+  {
+   "anchorFile": "UMBRELLA-COMPLETE_zip.sha256",
+   "anchorFileSha256": "2844f749a8ec7c450bbc1bb0c001465eea97ea3af413c952e67c9580517bb5d7",
+   "matchedUploads": [],
+   "name": "UMBRELLA-COMPLETE.zip",
+   "nameMatches": false,
+   "sha256": "dc992cc0451f9bd97a38f12f47f2af67bd6e97abb864fb0e57b63588ea6c8605"
+  }
+ ]
 }

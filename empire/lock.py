@@ -102,9 +102,17 @@ def snapshot(root):
 class SourceGuard:
     """with SourceGuard(root): ... raises SourceMoved on exit if anything moved while the work ran."""
 
-    def __init__(self, root, require_clean=True):
-        self.root, self.require_clean = root, require_clean
+    def __init__(self, root, require_clean=True, may_write=()):
+        # may_write: paths the PRODUCT ITSELF declares its run may modify (e.g. Lion Beat's own gate evidence file);
+        # HEAD, the tree and every other path must still be unchanged
+        self.root, self.require_clean, self.may_write = root, require_clean, tuple(may_write)
         self.before = self.after = None
+
+    def _filtered(self, snap):
+        if not self.may_write:
+            return snap
+        lines = [ln for ln in (snap.get("status") or "").splitlines() if ln[3:].strip() not in self.may_write]
+        return dict(snap, status="\n".join(lines))
 
     def __enter__(self):
         self.before = snapshot(self.root)
@@ -114,7 +122,7 @@ class SourceGuard:
 
     def __exit__(self, exc_type, exc, tb):
         self.after = snapshot(self.root)
-        if self.after != self.before:
+        if self._filtered(self.after) != self._filtered(self.before):
             if exc_type is None:
                 raise SourceMoved("source moved during the run: before=%s after=%s" % (self.before, self.after))
         return False

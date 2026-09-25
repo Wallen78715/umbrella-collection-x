@@ -124,6 +124,20 @@
      "ref": "lion-beat-candidate-18",
      "bundleSha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724"
     }
+   },
+   "reproductions": {
+    "current": "lion-beat-candidate-18"
+   },
+   "battery": {
+    "command": "node tools/gate.js",
+    "parser": [
+     "json-verdict",
+     "GATE_GREEN"
+    ],
+    "mayWrite": [
+     "docs/GATE-EVIDENCE.json"
+    ],
+    "source": "Lion Beat's own docs/LION-BEAT-COMPLETE-BUILD.md ('node tools/gate.js': all batteries, independence, commercial solo/joined, dead assertions, clean tree); tools/gate.js declares docs/GATE-EVIDENCE.json as the one file it may write"
    }
   },
   {

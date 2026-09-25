@@ -254,5 +254,23 @@
   "systems": [
    "TRACK1"
   ]
+ },
+ {
+  "evidence": [
+   "process list at turn start: reproduce_system.py --system LION_BEAT (pid 7566) and node tools/gate.js (pgid 17352)",
+   "writer lock held by reproduce_system (pid 7566)",
+   "git status: 3 modified, 1 untracked"
+  ],
+  "id": "INC-015",
+  "key": "INTEGRITY_EVENT:TRACK1",
+  "kind": "INTEGRITY_EVENT",
+  "needsFounder": false,
+  "regression": "start-of-turn integrity check (clean tree, no processes, no lock) before any work",
+  "severity": "HIGH",
+  "status": "OPEN",
+  "summary": "INTEGRITY_EVENT-3: an unreviewed builder command (the announced Lion Beat battery step, evidently started in a turn whose output never reached the Founder) was found RUNNING under the writer lock: it had edited data/seed/systems.json, empire/lock.py (SourceGuard may_write), empire/reproduce.py (JSON-verdict parser) and created scripts/reproduce_system.py, and was executing Lion Beat's node tools/gate.js. It was stopped before writing any evidence (the node gate survived its parent in its own process group, H19, and was killed by group id). Nothing was committed. The changes are reviewed, their product claims verified against Lion Beat's own files, and tested before anything is kept; the start-of-turn check detected it.",
+  "systems": [
+   "TRACK1"
+  ]
  }
 ]
