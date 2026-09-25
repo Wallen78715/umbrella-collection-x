@@ -156,6 +156,10 @@ MUTANTS = [
      "tests.test_assets", "a machine creates a right (§075)"),
     ("M69", "empire/assets.py", "            if n not in dst and not (form and form.lower() in dst):", "            if False:",
      "tests.test_assets", "translation alters a canon name (§076)"),
+    ("M71", "empire/resume.py", '            return a == b or subprocess.run(["git", "merge-base", "--is-ancestor", a, b], cwd=wd).returncode == 0',
+     "            return True", "tests.test_resume", "diverged Track-1 bundles resumed as if linear (fork missed)"),
+    ("M72", "empire/resume.py", '    return {"class": "TRACK1_SELF", "why": "carries Track-1 candidate tags %s" % sorted(tags)[-3:]}',
+     "    return None", "tests.test_resume", "Track 1's own bundle left unclassified at intake"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

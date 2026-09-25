@@ -335,6 +335,8 @@ def run_intake(path, workdir, anchors=None, expectations=None, classification=No
         blockers.append("no identity claim confirmed")
     if classification.get("class") in ("DUPLICATE", "SUPERSEDED", "HISTORICAL"):
         blockers.append("class %s is preserved, not onboarded" % classification["class"])
+    if classification.get("class") == "TRACK1_SELF":
+        blockers.append("Track 1's own repository: restored from, never onboarded as a product")
     if classification.get("class") == "TRACK2_REFERENCE":
         blockers.append("Track-2 material goes through the TRACK2_INTAKE lane, never product onboarding")
     if blockers:

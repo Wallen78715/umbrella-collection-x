@@ -32,6 +32,14 @@ def dump(path, obj):
         f.write("\n")
 
 
+def track1_self(path, workdir):
+    """Track 1's own bundle, recognised by CONTENT (candidate tags inside git), never by its file name."""
+    from empire.intake import inspect
+    from empire.resume import self_classification
+    cls = self_classification(inspect(path, workdir))
+    return {"anchors": {}, "expectations": [], "classification": cls} if cls else None
+
+
 def _bundles(records):
     """Every git bundle in the intake, canonical (non-duplicate) and anchored copies first. Order is by trust, and
     bytes decide identity: two copies with equal sha256 are the same bundle whatever they are called."""
@@ -157,7 +165,7 @@ def main():
             if name.endswith(".sha256"):
                 anchors_found.append(read_anchor_file(path))
                 continue
-            s = seed.get(sha256_file(path))
+            s = seed.get(sha256_file(path)) or track1_self(path, workdir)
             rec = run_intake(path, workdir, anchors=(s or {}).get("anchors"), expectations=(s or {}).get("expectations"),
                              classification=(s or {}).get("classification"), register=s is not None)
             if s is None:
