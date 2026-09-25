@@ -45,6 +45,7 @@ def load_inputs(root=None):
             "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
+            "feedOrder": rd("data", "seed", "feed-order.json"),
             "observations": rd("data", "seed", "observations.json")["observations"],
             "probes": [pr for n in sorted(os.listdir(os.path.join(base, "data", "probes")))
                        if n.endswith(".json") for pr in rd("data", "probes", n)["probes"]]
@@ -136,7 +137,7 @@ def build_registry(inp):
     _enrich_mind(inp, systems)
     _enrich_track2(inp, systems)
     _attach_probes(inp, systems)
-    _admit(systems)
+    _admit(systems, inp["facts"].get("LINEAGE", {}).get("pairs", []))
     return systems
 
 
@@ -149,15 +150,24 @@ def admissible(c):
             and (c.get("lastProbe") or {}).get("state") == "VERIFIED")
 
 
-def _admit(systems):
-    """The admitted candidate is the newest admissible one; a newer candidate that is not admissible yet is recorded as
-    the pending successor. Nothing else may act for the system in the Empire."""
+def by_lineage(cands, pairs):
+    """Newest first, by git ancestry: X is newer than Y when Y is an ancestor of X. Candidates with no proven relation
+    keep their seed order (label 'current' first) as a fallback, and that fallback is reported, not hidden."""
+    anc = {(p["ancestor"], p["descendant"]) for p in pairs}
+    depth = {c["commit"]: sum(1 for o in cands if (o["commit"], c["commit"]) in anc) for c in cands}
+    return sorted(cands, key=lambda c: (-depth[c["commit"]], c["label"] != "current"))
+
+
+def _admit(systems, pairs=()):
+    """The admitted candidate is the newest admissible one BY LINEAGE; a newer candidate that is not admissible yet is
+    recorded as the pending successor. Historical candidates never override a newer admissible one (FR-T1-020)."""
     for s in systems.values():
-        ordered = sorted(s["candidates"], key=lambda c: c["label"] != "current")      # current first
+        ordered = by_lineage(s["candidates"], pairs)
+        s["lineageOrder"] = [c["candidateId"] for c in ordered]
         adm = next((c for c in ordered if admissible(c)), None)
         s["admitted"] = adm["identityKey"] if adm else None
         s["admittedCandidate"] = adm["candidateId"] if adm else None
-        s["pendingSuccessor"] = next((c["candidateId"] for c in ordered if adm and c is not adm and c["label"] == "current"), None)
+        s["pendingSuccessor"] = (ordered[0]["candidateId"] if adm and ordered and ordered[0] is not adm else None)
 
 
 def _attach_probes(inp, systems):

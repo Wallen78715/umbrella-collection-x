@@ -1,0 +1,206 @@
+[
+ {
+  "detail": "not supplied",
+  "group": "1 Master Archive",
+  "id": "1.1",
+  "satisfiedBy": {
+   "class": "MASTER_ARCHIVE"
+  },
+  "status": "MISSING",
+  "title": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25"
+ },
+ {
+  "detail": "not supplied",
+  "group": "1 Master Archive",
+  "id": "1.2",
+  "satisfiedBy": {
+   "externalAnchorFor": "MASTER_ARCHIVE"
+  },
+  "status": "MISSING",
+  "title": "Master Archive checksum file"
+ },
+ {
+  "detail": "admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending",
+  "group": "2 Newest product packages",
+  "id": "2.1",
+  "satisfiedBy": {
+   "system": "MIND"
+  },
+  "status": "PRESENT_NEWER_PENDING",
+  "title": "latest MIND"
+ },
+ {
+  "detail": "not supplied",
+  "group": "2 Newest product packages",
+  "id": "2.2",
+  "satisfiedBy": {
+   "system": "WHITEBOXX"
+  },
+  "status": "MISSING",
+  "title": "latest WHITEBOXX"
+ },
+ {
+  "detail": "not supplied",
+  "group": "2 Newest product packages",
+  "id": "2.3",
+  "satisfiedBy": {
+   "system": "LION_BEAT"
+  },
+  "status": "MISSING",
+  "title": "Lion Beat Candidate 18"
+ },
+ {
+  "detail": "not supplied",
+  "group": "2 Newest product packages",
+  "id": "2.4",
+  "satisfiedBy": {
+   "system": "LION_LAND"
+  },
+  "status": "MISSING",
+  "title": "latest Lion Land"
+ },
+ {
+  "detail": "not supplied",
+  "group": "2 Newest product packages",
+  "id": "2.5",
+  "satisfiedBy": {
+   "system": "HOLLYWOOD_ZERO"
+  },
+  "status": "MISSING",
+  "title": "latest Hollywood Zero / Mega-X"
+ },
+ {
+  "detail": "not supplied",
+  "group": "2 Newest product packages",
+  "id": "2.6",
+  "satisfiedBy": {
+   "system": "LION_EMPIRE_HQ"
+  },
+  "status": "MISSING",
+  "title": "latest Lion Empire / HQ"
+ },
+ {
+  "detail": "only available inside another system's bundle",
+  "group": "2 Newest product packages",
+  "id": "2.7",
+  "satisfiedBy": {
+   "ownBundle": true,
+   "system": "CAPTAIN_MIND"
+  },
+  "status": "MISSING",
+  "title": "Captain Mind / CM-05x (real bundle)"
+ },
+ {
+  "detail": "not supplied",
+  "group": "2 Newest product packages",
+  "id": "2.8",
+  "satisfiedBy": {
+   "class": "COMMANDER_VAULT"
+  },
+  "status": "MISSING",
+  "title": "Commander Vault"
+ },
+ {
+  "detail": "not supplied",
+  "group": "2 Newest product packages",
+  "id": "2.9",
+  "satisfiedBy": {
+   "class": "ASSET_ESTATE"
+  },
+  "status": "MISSING",
+  "title": "asset estate"
+ },
+ {
+  "detail": "present: none",
+  "group": "2 Newest product packages",
+  "id": "2.10",
+  "satisfiedBy": {
+   "systemsAll": [
+    "CYBERKIDZ",
+    "HEALTHKIDZ"
+   ]
+  },
+  "status": "MISSING",
+  "title": "newest CyberKidz / HealthKidz superseding the archive"
+ },
+ {
+  "detail": "not supplied",
+  "group": "3 Governance / authority",
+  "id": "3.1",
+  "satisfiedBy": {
+   "class": "WORK_BIBLE"
+  },
+  "status": "MISSING",
+  "title": "Work Bible"
+ },
+ {
+  "detail": "wording registered in the ruling register; no document file supplied",
+  "group": "3 Governance / authority",
+  "id": "3.2",
+  "satisfiedBy": {
+   "rulingsRegistered": true
+  },
+  "status": "REGISTERED_FROM_CHAT",
+  "title": "Founder rulings"
+ },
+ {
+  "detail": "wording registered in the ruling register; no document file supplied",
+  "group": "3 Governance / authority",
+  "id": "3.3",
+  "satisfiedBy": {
+   "rulingsRegistered": true
+  },
+  "status": "REGISTERED_FROM_CHAT",
+  "title": "Track-1 directive"
+ },
+ {
+  "detail": "not supplied",
+  "group": "3 Governance / authority",
+  "id": "3.4",
+  "satisfiedBy": {
+   "class": "TRACK2_DIRECTIVE"
+  },
+  "status": "MISSING",
+  "title": "Track-2 directive"
+ },
+ {
+  "detail": "not supplied",
+  "group": "3 Governance / authority",
+  "id": "3.5",
+  "satisfiedBy": {
+   "class": "DECISION_REGISTER"
+  },
+  "status": "MISSING",
+  "title": "current decision register"
+ },
+ {
+  "detail": "not supplied",
+  "group": "3 Governance / authority",
+  "id": "3.6",
+  "satisfiedBy": {
+   "class": "TRANSFER_BRIEF"
+  },
+  "status": "MISSING",
+  "title": "transfer briefs"
+ },
+ {
+  "detail": "pending: ['mind-v31-closure-candidate-2']",
+  "group": "4 Checksums beside every large package",
+  "id": "4.1",
+  "satisfiedBy": {
+   "noUnanchoredBundles": true
+  },
+  "status": "MISSING",
+  "title": "checksum files for every package lacking one"
+ },
+ {
+  "detail": "classified TRACK2_REFERENCE",
+  "group": "5 Track-2 package",
+  "id": "5.1",
+  "satisfiedBy": {
+   "class": "TRACK2_REFERENCE"
+  },
+  "status": "PRESENT",
+  "title": "Track-2 package (TRACK-2 / EXTERNAL FEDERATION CORE)"
+ }
+]

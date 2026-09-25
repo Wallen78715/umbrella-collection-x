@@ -17,7 +17,15 @@ import zipfile
 
 STAGES = ("RECEIVED", "HASH_VERIFIED", "STRUCTURE_VERIFIED", "IDENTITY_VERIFIED", "CLASSIFIED", "REGISTERED",
           "ELIGIBLE_FOR_ONBOARDING")
-MAX_DEPTH = 3
+MAX_DEPTH = 6                      # archive -> product zip -> handoff zip -> source zip -> bundle, with room to spare
+MAX_MEMBERS = 50000                 # archive-bomb limits: refused, never silently truncated
+MAX_MEMBER_BYTES = 4 << 30
+MAX_ARCHIVE_BYTES = 32 << 30
+MAX_RATIO = 250                     # declared uncompressed / compressed, for members over 64 MiB
+DOC_EXT = (".md", ".txt", ".pdf", ".docx", ".doc", ".rtf", ".html", ".htm", ".json", ".csv", ".xlsx", ".pptx", ".yaml",
+           ".yml", ".toml")
+MEDIA_EXT = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".mp4", ".mov", ".wav", ".mp3", ".fbx", ".glb", ".gltf",
+             ".blend", ".psd", ".tif", ".tiff", ".exr", ".obj", ".usdz")
 SIDECAR = re.compile(r"^([0-9a-f]{64})\s+\*?(.+?)\s*$")
 
 
@@ -123,46 +131,83 @@ def inspect_zip(path, workdir, depth=0):
         rec["structureError"] = "not a zip: %s" % e
         return rec
     with zf:
-        bad = zf.testzip()
-        if bad:
-            rec["structureError"] = "CRC failure in member %s" % bad
+        infos = [i for i in zf.infolist() if not i.is_dir()]
+        if len(infos) > MAX_MEMBERS:
+            rec["structureError"] = "archive has %d members (limit %d): refused" % (len(infos), MAX_MEMBERS)
+            return rec
+        if sum(i.file_size for i in infos) > MAX_ARCHIVE_BYTES:
+            rec["structureError"] = "declared uncompressed size exceeds %d bytes: refused" % MAX_ARCHIVE_BYTES
             return rec
         payload = {}
-        for info in zf.infolist():
-            if info.is_dir():
-                continue
+        for info in infos:
             if unsafe_member(info.filename):
                 rec["unsafeMembers"].append(info.filename)
                 continue
-            data = zf.read(info)
-            digest = hashlib.sha256(data).hexdigest()
-            rec["entries"].append({"name": info.filename, "size": len(data), "sha256": digest})
-            payload[info.filename] = (data, digest)
+            if info.file_size > MAX_MEMBER_BYTES or (info.file_size > (64 << 20) and info.compress_size and
+                                                     info.file_size / info.compress_size > MAX_RATIO):
+                rec["structureError"] = "member %s exceeds size/ratio limits: refused" % info.filename
+                return rec
+            keep = info.filename.endswith((".zip", ".bundle", ".sha256"))
+            h, n = hashlib.sha256(), 0
+            tmp = os.path.join(workdir, "m-%d-%d" % (depth, len(payload))) if keep else None
+            try:
+                with zf.open(info) as src:
+                    out = open(tmp, "wb") if keep else None
+                    try:
+                        for chunk in iter(lambda: src.read(1 << 20), b""):
+                            n += len(chunk)
+                            if n > info.file_size or n > MAX_MEMBER_BYTES:
+                                raise IntakeError("member %s larger than declared" % info.filename)
+                            h.update(chunk)
+                            if out:
+                                out.write(chunk)
+                    finally:
+                        if out:
+                            out.close()
+            except (zipfile.BadZipFile, IntakeError, OSError, EOFError) as e:
+                rec["structureError"] = "member %s unreadable: %s" % (info.filename, str(e)[:120])
+                return rec
+            digest = h.hexdigest()
+            low = info.filename.lower()
+            kind = ("ARCHIVE" if low.endswith(".zip") else "GIT_BUNDLE" if low.endswith(".bundle") else
+                    "CHECKSUM" if low.endswith(".sha256") else "DOCUMENT" if low.endswith(DOC_EXT) else
+                    "MEDIA" if low.endswith(MEDIA_EXT) else "OTHER")
+            rec["entries"].append({"name": info.filename, "size": n, "sha256": digest, "kind": kind})
+            if keep:
+                final = os.path.join(workdir, digest + os.path.splitext(info.filename)[1])
+                os.replace(tmp, final)
+                payload[info.filename] = (final, digest)
+            else:
+                payload[info.filename] = (None, digest)
     by_base = {}
     for name, (_, digest) in payload.items():
         by_base.setdefault(os.path.basename(name), []).append((name, digest))
-    for name, (data, _) in payload.items():
+    for name, (path_, _) in payload.items():
         if not name.endswith(".sha256"):
             continue
-        for line in data.decode("utf-8", "replace").splitlines():
+        with open(path_, encoding="utf-8", errors="replace") as f:
+            lines = f.read().splitlines()
+        for line in lines:
             m = SIDECAR.match(line.strip())
             if not m:
                 continue
             claimed, target = m.group(1), os.path.basename(m.group(2))
             matches = by_base.get(target, [])
+            # the sidecar NAMES its target, but it is satisfied by CONTENT: any member with the claimed bytes counts
+            by_content = [d for _, d in payload.values() if d == claimed]
             rec["sidecars"].append({"sidecar": name, "target": target, "claimed": claimed,
-                                    "present": bool(matches),
-                                    "ok": bool(matches) and all(d == claimed for _, d in matches)})
+                                    "present": bool(matches) or bool(by_content),
+                                    "ok": bool(by_content)})
     if rec["unsafeMembers"]:
         rec["structureError"] = "unsafe member paths refused: %s" % rec["unsafeMembers"][:5]
-    for name, (data, digest) in payload.items():
+    for name, (path_, digest) in payload.items():
         if name.endswith(".zip") or name.endswith(".bundle"):
-            tmp = os.path.join(workdir, digest + os.path.splitext(name)[1])
-            with open(tmp, "wb") as f:
-                f.write(data)
-            rec["nested"][name] = (inspect_zip(tmp, workdir, depth + 1) if name.endswith(".zip")
-                                   else inspect_bundle(tmp, workdir))
-            rec["nested"][name]["_path"] = tmp
+            rec["nested"][name] = (inspect_zip(path_, workdir, depth + 1) if name.endswith(".zip")
+                                   else inspect_bundle(path_, workdir))
+            rec["nested"][name]["_path"] = path_
+            rec["nested"][name]["sha256"] = digest
+    rec["documents"] = sorted((e for e in rec["entries"] if e["kind"] in ("DOCUMENT", "MEDIA", "OTHER")),
+                              key=lambda e: e["name"])
     return rec
 
 
@@ -194,19 +239,17 @@ def _hash_stage(rec, anchors):
                 problems.append("sidecar %s names %s which is not in the archive" % (sc["sidecar"], sc["target"]))
             elif not sc["ok"]:
                 problems.append("CHECKSUM MISMATCH: %s (claimed %s)" % (sc["target"], sc["claimed"][:16]))
+    good_claims = {sc["claimed"] for _, p in walk_payloads(rec) for sc in p.get("sidecars", []) if sc["ok"]}
     for loc, r in walk_payloads(rec):
         if r.get("kind") != "GIT_BUNDLE":
             continue
-        base = os.path.basename(loc)
-        parent_sidecars = [s for _, p in walk_payloads(rec) for s in p.get("sidecars", []) if s["target"] == base]
-        anchored = any(s["ok"] for s in parent_sidecars)
-        exp = anchors.get(base) or anchors.get(r["sha256"])
-        if exp is not None:
-            if exp != r["sha256"]:
-                problems.append("CHECKSUM MISMATCH: %s is %s, expected %s" % (base, r["sha256"][:16], exp[:16]))
-            anchored = True
+        anchored = r["sha256"] in good_claims                  # anchored by BYTES: a verified claim of exactly this hash
+        exp = anchors.get(r["sha256"])
+        if exp is not None and exp != r["sha256"]:
+            problems.append("CHECKSUM MISMATCH: bundle %s expected %s" % (r["sha256"][:16], exp[:16]))
+        anchored = anchored or exp == r["sha256"]
         if not anchored:
-            unanchored.append(base or "(top-level bundle)")
+            unanchored.append(r["sha256"][:16])
     return problems, unanchored
 
 
@@ -216,7 +259,7 @@ def _identity_stage(rec, expectations):
     if rec.get("kind") == "GIT_BUNDLE":
         bundles[""] = rec
     for exp in expectations:
-        pool = [bundles[exp["bundle"]]] if exp.get("bundle") in bundles else list(bundles.values())
+        pool = list(bundles.values())          # claims are checked against every bundle's CONTENT, never scoped by name
         found = None
         for b in pool:
             if exp.get("tag") and exp["tag"] in b.get("tags", {}):
@@ -340,3 +383,36 @@ def match_anchors(anchor_files, upload_shas):
             out.append(dict(c, anchorFile=af["file"], anchorFileSha256=af["sha256"], matchedUploads=hits,
                             nameMatches=c["name"] in hits))
     return out, [x for x in out if not x["matchedUploads"]]
+
+
+def collapse_duplicates(records):
+    """FR-T1-020: duplicates collapse by CONTENT HASH, not name. records: {name: intake record}.
+
+    IDENTICAL  same bytes as another upload (one canonical per group; the choice among identical bytes is arbitrary
+               but deterministic, and nothing about trust depends on it)
+    WRAPPER    an archive whose only non-checksum payload is another upload's exact bytes
+    CONTAINS   an archive that holds another upload plus more content: NOT a duplicate (recorded as lineage)
+    """
+    by_sha = {}
+    for n in sorted(records):
+        by_sha.setdefault(records[n]["sha256"], []).append(n)
+    canon = {n: names[0] for names in by_sha.values() for n in names}
+    out = {}
+    for names in by_sha.values():
+        for n in names[1:]:
+            out[n] = {"class": "DUPLICATE", "relation": "IDENTICAL", "canonical": names[0],
+                      "canonicalSha256": records[n]["sha256"]}
+    for n in sorted(records):
+        if n in out:
+            continue
+        top = [e for e in records[n].get("inspection", {}).get("entries", []) if e.get("kind") != "CHECKSUM"]
+        hits = [e for e in top if e["sha256"] in by_sha and e["sha256"] != records[n]["sha256"]]
+        if hits and len(top) == len(hits) and len({e["sha256"] for e in hits}) == 1:
+            target = canon[by_sha[hits[0]["sha256"]][0]]
+            out[n] = {"class": "DUPLICATE", "relation": "WRAPPER", "canonical": target,
+                      "canonicalSha256": hits[0]["sha256"]}
+            for m in by_sha[records[n]["sha256"]][1:]:
+                out[m] = dict(out[n])
+        elif hits:
+            out[n] = {"relation": "CONTAINS", "contains": sorted({canon[by_sha[e["sha256"]][0]] for e in hits})}
+    return out

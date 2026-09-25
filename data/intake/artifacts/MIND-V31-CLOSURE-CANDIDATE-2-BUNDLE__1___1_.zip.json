@@ -18,8 +18,10 @@
   }
  ],
  "inspection": {
+  "documents": [],
   "entries": [
    {
+    "kind": "GIT_BUNDLE",
     "name": "MIND-V31-CLOSURE-CANDIDATE-2.bundle",
     "sha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
     "size": 2767742
@@ -938,7 +940,7 @@
   "unsafeMembers": []
  },
  "notes": [
-  "hash recorded but UNANCHORED (no independent checksum): ['MIND-V31-CLOSURE-CANDIDATE-2.bundle']"
+  "hash recorded but UNANCHORED (no independent checksum): ['6f1a075321658ad1']"
  ],
  "problems": [],
  "sha256": "d93ca9b9d06ccbffb93f4beb745df87aae028693ef17ec3c229a49e367a25d59",

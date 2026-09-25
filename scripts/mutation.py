@@ -123,6 +123,16 @@ MUTANTS = [
      '    return (c["reproduced"] == "GREEN"', "tests.test_gates", "checksum-pending candidate admitted (FR-T1-014)"),
     ("M53", "empire/edgegate.py", "        elif known.get(\"admitted\") is None:\n            reasons.append(\"REQUESTER_NOT_ADMITTED\")\n",
      "", "tests.test_gates", "unadmitted system acts in the Empire"),
+    ("M54", "empire/intake.py", "if hits and len(top) == len(hits) and len({e[\"sha256\"] for e in hits}) == 1:",
+     "if hits:", "tests.test_intake", "an estate that CONTAINS a package collapsed as its duplicate"),
+    ("M55", "empire/intake.py", '        exp = anchors.get(r["sha256"])', '        exp = anchors.get(r["sha256"]) or (r["sha256"] if anchors else None)',
+     "tests.test_intake", "a checksum keyed by NAME anchors bytes (FR-T1-020)"),
+    ("M56", "empire/census.py", '    depth = {c["commit"]: sum(1 for o in cands if (o["commit"], c["commit"]) in anc) for c in cands}',
+     '    depth = {c["commit"]: 0 for c in cands}', "tests.test_census", "labels, not lineage, decide which candidate is newest"),
+    ("M57", "empire/fabric.py", '            status, detail = "REGISTERED_FROM_CHAT", ', '            status, detail = "PRESENT", ',
+     "tests.test_state", "prose-only governance counted as a present file"),
+    ("M58", "empire/intake.py", "        if len(infos) > MAX_MEMBERS:", "        if False:",
+     "tests.test_intake", "archive-bomb member limit ignored"),
 ]
 
 

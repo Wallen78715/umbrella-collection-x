@@ -30,18 +30,29 @@
   }
  ],
  "inspection": {
+  "documents": [
+   {
+    "kind": "DOCUMENT",
+    "name": "UMBRELLA-BUNDLE/RESTORE.txt",
+    "sha256": "6f5b95905cc6dc7938ba52e391b4b065a93e0ade4454f795d7e690fd3e8bf8ce",
+    "size": 864
+   }
+  ],
   "entries": [
    {
+    "kind": "DOCUMENT",
     "name": "UMBRELLA-BUNDLE/RESTORE.txt",
     "sha256": "6f5b95905cc6dc7938ba52e391b4b065a93e0ade4454f795d7e690fd3e8bf8ce",
     "size": 864
    },
    {
+    "kind": "CHECKSUM",
     "name": "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle.sha256",
     "sha256": "9aeb111b7e176b444160f020630ea075fae51635e37012b8b093696dada2ffbc",
     "size": 95
    },
    {
+    "kind": "GIT_BUNDLE",
     "name": "UMBRELLA-BUNDLE/umbrella-orchestrator.bundle",
     "sha256": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
     "size": 833871

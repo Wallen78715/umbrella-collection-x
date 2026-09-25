@@ -350,6 +350,14 @@
    "why": "A warning filter cannot fail a run for an exception the interpreter swallows.",
    "retry": "Done: scripts/run_tests.py hooks sys.unraisablehook and fails on any ResourceWarning; tests/test_state.py::test_state_derivation_leaves_no_file_open owns it; mutant M39 re-introduces the leak and is killed.",
    "evidenceToRetry": "n/a (repaired)"
+  },
+  {
+   "id": "FAIL-004",
+   "thought": "The intake seed could classify uploads by file name, with duplicates declared by hand.",
+   "happened": "Auditing the pipeline against ruling FR-T1-020 found four name dependencies in Track 1's own code: classification keyed by upload name, duplicates declared by name, bundles located by name, and the Track-2 lane found by name. Separately, archive members were read whole into memory with nesting capped at 3.",
+   "why": "The seed grew one upload at a time, when names happened to be stable.",
+   "retry": "Done: seed keyed by sha256; duplicates computed (IDENTICAL / WRAPPER / CONTAINS); bundles located by tag, branch or commit; anchoring by claimed bytes; streaming reader with archive-bomb limits and depth 6. The computed collapse reproduced the previous hand-declared classification exactly (7 duplicates). Mutants M54, M55, M58 guard it.",
+   "evidenceToRetry": "n/a (repaired)"
   }
  ],
  "opportunities": [

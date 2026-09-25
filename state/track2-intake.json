@@ -10,6 +10,7 @@
   "tests": "NOT_RUN: the Track-2 gate needs MIND-MASTER.bundle and the WHITEBOXX bundle (not supplied)",
   "tree": "OBSERVED (RESTORE.txt claims no tree)"
  },
+ "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
  "overlap": [
   {
    "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
@@ -62,6 +63,7 @@
   }
  ],
  "package": "UMBRELLA-BUNDLE__1_.zip",
+ "packageSha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
  "verdict": "NOT_ADOPTABLE_YET",
  "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here."
 }

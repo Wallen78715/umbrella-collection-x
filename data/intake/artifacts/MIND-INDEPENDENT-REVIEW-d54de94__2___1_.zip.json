@@ -2,15 +2,22 @@
  "artifact": "MIND-INDEPENDENT-REVIEW-d54de94__2___1_.zip",
  "classification": {
   "class": "DUPLICATE",
-  "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
-  "why": "Second and third upload of the review package: byte-identical (sha256)."
+  "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
+  "relation": "IDENTICAL",
+  "why": "content-hash collapse: IDENTICAL of fb946884690f\u2026"
+ },
+ "collapse": {
+  "canonical": "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
+  "canonicalSha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802",
+  "class": "DUPLICATE",
+  "relation": "IDENTICAL"
  },
  "duplicateCheck": {
+  "by": "sha256",
   "confirmed": true,
-  "original": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip"
+  "original": "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip"
  },
  "eligibilityBlockers": [
-  "no identity claim confirmed",
   "class DUPLICATE is preserved, not onboarded"
  ],
  "externalAnchors": [
@@ -28,55 +35,116 @@
   }
  ],
  "hashState": "VERIFIED_AGAINST_ANCHOR",
- "identityConfirmed": [],
+ "identityConfirmed": [
+  {
+   "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+   "ref": "mind-d54de94-review-candidate",
+   "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md (in the same zip)",
+   "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+  },
+  {
+   "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+   "ref": "mind-final-closure-01",
+   "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md: 'Earlier bundle (same commit, predates the tag, unchanged)'",
+   "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+  }
+ ],
  "inspection": {
-  "entries": [
+  "documents": [
    {
-    "name": "MIND-INDEPENDENT-REVIEW-d54de94.bundle",
-    "sha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
-    "size": 2587665
-   },
-   {
-    "name": "MIND-INDEPENDENT-REVIEW-d54de94_bundle.sha256",
-    "sha256": "79c6018eceacf82e595b785917ff80b72d89e160b7d9c30c29dbbb9bb8fcefd4",
-    "size": 105
-   },
-   {
-    "name": "MIND-INDEPENDENT-REVIEW-PACKAGE.md",
-    "sha256": "9061941994674c653f4db2654912fe9c6e004dd71338d558e9b105ada54ae606",
-    "size": 4430
-   },
-   {
+    "kind": "DOCUMENT",
     "name": "MIND-FINAL-CLOSURE-01-HANDOFF.md",
     "sha256": "1164ef62d95d28eff6d04960545a0e269ee303b2b679edee1c6d802a5d97a8f1",
     "size": 7705
    },
    {
-    "name": "MIND_CLOSURE_PAGE.md",
-    "sha256": "3011380f113a634de7839760ae2fac2672b62b3f21f5ab18cb7b4c91fecae8e0",
-    "size": 4342
+    "kind": "DOCUMENT",
+    "name": "MIND-INDEPENDENT-REVIEW-PACKAGE.md",
+    "sha256": "9061941994674c653f4db2654912fe9c6e004dd71338d558e9b105ada54ae606",
+    "size": 4430
    },
    {
-    "name": "MIND_FINAL_CLOSURE_01_FINDING_REGISTER.md",
-    "sha256": "f77f483fa0bed64a944985fe4a396f02004bfdc0be944347a1166f5b5a4e1fe3",
-    "size": 2961
-   },
-   {
-    "name": "MIND_FINAL_CLOSURE_01_CLAIM_AND_DEPENDENCY_REGISTERS.md",
-    "sha256": "c1e39aeeb78cf12611a476c4a314504efd0b8a03a89153b5c89ae7eee1cf3174",
-    "size": 9129
-   },
-   {
+    "kind": "DOCUMENT",
     "name": "MIND_BRAIN_PASSPORT.json",
     "sha256": "3cc4fa28d7d322345d545497e13136481a2ded2ae857de505c898020671c7ebd",
     "size": 7613
    },
    {
+    "kind": "DOCUMENT",
+    "name": "MIND_CLOSURE_PAGE.md",
+    "sha256": "3011380f113a634de7839760ae2fac2672b62b3f21f5ab18cb7b4c91fecae8e0",
+    "size": 4342
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND_FINAL_CLOSURE_01_CLAIM_AND_DEPENDENCY_REGISTERS.md",
+    "sha256": "c1e39aeeb78cf12611a476c4a314504efd0b8a03a89153b5c89ae7eee1cf3174",
+    "size": 9129
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND_FINAL_CLOSURE_01_FINDING_REGISTER.md",
+    "sha256": "f77f483fa0bed64a944985fe4a396f02004bfdc0be944347a1166f5b5a4e1fe3",
+    "size": 2961
+   }
+  ],
+  "entries": [
+   {
+    "kind": "GIT_BUNDLE",
+    "name": "MIND-INDEPENDENT-REVIEW-d54de94.bundle",
+    "sha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+    "size": 2587665
+   },
+   {
+    "kind": "CHECKSUM",
+    "name": "MIND-INDEPENDENT-REVIEW-d54de94_bundle.sha256",
+    "sha256": "79c6018eceacf82e595b785917ff80b72d89e160b7d9c30c29dbbb9bb8fcefd4",
+    "size": 105
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND-INDEPENDENT-REVIEW-PACKAGE.md",
+    "sha256": "9061941994674c653f4db2654912fe9c6e004dd71338d558e9b105ada54ae606",
+    "size": 4430
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND-FINAL-CLOSURE-01-HANDOFF.md",
+    "sha256": "1164ef62d95d28eff6d04960545a0e269ee303b2b679edee1c6d802a5d97a8f1",
+    "size": 7705
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND_CLOSURE_PAGE.md",
+    "sha256": "3011380f113a634de7839760ae2fac2672b62b3f21f5ab18cb7b4c91fecae8e0",
+    "size": 4342
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND_FINAL_CLOSURE_01_FINDING_REGISTER.md",
+    "sha256": "f77f483fa0bed64a944985fe4a396f02004bfdc0be944347a1166f5b5a4e1fe3",
+    "size": 2961
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND_FINAL_CLOSURE_01_CLAIM_AND_DEPENDENCY_REGISTERS.md",
+    "sha256": "c1e39aeeb78cf12611a476c4a314504efd0b8a03a89153b5c89ae7eee1cf3174",
+    "size": 9129
+   },
+   {
+    "kind": "DOCUMENT",
+    "name": "MIND_BRAIN_PASSPORT.json",
+    "sha256": "3cc4fa28d7d322345d545497e13136481a2ded2ae857de505c898020671c7ebd",
+    "size": 7613
+   },
+   {
+    "kind": "GIT_BUNDLE",
     "name": "MIND-FINAL-CLOSURE-d54de94.bundle",
     "sha256": "4e3812e5ab152a4a471ebaf3d609d1a30cb40caa00c04b2afb91d99eb374c2d2",
     "size": 2585456
    },
    {
+    "kind": "CHECKSUM",
     "name": "MIND-FINAL-CLOSURE-d54de94_bundle.sha256",
     "sha256": "253fc1d1967f4c5bb40b440c6f3abd8644ade1c915ec1a723228382948f37371",
     "size": 100
@@ -2024,16 +2092,15 @@
   "size": 5142457,
   "unsafeMembers": []
  },
- "notes": [
-  "no identity claim to check against: identity is OBSERVED, not confirmed"
- ],
+ "notes": [],
  "problems": [],
  "sha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802",
  "stagesPassed": [
   "RECEIVED",
   "HASH_VERIFIED",
   "STRUCTURE_VERIFIED",
-  "IDENTITY_OBSERVED",
+  "IDENTITY_VERIFIED",
+  "ELIGIBLE_FOR_ONBOARDING",
   "CLASSIFIED",
   "REGISTERED"
  ],

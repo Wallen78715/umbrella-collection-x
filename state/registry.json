@@ -5,7 +5,7 @@
   "authorityCeiling": "COMMUNICATION_ONLY",
   "candidates": [
    {
-    "artifact": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "artifact": "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
     "artifactSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
     "candidateId": "captain-mind@3018537",
     "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
@@ -41,6 +41,9 @@
   "connectionState": "NOT_CONFIGURED",
   "empireParticipant": true,
   "externalBlockers": [],
+  "lineageOrder": [
+   "captain-mind@3018537"
+  ],
   "name": "Captain Commander / Captain Mind",
   "pendingSuccessor": null,
   "privacyClass": "CONVERSATION",
@@ -96,6 +99,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "CyberKidz",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -150,6 +154,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for HealthKidz has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "HealthKidz",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -204,6 +209,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for Hollywood Zero has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "Hollywood Zero",
   "pendingSuccessor": null,
   "privacyClass": "PROJECT_CONTENT",
@@ -259,6 +265,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "Lion Beat",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -314,6 +321,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for Lion Empire / HQ has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "Lion Empire / HQ",
   "pendingSuccessor": null,
   "privacyClass": "FOUNDER_PRIVATE",
@@ -369,6 +377,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for Lion Land has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "Lion Land",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -423,6 +432,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for Lion Paws has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "Lion Paws",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -489,7 +499,7 @@
     "version": "mind-v31-closure-candidate-2"
    },
    {
-    "artifact": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "artifact": "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
     "artifactSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
     "candidateId": "mind-d54de94-review-candidate",
     "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
@@ -563,6 +573,10 @@
    "An interrupted import's audit entries stay in the append-only ledger, bracketed by IMPORT_STAGED and IMPORT_ROLLED_BACK; its data is never applied (Founder decision D5)",
    "A Fountain cue in a caseless script (Arabic, Hebrew, CJK ...) needs the @ marker; unforced it is refused and recorded (Founder decision D3)",
    "The look-alike defence refuses a single-script name spelled entirely with Latin look-alike letters, even a genuine one (a Greek or Cyrillic name such as TOM written in those scripts)"
+  ],
+  "lineageOrder": [
+   "mind-v31-closure-candidate-2",
+   "mind-d54de94-review-candidate"
   ],
   "machineIdentity": "MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
   "name": "MIND",
@@ -656,6 +670,9 @@
   "externalBlockers": [
    "Umbrella's own gate cannot run: MIND-MASTER.bundle and WHITEBOXX bundle not supplied"
   ],
+  "lineageOrder": [
+   "umbrella-universal-01"
+  ],
   "name": "UMBRELLA (original builder line)",
   "pendingSuccessor": null,
   "privacyClass": "NONE",
@@ -707,6 +724,7 @@
   "externalBlockers": [
    "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
   ],
+  "lineageOrder": [],
   "name": "WHITEBOXX",
   "pendingSuccessor": null,
   "pinnedByTrack2": {

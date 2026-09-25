@@ -108,6 +108,15 @@ def detect_incidents(inp, systems, capabilities):
                                                                                      ", ".join(others)),
                     ["registry: admitted artifact is also a candidate artifact of %s" % others],
                     "tests/test_census.py::test_shared_recovery_artifact_is_an_incident", needsFounder=False)
+    # a declared 'current' label that git ancestry contradicts is prose overriding machine truth
+    pairs = {(p["ancestor"], p["descendant"]) for p in inp["facts"].get("LINEAGE", {}).get("pairs", [])}
+    for sid, s in sorted(systems.items()):
+        cur = next((c for c in s["candidates"] if c["label"] == "current"), None)
+        newer = [c["candidateId"] for c in s["candidates"] if cur and (cur["commit"], c["commit"]) in pairs]
+        if newer:
+            add("DECLARED_ORDER_CONTRADICTS_LINEAGE", [sid], "%s is labelled current but git shows %s descends from it"
+                % (cur["candidateId"], newer), ["facts/LINEAGE.json"], "tests/test_census.py::test_lineage_orders_candidates",
+                severity="HIGH")
     pin = systems.get("MIND", {}).get("pinnedByTrack2")
     cur = next((c for c in systems.get("MIND", {}).get("candidates", []) if c["label"] == "current"), None)
     if pin and cur and pin.get("commit") != cur["commit"]:
@@ -159,27 +168,52 @@ def detect_incidents(inp, systems, capabilities):
     return inc
 
 
-def missing_queue(systems):
-    q = []
-    for sid, s in systems.items():
-        if not s["candidates"]:
-            q.append({"system": sid, "needed": ("Lion Beat CANDIDATE 18 package (ruling FR-T1-012), verified mechanically "
-                                                "before its Edge Gate opens" if sid == "LION_BEAT" else
-                                                "a frozen bundle (git) or archive with a checksum sidecar and an identity claim"),
-                      "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-                      "pinnedElsewhere": s.get("pinnedByTrack2")})
-    q.append({"system": "MIND V3.1 checksum file", "needed": "the checksum file for MIND-V31-CLOSURE-CANDIDATE-2.bundle "
-              "(expected 6f1a0753…c006e); confirmed only when file and bundle match mechanically (FR-T1-014)",
-              "scaffold": "V3.1 held at CHECKSUM_PENDING_VERIFICATION"})
-    q.append({"system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25 (preferred)", "needed": "the Master Archive: one intake "
-              "for CyberKidz, HealthKidz, Lion Land, Lion Beat C18, Lion Empire, WHITEBOXX, Hollywood Zero and governance",
-              "scaffold": "archive -> index -> hash -> classification -> passport probe -> census -> gate -> cockpit"})
-    q.append({"system": "COMMANDER_VAULT", "needed": "the Commander Vault artifact (directive §061); probed Captain Mind "
-              "reports captain_vault NOT CONNECTED", "scaffold": "Captain probe law vaultNotConnected guards against a "
-              "fabricated vault"})
-    q.append({"system": "UMBRELLA_TRACK2 dependencies", "needed": "MIND-MASTER.bundle sha256 f54f6cbc…, "
-              "WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)", "scaffold": "TRACK2_INTAKE lane records the gap"})
-    return q
+def feed_queue(inp, systems):
+    """FR-T1-021 slots with a status computed from machine state only."""
+    classes = {}
+    for n, art in inp["artifacts"].items():
+        c = (art.get("classification") or {}).get("class")
+        if c and c != "DUPLICATE":
+            classes.setdefault(c, []).append(n)
+    out = []
+    for slot in load_seed(inp)["slots"]:
+        sb, status, detail = slot["satisfiedBy"], "MISSING", "not supplied"
+        if "class" in sb and classes.get(sb["class"]):
+            status, detail = "PRESENT", "classified %s" % sb["class"]
+        elif "system" in sb:
+            s = systems.get(sb["system"], {})
+            own = [c for c in s.get("candidates", []) if not sb.get("ownBundle")
+                   or c["repositoryId"] == sb["system"].lower().replace("_", "-")]
+            if own and s.get("admitted") and (not s.get("pendingSuccessor")):
+                status, detail = "PRESENT_ADMITTED", "admitted %s" % s["admittedCandidate"]
+            elif own and s.get("admitted"):
+                status, detail = "PRESENT_NEWER_PENDING", "admitted %s; newest %s pending" % (s["admittedCandidate"], s["pendingSuccessor"])
+            elif own:
+                status, detail = "PRESENT_NOT_ADMITTED", "candidate present, not admissible yet"
+            elif s.get("candidates") and sb.get("ownBundle"):
+                status, detail = "MISSING", "only available inside another system's bundle"
+        elif "systemsAll" in sb:
+            present = [x for x in sb["systemsAll"] if systems.get(x, {}).get("candidates")]
+            status = "PRESENT" if len(present) == len(sb["systemsAll"]) else "MISSING"
+            detail = "present: %s" % (present or "none")
+        elif sb.get("rulingsRegistered"):
+            status, detail = "REGISTERED_FROM_CHAT", "wording registered in the ruling register; no document file supplied"
+        elif sb.get("noUnanchoredBundles"):
+            pend = [c["candidateId"] for s in systems.values() for c in s["candidates"]
+                    if c["hashAnchor"] == "CHECKSUM_PENDING_VERIFICATION"]
+            status, detail = ("PRESENT", "every bundle anchored") if not pend else ("MISSING", "pending: %s" % pend)
+        out.append(dict(slot, status=status, detail=detail))
+    return out
+
+
+def load_seed(inp):
+    return inp.get("feedOrder") or {"slots": []}
+
+
+def missing_queue(queue):
+    """What still needs supplying, in the Founder's order."""
+    return [{"system": "%s %s" % (q["id"], q["title"]), "needed": q["detail"], "group": q["group"], "status": q["status"]}
+            for q in queue if not q["status"].startswith(("PRESENT", "REGISTERED")) or q["status"] == "PRESENT_NEWER_PENDING"]
 
 
 def timeline(inp):

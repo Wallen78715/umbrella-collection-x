@@ -1,76 +1,104 @@
 [
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
-  "pinnedElsewhere": {
-   "bundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
-   "commit": "469293d8642844288186b33772b48ec6c1871119",
-   "state": "REPORTED",
-   "tag": "whiteboxx-pre-external-01 (present in the estate bundle only; see finding F-W2)",
-   "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
-  },
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "WHITEBOXX"
+  "group": "1 Master Archive",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "1.1 LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25"
  },
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
-  "pinnedElsewhere": null,
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "CYBERKIDZ"
+  "group": "1 Master Archive",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "1.2 Master Archive checksum file"
  },
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
-  "pinnedElsewhere": null,
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "HEALTHKIDZ"
+  "group": "2 Newest product packages",
+  "needed": "admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending",
+  "status": "PRESENT_NEWER_PENDING",
+  "system": "2.1 latest MIND"
  },
  {
-  "needed": "Lion Beat CANDIDATE 18 package (ruling FR-T1-012), verified mechanically before its Edge Gate opens",
-  "pinnedElsewhere": null,
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "LION_BEAT"
+  "group": "2 Newest product packages",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "2.2 latest WHITEBOXX"
  },
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
-  "pinnedElsewhere": null,
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "LION_LAND"
+  "group": "2 Newest product packages",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "2.3 Lion Beat Candidate 18"
  },
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
-  "pinnedElsewhere": null,
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "HOLLYWOOD_ZERO"
+  "group": "2 Newest product packages",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "2.4 latest Lion Land"
  },
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
-  "pinnedElsewhere": null,
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "LION_EMPIRE_HQ"
+  "group": "2 Newest product packages",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "2.5 latest Hollywood Zero / Mega-X"
  },
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
-  "pinnedElsewhere": null,
-  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
-  "system": "LION_PAWS"
+  "group": "2 Newest product packages",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "2.6 latest Lion Empire / HQ"
  },
  {
-  "needed": "the checksum file for MIND-V31-CLOSURE-CANDIDATE-2.bundle (expected 6f1a0753…c006e); confirmed only when file and bundle match mechanically (FR-T1-014)",
-  "scaffold": "V3.1 held at CHECKSUM_PENDING_VERIFICATION",
-  "system": "MIND V3.1 checksum file"
+  "group": "2 Newest product packages",
+  "needed": "only available inside another system's bundle",
+  "status": "MISSING",
+  "system": "2.7 Captain Mind / CM-05x (real bundle)"
  },
  {
-  "needed": "the Master Archive: one intake for CyberKidz, HealthKidz, Lion Land, Lion Beat C18, Lion Empire, WHITEBOXX, Hollywood Zero and governance",
-  "scaffold": "archive -> index -> hash -> classification -> passport probe -> census -> gate -> cockpit",
-  "system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25 (preferred)"
+  "group": "2 Newest product packages",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "2.8 Commander Vault"
  },
  {
-  "needed": "the Commander Vault artifact (directive §061); probed Captain Mind reports captain_vault NOT CONNECTED",
-  "scaffold": "Captain probe law vaultNotConnected guards against a fabricated vault",
-  "system": "COMMANDER_VAULT"
+  "group": "2 Newest product packages",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "2.9 asset estate"
  },
  {
-  "needed": "MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)",
-  "scaffold": "TRACK2_INTAKE lane records the gap",
-  "system": "UMBRELLA_TRACK2 dependencies"
+  "group": "2 Newest product packages",
+  "needed": "present: none",
+  "status": "MISSING",
+  "system": "2.10 newest CyberKidz / HealthKidz superseding the archive"
+ },
+ {
+  "group": "3 Governance / authority",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "3.1 Work Bible"
+ },
+ {
+  "group": "3 Governance / authority",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "3.4 Track-2 directive"
+ },
+ {
+  "group": "3 Governance / authority",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "3.5 current decision register"
+ },
+ {
+  "group": "3 Governance / authority",
+  "needed": "not supplied",
+  "status": "MISSING",
+  "system": "3.6 transfer briefs"
+ },
+ {
+  "group": "4 Checksums beside every large package",
+  "needed": "pending: ['mind-v31-closure-candidate-2']",
+  "status": "MISSING",
+  "system": "4.1 checksum files for every package lacking one"
  }
 ]

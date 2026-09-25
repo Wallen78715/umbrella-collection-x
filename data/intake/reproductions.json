@@ -15,10 +15,10 @@
   "ran": 707,
   "ref": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
   "result": "GREEN",
-  "seconds": 12.4,
+  "seconds": 9.5,
   "sourceUnchanged": true,
   "tail": [
-   "Ran 707 tests in 12.074s",
+   "Ran 707 tests in 9.162s",
    "OK"
   ],
   "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
@@ -38,10 +38,10 @@
   "ran": 1612,
   "ref": "mind-d54de94-review-candidate",
   "result": "GREEN",
-  "seconds": 62.8,
+  "seconds": 60.2,
   "sourceUnchanged": true,
   "tail": [
-   "Ran 1612 tests in 61.318s",
+   "Ran 1612 tests in 58.941s",
    "OK"
   ],
   "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
@@ -61,10 +61,10 @@
   "ran": 1753,
   "ref": "mind-v31-closure-candidate-2",
   "result": "GREEN",
-  "seconds": 74.9,
+  "seconds": 72.4,
   "sourceUnchanged": true,
   "tail": [
-   "Ran 1753 tests in 73.275s",
+   "Ran 1753 tests in 70.825s",
    "OK"
   ],
   "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"

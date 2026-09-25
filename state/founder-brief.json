@@ -93,7 +93,7 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: Track-1 directive received (19 rulings registered)"
+    "text": "2026-09-25 — *: Track-1 directive received (21 rulings registered)"
    },
    {
     "source": "timeline",
@@ -171,62 +171,87 @@
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "WHITEBOXX: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "1.1 LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "CYBERKIDZ: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "1.2 Master Archive checksum file: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "HEALTHKIDZ: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "2.1 latest MIND: admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "LION_BEAT: Lion Beat CANDIDATE 18 package (ruling FR-T1-012), verified mechanically before its Edge Gate opens"
+    "text": "2.2 latest WHITEBOXX: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "LION_LAND: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "2.3 Lion Beat Candidate 18: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "HOLLYWOOD_ZERO: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "2.4 latest Lion Land: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "LION_EMPIRE_HQ: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "2.5 latest Hollywood Zero / Mega-X: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "LION_PAWS: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "2.6 latest Lion Empire / HQ: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "MIND V3.1 checksum file: the checksum file for MIND-V31-CLOSURE-CANDIDATE-2.bundle (expected 6f1a0753…c006e); confirmed only when file and bundle match mechanically (FR-T1-014)"
+    "text": "2.7 Captain Mind / CM-05x (real bundle): only available inside another system's bundle"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25 (preferred): the Master Archive: one intake for CyberKidz, HealthKidz, Lion Land, Lion Beat C18, Lion Empire, WHITEBOXX, Hollywood Zero and governance"
+    "text": "2.8 Commander Vault: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "COMMANDER_VAULT: the Commander Vault artifact (directive §061); probed Captain Mind reports captain_vault NOT CONNECTED"
+    "text": "2.9 asset estate: not supplied"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "UMBRELLA_TRACK2 dependencies: MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)"
+    "text": "2.10 newest CyberKidz / HealthKidz superseding the archive: present: none"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
+    "text": "3.1 Work Bible: not supplied"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
+    "text": "3.4 Track-2 directive: not supplied"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
+    "text": "3.5 current decision register: not supplied"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
+    "text": "3.6 transfer briefs: not supplied"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
+    "text": "4.1 checksum files for every package lacking one: pending: ['mind-v31-closure-candidate-2']"
    }
   ],
   "WHAT NEEDS MONEY?": [
@@ -336,7 +361,7 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "609dd07d1209452b1195c5c8d3397c71af52299d9d668a940a4ca1311ae69170",
+  "evidenceDigest": "3d4f92baebd4fd5e1cc51ccf2e16b70cf4f12b3135ab37e466a32e6e623e567c",
   "kind": "OFFLINE_SNAPSHOT",
   "latestEvent": "2026-09-25T02:05:28+00:00",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."

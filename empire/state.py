@@ -11,7 +11,7 @@ import json
 
 from .census import load_inputs, build_registry, build_capabilities, truth_table
 from .edgegate import build_gate
-from .fabric import build_graph, detect_incidents, missing_queue, timeline, mermaid
+from .fabric import build_graph, detect_incidents, missing_queue, feed_queue, timeline, mermaid
 
 # Where Track 1 and Track 2 overlap by function. Neither side's version wins by volume (§064, §104): each pair is
 # compared on evidence at convergence; until then both are preserved.
@@ -29,7 +29,9 @@ OVERLAP = {
 def track2_lane(inp, systems):
     """§062: verify a Track-2 package; never trust it for coming from our own team."""
     u = systems.get("UMBRELLA_TRACK2", {})
-    art = inp["artifacts"].get("UMBRELLA-BUNDLE__1_.zip", {})
+    # found by CLASSIFICATION (which was keyed by content hash), never by upload name (FR-T1-020)
+    name, art = next(((n, a) for n, a in sorted(inp["artifacts"].items())
+                      if (a.get("classification") or {}).get("class") == "TRACK2_REFERENCE"), (None, {}))
     f = inp["facts"].get("UMBRELLA@universal-01", {})
     checks = {
         "packageSha256": "VERIFIED" if art.get("hashState") == "VERIFIED_AGAINST_ANCHOR" else "NOT_VERIFIED",
@@ -46,7 +48,8 @@ def track2_lane(inp, systems):
     overlap = [{"function": k, "track2": t2, "track1": t1, "track2Present": t2 in present,
                 "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01"}
                for k, (t2, t1) in OVERLAP.items()]
-    return {"package": "UMBRELLA-BUNDLE__1_.zip", "candidate": u.get("candidates", [{}])[0].get("candidateId"),
+    return {"package": name, "packageSha256": art.get("sha256"), "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
+            "candidate": u.get("candidates", [{}])[0].get("candidateId"),
             "checks": checks, "verdict": "NOT_ADOPTABLE_YET",
             "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here.",
             "overlap": overlap}
@@ -60,6 +63,7 @@ def build_state(root=None):
     graph = build_graph(systems, caps, gates)
     incidents = detect_incidents(inp, systems, caps)
     tl = timeline(inp)
+    fq = feed_queue(inp, systems)
     evidence_digest = hashlib.sha256(json.dumps([inp["index"], inp["repro"], sorted(inp["facts"])], sort_keys=True)
                                      .encode()).hexdigest()
     return {
@@ -67,7 +71,7 @@ def build_state(root=None):
                      "evidenceDigest": evidence_digest,
                      "notice": "A record of what Track 1 verified. It says nothing about what is live right now."},
         "systems": systems, "capabilities": caps, "gates": gates, "graph": graph, "mermaid": mermaid(graph, systems),
-        "truthTable": truth_table(inp, systems), "incidents": incidents, "missingQueue": missing_queue(systems),
+        "truthTable": truth_table(inp, systems), "incidents": incidents, "feedQueue": fq, "missingQueue": missing_queue(fq),
         "timeline": tl, "rulings": inp["rulings"]["rulings"], "decisions": inp["decisions"]["decisions"],
         "track2Intake": track2_lane(inp, systems), "lab": inp["lab"],
         "intake": inp["index"], "reproductions": {k: {x: v.get(x) for x in ("result", "ran", "commit", "tree", "seconds",

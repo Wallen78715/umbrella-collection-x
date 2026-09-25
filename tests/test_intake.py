@@ -3,7 +3,7 @@ import shutil
 import tempfile
 import unittest
 
-from empire.intake import run_intake, confirm_duplicate, inspect_zip, unsafe_member
+from empire.intake import run_intake, confirm_duplicate, inspect_zip, unsafe_member, collapse_duplicates
 from tests.helpers import make_repo, make_bundle, make_zip, sha
 
 
@@ -44,12 +44,12 @@ class IntakeTests(unittest.TestCase):
 
     def test_external_anchor_counts_and_must_match(self):
         z = make_zip(os.path.join(self.d, "u.zip"), {"x.bundle": self.bundle})
-        ok = run_intake(z, self.d, anchors={"x.bundle": sha(self.bundle)}, expectations=self.exp,
+        ok = run_intake(z, self.d, anchors={sha(self.bundle): sha(self.bundle)}, expectations=self.exp,
                         classification=self.cls, register=True)
         self.assertIsNone(ok["stoppedAt"])
-        bad = run_intake(z, self.d, anchors={"x.bundle": "f" * 64}, expectations=self.exp, classification=self.cls,
-                         register=True)
-        self.assertEqual(bad["stoppedAt"], "HASH_VERIFIED")
+        by_name = run_intake(z, self.d, anchors={"x.bundle": sha(self.bundle)}, expectations=self.exp,
+                             classification=self.cls, register=True)
+        self.assertEqual(by_name["hashState"], "RECORDED_UNANCHORED")       # a NAME anchors nothing (FR-T1-020)
 
     def test_identity_claim_mismatch_stops(self):
         wrong = [dict(self.exp[0], tree="a" * 40)]
@@ -115,6 +115,40 @@ class IntakeTests(unittest.TestCase):
         self.assertFalse(out[0]["nameMatches"])
         self.assertEqual([u["name"] for u in unmatched], ["ghost.zip"])
 
+    def test_renamed_bundle_is_still_anchored_by_its_bytes(self):
+        renamed = os.path.join(self.d, "renamed (1).bundle")
+        shutil.copy(self.bundle, renamed)
+        side = ("%s  x.bundle\n" % sha(self.bundle)).encode()        # the sidecar names the ORIGINAL file name
+        z = make_zip(os.path.join(self.d, "r.zip"), {"renamed (1).bundle": renamed, "x.bundle.sha256": side})
+        r = run_intake(z, self.d, expectations=self.exp, classification=self.cls, register=True)
+        self.assertEqual(r["hashState"], "VERIFIED_AGAINST_ANCHOR")
+
+    def test_documents_and_media_are_indexed_not_trusted(self):
+        z = self.pkg(extra={"docs/WORK-BIBLE.md": b"# rules", "art/captain.png": b"\x89PNG", "misc.bin": b"x"})
+        r = run_intake(z, self.d, expectations=self.exp, classification=self.cls, register=True)
+        kinds = {d["name"]: d["kind"] for d in r["inspection"]["documents"]}
+        self.assertEqual(kinds, {"docs/WORK-BIBLE.md": "DOCUMENT", "art/captain.png": "MEDIA", "misc.bin": "OTHER"})
+
+    def test_archive_bomb_limits_refuse(self):
+        import empire.intake as I
+        old = I.MAX_MEMBERS
+        try:
+            I.MAX_MEMBERS = 1
+            z = self.pkg()
+            r = run_intake(z, self.d, classification=self.cls, register=True)
+            self.assertEqual(r["stoppedAt"], "STRUCTURE_VERIFIED")
+            self.assertIn("members", r["problems"][0])
+        finally:
+            I.MAX_MEMBERS = old
+
+    def test_deep_nesting_is_followed(self):
+        inner = self.pkg()
+        for i in range(4):
+            inner = make_zip(os.path.join(self.d, "n%d.zip" % i), {"level%d.zip" % i: inner})
+        r = run_intake(inner, self.d, expectations=self.exp, classification=self.cls, register=True)
+        self.assertEqual(r["hashState"], "VERIFIED_AGAINST_ANCHOR")
+        self.assertEqual(r["identityConfirmed"][0]["commit"], self.ids["commit"])
+
     def test_mirror_restores_every_ref(self):
         r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)
         b = r["inspection"]["nested"]["x.bundle"]
@@ -125,3 +159,40 @@ class IntakeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CollapseTests(unittest.TestCase):
+    """FR-T1-020: duplicates collapse by content hash, not by name."""
+
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        make_repo(os.path.join(self.d, "r"), tag="t")
+        self.b = make_bundle(os.path.join(self.d, "r"), os.path.join(self.d, "x.bundle"))
+
+    def tearDown(self):
+        shutil.rmtree(self.d, ignore_errors=True)
+
+    def rec(self, path):
+        return run_intake(path, self.d)
+
+    def test_identical_wrapper_contains(self):
+        pkg = make_zip(os.path.join(self.d, "pkg.zip"), {"x.bundle": self.b})
+        same = os.path.join(self.d, "pkg (1).zip")
+        shutil.copy(pkg, same)
+        wrap = make_zip(os.path.join(self.d, "files.zip"), {"pkg.zip": pkg, "pkg.zip.sha256": ("%s  pkg.zip\n" % sha(pkg)).encode()})
+        more = make_zip(os.path.join(self.d, "estate.zip"), {"pkg.zip": pkg, "notes.md": b"# more"})
+        other = make_zip(os.path.join(self.d, "other.zip"), {"y.txt": b"unrelated"})
+        recs = {os.path.basename(p): self.rec(p) for p in (pkg, same, wrap, more, other)}
+        out = collapse_duplicates(recs)
+        self.assertEqual(out["pkg.zip"], {"class": "DUPLICATE", "relation": "IDENTICAL", "canonical": "pkg (1).zip",
+                                          "canonicalSha256": sha(pkg)})
+        self.assertEqual((out["files.zip"]["relation"], out["files.zip"]["canonical"]), ("WRAPPER", "pkg (1).zip"))
+        self.assertEqual(out["estate.zip"], {"relation": "CONTAINS", "contains": ["pkg (1).zip"]})
+        self.assertNotIn("other.zip", out)
+        self.assertNotIn("pkg (1).zip", out)
+
+    def test_same_name_different_bytes_is_not_a_duplicate(self):
+        a = make_zip(os.path.join(self.d, "a", "same.zip") if os.makedirs(os.path.join(self.d, "a")) is None else "", {"f": b"1"})
+        b = make_zip(os.path.join(self.d, "b.zip"), {"f": b"2"})
+        out = collapse_duplicates({"same.zip": self.rec(a), "same (1).zip": self.rec(b)})
+        self.assertEqual(out, {})

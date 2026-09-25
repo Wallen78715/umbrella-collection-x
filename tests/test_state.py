@@ -54,6 +54,25 @@ class Track2LaneTests(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(ROOT, o["track1"])), o)
 
 
+class FeedQueueTests(unittest.TestCase):
+    Q = {q["id"]: q for q in S["feedQueue"]}
+
+    def test_founder_order_is_kept(self):
+        self.assertEqual([q["id"] for q in S["feedQueue"]][:3], ["1.1", "1.2", "2.1"])
+        self.assertTrue(S["missingQueue"][0]["system"].startswith("1.1 LION-BRAND-STUDIOS-MASTER-ARCHIVE"))
+
+    def test_statuses_come_from_machine_state(self):
+        q = self.Q
+        self.assertEqual(q["1.1"]["status"], "MISSING")
+        self.assertEqual(q["2.1"]["status"], "PRESENT_NEWER_PENDING")
+        self.assertEqual(q["2.7"]["status"], "MISSING")                  # Captain only inside MIND's bundle
+        self.assertEqual(q["4.1"]["status"], "MISSING")                  # V3.1 checksum still pending
+        self.assertEqual(q["5.1"]["status"], "PRESENT")
+
+    def test_prose_registered_is_not_present(self):
+        for sid in ("3.2", "3.3"):
+            self.assertEqual(self.Q[sid]["status"], "REGISTERED_FROM_CHAT")
+
 class DerivationTests(unittest.TestCase):
     def test_derivation_is_deterministic(self):
         self.assertEqual(json.dumps(build_state(), sort_keys=True), json.dumps(S, sort_keys=True))

@@ -18,7 +18,8 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from empire.intake import run_intake, strip_paths, walk_payloads, git, confirm_duplicate, read_anchor_file, match_anchors  # noqa: E402
+from empire.intake import (run_intake, strip_paths, walk_payloads, git, read_anchor_file, match_anchors,  # noqa: E402
+                           collapse_duplicates, sha256_file)
 from empire.reproduce import reproduce  # noqa: E402
 
 OUT = os.path.join(ROOT, "data", "intake")
@@ -31,11 +32,34 @@ def dump(path, obj):
         f.write("\n")
 
 
-def find_bundle(records, name):
-    for rec in records.values():
-        for loc, r in walk_payloads(rec["_raw"]):
-            if os.path.basename(loc) == name and r.get("kind") == "GIT_BUNDLE":
-                return r["_path"], r
+def _bundles(records):
+    """Every git bundle in the intake, canonical (non-duplicate) and anchored copies first. Order is by trust, and
+    bytes decide identity: two copies with equal sha256 are the same bundle whatever they are called."""
+    seen, out = set(), []
+    for n in sorted(records, key=lambda n: ((records[n].get("classification") or {}).get("class") == "DUPLICATE", n)):
+        rec = records[n]
+        for _, r in walk_payloads(rec["_raw"]):
+            if r.get("kind") == "GIT_BUNDLE" and r["sha256"] not in seen:
+                seen.add(r["sha256"])
+                out.append((rec.get("hashState") == "VERIFIED_AGAINST_ANCHOR", r))
+    return [r for _, r in sorted(out, key=lambda t: not t[0])]
+
+
+def find_bundle(records, ref=None, commit=None, workdir=None):
+    """Locate a bundle by what it CONTAINS: a tag or branch name inside git, or a commit object."""
+    for r in _bundles(records):
+        if ref and (ref in r.get("tags", {}) or ("heads/" + ref) in r.get("branches", {})):
+            return r["_path"], r
+    if commit:
+        for r in _bundles(records):
+            m = tempfile.mkdtemp(prefix="has-", dir=workdir)
+            try:
+                git("clone", "-q", "--mirror", r["_path"], m)
+                if subprocess.run(["git", "cat-file", "-e", commit + "^{commit}"], cwd=m,
+                                  stderr=subprocess.DEVNULL).returncode == 0:
+                    return r["_path"], r
+            finally:
+                shutil.rmtree(m, ignore_errors=True)
     return None, None
 
 
@@ -45,12 +69,30 @@ def mirror(bundle, workdir):
     return m
 
 
+def lineage(records, commits, workdir):
+    """FR-T1-020 (lineage): record git ancestry between every pair of known candidate commits, from any bundle that
+    carries both. Newer means DESCENDANT, never 'labelled current' and never 'later file name'."""
+    pairs = {}
+    for r in _bundles(records):
+        m = mirror(r["_path"], workdir)
+        try:
+            present = [c for c in commits if subprocess.run(["git", "cat-file", "-e", c + "^{commit}"], cwd=m,
+                                                            stderr=subprocess.DEVNULL).returncode == 0]
+            for a in present:
+                for b in present:
+                    if a != b and (a, b) not in pairs and subprocess.run(
+                            ["git", "merge-base", "--is-ancestor", a, b], cwd=m).returncode == 0:
+                        pairs[(a, b)] = {"ancestor": a, "descendant": b, "provenBy": r["sha256"]}
+        finally:
+            shutil.rmtree(m, ignore_errors=True)
+    return {"pairs": [pairs[k] for k in sorted(pairs)], "commits": sorted(commits)}
+
+
 def extract_facts(records, workdir):
     facts = {}
     # ---- MIND passports at the reviewed specimen and at the current candidate (the product's own machine truth)
-    for name, ref, fid in (("MIND-INDEPENDENT-REVIEW-d54de94.bundle", "mind-d54de94-review-candidate", "MIND@d54de94"),
-                           ("MIND-V31-CLOSURE-CANDIDATE-2.bundle", "mind-v31-closure-candidate-2", "MIND@v31c2")):
-        path, rec = find_bundle(records, name)
+    for ref, fid in (("mind-d54de94-review-candidate", "MIND@d54de94"), ("mind-v31-closure-candidate-2", "MIND@v31c2")):
+        path, rec = find_bundle(records, ref=ref)
         if not path:
             facts[fid] = {"state": "ARTIFACT_MISSING"}
             continue
@@ -64,7 +106,7 @@ def extract_facts(records, workdir):
         finally:
             shutil.rmtree(m, ignore_errors=True)
     # ---- UMBRELLA (Track-2 reference): its system manifests and its portfolio registry, as REPORTED claims
-    path, rec = find_bundle(records, "umbrella-orchestrator.bundle")
+    path, rec = find_bundle(records, ref="umbrella-universal-01")
     if path:
         ref = "umbrella-universal-01"
         wt = tempfile.mkdtemp(prefix="umb-", dir=workdir)
@@ -101,7 +143,7 @@ def main():
     ap.add_argument("--reproduce", action="store_true", help="also run each MIND candidate's own battery and checks")
     a = ap.parse_args()
     with open(os.path.join(ROOT, "data", "seed", "uploads.json"), encoding="utf-8") as f:
-        seed = json.load(f)["uploads"]
+        seed = json.load(f)["artifacts"]          # keyed by sha256 of the uploaded bytes (FR-T1-020)
     workdir = tempfile.mkdtemp(prefix="track1-intake-")
     records, index = {}, {}
     try:
@@ -113,23 +155,24 @@ def main():
             if name.endswith(".sha256"):
                 anchors_found.append(read_anchor_file(path))
                 continue
-            s = seed.get(name)
+            s = seed.get(sha256_file(path))
             rec = run_intake(path, workdir, anchors=(s or {}).get("anchors"), expectations=(s or {}).get("expectations"),
                              classification=(s or {}).get("classification"), register=s is not None)
             if s is None:
-                rec["notes"].append("no seed entry: stopped before classification (unknown artifacts are never guessed)")
+                rec["notes"].append("no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)")
             rec["_raw"] = rec["inspection"]
             records[name] = rec
-        # duplicate claims are CHECKED, not believed: the original's sha must appear as a payload of the duplicate
-        for name, rec in records.items():
-            cls = rec.get("classification") or {}
-            if cls.get("class") == "DUPLICATE":
-                orig = records.get(cls["duplicateOf"])
-                rec["duplicateCheck"] = {"original": cls["duplicateOf"],
-                                         "confirmed": bool(orig) and confirm_duplicate(rec, orig["sha256"])}
-                if not rec["duplicateCheck"]["confirmed"]:
-                    rec["problems"].append("DUPLICATE claim not confirmed by hash")
-                    rec["stoppedAt"] = "CLASSIFIED"
+        # duplicates collapse by CONTENT, computed, never declared (FR-T1-020)
+        for name, rel in collapse_duplicates(records).items():
+            rec = records[name]
+            rec["collapse"] = rel
+            if rel.get("class") == "DUPLICATE":
+                rec["classification"] = {"class": "DUPLICATE", "duplicateOf": rel["canonical"], "relation": rel["relation"],
+                                         "why": "content-hash collapse: %s of %s…" % (rel["relation"], rel["canonicalSha256"][:12])}
+                rec["duplicateCheck"] = {"original": rel["canonical"], "confirmed": True, "by": "sha256"}
+                rec["stagesPassed"] = [x for x in rec["stagesPassed"] if x not in ("CLASSIFIED", "REGISTERED")] + ["CLASSIFIED", "REGISTERED"]
+                rec["problems"] = [p for p in rec["problems"] if p not in ("no classification supplied", "not registered")]
+                rec["stoppedAt"], rec["eligibilityBlockers"] = "ELIGIBLE_FOR_ONBOARDING", ["class DUPLICATE is preserved, not onboarded"]
         # standalone checksum files anchor OUTER packages; matched by content hash, never by file name
         anchor_index, unmatched = match_anchors(anchors_found, {n: r["sha256"] for n, r in records.items()})
         for x in anchor_index:
@@ -143,9 +186,8 @@ def main():
             env = {"python": platform.python_version(), "git": git("--version"), "platform": platform.platform()}
             cmd = ("sh scripts/battery.sh && python3 scripts/mind_brain_passport.py --check && "
                    "python3 scripts/mind_package_manifest.py --check")
-            for bname, ref in (("MIND-INDEPENDENT-REVIEW-d54de94.bundle", "mind-d54de94-review-candidate"),
-                               ("MIND-V31-CLOSURE-CANDIDATE-2.bundle", "mind-v31-closure-candidate-2")):
-                p, r = find_bundle(records, bname)
+            for ref in ("mind-d54de94-review-candidate", "mind-v31-closure-candidate-2"):
+                p, r = find_bundle(records, ref=ref)
                 if p:
                     t = r["tags"][ref]
                     out = reproduce(p, ref, t["commit"], t["tree"], cmd, workdir)
@@ -153,7 +195,7 @@ def main():
                     repro[ref] = out
             # Captain Mind: the Track-2 line pins it at a commit inside the MIND history. Reproduce its own battery at that
             # pin from the ANCHORED review bundle (sidecar + external checksum), never from a checksum-pending one.
-            p, r = find_bundle(records, "MIND-INDEPENDENT-REVIEW-d54de94.bundle")
+            p, r = find_bundle(records, commit="3018537ed5e2cc9ae651870de77bd1a2ae88b798", workdir=workdir)
             if p:
                 out = reproduce(p, "3018537ed5e2cc9ae651870de77bd1a2ae88b798", "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
                                 "5960465fa527f7f1c02279d3734e1982a070bd15", "python3 -m unittest discover -s tests", workdir)
@@ -162,6 +204,10 @@ def main():
                 repro["captain-mind@3018537"] = out
             dump(os.path.join(OUT, "reproductions.json"), repro)
         facts = extract_facts(records, workdir)
+        with open(os.path.join(OUT, "reproductions.json"), encoding="utf-8") as f:
+            known = {r["commit"] for r in json.load(f).values() if r.get("commit")}
+        known |= {f["provenance"]["commit"] for f in facts.values() if "commit" in (f.get("provenance") or {})}
+        facts["LINEAGE"] = lineage(records, sorted(known), workdir)
         for fid, fact in facts.items():
             dump(os.path.join(OUT, "facts", fid.replace("@", "__") + ".json"), fact)
         for name, rec in records.items():

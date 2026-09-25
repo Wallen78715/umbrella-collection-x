@@ -104,6 +104,35 @@ class CensusTests(unittest.TestCase):
         inp["probes"] = []
         self.assertEqual(build_registry(inp)["MIND"]["readiness"]["FEDERATION"], "NONE")
 
+    def test_lineage_orders_candidates(self):
+        from empire.census import by_lineage
+        m = S["systems"]["MIND"]
+        self.assertEqual(m["lineageOrder"], ["mind-v31-closure-candidate-2", "mind-d54de94-review-candidate"])
+        self.assertFalse([i for i in S["incidents"] if i["kind"] == "DECLARED_ORDER_CONTRADICTS_LINEAGE"])
+        # swap the labels: git ancestry still decides, and the contradiction would be an incident
+        cands = [dict(c, label="reviewed" if c["label"] == "current" else "current") for c in m["candidates"]]
+        pairs = [{"ancestor": "d54de9425b7334177eeb4e7c957d0c41d809db09", "descendant": "f988e749613d8e90cf939c53bf0fe830d775c777"}]
+        self.assertEqual(by_lineage(cands, pairs)[0]["candidateId"], "mind-v31-closure-candidate-2")
+
+    def test_historical_candidate_never_overrides_a_newer_admissible_one(self):
+        import copy
+        from empire.census import _admit
+        systems = copy.deepcopy(S["systems"])
+        v31 = next(c for c in systems["MIND"]["candidates"] if c["candidateId"].startswith("mind-v31"))
+        v31["hashAnchor"] = "SIDECAR_AND_EXTERNAL_VERIFIED"            # as if its checksum file had arrived
+        pairs = [{"ancestor": "d54de9425b7334177eeb4e7c957d0c41d809db09", "descendant": v31["commit"]}]
+        _admit(systems, pairs)
+        self.assertEqual((systems["MIND"]["admittedCandidate"], systems["MIND"]["pendingSuccessor"]),
+                         ("mind-v31-closure-candidate-2", None))
+
+    def test_prose_only_states_never_become_machine_truth(self):
+        machine = ("reproduced by Track", "VERIFIED probe", "passport @", "Track-1 intake")
+        for c in S["capabilities"]:
+            if c["state"] in ("IMPLEMENTED", "VERIFIED", "PARTIAL", "PROTOTYPE"):
+                self.assertTrue(any(m in ev for ev in c["evidence"] for m in machine), c["capabilityId"])
+            if all(ev.startswith(("Founder directive", "Track-2 manifest (REPORTED)")) for ev in c["evidence"]):
+                self.assertIn(c["state"], ("ARTIFACT_MISSING", "REPORTED", "UNKNOWN"), c["capabilityId"])
+
     def test_track2_reports_stay_reported(self):
         self.assertEqual(S["systems"]["WHITEBOXX"]["pinnedByTrack2"]["state"], "REPORTED")
         for c in S["capabilities"]:
