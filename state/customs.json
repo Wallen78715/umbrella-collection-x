@@ -383,16 +383,16 @@
   "nature": "ADVICE to the Founder, not an admission decision",
   "observed": [
    {
-    "battery": "NOT_RUN",
+    "battery": "GREEN (655 tests)",
     "candidate": "lion-beat-candidate-18",
     "checksum": "RECORDED_HASH_VERIFIED",
     "identity": "CONFIRMED",
     "passport": "NOT_PROBED"
    }
   ],
-  "recommendation": "HOLD_BATTERY_NOT_GREEN",
+  "recommendation": "HOLD_PASSPORT_FAILED",
   "system": "LION_BEAT",
-  "why": "own battery not reproduced green"
+  "why": "passport probe not VERIFIED"
  },
  "LION_EMPIRE_HQ": {
   "capabilityStates": {

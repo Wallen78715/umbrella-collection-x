@@ -109,7 +109,7 @@
   "source": "Track-1 intake",
   "system": "LION_BEAT",
   "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236",
-  "verificationState": "CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery NOT_RUN"
+  "verificationState": "CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery GREEN"
  },
  {
   "admittedCandidate": null,

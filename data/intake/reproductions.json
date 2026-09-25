@@ -24,6 +24,35 @@
   ],
   "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
  },
+ "lion-beat-candidate-18": {
+  "at": "2026-09-25T22:18:20Z",
+  "batteries": 124,
+  "bundleSha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724",
+  "command": "node tools/gate.js",
+  "commandSource": "Lion Beat's own docs/LION-BEAT-COMPLETE-BUILD.md ('node tools/gate.js': all batteries, independence, commercial solo/joined, dead assertions, clean tree); tools/gate.js declares docs/GATE-EVIDENCE.json as the one file it may write",
+  "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+  "declaredWrites": [
+   "docs/GATE-EVIDENCE.json"
+  ],
+  "environment": {
+   "git": "git version 2.43.0",
+   "node": "v22.22.2",
+   "platform": "Linux-6.18.44-fc-v42-x86_64-with-glibc2.39",
+   "python": "3.12.3"
+  },
+  "exitStatus": 0,
+  "failed": false,
+  "ok": true,
+  "ran": 655,
+  "ref": "lion-beat-candidate-18",
+  "result": "GREEN",
+  "seconds": 26.5,
+  "sourceUnchanged": true,
+  "system": "LION_BEAT",
+  "tail": [],
+  "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236",
+  "verdict": "GATE_GREEN"
+ },
  "mind-d54de94-review-candidate": {
   "at": "2026-09-25T20:01:12Z",
   "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",

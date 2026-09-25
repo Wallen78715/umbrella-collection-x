@@ -269,9 +269,9 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "repositoryId": "lion-beat",
-    "reproduced": "NOT_RUN",
+    "reproduced": "GREEN",
     "systemId": "LION_BEAT",
-    "testsRan": null,
+    "testsRan": 655,
     "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236",
     "version": "lion-beat-candidate-18"
    }
@@ -300,7 +300,7 @@
    "PRODUCT": "NOT_ASSESSED",
    "SAFETY": "NOT_ASSESSED",
    "SECURITY": "NOT_ASSESSED",
-   "TECHNOLOGY": "NOT_ASSESSED"
+   "TECHNOLOGY": "BUILDER_TESTED"
   },
   "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {

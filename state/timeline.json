@@ -364,5 +364,11 @@
   "event": "INTAKE_RUN",
   "system": "*",
   "what": "52 uploads, 5 checksum files, 11 duplicates collapsed by content"
+ },
+ {
+  "at": "2026-09-25T22:18:20Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "MIND",
+  "what": "lion-beat-candidate-18: GREEN (655 tests)"
  }
 ]
