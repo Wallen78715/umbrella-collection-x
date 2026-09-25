@@ -288,6 +288,18 @@
   "what": "FR-T1-036 hardening (CURRENT)"
  },
  {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-037 intake (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-038 intake (CURRENT)"
+ },
+ {
   "at": "2026-09-25T02:05:28+00:00",
   "event": "LINE_ADVANCED",
   "system": "UMBRELLA_TRACK2",

@@ -456,6 +456,31 @@
    "source": "Founder message in the build conversation, 2026-09-25",
    "wording": "Hsrden more",
    "trackOneInterpretation": "Further hardening against NEW classes of weakness: (1) product code run by probes must not inherit the builder's environment (secrets); (2) evidence and state writes must be atomic (crash safety); (3) Edge Gate invariants checked over random combinations, not only per condition."
+  },
+  {
+   "id": "FR-T1-037",
+   "section": "RECONCILE-FIRST",
+   "scope": "intake",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "date": "2026-09-25",
+   "source": "Founder message in the build conversation, 2026-09-25 (relayed guidance, adopted by the Founder)",
+   "wording": "Do not ask me for files individually until the Master Archive intake has completed. First reconcile its contents against the missing queue by content hash and machine identity. Remove every requirement already satisfied by the archive. Then return only the residual missing-artifact list."
+  },
+  {
+   "id": "FR-T1-038",
+   "section": "CHECKSUM-DISCIPLINE",
+   "scope": "intake",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "date": "2026-09-25",
+   "source": "Founder message in the build conversation, 2026-09-25 (relayed guidance, adopted by the Founder)",
+   "wording": "checksum the exact object you upload. A checksum for a ZIP does not authenticate a .bundle extracted from that ZIP unless that bundle has its own independently recorded hash. Track 1 can catalogue the relationship, but they are different byte objects.",
+   "trackOneInterpretation": "Conflicts with Track 1's R2 rule (anchoring inherited from containers). Stricter rule adopted pending Founder confirmation: a container checksum proves the container's transfer; a bundle counts as authenticated only by its OWN independently recorded hash. Container anchoring is catalogued as a relationship."
   }
  ]
 }

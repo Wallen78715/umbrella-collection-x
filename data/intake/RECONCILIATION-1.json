@@ -1,0 +1,47 @@
+{
+ "_about": "FR-T1-037: the Master Archive v2 reconciled against Track 1's missing queue by content hash and machine identity (bundle sha256, commit, tag). Authentication basis follows FR-T1-038: a bundle counts as authenticated only by its OWN independently recorded hash.",
+ "id": "RECONCILIATION-1",
+ "date": "2026-09-25",
+ "archiveSha256": "0775d87e63355d469db1fe11ce5df9f964149497f051cf20ed579bf2f4773a6e",
+ "satisfiedByArchive": [
+  {
+   "requirement": "WHITEBOXX pre-external-01 bundle",
+   "identity": "sha256 81fb7ffe...5286 = Track 2's pinned hash; commit 469293d8; tag whiteboxx-pre-external-01",
+   "authentication": "OWN HASH (independently recorded by Track 2's manifest)"
+  },
+  {
+   "requirement": "Lion Beat Candidate 18 bundle",
+   "identity": "sha256 653ed635...e724 = the C18 receipt and fingerprint; commit f8fb9f9c; tree da2a1447; tag lion-beat-candidate-18",
+   "authentication": "OWN HASH (recorded by Lion Beat's receipt)"
+  },
+  {
+   "requirement": "Lion Land 169a581",
+   "identity": "commit 169a581 in lionland.bundle",
+   "authentication": "container checksums only (catalogued)"
+  },
+  {
+   "requirement": "HealthKidz Transfer Seal R1 983dca2",
+   "identity": "commit 983dca2 in the transfer bundle",
+   "authentication": "container checksums only (catalogued)"
+  },
+  {
+   "requirement": "Master Archive + checksum",
+   "identity": "0775d87e... matches the Founder's checksum; 120/120 files match SHA256SUMS.txt",
+   "authentication": "OWN HASH"
+  }
+ ],
+ "residual": [
+  "MIND V3.1 candidate-2: the checksum of the .bundle itself from the Founder's copy (a zip checksum authenticates the zip only, FR-T1-038)",
+  "MIND-MASTER.bundle (f54f6cbc...)",
+  "Captain Mind standalone BUNDLE-captain-mind.tar.gz (00274e3b...)",
+  "BUNDLE-commander-vault.tar.gz (5bbf278a...): preservation priority",
+  "Captain_Commander_Complete_Bundle.zip (41803f39...)",
+  "Hollywood Zero Mega-X preservation package (a18eec6 / hz-mega-x-final-01)",
+  "CyberKidz frozen repository e0803da (its review sidecars name a full-repo tar absent from the zip)",
+  "complete WHITEBOXX-KOMPLETT.zip (historical records; the current bundle is present)",
+  "complete LION-BEAT-TOTAL-HANDOFF-2026-09-24.tar.gz (ALL-REFS bundle 39f70458...; C18 itself is present)",
+  "Lion Paws: no artifact anywhere; confirm whether it is a separate system",
+  "Track 2's frozen handoff in EMPIRE-PACKAGE/1 form"
+ ],
+ "notRequestedByTrack1": "HeartAid, Brightlight, CyberSenior, Watercubz, Medical Mercy, Cinematic Mind (the archive records no artefact; not in Track 1's roster)"
+}
