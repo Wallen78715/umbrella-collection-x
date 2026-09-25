@@ -257,6 +257,11 @@
     "source": "missing queue",
     "state": "OBSERVED",
     "text": "3.6 transfer briefs: not supplied"
+   },
+   {
+    "source": "asset contracts",
+    "state": "OBSERVED",
+    "text": "Captain canon assets: 0 of 7 approved (model, rig, still, animation, voice, costume, persona); no product may show Captain until persona and model are approved."
    }
   ],
   "WHAT NEEDS MONEY?": [

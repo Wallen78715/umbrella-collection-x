@@ -1,0 +1,62 @@
+{
+ "approvedLocalizedForms": 0,
+ "byClass": {
+  "CANONICAL": 0,
+  "DRAFT": 0,
+  "PRODUCTION": 0,
+  "REFERENCE": 0,
+  "SUPERSEDED": 0,
+  "UNKNOWN_PROVENANCE": 0
+ },
+ "canonNames": [
+  "Captain Commander",
+  "Captain",
+  "My Lion",
+  "Lion Beat",
+  "Lion Land",
+  "Lion Paws",
+  "Lion Empire",
+  "Hollywood Zero",
+  "CyberKidz",
+  "HealthKidz",
+  "WHITEBOXX",
+  "MIND",
+  "UMBRELLA",
+  "To York",
+  "The Last Beach",
+  "From Earth to Space"
+ ],
+ "captain": {
+  "animation": {
+   "state": "CANON_REQUIRED",
+   "why": "no approved asset"
+  },
+  "costume": {
+   "state": "CANON_REQUIRED",
+   "why": "no approved asset"
+  },
+  "model": {
+   "state": "CANON_REQUIRED",
+   "why": "no approved asset"
+  },
+  "persona": {
+   "state": "CANON_REQUIRED",
+   "why": "no approved asset"
+  },
+  "rig": {
+   "state": "CANON_REQUIRED",
+   "why": "no approved asset"
+  },
+  "still": {
+   "state": "CANON_REQUIRED",
+   "why": "no approved asset"
+  },
+  "voice": {
+   "state": "CANON_REQUIRED",
+   "why": "no approved asset"
+  }
+ },
+ "mediaFound": 0,
+ "note": "asset estate not supplied; every media file found stays UNKNOWN_PROVENANCE until a Founder decision names its bytes",
+ "rightsRecords": 0
+}

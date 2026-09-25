@@ -11,6 +11,7 @@ import json
 
 from .census import load_inputs, build_registry, build_capabilities, truth_table
 from .cost import cost_states
+from .assets import summary as asset_summary
 from .edgegate import build_gate
 from .fabric import build_graph, detect_incidents, missing_queue, feed_queue, timeline, mermaid
 
@@ -87,7 +88,7 @@ def build_state(root=None):
         "systems": systems, "capabilities": caps, "gates": gates, "graph": graph, "mermaid": mermaid(graph, systems),
         "truthTable": truth_table(inp, systems), "incidents": incidents, "feedQueue": fq, "missingQueue": missing_queue(fq),
         "timeline": tl, "rulings": inp["rulings"]["rulings"], "decisions": inp["decisions"]["decisions"],
-        "track2Intake": track2_lane(inp, systems), "lab": inp["lab"], "cost": cost_states(inp, systems),
+        "track2Intake": track2_lane(inp, systems), "lab": inp["lab"], "cost": cost_states(inp, systems), "assets": asset_summary(inp),
         "intake": inp["index"], "reproductions": {k: {x: v.get(x) for x in ("result", "ran", "commit", "tree", "seconds",
                                                                               "sourceUnchanged", "environment")}
                                                    for k, v in inp["repro"].items()},

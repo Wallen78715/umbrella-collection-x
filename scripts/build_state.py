@@ -76,7 +76,7 @@ def outputs():
         "state/portfolio-search.json": j([ask(s, q) for q in STANDARD_QUESTIONS]),
         "state/whatif.json": j({"label": "SIMULATION", "disconnect": {sid: whatif_disconnect(s, sid) for sid in s["systems"]},
                                 "upgrade": [whatif_upgrade(s, "MIND", v) for v in ("1.5.0", "2.0.0")]}),
-        "state/campaigns.json": j(run_all(s)), "state/cost.json": j(s["cost"]),
+        "state/campaigns.json": j(run_all(s)), "state/cost.json": j(s["cost"]), "state/assets.json": j(s["assets"]),
         "state/customs.json": j(all_reports(s)),
         "cockpit/index.html": render(s),
     }

@@ -148,6 +148,14 @@ MUTANTS = [
      "tests.test_state", "undated evidence given a date on the timeline (§067)"),
     ("M65", "empire/harness.py", "    return sorted(set(requested) - set(known))", "    return []",
      "tests.test_harness", "a mutation run naming unknown mutants reports success"),
+    ("M66", "empire/assets.py", '    a = approvals.get(entry["sha256"])', '    a = approvals.get(entry["sha256"]) or ({"class": "CANONICAL", "decisionId": "D-ART-1", "source": "name"} if "CANON" in entry.get("name", "") else None)',
+     "tests.test_assets", "a file name makes an asset canon (§073)"),
+    ("M67", "empire/assets.py", '    return bool(r) and r.get("status") == "CURRENT"', '    return True',
+     "tests.test_assets", "an invented or superseded decision approves an asset (§073/§074)"),
+    ("M68", "empire/assets.py", '    if record.get("createdBy") in ("AI", "MIND", "CAPTAIN_MIND", "UMBRELLA"):', "    if False:",
+     "tests.test_assets", "a machine creates a right (§075)"),
+    ("M69", "empire/assets.py", "            if n not in dst and not (form and form.lower() in dst):", "            if False:",
+     "tests.test_assets", "translation alters a canon name (§076)"),
 ]
 
 

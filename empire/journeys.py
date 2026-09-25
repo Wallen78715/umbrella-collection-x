@@ -86,6 +86,12 @@ def founder_brief(state, available=None):
         _line("An independent reviewer for any UMBRELLA candidate (builder-tested only).", "OBSERVED", "RESTORE.txt")]
     answers["WHAT NEEDS AN ASSET?"] = [_line("%s: %s" % (m["system"], m["needed"]), "OBSERVED", "missing queue")
                                        for m in state["missingQueue"]]
+    if state.get("assets"):
+        cap = state["assets"]["captain"]
+        answers["WHAT NEEDS AN ASSET?"].append(_line(
+            "Captain canon assets: %d of %d approved (model, rig, still, animation, voice, costume, persona); no product may "
+            "show Captain until persona and model are approved." % (sum(1 for v in cap.values() if v["state"] == "APPROVED"),
+                                                                      len(cap)), "OBSERVED", "asset contracts"))
     answers["WHAT NEEDS MY DECISION?"] = [_line(d["question"], "OBSERVED", d["id"]) for d in founder_decisions(state)] or [
         _line("Nothing right now: every open question has a current Founder ruling.", "OBSERVED", "ruling register")]
     ready = [(sid, d) for sid, s in state["systems"].items() for d, v in s["readiness"].items() if v == "READY"]
