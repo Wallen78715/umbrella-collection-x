@@ -108,10 +108,18 @@ class SourceGuard:
         self.root, self.require_clean, self.may_write = root, require_clean, tuple(may_write)
         self.before = self.after = None
 
+    def _declared(self, path):
+        """Exact path, a folder ending in '/', or an fnmatch pattern - each declared by the PRODUCT (its own code/docs)."""
+        import fnmatch
+        for d in self.may_write:
+            if path == d or (d.endswith("/") and path.startswith(d)) or (any(c in d for c in "*?[") and fnmatch.fnmatch(path, d)):
+                return True
+        return False
+
     def _filtered(self, snap):
         if not self.may_write:
             return snap
-        lines = [ln for ln in (snap.get("status") or "").splitlines() if ln[3:].strip() not in self.may_write]
+        lines = [ln for ln in (snap.get("status") or "").splitlines() if not self._declared(ln[3:].strip())]
         return dict(snap, status="\n".join(lines))
 
     def __enter__(self):

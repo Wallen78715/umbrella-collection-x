@@ -245,7 +245,7 @@ MUTANTS = [
     ("M108", "empire/customs.py", '        if c["hashAnchor"] not in ANCHORED:',
      '        if c["hashAnchor"] not in ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIFIED"):',
      "tests.test_customs", "customs keeps its own out-of-date list of anchor states"),
-    ("M109", "empire/lock.py", "if ln[3:].strip() not in self.may_write]", "if ln[3:].strip() in self.may_write]",
+    ("M109", "empire/lock.py", "if not self._declared(ln[3:].strip())]", "if self._declared(ln[3:].strip())]",
      "tests.test_declared_writes", "declaring one writable file lets every OTHER write through"),
     ("M110", "empire/reproduce.py", '"ok": d.get("verdict") == ok_verdict and not d.get("tests_fail"),',
      '"ok": d.get("verdict") == ok_verdict,', "tests.test_declared_writes", "a gate with failing tests counts as green"),

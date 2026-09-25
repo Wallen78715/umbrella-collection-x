@@ -39,11 +39,13 @@ def find_by_bytes(uploads, want_sha, wd):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--system", required=True)
+    ap.add_argument("--battery", default="battery", help="which declared battery of the system (e.g. masterBattery)")
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
     a = ap.parse_args()
     with open(os.path.join(ROOT, "data", "seed", "systems.json"), encoding="utf-8") as f:
         sysrec = next(s for s in json.load(f)["systems"] if s["systemId"] == a.system)
-    spec, key = sysrec["battery"], sysrec["reproductions"]["current"]
+    spec = sysrec[a.battery]
+    key = spec.get("key") or sysrec["reproductions"]["current"]
     with open(os.path.join(ROOT, "data", "intake", "facts", sysrec["facts"]["current"].replace("@", "__") + ".json"),
               encoding="utf-8") as f:
         pv = json.load(f)["provenance"]

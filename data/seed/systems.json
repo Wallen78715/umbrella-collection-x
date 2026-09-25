@@ -132,6 +132,38 @@
      "why": "HealthKidz's own portable route (START-HERE.md steps 2-3): the frozen tag's gate is bound to /home/claude; the transfer head's product files are byte-identical to the frozen tag (checked by Track 1: all four recorded product-file hashes match at both commits)"
     },
     "source": "the package's verify.sh (hash recorded in handoff-manifest.txt) reads EXPECTED_HEAD=983dca2 and runs healthkidz/recovery/verify.sh: frozen identity, product bytes, canonical artifacts, secret sweep, UI harness, prohibited-path gate; prints 'RECOVERY VERIFY OK' only when every step passed"
+   },
+   "masterBattery": {
+    "key": "healthkidz-master-983dca2",
+    "command": "python3 {EMPIRE}/empire/drivers/healthkidz_master.py",
+    "parser": [
+     "json-verdict",
+     "GATE_GREEN"
+    ],
+    "mayWrite": [
+     "healthkidz/pack1b/evidence-batteries.json",
+     "healthkidz/pack1b/evidence-oracle-timing.json",
+     "healthkidz/SBOM.json",
+     "healthkidz/pack3/evidence-performance.json",
+     "healthkidz/pack3/evidence-sensor-lifecycle.json",
+     "healthkidz/pack3/evidence-cross-modality.json",
+     "healthkidz/pack4/evidence-hk4f2-order-independence.json",
+     "healthkidz/pack4/HK-4-F3-FAILURE-MATRIX.json",
+     "healthkidz/pack4/HK-4-F3-TRACE.log",
+     "healthkidz/master/HK-MASTER-JOURNEY.json",
+     "healthkidz/master/HK-MASTER-SECRET-SWEEP.json",
+     "healthkidz/CANONICAL.json",
+     "healthkidz/pack1b/evidence/",
+     "healthkidz/master/evidence/master-gate-track1-r*"
+    ],
+    "route": {
+     "ref": "healthkidz-transfer-seal-repair",
+     "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+     "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a",
+     "why": "HealthKidz's own portable route (START-HERE.md steps 2-3): the frozen tag's gate is bound to /home/claude; the transfer head's product files are byte-identical to the frozen tag (checked by Track 1: all four recorded product-file hashes match at both commits)"
+    },
+    "driver": "Track 1's composition of HealthKidz's own documented step 4 (master gate, ten phases, three runs)",
+    "source": "START-HERE.md step 4 'HK_ROOT=$PWD python3 healthkidz/master/master_gate.py <run-id> <phase>' for the 10 phases in docs/RELEASE-VERIFY.md (new run ids; run1-run3 are historical); 'three consecutive green runs on the same HEAD constitute a candidate'; mayWrite = the gate's own RESTORE list and the folder it cleans, plus this run's own evidence files"
    }
   },
   {

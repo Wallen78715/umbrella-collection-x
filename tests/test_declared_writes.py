@@ -40,6 +40,22 @@ class DeclaredWriteTests(unittest.TestCase):
                 self.write("docs/README.md")                    # anything else still voids the run
         sh(self.r, "git", "checkout", "-q", "--", "docs/README.md")
 
+    def test_patterns_and_folders_are_declared_by_the_product_not_widened(self):
+        with SourceGuard(self.r, may_write=("docs/master-gate-t1*", "scratch/")):
+            self.write("docs/master-gate-t1-a.log")
+            os.makedirs(os.path.join(self.r, "scratch"), exist_ok=True)
+            self.write("scratch/x.json")
+        for f in ("docs/master-gate-t1-a.log",):
+            os.remove(os.path.join(self.r, f))
+        shutil.rmtree(os.path.join(self.r, "scratch"))
+        with self.assertRaises(SourceMoved):
+            with SourceGuard(self.r, may_write=("docs/master-gate-t1*", "scratch/")):
+                self.write("docs/master-gate-run1.json")                # a historical record: NOT declared
+        os.remove(os.path.join(self.r, "docs/master-gate-run1.json"))
+        with self.assertRaises(SourceMoved):
+            with SourceGuard(self.r, may_write=("scratch/",)):
+                self.write("scratchpad.txt")                             # a folder prefix is not a name prefix
+
     def test_a_commit_is_never_covered_by_a_declaration(self):
         with self.assertRaises(SourceMoved):
             with SourceGuard(self.r, require_clean=False, may_write=("docs/GATE-EVIDENCE.json",)):
