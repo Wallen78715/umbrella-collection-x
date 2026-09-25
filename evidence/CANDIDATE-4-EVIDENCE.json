@@ -1,0 +1,138 @@
+{
+ "battery": {
+  "command": "python3 scripts/battery.py --strict",
+  "derivedStateCheck": "MATCHES",
+  "result": "GREEN",
+  "sourceUnchanged": true,
+  "tests": 154,
+  "worktreeCleanAtStart": true
+ },
+ "campaigns": {
+  "degradeHeld": "11/11",
+  "directiveHostileItemsCovered": "10/10",
+  "hostileRefused": "16/16",
+  "sovereignty": {
+   "CAPTAIN_MIND": "FINDING",
+   "MIND": "HELD",
+   "UMBRELLA_TRACK2": "NOT_ADMITTED"
+  }
+ },
+ "cleanRoom": {
+  "method": "bundle --all -> fresh clone -> tested commit -> tree check -> battery --strict",
+  "result": "TRACK-1 BATTERY: GREEN"
+ },
+ "customs": {
+  "CAPTAIN_MIND": "ADMITTED_CONTRACT_ONLY",
+  "CYBERKIDZ": "AWAITING_ARTIFACT",
+  "HEALTHKIDZ": "AWAITING_ARTIFACT",
+  "HOLLYWOOD_ZERO": "AWAITING_ARTIFACT",
+  "LION_BEAT": "AWAITING_ARTIFACT",
+  "LION_EMPIRE_HQ": "AWAITING_ARTIFACT",
+  "LION_LAND": "AWAITING_ARTIFACT",
+  "LION_PAWS": "AWAITING_ARTIFACT",
+  "MIND": "ADMITTED_CONTRACT_ONLY",
+  "UMBRELLA_TRACK2": "TRACK2_LANE",
+  "WHITEBOXX": "AWAITING_ARTIFACT"
+ },
+ "environment": {
+  "git": "git version 2.43.0",
+  "python": "3.12.3"
+ },
+ "findingsDuringThisCandidate": [
+  "MIND gate had been speaking for the checksum-pending V3.1; admission rule added (anchored + green + passport), MIND admitted as d54de94, V3.1 pending successor",
+  "Captain Mind re-sourced from the anchored review bundle (same commit and tree), reproduced 707 GREEN and re-probed VERIFIED",
+  "Sovereignty incident fired in both directions; detector made asymmetric (only the resident depends)",
+  "Two mutant anchors went stale in the rewrite; the harness refused them until repointed",
+  "F1 cannot be served by MIND today: contract built and enforced, route BLOCKED_CAPABILITY_ABSENT"
+ ],
+ "independentAssurance": "NONE: builder-verified only (ruling FR-T1-016: not to be commissioned yet)",
+ "liveProbes": [
+  {
+   "at": "2026-09-25T12:57:05Z",
+   "lawsHeld": "9/9",
+   "pin": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+   "state": "VERIFIED",
+   "system": "CAPTAIN_MIND"
+  },
+  {
+   "at": "2026-09-25T12:57:04Z",
+   "lawsHeld": "10/10",
+   "pin": "mind-v31-closure-candidate-2",
+   "state": "VERIFIED",
+   "system": "MIND"
+  },
+  {
+   "at": "2026-09-25T12:57:05Z",
+   "lawsHeld": "10/10",
+   "pin": "mind-d54de94-review-candidate",
+   "state": "VERIFIED",
+   "system": "MIND"
+  }
+ ],
+ "mutation": {
+  "command": "python3 scripts/mutation.py",
+  "lines": [
+   "M01 KILLED      tests.test_journeys    relays may strengthen claims",
+   "M02 KILLED      tests.test_journeys    MIND may originate decisions",
+   "M03 KILLED      tests.test_intake      sidecar mismatch ignored",
+   "M04 KILLED      tests.test_intake      unanchored artifacts become eligible",
+   "M05 KILLED      tests.test_intake      path traversal accepted",
+   "M06 KILLED      tests.test_intake      duplicate claims believed without hash",
+   "M07 KILLED      tests.test_intake      Track-2 material onboarded as a product",
+   "M08 KILLED      tests.test_gates       spoofed or stale identity accepted",
+   "M09 KILLED      tests.test_gates       a decision for one capability authorises another",
+   "M10 KILLED      tests.test_gates       newer-minor callers accepted",
+   "M11 KILLED      tests.test_gates       MIND can be asked for evidence",
+   "M12 KILLED      tests.test_gates       child data to non-child-facing systems",
+   "M13 KILLED      tests.test_gates       Track-2 line acts inside the Empire",
+   "M14 KILLED      tests.test_gates       contract acceptance reported as delivery",
+   "M15 KILLED      tests.test_census      passing tests become launch readiness",
+   "M16 KILLED      tests.test_census      MIND claimed as a general reasoner",
+   "M17 KILLED      tests.test_census      observed identity promoted to confirmed",
+   "M18 KILLED      tests.test_journeys    brief fakes MIND synthesis",
+   "M19 KILLED      tests.test_journeys    one broken record breaks the whole brief",
+   "M20 KILLED      tests.test_journeys    Captain relays without provenance",
+   "M21 KILLED      tests.test_universe    forged progression claims accepted",
+   "M22 KILLED      tests.test_universe    replayed claims accepted",
+   "M23 KILLED      tests.test_universe    raw progress data crosses products",
+   "M24 KILLED      tests.test_universe    counterfeit Captain as My Lion",
+   "M25 KILLED      tests.test_lock        evidence credited against moving source",
+   "M26 KILLED      tests.test_lock        corrupt locks broken as stale",
+   "M27 KILLED      tests.test_lock        exit status 0 counted as green",
+   "M28 KILLED      tests.test_census      unanchored artifacts raise no incident",
+   "M29 KILLED      tests.test_query       WHITEBOXX evidence widened beyond its scope",
+   "M30 KILLED      tests.test_query       evidence accepted from a system with no artifact",
+   "M31 KILLED      tests.test_query       superseded ruling revived",
+   "M32 KILLED      tests.test_query       missing asset shown ready",
+   "M33 KILLED      tests.test_mind_live   a MIND that accepts FACT demands is verified",
+   "M34 KILLED      tests.test_mind_live   broken self-laws still VERIFIED",
+   "M35 KILLED      tests.test_mind_live   probe runs an unpinned MIND",
+   "M36 KILLED      tests.test_mind_live   incompatible MIND API verified",
+   "M37 KILLED      tests.test_query       what-if mutates the twin",
+   "M38 KILLED      tests.test_census      federation readiness without a verified probe",
+   "M39 KILLED      tests.test_state       state derivation leaks file handles (FAIL-003)",
+   "M40 KILLED      tests.test_captain_live Captain may fabricate body sensing",
+   "M41 KILLED      tests.test_captain_live hidden model brain passes",
+   "M42 KILLED      tests.test_captain_live Captain internals exported through its gate",
+   "M43 KILLED      tests.test_gates       trust without a passport probe (FR-T1-017)",
+   "M44 KILLED      tests.test_journeys    answered questions keep nagging the Founder",
+   "M45 KILLED      tests.test_journeys    harness relay passed off as Captain (FR-T1-015)",
+   "M46 KILLED      tests.test_synthesis   uncited synthesis accepted (manufactured evidence)",
+   "M47 KILLED      tests.test_synthesis   citations to sources never supplied accepted",
+   "M48 KILLED      tests.test_synthesis   conflict resolved as fact",
+   "M49 KILLED      tests.test_synthesis   source truth silently altered",
+   "M50 KILLED      tests.test_synthesis   synthesis not labelled advisory",
+   "M51 KILLED      tests.test_synthesis   synthesis claims evidence strength",
+   "M52 KILLED      tests.test_gates       checksum-pending candidate admitted (FR-T1-014)",
+   "M53 KILLED      tests.test_gates       unadmitted system acts in the Empire",
+   "MUTATION: 53/53 KILLED"
+  ],
+  "result": "53/53 KILLED"
+ },
+ "rulingsApplied": [
+  "FR-T1-011..016 (F1-F6)",
+  "FR-T1-017..019 (permanent laws)"
+ ],
+ "testedCommit": "24cd32cde28c33a8b5586fe28007b119895a431f",
+ "testedTree": "d1111b3879bb0932ba316f5d805a57eff77c688d"
+}
