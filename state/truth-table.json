@@ -39,25 +39,21 @@
  },
  {
   "admittedCandidate": null,
-  "bundle": null,
-  "commit": null,
-  "currentCandidate": "ARTIFACT_MISSING",
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
-  ],
+  "bundle": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+  "commit": "469293d8642844288186b33772b48ec6c1871119",
+  "currentCandidate": "product-01",
+  "externalBlockers": [],
   "historicalAlternatives": [
    "Track-2 pin whiteboxx-pre-external-01 (present in the estate bundle only; see finding F-W2) (REPORTED)"
   ],
-  "missingMaterial": [
-   "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
-  ],
+  "missingMaterial": [],
   "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
-  "sha256": null,
-  "source": "none",
+  "sha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+  "source": "Track-1 intake",
   "system": "WHITEBOXX",
-  "tree": null,
-  "verificationState": "ARTIFACT_MISSING"
+  "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17",
+  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN"
  },
  {
   "admittedCandidate": null,
@@ -101,23 +97,19 @@
  },
  {
   "admittedCandidate": null,
-  "bundle": null,
-  "commit": null,
-  "currentCandidate": "ARTIFACT_MISSING",
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
-  ],
+  "bundle": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+  "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+  "currentCandidate": "lion-beat-candidate-18",
+  "externalBlockers": [],
   "historicalAlternatives": [],
-  "missingMaterial": [
-   "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
-  ],
+  "missingMaterial": [],
   "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
-  "sha256": null,
-  "source": "none",
+  "sha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724",
+  "source": "Track-1 intake",
   "system": "LION_BEAT",
-  "tree": null,
-  "verificationState": "ARTIFACT_MISSING"
+  "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236",
+  "verificationState": "CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery NOT_RUN"
  },
  {
   "admittedCandidate": null,

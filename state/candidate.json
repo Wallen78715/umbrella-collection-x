@@ -121,9 +121,7 @@
  "externalBlockers": [
   "1.1 LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25",
   "1.2 Master Archive checksum file",
-  "2.2 latest WHITEBOXX",
   "4.1 checksum files for every package lacking one",
-  "2.3 Lion Beat Candidate 18",
   "2.1 latest MIND",
   "2.4 latest Lion Land",
   "2.5 latest Hollywood Zero / Mega-X",
@@ -143,8 +141,10 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
+   "LION_BEAT": "NOT_ADMITTED",
    "MIND": "HELD",
-   "UMBRELLA_TRACK2": "NOT_ADMITTED"
+   "UMBRELLA_TRACK2": "NOT_ADMITTED",
+   "WHITEBOXX": "NOT_ADMITTED"
   }
  },
  "identity": "bound outside the tree: the candidate tag message and the EMPIRE-PACKAGE/1 manifest beside the bundle",
@@ -152,7 +152,7 @@
   "No standing connection between any systems: every Edge Gate is contract-only; probes are dated moments.",
   "The Captain relay is a SIMULATED / FEDERATION HARNESS; the real Captain Mind has no relay surface.",
   "MIND portfolio synthesis: contract enforced, route BLOCKED_CAPABILITY_ABSENT (FR-T1-011).",
-  "8 systems have no artifact: CYBERKIDZ, HEALTHKIDZ, HOLLYWOOD_ZERO, LION_BEAT, LION_EMPIRE_HQ, LION_LAND, LION_PAWS, WHITEBOXX.",
+  "6 systems have no artifact: CYBERKIDZ, HEALTHKIDZ, HOLLYWOOD_ZERO, LION_EMPIRE_HQ, LION_LAND, LION_PAWS.",
   "Checksum pending: mind-v31-closure-candidate-2 (FR-T1-014).",
   "Captain Mind can only be restored from MIND's bundle (§083).",
   "Track 2: VERIFIED_IN_PART / NOT_YET_ADOPTABLE; its official gate cannot run without WHITEBOXX.",
@@ -164,11 +164,9 @@
   "CYBERKIDZ",
   "HEALTHKIDZ",
   "HOLLYWOOD_ZERO",
-  "LION_BEAT",
   "LION_EMPIRE_HQ",
   "LION_LAND",
-  "LION_PAWS",
-  "WHITEBOXX"
+  "LION_PAWS"
  ],
  "onboardedSystems": [
   "CAPTAIN_MIND",
@@ -199,7 +197,7 @@
   "LION_BEAT": {
    "admitted": null,
    "pendingSuccessor": null,
-   "recovery": "ARTIFACT_MISSING"
+   "recovery": "RESTORABLE_FROM_BUNDLE"
   },
   "LION_EMPIRE_HQ": {
    "admitted": null,
@@ -229,7 +227,7 @@
   "WHITEBOXX": {
    "admitted": null,
    "pendingSuccessor": null,
-   "recovery": "ARTIFACT_MISSING"
+   "recovery": "RESTORABLE_FROM_BUNDLE"
   }
  },
  "reviewState": "BUILDER_VERIFIED_ONLY",

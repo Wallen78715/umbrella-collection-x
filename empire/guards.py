@@ -13,6 +13,10 @@ def accept_evidence(claim, systems):
     sysrec = systems.get(p)
     if sysrec is None or not sysrec.get("candidates"):
         raise TruthViolation("PRODUCER_ARTIFACT_MISSING: %s cannot originate evidence in this Empire" % p)
+    if not sysrec.get("admitted"):
+        # a candidate is not trust: passport before trust (FR-T1-017); hardening H20, exposed by the first
+        # registered-but-unadmitted systems (Lion Beat C18, WHITEBOXX pre-external-01)
+        raise TruthViolation("PRODUCER_NOT_ADMITTED: %s has a candidate but is not admitted" % p)
     originate(p, claim.get("state"))
     covered, asserted = set(claim.get("coveredScope") or []), set(claim.get("assertedScope") or [])
     if not asserted or not asserted <= covered:
@@ -35,6 +39,6 @@ def readiness_lint(systems):
     problems = []
     for sid, s in systems.items():
         for d, v in s["readiness"].items():
-            if v in ("READY", "INDEPENDENTLY_REVIEWED", "BUILDER_TESTED") and not s["candidates"]:
+            if v in ("READY", "INDEPENDENTLY_REVIEWED", "BUILDER_TESTED") and not s.get("admitted"):   # H21
                 problems.append("%s shows %s=%s without an artifact" % (sid, d, v))
     return problems

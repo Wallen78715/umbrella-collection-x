@@ -73,6 +73,43 @@
    "seenAs": [
     "UMBRELLA-BUNDLE__1_.zip"
    ]
+  },
+  "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0": {
+   "anchors": {
+    "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724"
+   },
+   "anchorSource": "the bundle's own hash as recorded by Lion Beat at freeze: CANDIDATE-18-RECEIPT.txt and LION-BEAT-FINGERPRINT.json (sha256_recorded), Master Archive 06-LION-BEAT/.../candidate-18-intake (FR-T1-038: its own independently recorded hash)",
+   "expectations": [
+    {
+     "tag": "lion-beat-candidate-18",
+     "objectType": "tag",
+     "tagObject": "a3c08039b6d34ba7d822a8bf75203fe8da59a2d3",
+     "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+     "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236",
+     "source": "CANDIDATE-18-RECEIPT.txt + LION-BEAT-FINGERPRINT.json (Master Archive)"
+    }
+   ],
+   "classification": {
+    "class": "VERIFIED",
+    "system": "LION_BEAT",
+    "why": "Lion Beat Candidate 18 Package A (FR-T1-012 target), identified by the tag, commit, tree and bundle hash its own receipt records"
+   }
+  },
+  "6296198dbaa5e78bf1254f77e9a04ec352bdaf0ec71a1d8f970e134189e9ada8": {
+   "anchors": {},
+   "expectations": [
+    {
+     "branch": "product-01",
+     "commit": "469293d8642844288186b33772b48ec6c1871119",
+     "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17",
+     "source": "Track 2's WHITEBOXX_MANIFEST candidateIdentity (the pin Track 2's suite needs; the tag exists only in the estate bundle, finding F-W2)"
+    }
+   ],
+   "classification": {
+    "class": "VERIFIED",
+    "system": "WHITEBOXX",
+    "why": "WHITEBOXX pre-external-01 handoff; its bundle hash equals Track 2's pin 81fb7ffe and carries its own sidecar"
+   }
   }
  }
 }

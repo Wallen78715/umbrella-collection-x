@@ -50,6 +50,8 @@ class GateTests(unittest.TestCase):
     def test_unknown_and_missing_requesters_refused(self):
         self.assertIn("UNKNOWN_REQUESTER", evaluate(MIND, req(requester={"systemId": "EVIL"}), REG)["reasons"])
         self.assertIn("REQUESTER_ARTIFACT_MISSING",
+                      evaluate(MIND, req(requester={"systemId": "LION_PAWS", "identityKey": None}), REG)["reasons"])
+        self.assertIn("REQUESTER_NOT_ADMITTED",                 # a candidate is not an admitted requester
                       evaluate(MIND, req(requester={"systemId": "LION_BEAT", "identityKey": None}), REG)["reasons"])
 
     def test_track2_is_not_an_empire_participant(self):
@@ -143,7 +145,8 @@ class GateTests(unittest.TestCase):
 
     def test_gate_status_distinguishes_missing_unadmitted_and_awaiting(self):
         self.assertEqual(G["UMBRELLA_TRACK2"]["status"], "NOT_ADMITTED")
-        self.assertEqual(G["LION_BEAT"]["status"], "EXPORTS_NOTHING (artifact missing)")
+        self.assertEqual(G["LION_PAWS"]["status"], "EXPORTS_NOTHING (artifact missing)")
+        self.assertEqual(G["LION_BEAT"]["status"], "NOT_ADMITTED")
         self.assertEqual(G["MIND"]["status"], "CONTRACT_ONLY")
 
     def test_unexported_capability_refused(self):

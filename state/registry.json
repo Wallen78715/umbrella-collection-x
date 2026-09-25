@@ -258,14 +258,31 @@
  "LION_BEAT": {
   "admitted": null,
   "admittedCandidate": null,
-  "candidates": [],
+  "candidates": [
+   {
+    "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+    "artifactSha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724",
+    "candidateId": "lion-beat-candidate-18",
+    "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+    "hashAnchor": "RECORDED_HASH_VERIFIED",
+    "identityKey": "3a1d6db3f7f06bf05c00b812",
+    "identityState": "CONFIRMED",
+    "label": "current",
+    "repositoryId": "lion-beat",
+    "reproduced": "NOT_RUN",
+    "systemId": "LION_BEAT",
+    "testsRan": null,
+    "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236",
+    "version": "lion-beat-candidate-18"
+   }
+  ],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
   "empireParticipant": true,
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
+  "externalBlockers": [],
+  "lineageOrder": [
+   "lion-beat-candidate-18"
   ],
-  "lineageOrder": [],
   "name": "Lion Beat",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -285,7 +302,7 @@
    "SECURITY": "NOT_ASSESSED",
    "TECHNOLOGY": "NOT_ASSESSED"
   },
-  "recovery": "ARTIFACT_MISSING",
+  "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {
    "blockers": [
     "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
@@ -717,14 +734,31 @@
   "admitted": null,
   "admittedCandidate": null,
   "authorityCeiling": "VERIFY_ONLY (no business decisions: FR-T1-004)",
-  "candidates": [],
+  "candidates": [
+   {
+    "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+    "artifactSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+    "candidateId": "product-01",
+    "commit": "469293d8642844288186b33772b48ec6c1871119",
+    "hashAnchor": "SIDECAR_VERIFIED",
+    "identityKey": "8d4e3681d1082e2abce6b9e4",
+    "identityState": "CONFIRMED",
+    "label": "current",
+    "repositoryId": "whiteboxx",
+    "reproduced": "NOT_RUN",
+    "systemId": "WHITEBOXX",
+    "testsRan": null,
+    "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17",
+    "version": "product-01"
+   }
+  ],
   "childFacing": false,
   "connectionState": "NOT_CONFIGURED",
   "empireParticipant": true,
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
+  "externalBlockers": [],
+  "lineageOrder": [
+   "product-01"
   ],
-  "lineageOrder": [],
   "name": "WHITEBOXX",
   "pendingSuccessor": null,
   "pinnedByTrack2": {
@@ -751,7 +785,7 @@
    "SECURITY": "NOT_ASSESSED",
    "TECHNOLOGY": "NOT_ASSESSED"
   },
-  "recovery": "ARTIFACT_MISSING",
+  "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {
    "blockers": [],
    "maturity": {

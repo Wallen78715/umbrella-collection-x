@@ -20,13 +20,13 @@
   "title": "Master Archive checksum file"
  },
  {
-  "detail": "not supplied",
+  "detail": "candidate present, not admissible yet",
   "group": "2 Newest product packages",
   "id": "2.2",
   "satisfiedBy": {
    "system": "WHITEBOXX"
   },
-  "status": "MISSING",
+  "status": "PRESENT_NOT_ADMITTED",
   "title": "latest WHITEBOXX"
  },
  {
@@ -40,13 +40,13 @@
   "title": "checksum files for every package lacking one"
  },
  {
-  "detail": "not supplied",
+  "detail": "candidate present, not admissible yet",
   "group": "2 Newest product packages",
   "id": "2.3",
   "satisfiedBy": {
    "system": "LION_BEAT"
   },
-  "status": "MISSING",
+  "status": "PRESENT_NOT_ADMITTED",
   "title": "Lion Beat Candidate 18"
  },
  {

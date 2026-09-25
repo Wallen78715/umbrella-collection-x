@@ -42,7 +42,8 @@ class CensusTests(unittest.TestCase):
 
     def test_lion_beat_candidate4_not_adopted(self):
         row = next(r for r in S["truthTable"] if r["system"] == "LION_BEAT")
-        self.assertEqual(row["currentCandidate"], "ARTIFACT_MISSING")
+        self.assertEqual(row["currentCandidate"], "lion-beat-candidate-18")        # FR-T1-012: C18 is the target
+        self.assertNotIn("candidate-4", " ".join(row["historicalAlternatives"]).lower())
         self.assertTrue(any(i["kind"] == "STALE_METADATA" and "LION_BEAT" in i["systems"] for i in S["incidents"]))
 
     def test_shared_recovery_artifact_is_an_incident(self):

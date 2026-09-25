@@ -139,7 +139,7 @@
   },
   {
    "attack": "WHITEBOXX evidence widened beyond scope",
-   "detail": "SCOPE_WIDENED: asserts ['safe'] but covered only ['integrity']",
+   "detail": "PRODUCER_NOT_ADMITTED: WHITEBOXX has a candidate but is not admitted",
    "outcome": "REFUSED",
    "ownerCheck": "guards.accept_evidence (scope)"
   },
@@ -220,6 +220,20 @@
    "outcome": "NOT_ADMITTED",
    "reproduced": null,
    "sharesRecoveryArtifactWith": [],
+   "system": "WHITEBOXX"
+  },
+  {
+   "note": "not admitted (Track-2 lane or not yet admissible)",
+   "outcome": "NOT_ADMITTED",
+   "reproduced": null,
+   "sharesRecoveryArtifactWith": [],
+   "system": "LION_BEAT"
+  },
+  {
+   "note": "not admitted (Track-2 lane or not yet admissible)",
+   "outcome": "NOT_ADMITTED",
+   "reproduced": null,
+   "sharesRecoveryArtifactWith": [],
    "system": "UMBRELLA_TRACK2"
   }
  ],
@@ -229,8 +243,10 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
+   "LION_BEAT": "NOT_ADMITTED",
    "MIND": "HELD",
-   "UMBRELLA_TRACK2": "NOT_ADMITTED"
+   "UMBRELLA_TRACK2": "NOT_ADMITTED",
+   "WHITEBOXX": "NOT_ADMITTED"
   }
  }
 }

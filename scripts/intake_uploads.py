@@ -240,6 +240,23 @@ def extract_facts(records, workdir):
                 "epistemicState": "REPORTED", "manifests": manifests, "portfolioRegistry": registry}
         finally:
             shutil.rmtree(wt, ignore_errors=True)
+    # ---- any system whose roster names a candidate bundle BY ITS BYTES and a ref to resolve inside it
+    with open(os.path.join(ROOT, "data", "seed", "systems.json"), encoding="utf-8") as f:
+        roster = json.load(f)["systems"]
+    for sysrec in roster:
+        for fid, spec in (sysrec.get("candidateFacts") or {}).items():
+            found = next((r for r in _bundles(records) if r.get("sha256") == spec["bundleSha256"]), None)
+            if found is None:
+                facts[fid] = {"state": "ARTIFACT_MISSING", "wanted": spec}
+                continue
+            ref = spec["ref"]
+            entry = (found.get("tags") or {}).get(ref) or (found.get("branches") or {}).get("heads/" + ref)
+            if not entry:
+                facts[fid] = {"state": "REF_ABSENT", "wanted": spec}
+                continue
+            facts[fid] = {"provenance": {"bundleSha256": found["sha256"], "ref": ref, "commit": entry["commit"],
+                                        "tree": entry["tree"], "system": sysrec["systemId"]},
+                          "found": "by the bundle's bytes (sha256), ref resolved inside git"}
     return facts
 
 

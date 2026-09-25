@@ -52,7 +52,7 @@ class RegistryBranchTests(unittest.TestCase):
         self.assertEqual(C.build_registry(inp)["MIND"]["readiness"]["TECHNOLOGY"], "NOT_ASSESSED")
 
     def test_missing_systems_carry_the_missing_blocker(self):
-        s = C.build_registry(fresh())["LION_BEAT"]
+        s = C.build_registry(fresh())["LION_PAWS"]
         self.assertTrue(any(b.startswith("ARTIFACT_MISSING") for b in s["externalBlockers"]))
 
     def test_pending_checksum_is_a_named_blocker(self):
@@ -141,9 +141,10 @@ class TruthTableTests(unittest.TestCase):
         self.assertEqual(m["currentCandidate"], "mind-v31-closure-candidate-2")
         self.assertIn("mind-d54de94-review-candidate", m["historicalAlternatives"])
         self.assertTrue(any(a.startswith("Track-2 pin mind-realfilm-repair-01-candidate") for a in m["historicalAlternatives"]))
-        self.assertTrue(rows["LION_BEAT"]["missingMaterial"])
+        self.assertTrue(rows["LION_PAWS"]["missingMaterial"])
         self.assertTrue(any("not supplied" in b for b in rows["UMBRELLA_TRACK2"]["missingMaterial"]))
-        self.assertEqual(rows["LION_BEAT"]["currentCandidate"], "ARTIFACT_MISSING")
+        self.assertEqual(rows["LION_PAWS"]["currentCandidate"], "ARTIFACT_MISSING")
+        self.assertEqual(rows["LION_BEAT"]["currentCandidate"], "lion-beat-candidate-18")
 
 
 if __name__ == "__main__":

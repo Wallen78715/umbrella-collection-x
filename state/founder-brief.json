@@ -93,12 +93,12 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: 52 uploads, 4 checksum files, 11 duplicates collapsed by content"
+    "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 188 ran, 187 passed, 0 never started"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 188 ran, 187 passed, 0 never started"
+    "text": "2026-09-25 — *: 52 uploads, 4 checksum files, 11 duplicates collapsed by content"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -130,7 +130,7 @@
    {
     "source": "incidents",
     "state": "OBSERVED",
-    "text": "8 Empire systems have no artifact in Track 1 (INC-007)"
+    "text": "6 Empire systems have no artifact in Track 1 (INC-007)"
    },
    {
     "source": "incidents",
@@ -191,17 +191,7 @@
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "2.2 latest WHITEBOXX: not supplied"
-   },
-   {
-    "source": "missing queue",
-    "state": "OBSERVED",
     "text": "4.1 checksum files for every package lacking one: pending: ['mind-v31-closure-candidate-2']"
-   },
-   {
-    "source": "missing queue",
-    "state": "OBSERVED",
-    "text": "2.3 Lion Beat Candidate 18: not supplied"
    },
    {
     "source": "missing queue",
@@ -337,9 +327,9 @@
     "text": "Captain Commander / Captain Mind: newest captain-mind@3018537 at 3018537 — CONFIRMED_BY_PIN identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery GREEN. Admitted to the Empire: captain-mind@3018537."
    },
    {
-    "source": "registry",
+    "source": "intake",
     "state": "OBSERVED",
-    "text": "WHITEBOXX: no artifact supplied yet."
+    "text": "WHITEBOXX: newest product-01 at 469293d — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
    },
    {
     "source": "registry",
@@ -352,9 +342,9 @@
     "text": "HealthKidz: no artifact supplied yet."
    },
    {
-    "source": "registry",
+    "source": "intake",
     "state": "OBSERVED",
-    "text": "Lion Beat: no artifact supplied yet."
+    "text": "Lion Beat: newest lion-beat-candidate-18 at f8fb9f9 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
    },
    {
     "source": "registry",
@@ -391,9 +381,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "238e385950cc354827eacef532eccb4d8d5365d33bdf5b3b5e8e12c6c12678f0",
+  "evidenceDigest": "f58a6e8ff391c0899438cb2874f640ee661aff19c4c1c044cc403f78707ecdd8",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T21:43:07Z",
+  "latestEvent": "2026-09-25T21:50:48Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

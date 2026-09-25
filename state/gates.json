@@ -102,7 +102,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
-  "notAdmitted": [],
+  "notAdmitted": [
+   "3a1d6db3f7f06bf05c00b812"
+  ],
   "passport": "NO_VERIFIED_PASSPORT_PROBE",
   "pendingSuccessor": null,
   "privacy": {
@@ -112,7 +114,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing)",
+  "status": "NOT_ADMITTED",
   "systemId": "LION_BEAT",
   "truthCeiling": "OBSERVED"
  },
@@ -313,7 +315,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
-  "notAdmitted": [],
+  "notAdmitted": [
+   "8d4e3681d1082e2abce6b9e4"
+  ],
   "passport": "NO_VERIFIED_PASSPORT_PROBE",
   "pendingSuccessor": null,
   "privacy": {
@@ -323,7 +327,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing)",
+  "status": "NOT_ADMITTED",
   "systemId": "WHITEBOXX",
   "truthCeiling": "VERIFIED_EVIDENCE"
  }

@@ -237,6 +237,13 @@ MUTANTS = [
     ("M105", "empire/census.py", '"CONTAINER_ANCHORED" if ext else   # FR-T1-038: not admissible',
      '"EXTERNAL_VERIFIED" if ext else   # FR-T1-038: not admissible', "tests.test_census_units",
      "a container-only external checksum makes a bundle admissible (FR-T1-038 violated)"),
+    ("M106", "empire/guards.py", '    if not sysrec.get("admitted"):', "    if False:", "tests.test_query",
+     "a registered but unadmitted system originates evidence (H20: passport before trust)"),
+    ("M107", "empire/guards.py", 'and not s.get("admitted"):   # H21', 'and not s["candidates"]:   # H21', "tests.test_query",
+     "a registered but unadmitted system can be presented READY (H21)"),
+    ("M108", "empire/customs.py", '        if c["hashAnchor"] not in ANCHORED:',
+     '        if c["hashAnchor"] not in ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIFIED"):',
+     "tests.test_customs", "customs keeps its own out-of-date list of anchor states"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

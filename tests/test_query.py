@@ -75,15 +75,21 @@ class WhatIfTests(unittest.TestCase):
 
 
 class GuardTests(unittest.TestCase):
-    def test_whiteboxx_evidence_refused_while_missing(self):
+    def test_evidence_is_refused_until_the_producer_is_admitted(self):
+        # H20: WHITEBOXX now has a registered candidate, but a candidate is not trust (passport before trust)
         with self.assertRaises(TruthViolation) as cm:
             accept_evidence({"producer": "WHITEBOXX", "state": "VERIFIED_EVIDENCE", "coveredScope": ["a"],
+                             "assertedScope": ["a"], "provenance": "x"}, S["systems"])
+        self.assertIn("PRODUCER_NOT_ADMITTED", str(cm.exception))
+        with self.assertRaises(TruthViolation) as cm:
+            accept_evidence({"producer": "LION_PAWS", "state": "OBSERVED", "coveredScope": ["a"],
                              "assertedScope": ["a"], "provenance": "x"}, S["systems"])
         self.assertIn("PRODUCER_ARTIFACT_MISSING", str(cm.exception))
 
     def test_evidence_scope_cannot_be_widened(self):
         systems = copy.deepcopy(S["systems"])
-        systems["WHITEBOXX"]["candidates"] = [{"label": "current"}]           # simulate its arrival
+        systems["WHITEBOXX"]["candidates"] = [{"label": "current"}]           # simulate its arrival AND admission:
+        systems["WHITEBOXX"]["admitted"] = "whiteboxx:simulated-admission"      # arrival alone is not trust (H20)
         ok = {"producer": "WHITEBOXX", "state": "VERIFIED_EVIDENCE", "coveredScope": ["bundle-integrity"],
               "assertedScope": ["bundle-integrity"], "provenance": "wbx:1"}
         self.assertTrue(accept_evidence(ok, systems)["accepted"])
@@ -108,7 +114,10 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(readiness_lint(S["systems"]), [])
         systems = copy.deepcopy(S["systems"])
         systems["LION_BEAT"]["readiness"]["PRODUCT"] = "READY"
-        self.assertTrue(readiness_lint(systems))
+        self.assertTrue(readiness_lint(systems))              # H21: registered but not admitted cannot be READY
+        systems = copy.deepcopy(S["systems"])
+        systems["LION_PAWS"]["readiness"]["PRODUCT"] = "READY"
+        self.assertTrue(readiness_lint(systems))              # and nothing received certainly cannot
 
 
 if __name__ == "__main__":

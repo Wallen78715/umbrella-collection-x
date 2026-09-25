@@ -552,19 +552,20 @@
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/recovered-from-incomplete-transport/candidate-18-intake/LION-BEAT-C18-PACKAGE-A-BLIND.tar.gz": {
   "blockers": [],
-  "class": null,
+  "class": "VERIFIED",
   "externalAnchors": [],
-  "problems": [
-   "no classification supplied"
-  ],
+  "problems": [],
   "sha256": "c0e469dd8ddc2b0ddbb0e42c40dde910c74b764c511de67de0c8e137dae1d0d0",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_RECORDED",
+   "HASH_VERIFIED",
    "STRUCTURE_VERIFIED",
-   "IDENTITY_OBSERVED"
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED",
+   "ELIGIBLE_FOR_ONBOARDING"
   ],
-  "stoppedAt": "CLASSIFIED"
+  "stoppedAt": null
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/recovered-from-incomplete-transport/candidate-18-intake/LION-BEAT-C18-PACKAGE-B-RECONCILIATION.tar.gz": {
   "blockers": [],

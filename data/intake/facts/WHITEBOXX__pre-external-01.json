@@ -1,0 +1,10 @@
+{
+ "found": "by the bundle's bytes (sha256), ref resolved inside git",
+ "provenance": {
+  "bundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+  "commit": "469293d8642844288186b33772b48ec6c1871119",
+  "ref": "product-01",
+  "system": "WHITEBOXX",
+  "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
+ }
+}

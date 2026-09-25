@@ -1,0 +1,10 @@
+{
+ "found": "by the bundle's bytes (sha256), ref resolved inside git",
+ "provenance": {
+  "bundleSha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724",
+  "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+  "ref": "lion-beat-candidate-18",
+  "system": "LION_BEAT",
+  "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236"
+ }
+}

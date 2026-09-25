@@ -1,7 +1,14 @@
 {
  "artifact": "6296198dbaa5e78bf1254f77e9a04ec352bdaf0ec71a1d8f970e134189e9ada8.zip",
  "hashState": "VERIFIED_AGAINST_ANCHOR",
- "identityConfirmed": [],
+ "identityConfirmed": [
+  {
+   "commit": "469293d8642844288186b33772b48ec6c1871119",
+   "ref": "product-01",
+   "source": "Track 2's WHITEBOXX_MANIFEST candidateIdentity (the pin Track 2's suite needs; the tag exists only in the estate bundle, finding F-W2)",
+   "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
+  }
+ ],
  "inheritedAnchor": true,
  "inspection": {
   "documents": [
@@ -8639,9 +8646,7 @@
   "unsafeMembers": []
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
- "notes": [
-  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
- ],
+ "notes": [],
  "problems": [
   "refs lost on restore: ['worktrees/bb-base-7kstuayz/HEAD']"
  ],

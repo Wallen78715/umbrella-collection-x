@@ -21,12 +21,17 @@ class CustomsTests(unittest.TestCase):
         self.assertIn("mind-v31-closure-candidate-2 held (CHECKSUM_PENDING_VERIFICATION)", R["MIND"]["why"])
         self.assertEqual(rec["CAPTAIN_MIND"], "ADMITTED_CONTRACT_ONLY")
         self.assertEqual(rec["UMBRELLA_TRACK2"], "TRACK2_LANE")
-        self.assertEqual(rec["LION_BEAT"], "AWAITING_ARTIFACT")
+        self.assertEqual(rec["LION_PAWS"], "AWAITING_ARTIFACT")
+        # registered from the Master Archive (identity confirmed, own hash anchored) but own battery not yet reproduced
+        self.assertEqual(rec["LION_BEAT"], "HOLD_BATTERY_NOT_GREEN")
+        self.assertEqual(rec["WHITEBOXX"], "HOLD_BATTERY_NOT_GREEN")
 
     def test_claims_are_separated_from_observations(self):
+        lp = R["LION_PAWS"]
+        self.assertTrue(lp["claimed"])
+        self.assertEqual(lp["observed"], [])                   # nothing received: nothing observed
         lb = R["LION_BEAT"]
-        self.assertTrue(lb["claimed"])
-        self.assertEqual(lb["observed"], [])
+        self.assertEqual([o["candidate"] for o in lb["observed"]][:1], ["lion-beat-candidate-18"])
         self.assertTrue(all(c["state"] in ("FOUNDER_STATED", "STATED_NOT_OBSERVED", "REPORTED", "SELF_REPORTED")
                             for c in lb["claimed"]))
 

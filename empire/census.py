@@ -53,7 +53,9 @@ def load_inputs(root=None):
                                  if n.endswith(".json") for pr in rd("data", "capabilities", n)["probes"]]
             if os.path.isdir(os.path.join(base, "data", "capabilities")) else [],
             "intakeRun": rd("data", "intake", "RUN.json"),
-            "anchorClaims": {a["sha256"] for a in rd("data", "intake", "ANCHORS.json").get("anchors", [])}
+            "anchorClaims": {a["sha256"] for a in rd("data", "intake", "ANCHORS.json").get("anchors", [])},
+            "seedAnchors": {v for e in rd("data", "seed", "uploads.json")["artifacts"].values()
+                            for k, v in (e.get("anchors") or {}).items() if k == v}
             if os.path.exists(os.path.join(base, "data", "intake", "RUN.json")) else None,
             "track2Suite": rd("data", "intake", "track2-suite.json")
             if os.path.exists(os.path.join(base, "data", "intake", "track2-suite.json")) else None,
@@ -86,9 +88,11 @@ def _bundle_hash_state(inp, bundle_sha):
                                if s["claimed"] == bundle_sha)
                 ext = bool(inp["index"].get(name, {}).get("externalAnchors"))      # the CONTAINER's own checksum
                 ext_own = bundle_sha in inp.get("anchorClaims", ())               # an uploaded checksum naming THIS bundle
+                recorded = bundle_sha in inp.get("seedAnchors", ())                # recorded by a separately sourced document
                 return {"artifact": name, "anchor": ("SIDECAR_AND_EXTERNAL_VERIFIED" if anchored and (ext or ext_own) else
                                                      "SIDECAR_VERIFIED" if anchored else
                                                      "EXTERNAL_VERIFIED" if ext_own else
+                                                     "RECORDED_HASH_VERIFIED" if recorded else
                                                      "CONTAINER_ANCHORED" if ext else   # FR-T1-038: not admissible
                                                      "CHECKSUM_PENDING_VERIFICATION")}
     return {"artifact": None, "anchor": "NOT_IN_INTAKE"}
@@ -161,7 +165,7 @@ def build_registry(inp):
     return systems
 
 
-ANCHORED = ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIFIED")
+ANCHORED = ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIFIED", "RECORDED_HASH_VERIFIED")
 
 
 def admissible(c):

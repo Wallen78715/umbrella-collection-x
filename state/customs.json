@@ -122,8 +122,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
+    "summary": "6 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -193,8 +193,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
+    "summary": "6 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -274,8 +274,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
+    "summary": "6 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -367,30 +367,32 @@
     "incident": "INC-006",
     "key": "STALE_METADATA:LION_BEAT",
     "summary": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'. Ruling FR-T1-012 names Candidate 18 as the intake target and Candidate 4 as superseded; no Candidate 18 package has been supplied, so Lion Beat stays ARTIFACT_MISSING and its gate stays shut"
-   },
-   {
-    "answeredBy": null,
-    "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
    "exported": [],
    "passport": "NO_VERIFIED_PASSPORT_PROBE",
-   "status": "EXPORTS_NOTHING (artifact missing)"
+   "status": "NOT_ADMITTED"
   },
   "identity": {
    "admitted": null,
-   "newest": null,
+   "newest": "lion-beat-candidate-18",
    "pendingSuccessor": null
   },
   "name": "Lion Beat",
   "nature": "ADVICE to the Founder, not an admission decision",
-  "observed": [],
-  "recommendation": "AWAITING_ARTIFACT",
+  "observed": [
+   {
+    "battery": "NOT_RUN",
+    "candidate": "lion-beat-candidate-18",
+    "checksum": "RECORDED_HASH_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "NOT_PROBED"
+   }
+  ],
+  "recommendation": "HOLD_BATTERY_NOT_GREEN",
   "system": "LION_BEAT",
-  "why": "no artifact supplied; the gate exports nothing"
+  "why": "own battery not reproduced green"
  },
  "LION_EMPIRE_HQ": {
   "capabilityStates": {
@@ -452,8 +454,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
+    "summary": "6 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -523,8 +525,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
+    "summary": "6 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -604,8 +606,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
+    "summary": "6 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -839,12 +841,6 @@
   "discrepancies": [
    {
     "answeredBy": null,
-    "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
-    "summary": "8 Empire systems have no artifact in Track 1"
-   },
-   {
-    "answeredBy": null,
     "incident": "INC-008",
     "key": "MISSING_BUNDLE:UMBRELLA_TRACK2,WHITEBOXX",
     "summary": "Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied"
@@ -853,18 +849,26 @@
   "exportSurface": {
    "exported": [],
    "passport": "NO_VERIFIED_PASSPORT_PROBE",
-   "status": "EXPORTS_NOTHING (artifact missing)"
+   "status": "NOT_ADMITTED"
   },
   "identity": {
    "admitted": null,
-   "newest": null,
+   "newest": "product-01",
    "pendingSuccessor": null
   },
   "name": "WHITEBOXX",
   "nature": "ADVICE to the Founder, not an admission decision",
-  "observed": [],
-  "recommendation": "AWAITING_ARTIFACT",
+  "observed": [
+   {
+    "battery": "NOT_RUN",
+    "candidate": "product-01",
+    "checksum": "SIDECAR_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "NOT_PROBED"
+   }
+  ],
+  "recommendation": "HOLD_BATTERY_NOT_GREEN",
   "system": "WHITEBOXX",
-  "why": "no artifact supplied; the gate exports nothing"
+  "why": "own battery not reproduced green"
  }
 }

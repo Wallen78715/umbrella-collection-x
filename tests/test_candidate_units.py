@@ -35,7 +35,9 @@ class LimitationCauseTests(unittest.TestCase):
 
     def test_missing_systems_limit_names_exactly_the_missing(self):
         line = next(x for x in cand.known_limitations(S) if "have no artifact" in x)
-        self.assertTrue(line.startswith("8 systems have no artifact"))
+        missing = sorted(s for s, x in S["systems"].items() if not x["candidates"])
+        self.assertTrue(line.startswith("%d systems have no artifact" % len(missing)), line)
+        self.assertNotIn("LION_BEAT", line)                    # registered from the Master Archive
         self.assertNotIn("MIND,", line)
 
     def test_sovereignty_and_assurance_limits_follow_their_causes(self):
