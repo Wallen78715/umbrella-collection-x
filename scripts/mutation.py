@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""MUTATION PROGRAMME (§085). Each mutant breaks exactly one guard; its OWNING test module must fail.
+
+A mutant whose anchor text is not found exactly once is NOT_APPLIED and fails the run (a harness that silently skips
+is worse than none). The unmutated copy must be green first, or nothing is counted.
+
+    python3 scripts/mutation.py      # prints one line per mutant and a summary; exit 0 only if every mutant is KILLED
+"""
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# (id, file, exact anchor, replacement, owning test module, what it breaks)
+MUTANTS = [
+    ("M01", "empire/truth.py", "if rank(presented_state) > rank(source_state):", "if False:",
+     "tests.test_journeys", "relays may strengthen claims"),
+    ("M02", "empire/truth.py", '"MIND": "MODEL_OUTPUT",', '"MIND": "FOUNDER_DECISION",',
+     "tests.test_journeys", "MIND may originate decisions"),
+    ("M03", "empire/intake.py", 'problems.append("CHECKSUM MISMATCH: %s (claimed %s)"', 'pass  # ("CHECKSUM MISMATCH: %s (claimed %s)"',
+     "tests.test_intake", "sidecar mismatch ignored"),
+    ("M04", "empire/intake.py", '        blockers.append("no independent checksum anchor")', "        pass",
+     "tests.test_intake", "unanchored artifacts become eligible"),
+    ("M05", "empire/intake.py", 'return name.startswith("/") or', 'return False and name.startswith("/") or',
+     "tests.test_intake", "path traversal accepted"),
+    ("M06", "empire/intake.py", "    return original_sha256 in inner", "    return True",
+     "tests.test_intake", "duplicate claims believed without hash"),
+    ("M07", "empire/intake.py", 'if classification.get("class") == "TRACK2_REFERENCE":', 'if False:',
+     "tests.test_intake", "Track-2 material onboarded as a product"),
+    ("M08", "empire/edgegate.py", 'reasons.append("STALE_CANDIDATE" if key in cands else "SPOOFED_IDENTITY")', "pass",
+     "tests.test_gates", "spoofed or stale identity accepted"),
+    ("M09", "empire/edgegate.py", "and request.get(\"capability\") in d.get(\"capabilities\", [])):", "):",
+     "tests.test_gates", "a decision for one capability authorises another"),
+    ("M10", "empire/edgegate.py", "int(a.group(2)) <= int(b.group(2))", "True",
+     "tests.test_gates", "newer-minor callers accepted"),
+    ("M11", "empire/edgegate.py", 'reasons.append("ABOVE_TRUTH_CEILING")', "pass",
+     "tests.test_gates", "MIND can be asked for evidence"),
+    ("M12", "empire/edgegate.py", "or not (known and known.get(\"childFacing\")) or not grant", "or not grant",
+     "tests.test_gates", "child data to non-child-facing systems"),
+    ("M13", "empire/edgegate.py", 'reasons.append("NOT_AN_EMPIRE_PARTICIPANT")', "pass",
+     "tests.test_gates", "Track-2 line acts inside the Empire"),
+    ("M14", "empire/edgegate.py", 'and gate["connectionState"] == "CONNECTED"}', "}",
+     "tests.test_gates", "contract acceptance reported as delivery"),
+    ("M15", "empire/census.py", 'readiness["TECHNOLOGY"] = "BUILDER_TESTED"', 'readiness["TECHNOLOGY"] = "READY"',
+     "tests.test_census", "passing tests become launch readiness"),
+    ("M16", "empire/census.py", '"NOT_IMPLEMENTED", evidence=["passport identity.brain', '"IMPLEMENTED", evidence=["passport identity.brain',
+     "tests.test_census", "MIND claimed as a general reasoner"),
+    ("M17", "empire/census.py", 'identityState="CONFIRMED" if confirmed else "OBSERVED"', 'identityState="CONFIRMED"',
+     "tests.test_census", "observed identity promoted to confirmed"),
+    ("M18", "empire/journeys.py", 'if cap is None or cap["state"] != "IMPLEMENTED":', "if False:",
+     "tests.test_journeys", "brief fakes MIND synthesis"),
+    ("M19", "empire/journeys.py", '        except Exception as e:     # isolation', '        except ZeroDivisionError as e:     # isolation',
+     "tests.test_journeys", "one broken record breaks the whole brief"),
+    ("M20", "empire/journeys.py", '    if not result.get("provenance"):', "    if False:",
+     "tests.test_journeys", "Captain relays without provenance"),
+    ("M21", "empire/universe.py", 'if not hmac.compare_digest(_mac(key, body), str(claim.get("mac", ""))):', "if False:",
+     "tests.test_universe", "forged progression claims accepted"),
+    ("M22", "empire/universe.py", 'if (claim["issuer"], claim["nonce"]) in self.seen:', "if False:",
+     "tests.test_universe", "replayed claims accepted"),
+    ("M23", "empire/universe.py", "        if extra:\n", "        if False:\n",
+     "tests.test_universe", "raw progress data crosses products"),
+    ("M24", "empire/universe.py", 'if any(m in name for m in CAPTAIN_MARKS) or appearance.get("isCaptain"):', "if False:",
+     "tests.test_universe", "counterfeit Captain as My Lion"),
+    ("M25", "empire/lock.py", "        if self.after != self.before:", "        if False:",
+     "tests.test_lock", "evidence credited against moving source"),
+    ("M26", "empire/lock.py", "            return False            # an unreadable lock", "            return True            # an unreadable lock",
+     "tests.test_lock", "corrupt locks broken as stale"),
+    ("M27", "empire/reproduce.py", 'p.returncode == 0 and parsed["ran"] > 0 and parsed["ok"]', 'p.returncode == 0',
+     "tests.test_lock", "exit status 0 counted as green"),
+    ("M28", "empire/fabric.py", '            if c["hashAnchor"] == "UNANCHORED":', "            if False:",
+     "tests.test_census", "unanchored artifacts raise no incident"),
+]
+
+
+def run_tests(root, module):
+    p = subprocess.run([sys.executable, "-m", "unittest", module], cwd=root, capture_output=True, text=True,
+                       env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"), timeout=600)
+    return p.returncode == 0 and "\nOK" in p.stderr
+
+
+def copy_tree(dst):
+    for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit"):
+        shutil.copytree(os.path.join(ROOT, name), os.path.join(dst, name),
+                        ignore=shutil.ignore_patterns("__pycache__"))
+
+
+def main():
+    only = sys.argv[1:]
+    base = tempfile.mkdtemp(prefix="t1-mut-")
+    results = {}
+    try:
+        clean = os.path.join(base, "clean")
+        copy_tree(clean)
+        modules = sorted({m[4] for m in MUTANTS})
+        for mod in modules:
+            if not run_tests(clean, mod):
+                print("BASELINE NOT GREEN for %s: nothing is counted" % mod)
+                return 2
+        for mid, rel, anchor, repl, mod, what in MUTANTS:
+            if only and mid not in only:
+                continue
+            work = os.path.join(base, mid)
+            shutil.copytree(clean, work)
+            path = os.path.join(work, rel)
+            with open(path, encoding="utf-8") as f:
+                src = f.read()
+            if src.count(anchor) != 1:
+                results[mid] = "NOT_APPLIED"
+            else:
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(src.replace(anchor, repl))
+                results[mid] = "SURVIVED" if run_tests(work, mod) else "KILLED"
+            print("%s %-11s %-22s %s" % (mid, results[mid], mod, what))
+            shutil.rmtree(work, ignore_errors=True)
+    finally:
+        shutil.rmtree(base, ignore_errors=True)
+    killed = sum(1 for v in results.values() if v == "KILLED")
+    print("MUTATION: %d/%d KILLED" % (killed, len(results)))
+    return 0 if killed == len(results) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

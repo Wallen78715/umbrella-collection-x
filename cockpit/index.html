@@ -1,0 +1,247 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lion Brand Studios — Empire cockpit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--paper:#F5F6F3;--ink:#1B2A41;--muted:#5E6878;--rule:#D5D9D0;--gold:#B7862A;--gold-soft:#F3E7C9;--brick:#A4442F;
+--card:#FFFFFF;--chip:#E8EBE4;--missing:#EDEFEA}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#141B26;--ink:#E7EAF0;--muted:#9AA4B5;
+--rule:#2C3646;--gold:#D9A94A;--gold-soft:#3A3120;--brick:#E07A62;--card:#1B2431;--chip:#263041;--missing:#1F2835}}
+:root[data-theme="dark"]{--paper:#141B26;--ink:#E7EAF0;--muted:#9AA4B5;--rule:#2C3646;--gold:#D9A94A;--gold-soft:#3A3120;
+--brick:#E07A62;--card:#1B2431;--chip:#263041;--missing:#1F2835}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,
+"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+.notice{border-left:4px solid var(--muted);padding:8px 14px;color:var(--muted);font-size:15px;margin-bottom:28px}
+header h1{font-size:clamp(34px,6vw,58px);font-weight:800;letter-spacing:-.02em}
+header p{color:var(--muted);max-width:62ch;margin:10px 0 0}
+.needs{margin:40px 0 56px}.needs h2{font-size:28px;margin-bottom:6px}.needs>p{color:var(--muted);margin:0 0 18px}
+.decisions{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.decision{background:var(--gold-soft);border:2px solid var(--gold);border-radius:14px;padding:18px}
+.decision .cat{font-size:14px;color:var(--muted)}.decision h3{font-size:19px;margin:6px 0 10px;font-weight:700}
+.decision .meanwhile{font-size:15px;color:var(--muted);margin:0}
+.q{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--rule)}
+.q h2{font-size:22px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);align-self:start}
+.q ul{list-style:none;margin:0;padding:0}.q li{padding:6px 0;display:flex;gap:12px;align-items:baseline}
+.chip{flex:none;font-size:13px;background:var(--chip);border-radius:999px;padding:1px 10px;color:var(--muted)}
+.chip.unknown{background:transparent;border:1px dashed var(--muted)}
+.synth{margin:8px 0 0;font-size:15px;color:var(--muted)}
+section.block{margin-top:56px}section.block>h2{font-size:26px;margin-bottom:6px}section.block>p{color:var(--muted);margin:0 0 16px;max-width:70ch}
+.scroll{overflow-x:auto;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:760px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-weight:700}
+tr.missing td{background:repeating-linear-gradient(135deg,var(--missing) 0 8px,transparent 8px 16px);color:var(--muted)}
+code{font-size:13px;word-break:break-all}
+.inc{border-left:4px solid var(--rule);padding:6px 0 6px 14px;margin:10px 0}.inc.HIGH{border-color:var(--brick)}
+.inc.MEDIUM{border-color:var(--gold)}.inc b{font-weight:700}
+details{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:15px;margin:12px 0 0}dt{color:var(--muted)}dd{margin:0}
+pre.mermaid{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px;overflow-x:auto}
+footer{margin-top:56px;color:var(--muted);font-size:14px}
+@media (max-width:720px){.q{grid-template-columns:1fr;gap:8px}.q h2{position:static}}
+</style></head><body><div class="wrap">
+<div class="notice">Offline snapshot. Latest recorded event 2026-09-25. This page shows what Track 1 verified; it cannot tell you what is live right now. Evidence digest <code>91e0b440efb6f48f</code>.</div>
+<header><h1>Where the Empire stands</h1><p>11 systems on the roster, 3 with a verified artifact. No two systems are connected yet. Every line below says how it is known.</p></header>
+<section class="needs" aria-labelledby="needs"><h2 id="needs">Needs you</h2><p>Only decisions that need human authority. Track 1 keeps building on the safe choice shown until you answer.</p><div class="decisions">
+<article class="decision"><div class="cat">Repository integrity problem</div><h3>Confirm the checksum of the MIND V3.1 candidate-2 bundle you sent (sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e). It also carries Captain Mind.</h3><p class="meanwhile">Until then: V3.1 is registered as MIXED and held out of onboarding; the reviewed d54de94 specimen is the onboardable MIND.</p></article>
+<article class="decision"><div class="cat">Product meaning</div><h3>MIND is a screenplay reasoning engine, not a general brain. Should Empire synthesis (Founder brief, CEO intelligence) come from a different system, or should MIND&#x27;s scope be widened in a separate MIND programme?</h3><p class="meanwhile">Until then: Founder briefs are raw machine state, labelled &#x27;no MIND synthesis&#x27;.</p></article>
+<article class="decision"><div class="cat">Canon</div><h3>Which Lion Beat candidate is the current ruled one? Please send its bundle.</h3><p class="meanwhile">Until then: Lion Beat&#x27;s candidate is UNKNOWN; &#x27;Candidate 4&#x27; is not adopted.</p></article>
+<article class="decision"><div class="cat">High-impact authority ambiguity</div><h3>Is the uploaded Umbrella bundle the Track-2 line (Track 1 treats it as read-only), or should Track 1 continue on it?</h3><p class="meanwhile">Until then: Proceed without further questions. Because the uploaded Umbrella bundle&#x27;s label (Track 1 or Track 2) was not stated, Track 1 takes the choice that is safe under both readings: a fresh Track-1 repository; the Umbrella bundle is a frozen, read-only intake. Reversible: if the Founder rules the Umbrella line IS Track 1, this repository becomes an Empire layer to be adopted onto it through the convergence process.</p></article>
+</div></section>
+<div class="q"><h2>Where are we?</h2><div><ul>
+<li><span class="chip">Observed</span><span>MIND: mind-v31-closure-candidate-2 at f988e74 — OBSERVED identity, UNANCHORED hash, battery GREEN.</span></li>
+<li><span class="chip">Observed</span><span>Captain Commander / Captain Mind: captain-mind@3018537 at 3018537 — OBSERVED identity, UNANCHORED hash, battery GREEN.</span></li>
+<li><span class="chip">Observed</span><span>WHITEBOXX: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>CyberKidz: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>HealthKidz: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>Lion Beat: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>Lion Land: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>Hollywood Zero: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>Lion Empire / HQ: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>Lion Paws: no artifact supplied yet.</span></li>
+<li><span class="chip">Observed</span><span>UMBRELLA (original builder line): umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN.</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What changed?</h2><div><ul>
+<li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-03-mesh-resilience-candidate (d9efb17)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-04-observatory-candidate (394a2ba)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-05-reachability-candidate (278ae78)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-06-pre-product-trust-mesh-candidate (f630b1f)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-07-two-brain-synergy-candidate (95b2488)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-08-federation-candidate-1 (f61c843)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-25 — *: Track-1 directive received (10 rulings registered)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-25 — UMBRELLA_TRACK2: umbrella-universal-01 at cadab70</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What works?</h2><div><ul>
+<li><span class="chip">Observed</span><span>Captain Commander / Captain Mind: 1 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured.</span></li>
+<li><span class="chip">Observed</span><span>MIND: 12 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured.</span></li>
+</ul>
+<p class="synth">MIND synthesis: MIND has no general-reasoning capability (NOT_IMPLEMENTED); the brief above is raw machine state, not a MIND synthesis.</p>
+</div></div>
+<div class="q"><h2>What is still fake / simulated?</h2><div><ul>
+<li><span class="chip">Observed</span><span>No live connection exists between any two systems. Every Edge Gate is a contract only; requests it would accept are still not delivered.</span></li>
+<li><span class="chip">Observed</span><span>59 capabilities are stated by the directive but have no artifact behind them.</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What is blocked?</h2><div><ul>
+<li><span class="chip">Observed</span><span>bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2, CAPTAIN_MIND captain-mind@3018537 (INC-002)</span></li>
+<li><span class="chip">Observed</span><span>MIND and CAPTAIN_MIND share one recovery artifact (bundle 6f1a07532165…): CAPTAIN_MIND cannot be restored without the other&#x27;s bundle, so its recovery package is not independent (directive §083) (INC-003)</span></li>
+<li><span class="chip">Observed</span><span>Track-2 UMBRELLA pins MIND at mind-realfilm-repair-01-candidate (47f41a4, platform API 1.3.0); the current MIND candidate is mind-v31-closure-candidate-2 (f988e74, API 1.4.0) (INC-004)</span></li>
+<li><span class="chip">Observed</span><span>The directive describes MIND as a general THINK/MODEL/EXPLAIN brain and plans portfolio synthesis on it; MIND&#x27;s own passport says: MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if). Portfolio synthesis is NOT_IMPLEMENTED on MIND. (INC-005)</span></li>
+<li><span class="chip">Observed</span><span>Track-2 registry records Lion Beat as &#x27;Founder states Candidate 4&#x27;; ruling FR-T1-006 forbids Candidate-4-era metadata overriding the current ruled candidate, and no Lion Beat artifact was supplied: current candidate is UNKNOWN (INC-006)</span></li>
+<li><span class="chip">Observed</span><span>8 Empire systems have no artifact in Track 1 (INC-007)</span></li>
+<li><span class="chip">Observed</span><span>Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied (INC-008)</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What needs money?</h2><div><ul>
+<li><span class="chip unknown">Unknown</span><span>Unknown: no cost, budget or commercial record has been supplied to Track 1.</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What needs a partner?</h2><div><ul>
+<li><span class="chip">Observed</span><span>An independent reviewer for MIND V3.1 (Review 02 has not started).</span></li>
+<li><span class="chip">Observed</span><span>An independent reviewer for any UMBRELLA candidate (builder-tested only).</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What needs an asset?</h2><div><ul>
+<li><span class="chip">Observed</span><span>WHITEBOXX: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>CYBERKIDZ: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>HEALTHKIDZ: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>LION_BEAT: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>LION_LAND: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>HOLLYWOOD_ZERO: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>LION_EMPIRE_HQ: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>LION_PAWS: a frozen bundle (git) or archive with a checksum sidecar and an identity claim</span></li>
+<li><span class="chip">Observed</span><span>UMBRELLA_TRACK2 dependencies: MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)</span></li>
+<li><span class="chip">Observed</span><span>LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25: the master archive named in directive §004</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What can go to market?</h2><div><ul>
+<li><span class="chip">Observed</span><span>Nothing yet. No system is READY on any readiness dimension; passing tests is not launch readiness.</span></li>
+</ul>
+</div></div>
+<div class="q"><h2>What can&#x27;t we claim yet?</h2><div><ul>
+<li><span class="chip">Observed</span><span>not externally validated</span></li>
+<li><span class="chip">Observed</span><span>not independently audited or assured</span></li>
+<li><span class="chip">Observed</span><span>not security certified</span></li>
+<li><span class="chip">Observed</span><span>not filmmaker validated</span></li>
+<li><span class="chip">Observed</span><span>not production ready</span></li>
+<li><span class="chip">Observed</span><span>does not generalise beyond the tested artifacts</span></li>
+<li><span class="chip">Observed</span><span>MU-REALFILM-02 §4 open (independent screenplay required)</span></li>
+<li><span class="chip">Observed</span><span>no provider, Hollywood Zero, WHITEBOXX or Captain connection</span></li>
+<li><span class="chip">Observed</span><span>That any Lion Brand Studios systems are connected to each other.</span></li>
+<li><span class="chip">Observed</span><span>That MIND can synthesise a portfolio briefing (it reasons over screenplays).</span></li>
+</ul>
+</div></div>
+<section class="block"><h2>Systems</h2><p>Identity is commit plus tree plus artifact hash, never a name.</p><div class="scroll"><table><thead><tr><th>System</th><th>Current candidate</th><th>Commit / tree</th><th>How it is known</th><th>Review</th></tr></thead><tbody>
+<tr class=""><td><b>MIND</b><br><span style="color:var(--muted)">THINK / UNDERSTAND / MODEL / CREATE / EXPLAIN</span></td><td>mind-v31-closure-candidate-2</td><td><code>f988e749613d</code><br><code>ebbeff001557</code></td><td>observed identity, unanchored hash, battery green</td><td>Review 01 attacked d54de94; V3.1 repairs it. 43, builder-verified 43; Review 02 PENDING for every finding. Independent assurance: NONE (builder self-verification only)</td></tr>
+<tr class=""><td><b>Captain Commander / Captain Mind</b><br><span style="color:var(--muted)">COMMUNICATE / ORCHESTRATE FOR HUMANS / ASSIST</span></td><td>captain-mind@3018537</td><td><code>3018537ed5e2</code><br><code>5960465fa527</code></td><td>observed identity, unanchored hash, battery green</td><td>No review record in any supplied artifact</td></tr>
+<tr class="missing"><td><b>WHITEBOXX</b><br><span style="color:var(--muted)">PROTECT / VERIFY / ISOLATE / PROVE / EXPLAIN TRUST</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class="missing"><td><b>CyberKidz</b><br><span style="color:var(--muted)">PROTECT children online; parent authority</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class="missing"><td><b>HealthKidz</b><br><span style="color:var(--muted)">SUPPORT healthy play (no medical inference)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class="missing"><td><b>Lion Beat</b><br><span style="color:var(--muted)">MOVE the body (embodied dance game)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class="missing"><td><b>Lion Land</b><br><span style="color:var(--muted)">BUILD the world (separate game)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class="missing"><td><b>Hollywood Zero</b><br><span style="color:var(--muted)">CREATE cinematic intelligence; owns canon</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class="missing"><td><b>Lion Empire / HQ</b><br><span style="color:var(--muted)">GIVE the Founder command (operating cockpit)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class="missing"><td><b>Lion Paws</b><br><span style="color:var(--muted)">Shared physical interface (future device)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
+<tr class=""><td><b>UMBRELLA (original builder line)</b><br><span style="color:var(--muted)">Federation kernel (Track 2)</span></td><td>umbrella-universal-01</td><td><code>cadab704cfca</code><br><code>a9be317213eb</code></td><td>confirmed identity, sidecar verified hash, battery not run</td><td>Builder-tested only; not independently reviewed (RESTORE.txt)</td></tr>
+</tbody></table></div></section>
+<section class="block"><h2>Incidents</h2><p>Each one names the evidence and the check that will catch it again.</p>
+<div class="inc LOW"><b>INC-001</b> 4 of 7 uploads are byte-identical re-wrappings of another upload <span style="color:var(--muted)">(duplicate upload, low)</span></div>
+<div class="inc MEDIUM"><b>INC-002</b> bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2, CAPTAIN_MIND captain-mind@3018537 <span style="color:var(--muted)">(unanchored artifact, medium)</span></div>
+<div class="inc MEDIUM"><b>INC-003</b> MIND and CAPTAIN_MIND share one recovery artifact (bundle 6f1a07532165…): CAPTAIN_MIND cannot be restored without the other&#x27;s bundle, so its recovery package is not independent (directive §083) <span style="color:var(--muted)">(sovereignty dependency, medium)</span></div>
+<div class="inc HIGH"><b>INC-004</b> Track-2 UMBRELLA pins MIND at mind-realfilm-repair-01-candidate (47f41a4, platform API 1.3.0); the current MIND candidate is mind-v31-closure-candidate-2 (f988e74, API 1.4.0) <span style="color:var(--muted)">(stale candidate, high)</span></div>
+<div class="inc HIGH"><b>INC-005</b> The directive describes MIND as a general THINK/MODEL/EXPLAIN brain and plans portfolio synthesis on it; MIND&#x27;s own passport says: MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if). Portfolio synthesis is NOT_IMPLEMENTED on MIND. <span style="color:var(--muted)">(prose machine disagreement, high)</span></div>
+<div class="inc MEDIUM"><b>INC-006</b> Track-2 registry records Lion Beat as &#x27;Founder states Candidate 4&#x27;; ruling FR-T1-006 forbids Candidate-4-era metadata overriding the current ruled candidate, and no Lion Beat artifact was supplied: current candidate is UNKNOWN <span style="color:var(--muted)">(stale metadata, medium)</span></div>
+<div class="inc MEDIUM"><b>INC-007</b> 8 Empire systems have no artifact in Track 1 <span style="color:var(--muted)">(missing artifact, medium)</span></div>
+<div class="inc MEDIUM"><b>INC-008</b> Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied <span style="color:var(--muted)">(missing bundle, medium)</span></div>
+<div class="inc LOW"><b>INC-009</b> MIND battery hygiene guard (scripts/battery.sh) matches only open(...).read/write chains; tests/test_mind_next_02_corrupt_store.py:95 uses json.load(open(path)) and json.dump(d, open(path, &#x27;w&#x27;)), which the guard does not catch (ResourceWarning: unclosed file during the d54de94 battery) <span style="color:var(--muted)">(owning system finding, low)</span></div>
+</section><section class="block"><h2>Lab</h2><p>Experiments across systems. Maturity runs from idea (X0) to foundation (X7).</p>
+<details><summary>X2 SIMULATED: Lion Land discovery unlocks a Lion Beat mission through a signed claim</summary><dl>
+<dt>What works</dt><dd>claim issue/verify contract, replay/forgery/extra-field refusal, pairing requirement, disconnect/reconnect</dd>
+<dt>What is simulated</dt><dd>both games, their keys and the player</dd>
+<dt>What is missing</dt><dd>Lion Beat and Lion Land artifacts; real issuer keys; canon achievement list</dd>
+<dt>What was tested</dt><dd>hostile claims (forged, replayed, unknown issuer, extra DB fields, unpaired player)</dd>
+<dt>What failed</dt><dd>nothing yet</dd>
+<dt>What it may enable</dt><dd>cross-game progression without either game reading the other&#x27;s database</dd>
+<dt>Must not be claimed</dt><dd>that Lion Beat and Lion Land are connected</dd>
+</dl></details>
+<details><summary>X2 SIMULATED: One Paws action language, interpreted differently by each game</summary><dl>
+<dt>What works</dt><dd>15-action vocabulary, protocol check, calibration and safety gating, per-game maps</dd>
+<dt>What is simulated</dt><dd>the device and all sensing</dd>
+<dt>What is missing</dt><dd>Lion Paws hardware and firmware</dd>
+<dt>What was tested</dt><dd>unknown action, unsafe device, uncalibrated device</dd>
+<dt>What failed</dt><dd>nothing yet</dd>
+<dt>What it may enable</dt><dd>the same physical move meaning something in every Lion world</dd>
+<dt>Must not be claimed</dt><dd>that any movement was sensed</dd>
+</dl></details>
+<details><summary>X4 TESTED: Captain relays MIND output without strengthening it</summary><dl>
+<dt>What works</dt><dd>relay wording by epistemic state; strengthening and provenance-less relay refused</dd>
+<dt>What is simulated</dt><dd>the MIND result (no live MIND call)</dd>
+<dt>What is missing</dt><dd>a live transport to MIND and to Captain Mind</dd>
+<dt>What was tested</dt><dd>every upward state change is refused</dd>
+<dt>What failed</dt><dd>nothing yet</dd>
+<dt>What it may enable</dt><dd>a child- or Founder-facing Captain that never overstates what MIND knows</dd>
+<dt>Must not be claimed</dt><dd>that Captain is connected to MIND</dd>
+</dl></details>
+<details><summary>X4 TESTED: Founder brief from machine state</summary><dl>
+<dt>What works</dt><dd>eleven No-Tech answers, each line with its epistemic state and source</dd>
+<dt>What is simulated</dt><dd>nothing</dd>
+<dt>What is missing</dt><dd>MIND synthesis (MIND is a screenplay engine), cost records, Lion Empire HQ artifact</dd>
+<dt>What was tested</dt><dd>degraded peers, a broken record, synthesis honesty</dd>
+<dt>What failed</dt><dd>planned MIND synthesis: not possible on this MIND</dd>
+<dt>What it may enable</dt><dd>the Founder cockpit</dd>
+<dt>Must not be claimed</dt><dd>that the brief is live or synthesised by MIND</dd>
+</dl></details>
+<details><summary>X1 CONTRACT: MIND x Hollywood Zero: MIND&#x27;s HZ output kinds as the first real bridge</summary><dl>
+<dt>What works</dt><dd>MIND already validates the shape of seven HZ output kinds</dd>
+<dt>What is simulated</dt><dd>nothing</dd>
+<dt>What is missing</dt><dd>Hollywood Zero artifact</dd>
+<dt>What was tested</dt><dd>nothing in Track 1</dd>
+<dt>What failed</dt><dd>nothing</dd>
+<dt>What it may enable</dt><dd>continuity-aware cinematic worlds grounded in HZ canon</dd>
+<dt>Must not be claimed</dt><dd>that MIND and Hollywood Zero are connected</dd>
+</dl></details>
+<details><summary>X1 CONTRACT: Child data never crosses a gate without a parent grant</summary><dl>
+<dt>What works</dt><dd>gate refusal of CHILD_DATA by default</dd>
+<dt>What is simulated</dt><dd>requests</dd>
+<dt>What is missing</dt><dd>CyberKidz artifact; any parent-grant mechanism</dd>
+<dt>What was tested</dt><dd>cross-product child-data leakage refused</dd>
+<dt>What failed</dt><dd>nothing</dd>
+<dt>What it may enable</dt><dd>a safe child-facing Captain</dd>
+<dt>Must not be claimed</dt><dd>that CyberKidz protects anything through the Empire yet</dd>
+</dl></details>
+<details><summary>X0 IDEA: Movement rewards without medical inference</summary><dl>
+<dt>What works</dt><dd>nothing yet</dd>
+<dt>What is simulated</dt><dd>nothing</dd>
+<dt>What is missing</dt><dd>HealthKidz and Lion Beat artifacts</dd>
+<dt>What was tested</dt><dd>nothing</dd>
+<dt>What failed</dt><dd>nothing</dd>
+<dt>What it may enable</dt><dd>healthy-play loops</dd>
+<dt>Must not be claimed</dt><dd>any health or medical outcome</dd>
+</dl></details>
+</section><section class="block"><h2>Contract map</h2><p>Who may ask whom for what, by contract. A dashed line is permission on paper; nothing is wired.</p><pre class="mermaid">graph LR
+  FOUNDER((Founder))
+  MIND[&quot;MIND&quot;]
+  CAPTAIN_MIND[&quot;Captain Commander / Captain Mind&quot;]
+  WHITEBOXX[/&quot;WHITEBOXX: missing&quot;/]
+  CYBERKIDZ[/&quot;CyberKidz: missing&quot;/]
+  HEALTHKIDZ[/&quot;HealthKidz: missing&quot;/]
+  LION_BEAT[/&quot;Lion Beat: missing&quot;/]
+  LION_LAND[/&quot;Lion Land: missing&quot;/]
+  HOLLYWOOD_ZERO[/&quot;Hollywood Zero: missing&quot;/]
+  LION_EMPIRE_HQ[/&quot;Lion Empire / HQ: missing&quot;/]
+  LION_PAWS[/&quot;Lion Paws: missing&quot;/]
+  UMBRELLA_TRACK2[&quot;UMBRELLA (original builder line)&quot;]
+  MIND -. may request .-&gt; CAPTAIN_MIND
+  CAPTAIN_MIND -. may request .-&gt; MIND
+  MIND -. advises .-&gt; FOUNDER
+  CAPTAIN_MIND -. advises .-&gt; FOUNDER
+  FOUNDER == authorizes ==&gt; MIND
+</pre></section>
+<footer>Generated by scripts/build_state.py from the committed evidence in the Track-1 repository. Builder-tested only. Not independently reviewed.</footer></div></body></html>

@@ -1,0 +1,58 @@
+"""REPRODUCE A SOVEREIGN SYSTEM'S OWN GATE FROM ITS BUNDLE ONLY.
+
+Clone -> detach at the pinned ref -> confirm commit AND tree -> run the system's own command under a SourceGuard.
+Green requires the completion markers ('Ran N>0 tests' and a final 'OK'); exit status 0 alone is not a result.
+"""
+import os
+import re
+import shutil
+import subprocess
+import tempfile
+import time
+
+from .intake import git
+from .lock import SourceGuard, SourceMoved
+
+RAN = re.compile(r"^Ran (\d+) tests? in ([0-9.]+)s", re.M)
+OK = re.compile(r"^OK( \(.*\))?\s*$", re.M)
+
+
+def parse_unittest(output):
+    ran = RAN.findall(output)
+    return {"ran": int(ran[-1][0]) if ran else 0, "ok": bool(OK.search(output)),
+            "failed": bool(re.search(r"^FAILED \(", output, re.M))}
+
+
+def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout=3600):
+    rec = {"ref": ref, "command": command, "result": "NOT_RUN"}
+    root = tempfile.mkdtemp(prefix="repro-", dir=workdir)
+    try:
+        git("clone", "-q", bundle, root)
+        git("-c", "advice.detachedHead=false", "checkout", "-q", "--detach", ref, cwd=root)
+        commit, tree = git("rev-parse", "HEAD", cwd=root), git("rev-parse", "HEAD^{tree}", cwd=root)
+        rec.update(commit=commit, tree=tree)
+        if (commit, tree) != (expect_commit, expect_tree):
+            rec["result"] = "REFUSED_IDENTITY_MISMATCH"
+            return rec
+        started = time.time()
+        try:
+            with SourceGuard(root) as g:
+                # bytecode caches are not source; keep them out rather than loosen the guard
+                env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
+                p = subprocess.run(command, cwd=root, shell=True, capture_output=True, text=True, timeout=timeout,
+                                   env=env)
+            rec["sourceUnchanged"] = True
+        except SourceMoved as e:
+            rec.update(result="VOID_SOURCE_MOVED", detail=str(e)[:400])
+            return rec
+        except subprocess.TimeoutExpired:
+            rec["result"] = "TIMEOUT"
+            return rec
+        out = p.stdout + "\n" + p.stderr
+        parsed = parse_unittest(out)
+        rec.update(exitStatus=p.returncode, seconds=round(time.time() - started, 1), **parsed)
+        rec["tail"] = [ln for ln in out.strip().splitlines() if ln.startswith(("Ran ", "OK", "FAILED"))][-3:]
+        rec["result"] = "GREEN" if (p.returncode == 0 and parsed["ran"] > 0 and parsed["ok"]) else "NOT_GREEN"
+        return rec
+    finally:
+        shutil.rmtree(root, ignore_errors=True)

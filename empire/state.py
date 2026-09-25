@@ -1,0 +1,76 @@
+"""EMPIRE STATE: one deterministic derivation from the committed evidence (the portfolio digital twin, §071).
+
+    build_state() -> {systems, capabilities, gates, graph, truthTable, incidents, missingQueue, timeline, rulings,
+                      track2Intake, snapshot}
+
+No wall-clock time enters the state: re-deriving from the same evidence gives byte-identical output, which is what
+the drift check (scripts/build_state.py --check) relies on.
+"""
+import hashlib
+import json
+
+from .census import load_inputs, build_registry, build_capabilities, truth_table
+from .edgegate import build_gate
+from .fabric import build_graph, detect_incidents, missing_queue, timeline, mermaid
+
+# Where Track 1 and Track 2 overlap by function. Neither side's version wins by volume (§064, §104): each pair is
+# compared on evidence at convergence; until then both are preserved.
+OVERLAP = {
+    "portfolio registry": ("umbrella/portfolio/registry.py", "empire/census.py"),
+    "artifact intake": ("umbrella/portfolio/intake.py", "empire/intake.py"),
+    "no-tech founder answers": ("umbrella/portfolio/notech.py", "empire/journeys.py"),
+    "single writer": ("umbrella/portfolio/writer.py", "empire/lock.py"),
+    "truth vocabulary": ("umbrella/federation/truth.py", "empire/truth.py"),
+    "capability graph": ("umbrella/mesh/graph.py", "empire/fabric.py"),
+    "system manifests / edge contract": ("umbrella/manifests.py", "empire/edgegate.py"),
+}
+
+
+def track2_lane(inp, systems):
+    """§062: verify a Track-2 package; never trust it for coming from our own team."""
+    u = systems.get("UMBRELLA_TRACK2", {})
+    art = inp["artifacts"].get("UMBRELLA-BUNDLE__1_.zip", {})
+    f = inp["facts"].get("UMBRELLA@universal-01", {})
+    checks = {
+        "packageSha256": "VERIFIED" if art.get("hashState") == "VERIFIED_AGAINST_ANCHOR" else "NOT_VERIFIED",
+        "candidateIdentity": "VERIFIED" if art.get("identityConfirmed") else "NOT_VERIFIED",
+        "tree": "OBSERVED (RESTORE.txt claims no tree)",
+        "tests": "NOT_RUN: the Track-2 gate needs MIND-MASTER.bundle and the WHITEBOXX bundle (not supplied)",
+        "compatibilityContract": "PRESENT: manifest versions %s" % sorted({m.get("manifestVersion") for m in
+                                                                           f.get("manifests", {}).values() if isinstance(m, dict)}),
+        "exportedApis": "%d python modules under umbrella/" % len(f.get("modules", [])),
+        "migrationNotes": "ABSENT (no TRACK-2 -> EMPIRE package has been sent)",
+        "limitations": "builder-tested only, not independently reviewed",
+    }
+    present = set(f.get("modules", []))
+    overlap = [{"function": k, "track2": t2, "track1": t1, "track2Present": t2 in present,
+                "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01"}
+               for k, (t2, t1) in OVERLAP.items()]
+    return {"package": "UMBRELLA-BUNDLE__1_.zip", "candidate": u.get("candidates", [{}])[0].get("candidateId"),
+            "checks": checks, "verdict": "NOT_ADOPTABLE_YET",
+            "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here.",
+            "overlap": overlap}
+
+
+def build_state(root=None):
+    inp = load_inputs(root)
+    systems = build_registry(inp)
+    caps = build_capabilities(inp, systems)
+    gates = {sid: build_gate(s, caps) for sid, s in systems.items()}
+    graph = build_graph(systems, caps, gates)
+    incidents = detect_incidents(inp, systems, caps)
+    tl = timeline(inp)
+    evidence_digest = hashlib.sha256(json.dumps([inp["index"], inp["repro"], sorted(inp["facts"])], sort_keys=True)
+                                     .encode()).hexdigest()
+    return {
+        "snapshot": {"kind": "OFFLINE_SNAPSHOT", "latestEvent": tl[-1]["at"] if tl else None,
+                     "evidenceDigest": evidence_digest,
+                     "notice": "A record of what Track 1 verified. It says nothing about what is live right now."},
+        "systems": systems, "capabilities": caps, "gates": gates, "graph": graph, "mermaid": mermaid(graph, systems),
+        "truthTable": truth_table(inp, systems), "incidents": incidents, "missingQueue": missing_queue(systems),
+        "timeline": tl, "rulings": inp["rulings"]["rulings"], "decisions": inp["decisions"]["decisions"],
+        "track2Intake": track2_lane(inp, systems), "lab": inp["lab"],
+        "intake": inp["index"], "reproductions": {k: {x: v.get(x) for x in ("result", "ran", "commit", "tree", "seconds",
+                                                                              "sourceUnchanged", "environment")}
+                                                   for k, v in inp["repro"].items()},
+    }

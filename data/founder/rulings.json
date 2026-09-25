@@ -1,0 +1,27 @@
+{
+  "_about": "Founder Ruling Register (directive section 068). Exact wording only; interpretation is recorded separately and marked as Track-1's, never as the Founder's.",
+  "source": {"document": "LION BRAND STUDIOS / UMBRELLA TRACK 1 directive, pasted by the Founder into the build conversation", "received": "2026-09-25"},
+  "rulings": [
+    {"id": "FR-T1-001", "section": "003", "scope": "all", "systems": ["UMBRELLA_TRACK2"], "status": "CURRENT",
+     "wording": "Track 1 does not write Track 2's live repository. Track 2 does not write Track 1's live repository."},
+    {"id": "FR-T1-002", "section": "058", "scope": "authority", "systems": ["*"], "status": "CURRENT",
+     "wording": "HUMAN AUTHORITY > AI AUTHORITY. UMBRELLA may route. MIND may recommend. WHITEBOXX may verify. Captain may communicate. Product may mutate its own authorized state. Founder authorizes consequential decisions."},
+    {"id": "FR-T1-003", "section": "013", "scope": "MIND", "systems": ["MIND"], "status": "CURRENT",
+     "wording": "MIND may not: become evidence merely because it said something; establish canon; authorize actions; silently mutate product state"},
+    {"id": "FR-T1-004", "section": "014", "scope": "WHITEBOXX", "systems": ["WHITEBOXX"], "status": "CURRENT",
+     "wording": "It does not make business/product decisions."},
+    {"id": "FR-T1-005", "section": "015", "scope": "Captain", "systems": ["CAPTAIN_MIND"], "status": "CURRENT",
+     "wording": "Captain cannot: fabricate observation; fabricate sensing; fabricate Founder authority; hide uncertainty; transform advisory output into fact"},
+    {"id": "FR-T1-006", "section": "018", "scope": "Lion Beat", "systems": ["LION_BEAT"], "status": "CURRENT",
+     "wording": "Use the newest authoritative candidate available in the collection. Do not allow stale Candidate 4-era metadata to override the current ruled candidate."},
+    {"id": "FR-T1-007", "section": "019", "scope": "shared universe", "systems": ["LION_BEAT", "LION_LAND"], "status": "CURRENT",
+     "wording": "Never: SHARED UNIVERSE = SHARED DATABASE"},
+    {"id": "FR-T1-008", "section": "056", "scope": "privacy", "systems": ["*"], "status": "CURRENT",
+     "wording": "Connection \u2260 permission. Prefer: minimum context. For children: apply strict boundaries."},
+    {"id": "FR-T1-009", "section": "004", "scope": "estate", "systems": ["*"], "status": "CURRENT",
+     "wording": "Missing artifacts remain: MISSING. Do not reconstruct them from descriptions."},
+    {"id": "FR-T1-010", "section": "chat", "scope": "repository lineage", "systems": ["UMBRELLA_TRACK2"], "status": "CURRENT",
+     "wording": "yes i know just build from what you got and the directives",
+     "trackOneInterpretation": "Proceed without further questions. Because the uploaded Umbrella bundle's label (Track 1 or Track 2) was not stated, Track 1 takes the choice that is safe under both readings: a fresh Track-1 repository; the Umbrella bundle is a frozen, read-only intake. Reversible: if the Founder rules the Umbrella line IS Track 1, this repository becomes an Empire layer to be adopted onto it through the convergence process."}
+  ]
+}

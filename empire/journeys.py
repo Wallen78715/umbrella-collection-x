@@ -1,0 +1,141 @@
+"""CROSS-SYSTEM JOURNEYS (§032, §034, §035, §037, §087, §088).
+
+J-001 FOUNDER PORTFOLIO BRIEF  "What changed across Lion Brand Studios?"  -> the No-Tech questions, from machine state.
+J-002 FOUNDER DECISIONS        "What actually needs me?"                  -> only items that need human authority.
+J-003 CAPTAIN RELAY            Captain presents a MIND result without strengthening it.
+
+Every answer line carries an epistemic state. A section whose source record is broken degrades to RECORD_UNREADABLE
+for that system only; it never takes the rest of the brief down.
+"""
+from .truth import forbid_strengthening, TruthViolation
+
+NO_TECH = ("WHERE ARE WE?", "WHAT CHANGED?", "WHAT WORKS?", "WHAT IS STILL FAKE / SIMULATED?", "WHAT IS BLOCKED?",
+           "WHAT NEEDS MONEY?", "WHAT NEEDS A PARTNER?", "WHAT NEEDS AN ASSET?", "WHAT NEEDS MY DECISION?",
+           "WHAT CAN GO TO MARKET?", "WHAT CAN'T WE CLAIM YET?")
+
+
+def _line(text, state, source=None):
+    return {"text": text, "state": state, "source": source}
+
+
+def _where(state):
+    out = []
+    for row in state["truthTable"]:
+        try:
+            if row["currentCandidate"] == "ARTIFACT_MISSING":
+                out.append(_line("%s: no artifact supplied yet." % state["systems"][row["system"]]["name"], "OBSERVED",
+                                 "registry"))
+            else:
+                out.append(_line("%s: %s at %s — %s." % (state["systems"][row["system"]]["name"], row["currentCandidate"],
+                                                         row["commit"][:7], row["verificationState"]), "OBSERVED", "intake"))
+        except Exception as e:     # isolation: one broken record never breaks the brief
+            out.append(_line("%s: RECORD_UNREADABLE (%s)" % (row.get("system", "?"), type(e).__name__), "UNKNOWN"))
+    return out
+
+
+def founder_brief(state, available=None):
+    """available: which live peers are reachable right now. Default: none (Track 1 has no live transport)."""
+    available = available or {}
+    caps = state["capabilities"]
+    works = {}
+    for c in caps:
+        if c["state"] in ("IMPLEMENTED", "VERIFIED"):
+            works.setdefault(c["owner"], []).append(c["capabilityId"])
+    answers = {q: [] for q in NO_TECH}
+    answers["WHERE ARE WE?"] = _where(state)
+    answers["WHAT CHANGED?"] = [_line("%s — %s: %s" % (e["at"][:10], e["system"], e["what"]), "OBSERVED", "timeline")
+                               for e in state["timeline"][-8:]]
+    for owner, ids in sorted(works.items()):
+        name = state["systems"][owner]["name"]
+        answers["WHAT WORKS?"].append(_line("%s: %d capabilities implemented and builder-tested (its own battery reproduced "
+                                            "green by Track 1). Nothing is independently assured." % (name, len(ids)),
+                                            "OBSERVED", "census"))
+    sim = [c for c in caps if c["state"] == "SIMULATED"]
+    answers["WHAT IS STILL FAKE / SIMULATED?"] = [
+        _line("No live connection exists between any two systems. Every Edge Gate is a contract only; requests it would "
+              "accept are still not delivered.", "OBSERVED", "gates")] + [
+        _line("%s is simulated." % c["capabilityId"], "OBSERVED") for c in sim] + [
+        _line("%d capabilities are stated by the directive but have no artifact behind them."
+              % sum(1 for c in caps if c["state"] == "ARTIFACT_MISSING"), "OBSERVED", "census")]
+    answers["WHAT IS BLOCKED?"] = [_line("%s (%s)" % (i["summary"], i["id"]), "OBSERVED", "incidents")
+                                   for i in state["incidents"] if i["severity"] in ("HIGH", "MEDIUM")]
+    answers["WHAT NEEDS MONEY?"] = [_line("Unknown: no cost, budget or commercial record has been supplied to Track 1.",
+                                          "UNKNOWN")]
+    answers["WHAT NEEDS A PARTNER?"] = [
+        _line("An independent reviewer for MIND V3.1 (Review 02 has not started).", "OBSERVED", "MIND tag message"),
+        _line("An independent reviewer for any UMBRELLA candidate (builder-tested only).", "OBSERVED", "RESTORE.txt")]
+    answers["WHAT NEEDS AN ASSET?"] = [_line("%s: %s" % (m["system"], m["needed"]), "OBSERVED", "missing queue")
+                                       for m in state["missingQueue"]]
+    answers["WHAT NEEDS MY DECISION?"] = [_line(d["question"], "OBSERVED", d["id"]) for d in founder_decisions(state)]
+    ready = [(sid, d) for sid, s in state["systems"].items() for d, v in s["readiness"].items() if v == "READY"]
+    answers["WHAT CAN GO TO MARKET?"] = ([_line("Nothing yet. No system is READY on any readiness dimension; passing "
+                                                 "tests is not launch readiness.", "OBSERVED", "readiness")] if not ready else
+                                         [_line("%s is READY on %s" % r, "OBSERVED") for r in ready])
+    answers["WHAT CAN'T WE CLAIM YET?"] = [_line(c, "OBSERVED", "MIND claim ceiling")
+                                           for c in state["systems"]["MIND"].get("claimCeiling") or []] + [
+        _line("That any Lion Brand Studios systems are connected to each other.", "OBSERVED", "gates"),
+        _line("That MIND can synthesise a portfolio briefing (it reasons over screenplays).", "OBSERVED", "INC passport")]
+    return {"journey": "J-001", "question": "What changed across Lion Brand Studios?", "answers": answers,
+            "mindSynthesis": mind_synthesis(state, available), "snapshot": state["snapshot"]}
+
+
+def mind_synthesis(state, available):
+    cap = next((c for c in state["capabilities"] if c["capabilityId"] == "mind.general_reasoning"), None)
+    if cap is None or cap["state"] != "IMPLEMENTED":
+        return {"state": "NOT_AVAILABLE", "why": "MIND has no general-reasoning capability (%s); the brief above is raw "
+                "machine state, not a MIND synthesis." % (cap["state"] if cap else "absent")}
+    if not available.get("MIND"):
+        return {"state": "UNAVAILABLE", "why": "MIND is not reachable; raw machine state is shown without synthesis."}
+    return {"state": "AVAILABLE_BY_CONTRACT", "why": "would be requested through the MIND Edge Gate"}
+
+
+STOP_CATEGORIES = ("canon", "product meaning", "irreversible commitment", "high-impact authority ambiguity",
+                   "major accepted limitation", "repository integrity problem", "contradictory Founder rulings")
+
+
+def founder_decisions(state):
+    """Only what needs human authority (§035, §098). Each item names its stop category and what Track 1 does meanwhile."""
+    out = []
+    for i in state["incidents"]:
+        if not i["needsFounder"]:
+            continue
+        if i["kind"] == "UNANCHORED_ARTIFACT":
+            out.append({"id": "D-" + i["id"], "category": "repository integrity problem",
+                        "question": "Confirm the checksum of the MIND V3.1 candidate-2 bundle you sent (sha256 %s). "
+                                    "It also carries Captain Mind." % i["summary"].split("sha256 ")[1].split(" ")[0],
+                        "meanwhile": "V3.1 is registered as MIXED and held out of onboarding; the reviewed d54de94 "
+                                     "specimen is the onboardable MIND."})
+        elif i["kind"] == "PROSE_MACHINE_DISAGREEMENT":
+            out.append({"id": "D-" + i["id"], "category": "product meaning",
+                        "question": "MIND is a screenplay reasoning engine, not a general brain. Should Empire "
+                                    "synthesis (Founder brief, CEO intelligence) come from a different system, or should "
+                                    "MIND's scope be widened in a separate MIND programme?",
+                        "meanwhile": "Founder briefs are raw machine state, labelled 'no MIND synthesis'."})
+        elif i["kind"] == "STALE_METADATA":
+            out.append({"id": "D-" + i["id"], "category": "canon",
+                        "question": "Which Lion Beat candidate is the current ruled one? Please send its bundle.",
+                        "meanwhile": "Lion Beat's candidate is UNKNOWN; 'Candidate 4' is not adopted."})
+    for r in state["rulings"]:
+        if r.get("trackOneInterpretation"):
+            out.append({"id": "D-" + r["id"], "category": "high-impact authority ambiguity",
+                        "question": "Is the uploaded Umbrella bundle the Track-2 line (Track 1 treats it as read-only), "
+                                    "or should Track 1 continue on it?",
+                        "meanwhile": r["trackOneInterpretation"]})
+    return out
+
+
+RELAY_WORDING = {"MODEL_OUTPUT": "MIND suggests", "HYPOTHESIS": "MIND thinks it possible that",
+                 "PROPOSAL": "MIND proposes", "UNKNOWN": "MIND does not know whether",
+                 "CONFLICTED": "MIND has conflicting information about", "OBSERVED": "It was observed that",
+                 "VERIFIED_EVIDENCE": "WHITEBOXX verified that", "REPORTED": "It is reported that"}
+
+
+def captain_relay(result, presented_state=None):
+    """J-003: Captain phrases a result for a human. It may weaken, never strengthen, and never drops provenance."""
+    src = result["state"]
+    shown = presented_state or src
+    forbid_strengthening(src, shown, who="Captain")
+    if not result.get("provenance"):
+        raise TruthViolation("Captain may not relay a result without provenance")
+    return {"say": "%s %s" % (RELAY_WORDING.get(shown, "It is stated that"), result["text"]), "state": shown,
+            "provenance": result["provenance"], "sourceState": src}

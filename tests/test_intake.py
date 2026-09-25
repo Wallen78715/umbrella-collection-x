@@ -1,0 +1,114 @@
+import os
+import shutil
+import tempfile
+import unittest
+
+from empire.intake import run_intake, confirm_duplicate, inspect_zip, unsafe_member
+from tests.helpers import make_repo, make_bundle, make_zip, sha
+
+
+class IntakeTests(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        self.ids = make_repo(os.path.join(self.d, "r"), tag="cand-1")
+        self.bundle = make_bundle(os.path.join(self.d, "r"), os.path.join(self.d, "x.bundle"))
+        self.exp = [{"tag": "cand-1", "commit": self.ids["commit"], "tree": self.ids["tree"], "source": "test"}]
+        self.cls = {"class": "VERIFIED", "why": "test"}
+
+    def tearDown(self):
+        shutil.rmtree(self.d, ignore_errors=True)
+
+    def pkg(self, sidecar_sha=None, extra=None):
+        side = ("%s  x.bundle\n" % (sidecar_sha or sha(self.bundle))).encode()
+        members = {"x.bundle": self.bundle, "x.bundle.sha256": side}
+        members.update(extra or {})
+        return make_zip(os.path.join(self.d, "p%d.zip" % len(os.listdir(self.d))), members)
+
+    def test_verified_package_becomes_eligible(self):
+        r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)
+        self.assertIsNone(r["stoppedAt"], r)
+        self.assertEqual(r["stagesPassed"][-1], "ELIGIBLE_FOR_ONBOARDING")
+        self.assertEqual(r["hashState"], "VERIFIED_AGAINST_ANCHOR")
+
+    def test_checksum_mismatch_stops_at_hash(self):
+        r = run_intake(self.pkg(sidecar_sha="0" * 64), self.d, expectations=self.exp, classification=self.cls, register=True)
+        self.assertEqual(r["stoppedAt"], "HASH_VERIFIED")
+        self.assertTrue(any("MISMATCH" in p for p in r["problems"]))
+
+    def test_unanchored_bundle_is_not_eligible(self):
+        z = make_zip(os.path.join(self.d, "u.zip"), {"x.bundle": self.bundle})
+        r = run_intake(z, self.d, expectations=self.exp, classification=self.cls, register=True)
+        self.assertEqual(r["hashState"], "RECORDED_UNANCHORED")
+        self.assertEqual(r["stoppedAt"], "ELIGIBLE_FOR_ONBOARDING")
+        self.assertIn("no independent checksum anchor", r["eligibilityBlockers"])
+
+    def test_external_anchor_counts_and_must_match(self):
+        z = make_zip(os.path.join(self.d, "u.zip"), {"x.bundle": self.bundle})
+        ok = run_intake(z, self.d, anchors={"x.bundle": sha(self.bundle)}, expectations=self.exp,
+                        classification=self.cls, register=True)
+        self.assertIsNone(ok["stoppedAt"])
+        bad = run_intake(z, self.d, anchors={"x.bundle": "f" * 64}, expectations=self.exp, classification=self.cls,
+                         register=True)
+        self.assertEqual(bad["stoppedAt"], "HASH_VERIFIED")
+
+    def test_identity_claim_mismatch_stops(self):
+        wrong = [dict(self.exp[0], tree="a" * 40)]
+        r = run_intake(self.pkg(), self.d, expectations=wrong, classification=self.cls, register=True)
+        self.assertEqual(r["stoppedAt"], "IDENTITY_VERIFIED")
+
+    def test_claimed_ref_absent_stops(self):
+        r = run_intake(self.pkg(), self.d, expectations=[{"tag": "nope", "commit": self.ids["commit"]}],
+                       classification=self.cls, register=True)
+        self.assertEqual(r["stoppedAt"], "IDENTITY_VERIFIED")
+
+    def test_corrupt_bundle_fails_structure(self):
+        bad = os.path.join(self.d, "x.bundle")
+        with open(bad, "r+b") as f:
+            f.seek(-40, 2)
+            f.write(b"\0" * 40)
+        r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)
+        self.assertIn(r["stoppedAt"], ("STRUCTURE_VERIFIED", "IDENTITY_VERIFIED"))
+
+    def test_path_traversal_member_refused(self):
+        self.assertTrue(unsafe_member("../../etc/passwd"))
+        self.assertTrue(unsafe_member("/abs"))
+        z = make_zip(os.path.join(self.d, "t.zip"), {"../evil.txt": b"x"})
+        rec = inspect_zip(z, self.d)
+        self.assertIn("../evil.txt", rec["unsafeMembers"])
+        self.assertFalse(os.path.exists(os.path.join(os.path.dirname(self.d), "evil.txt")))
+        r = run_intake(z, self.d, classification=self.cls, register=True)
+        self.assertEqual(r["stoppedAt"], "STRUCTURE_VERIFIED")
+
+    def test_unknown_format_is_not_guessed(self):
+        p = os.path.join(self.d, "f.bin")
+        with open(p, "wb") as f:
+            f.write(b"hello world, not an archive")
+        r = run_intake(p, self.d, classification=self.cls, register=True)
+        self.assertEqual(r["stoppedAt"], "STRUCTURE_VERIFIED")
+
+    def test_unclassified_artifact_stops_before_classification(self):
+        r = run_intake(self.pkg(), self.d, expectations=self.exp)
+        self.assertEqual(r["stoppedAt"], "CLASSIFIED")
+
+    def test_duplicate_and_track2_classes_never_onboard(self):
+        for cls in ("DUPLICATE", "HISTORICAL", "TRACK2_REFERENCE"):
+            r = run_intake(self.pkg(), self.d, expectations=self.exp, classification={"class": cls}, register=True)
+            self.assertEqual(r["stoppedAt"], "ELIGIBLE_FOR_ONBOARDING", cls)
+
+    def test_duplicate_claim_is_hash_checked(self):
+        inner = self.pkg()
+        wrapper = make_zip(os.path.join(self.d, "w.zip"), {"inner.zip": inner})
+        r = run_intake(wrapper, self.d, classification={"class": "DUPLICATE"}, register=True)
+        self.assertTrue(confirm_duplicate(r, sha(inner)))
+        self.assertFalse(confirm_duplicate(r, "e" * 64))
+
+    def test_mirror_restores_every_ref(self):
+        r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)
+        b = r["inspection"]["nested"]["x.bundle"]
+        self.assertEqual(b["refsMissingAfterRestore"], [])
+        self.assertTrue(b["fsck"]["ok"])
+        self.assertEqual(b["tags"]["cand-1"]["objectType"], "tag")
+
+
+if __name__ == "__main__":
+    unittest.main()

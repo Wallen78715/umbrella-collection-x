@@ -1,0 +1,18 @@
+graph LR
+  FOUNDER((Founder))
+  MIND["MIND"]
+  CAPTAIN_MIND["Captain Commander / Captain Mind"]
+  WHITEBOXX[/"WHITEBOXX: missing"/]
+  CYBERKIDZ[/"CyberKidz: missing"/]
+  HEALTHKIDZ[/"HealthKidz: missing"/]
+  LION_BEAT[/"Lion Beat: missing"/]
+  LION_LAND[/"Lion Land: missing"/]
+  HOLLYWOOD_ZERO[/"Hollywood Zero: missing"/]
+  LION_EMPIRE_HQ[/"Lion Empire / HQ: missing"/]
+  LION_PAWS[/"Lion Paws: missing"/]
+  UMBRELLA_TRACK2["UMBRELLA (original builder line)"]
+  MIND -. may request .-> CAPTAIN_MIND
+  CAPTAIN_MIND -. may request .-> MIND
+  MIND -. advises .-> FOUNDER
+  CAPTAIN_MIND -. advises .-> FOUNDER
+  FOUNDER == authorizes ==> MIND

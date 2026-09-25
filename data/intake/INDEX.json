@@ -1,0 +1,124 @@
+{
+ "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip": {
+  "blockers": [],
+  "class": "VERIFIED",
+  "problems": [],
+  "sha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED",
+   "ELIGIBLE_FOR_ONBOARDING"
+  ],
+  "stoppedAt": null
+ },
+ "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip": {
+  "blockers": [
+   "no independent checksum anchor"
+  ],
+  "class": "MIXED",
+  "problems": [],
+  "sha256": "d93ca9b9d06ccbffb93f4beb745df87aae028693ef17ec3c229a49e367a25d59",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_RECORDED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "UMBRELLA-BUNDLE__1_.zip": {
+  "blockers": [
+   "Track-2 material goes through the TRACK2_INTAKE lane, never product onboarding"
+  ],
+  "class": "TRACK2_REFERENCE",
+  "problems": [],
+  "sha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "files__2_.zip": {
+  "blockers": [
+   "no identity claim confirmed",
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
+  "problems": [],
+  "sha256": "613ea48ad36c8382cfae41626bea14b3f5de87b819ed5514f231136dc45c1590",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "files__3_.zip": {
+  "blockers": [
+   "no identity claim confirmed",
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
+  "problems": [],
+  "sha256": "4a49664c85e69224324c5177790a2c2ee4f238eb6f2fc2adb6413f0d9e465866",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "files__4_.zip": {
+  "blockers": [
+   "no identity claim confirmed",
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
+  "problems": [],
+  "sha256": "5df8fa1bbb0f8de8fa90f1e13124d926d18d1da849616c5de6e8c23e0b4b1d9e",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ },
+ "files__5_.zip": {
+  "blockers": [
+   "no identity claim confirmed",
+   "class DUPLICATE is preserved, not onboarded"
+  ],
+  "class": "DUPLICATE",
+  "problems": [],
+  "sha256": "8ddfe4ef50849557829693dffbcab6f538c4aa815d06c6c985cb93c3654a9029",
+  "stagesPassed": [
+   "RECEIVED",
+   "HASH_VERIFIED",
+   "STRUCTURE_VERIFIED",
+   "IDENTITY_OBSERVED",
+   "CLASSIFIED",
+   "REGISTERED"
+  ],
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+ }
+}

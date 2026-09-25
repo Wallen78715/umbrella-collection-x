@@ -1,0 +1,1424 @@
+[
+ {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "capabilityId": "mind.anchor",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "writes MIND's own story clock",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "operator/Founder-authorised request",
+  "maturity": "BUILDER_TESTED",
+  "output": "MIND store change, via engine refusals",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": "MIND_OWN_STATE"
+ },
+ {
+  "authorityCeiling": "ADVISORY",
+  "capabilityId": "mind.doctor",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "health self-check (non-mutating)",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "MIND project",
+  "maturity": "BUILDER_TESTED",
+  "output": "truth-labelled result",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "capabilityId": "mind.ingest",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "writes MIND's own project store",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": ".fdx, .fountain, .txt + shot-list CSV",
+  "maturity": "BUILDER_TESTED",
+  "output": "MIND store change, via engine refusals",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": "MIND_OWN_STATE"
+ },
+ {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "capabilityId": "mind.register_ingestor",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "mutates the MIND process (not a store)",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "operator/Founder-authorised request",
+  "maturity": "BUILDER_TESTED",
+  "output": "MIND store change, via engine refusals",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": "MIND_OWN_STATE"
+ },
+ {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "capabilityId": "mind.register_source",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "writes MIND's source register",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "operator/Founder-authorised request",
+  "maturity": "BUILDER_TESTED",
+  "output": "MIND store change, via engine refusals",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": "MIND_OWN_STATE"
+ },
+ {
+  "authorityCeiling": "ADVISORY",
+  "capabilityId": "mind.report",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "reads a derived report",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "MIND project",
+  "maturity": "BUILDER_TESTED",
+  "output": "truth-labelled result",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "ADVISORY",
+  "capabilityId": "mind.resolve_evidence",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "resolves one MIND evidence id to its source",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "MIND project",
+  "maturity": "BUILDER_TESTED",
+  "output": "truth-labelled result",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "capabilityId": "mind.reveal_secret",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "writes MIND's knowledge store",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "operator/Founder-authorised request",
+  "maturity": "BUILDER_TESTED",
+  "output": "MIND store change, via engine refusals",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": "MIND_OWN_STATE"
+ },
+ {
+  "authorityCeiling": "ADVISORY",
+  "capabilityId": "mind.to_json",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "serialises state",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "MIND project",
+  "maturity": "BUILDER_TESTED",
+  "output": "truth-labelled result",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "ADVISORY",
+  "capabilityId": "mind.validate_bridge_request",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "checks a bridge request's shape and authority (connects nothing)",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "MIND project",
+  "maturity": "BUILDER_TESTED",
+  "output": "truth-labelled result",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "ADVISORY",
+  "capabilityId": "mind.validate_bridge_response",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "checks a bridge response's shape and authority (connects nothing)",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "MIND project",
+  "maturity": "BUILDER_TESTED",
+  "output": "truth-labelled result",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "ADVISORY",
+  "capabilityId": "mind.validate_hz_output",
+  "degraded": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "dependencies": [],
+  "description": "checks a Hollywood Zero output's shape (HZ is not connected)",
+  "evidence": [
+   "MIND passport @ mind-v31-closure-candidate-2",
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+  ],
+  "freshness": "never published; re-derive from the current source version",
+  "input": "MIND project",
+  "maturity": "BUILDER_TESTED",
+  "output": "truth-labelled result",
+  "owner": "MIND",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "mind.hz_exchange",
+  "degraded": "UNKNOWN",
+  "dependencies": [
+   "HOLLYWOOD_ZERO"
+  ],
+  "description": "exchange cinematic analyses with Hollywood Zero (scene_analysis, character_knowledge_state, continuity_finding, causal_graph, creative_options, production_observations, evidence_bundle)",
+  "evidence": [
+   "passport external_state.hollywood_zero = NOT CONNECTED"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "MIND",
+  "privacyScope": "UNKNOWN",
+  "state": "BLOCKED_EXTERNAL",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "mind.general_reasoning",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "general-purpose reasoning outside screenplays (e.g. portfolio synthesis)",
+  "evidence": [
+   "passport identity.brain: MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
+   "passport external_state.model_provider = NOT_CONFIGURED"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "MIND",
+  "privacyScope": "UNKNOWN",
+  "state": "NOT_IMPLEMENTED",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "COMMUNICATION_ONLY",
+  "capabilityId": "captain_mind.status",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "surface captain_mind.kernel.CaptainMind.status() (identified by Track 2)",
+  "evidence": [
+   "Track-2 manifest (REPORTED)",
+   "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "BUILDER_TESTED",
+  "output": "UNKNOWN",
+  "owner": "CAPTAIN_MIND",
+  "privacyScope": "CONVERSATION",
+  "state": "IMPLEMENTED",
+  "truthState": "MODEL_OUTPUT",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "VERIFY_ONLY",
+  "capabilityId": "whiteboxx.claim_verdict",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "kernel/ceiling.py make_reference, submit, accept_kernel_claim + kernel/whitebox_kernel.py accept_claim — adjudicates provenance and currentness of an OPAQUE reference; never content, never truth (is_true is always null)",
+  "evidence": [
+   "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "WHITEBOXX",
+  "privacyScope": "UNKNOWN",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "VERIFY_ONLY",
+  "capabilityId": "whiteboxx.protected_gate",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "backbone.loop.AuthorityEnvelope + backbone.loop.execute — ",
+  "evidence": [
+   "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "WHITEBOXX",
+  "privacyScope": "UNKNOWN",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "VERIFY_ONLY",
+  "capabilityId": "whiteboxx.read_gate",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "backbone.loop.BackboneRequest(path=READ).narrow — ",
+  "evidence": [
+   "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "WHITEBOXX",
+  "privacyScope": "UNKNOWN",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "VERIFY_ONLY",
+  "capabilityId": "whiteboxx.session",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "backbone.session.login / Session.state — ",
+  "evidence": [
+   "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "WHITEBOXX",
+  "privacyScope": "UNKNOWN",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.01",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "parent authority",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.02",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "child online protection",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.03",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Captain Shield",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.04",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "safe browser/app/social inputs",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.05",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "GameStop",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.06",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Digital Driver's License",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.07",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "age-aware UX",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "cyberkidz.stated.08",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "safe AI",
+  "evidence": [
+   "Founder directive §016 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "CYBERKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "healthkidz.stated.01",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "nutrition experiences",
+  "evidence": [
+   "Founder directive §017 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HEALTHKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "healthkidz.stated.02",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "movement",
+  "evidence": [
+   "Founder directive §017 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HEALTHKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "healthkidz.stated.03",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "educational health content",
+  "evidence": [
+   "Founder directive §017 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HEALTHKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "healthkidz.stated.04",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Lion Beat connection",
+  "evidence": [
+   "Founder directive §017 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HEALTHKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "healthkidz.stated.05",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "parent-facing progress",
+  "evidence": [
+   "Founder directive §017 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HEALTHKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "healthkidz.stated.06",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "age adaptation",
+  "evidence": [
+   "Founder directive §017 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HEALTHKIDZ",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.01",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Dance With Captain",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.02",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Dance As Captain",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.03",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "My Lion",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.04",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "trilogy progression",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.05",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Family & Party",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.06",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Lion Paws",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.07",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "semantic action language",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.08",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "rewards",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.09",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "missions",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_beat.stated.10",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "embodied gameplay",
+  "evidence": [
+   "Founder directive §018 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_BEAT",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_land.stated.01",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "My Lion",
+  "evidence": [
+   "Founder directive §019 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_LAND",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_land.stated.02",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "trilogy-world identity",
+  "evidence": [
+   "Founder directive §019 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_LAND",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_land.stated.03",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Paws semantic actions",
+  "evidence": [
+   "Founder directive §019 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_LAND",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_land.stated.04",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "collectibles",
+  "evidence": [
+   "Founder directive §019 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_LAND",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_land.stated.05",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "verified progress claims",
+  "evidence": [
+   "Founder directive §019 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_LAND",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_land.stated.06",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "Captain-universe canon",
+  "evidence": [
+   "Founder directive §019 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_LAND",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.01",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "cinematic intelligence",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.02",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "continuity",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.03",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "canon",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.04",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "character knowledge",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.05",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "setup/payoff",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.06",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "counterfactual story branches",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.07",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "production systems",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "hollywood_zero.stated.08",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "story reasoning",
+  "evidence": [
+   "Founder directive §020 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "HOLLYWOOD_ZERO",
+  "privacyScope": "PROJECT_CONTENT",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.01",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "portfolio state",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.02",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "readiness",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.03",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "evidence",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.04",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "blockers",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.05",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "approvals",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.06",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "incidents",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.07",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "experiments",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_empire_hq.stated.08",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "project health",
+  "evidence": [
+   "Founder directive §021 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_EMPIRE_HQ",
+  "privacyScope": "FOUNDER_PRIVATE",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.01",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "identity",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.02",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "protocol version",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.03",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "semantic action",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.04",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "calibration state",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.05",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "device capability",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.06",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "trust/provenance",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.07",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "firmware state",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.08",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "haptics",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ },
+ {
+  "authorityCeiling": "NONE",
+  "capabilityId": "lion_paws.stated.09",
+  "degraded": "UNKNOWN",
+  "dependencies": [],
+  "description": "safety state",
+  "evidence": [
+   "Founder directive §029 ('may include'): stated, not observed"
+  ],
+  "freshness": "UNKNOWN",
+  "input": "UNKNOWN",
+  "maturity": "UNKNOWN",
+  "output": "UNKNOWN",
+  "owner": "LION_PAWS",
+  "privacyScope": "CHILD_DATA",
+  "state": "ARTIFACT_MISSING",
+  "truthState": "UNKNOWN",
+  "writes": null
+ }
+]

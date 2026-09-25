@@ -1,0 +1,94 @@
+import json
+import os
+import re
+import subprocess
+import sys
+import unittest
+
+from empire.state import build_state
+from empire.truth import EXPERIMENT_MATURITY
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = build_state()
+
+
+class LabTests(unittest.TestCase):
+    def test_lab_evidence_points_at_real_tests(self):
+        for x in S["lab"]["experiments"]:
+            self.assertIn(x["maturity"], EXPERIMENT_MATURITY)
+            for ev in x["evidence"]:
+                if ev.startswith("tests/"):
+                    path, name = ev.split("::")
+                    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+                        self.assertRegex(f.read(), r"def %s\(" % re.escape(name), ev)
+
+    def test_tested_maturity_needs_test_evidence(self):
+        for x in S["lab"]["experiments"]:
+            if EXPERIMENT_MATURITY.index(x["maturity"]) >= EXPERIMENT_MATURITY.index("X2_SIMULATED"):
+                self.assertTrue(any(ev.startswith("tests/") for ev in x["evidence"]), x["id"])
+
+    def test_every_truth_card_is_complete(self):
+        for x in S["lab"]["experiments"]:
+            self.assertEqual(set(x["truthCard"]), {"works", "simulated", "missing", "tested", "failed", "mayEnable",
+                                                   "mustNotClaim"})
+
+    def test_incident_regressions_exist(self):
+        for i in S["incidents"]:
+            if i["regression"].startswith("tests/"):
+                path, name = i["regression"].split("::")
+                with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+                    self.assertRegex(f.read(), r"def %s\(" % re.escape(name), i["id"])
+
+
+class Track2LaneTests(unittest.TestCase):
+    def test_track2_lane_blocks_without_pins(self):
+        t = S["track2Intake"]
+        self.assertEqual(t["verdict"], "NOT_ADOPTABLE_YET")
+        self.assertTrue(t["checks"]["tests"].startswith("NOT_RUN"))
+        self.assertEqual(t["checks"]["packageSha256"], "VERIFIED")
+
+    def test_overlap_is_undecided_not_merged(self):
+        for o in S["track2Intake"]["overlap"]:
+            self.assertTrue(o["classification"].startswith("UNDECIDED"))
+            self.assertTrue(o["track2Present"], o)
+            self.assertTrue(os.path.exists(os.path.join(ROOT, o["track1"])), o)
+
+
+class DerivationTests(unittest.TestCase):
+    def test_derivation_is_deterministic(self):
+        self.assertEqual(json.dumps(build_state(), sort_keys=True), json.dumps(S, sort_keys=True))
+
+    def test_committed_derived_files_match_evidence(self):
+        p = subprocess.run([sys.executable, "scripts/build_state.py", "--check"], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+
+    def test_cockpit_is_honest(self):
+        with open(os.path.join(ROOT, "cockpit", "index.html"), encoding="utf-8") as f:
+            html = f.read()
+        self.assertIn("Offline snapshot", html)
+        self.assertIn("No two systems are connected yet", html)
+        self.assertNotRegex(html, r'class="chip[^"]*">(Connected|Live|Online|Verified|Ready)<')
+        self.assertNotIn("<script", html)
+
+    def test_no_secrets_or_scratch_paths_in_evidence(self):
+        pat = re.compile(r"(BEGIN [A-Z ]*PRIVATE KEY|api[_-]?key\s*[:=]|/tmp/track1-intake-|sk-[A-Za-z0-9]{20})", re.I)
+        for base in ("data", "state", "docs", "cockpit"):
+            for dp, _, fs in os.walk(os.path.join(ROOT, base)):
+                for fn in fs:
+                    with open(os.path.join(dp, fn), encoding="utf-8", errors="replace") as f:
+                        self.assertIsNone(pat.search(f.read()), os.path.join(dp, fn))
+
+    def test_rulings_are_exact_wording_with_ids(self):
+        ids = [r["id"] for r in S["rulings"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        for r in S["rulings"]:
+            self.assertTrue(r["wording"] and r["status"] in ("CURRENT", "SUPERSEDED"))
+
+    def test_reproductions_were_green_on_unmoved_source(self):
+        for k, r in S["reproductions"].items():
+            self.assertEqual((r["result"], r["sourceUnchanged"]), ("GREEN", True), k)
+            self.assertGreater(r["ran"], 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

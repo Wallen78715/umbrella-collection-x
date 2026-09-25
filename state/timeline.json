@@ -1,0 +1,86 @@
+[
+ {
+  "at": "2026-09-22T22:38:28+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "MIND",
+  "what": "mind-d54de94-review-candidate (d54de94)"
+ },
+ {
+  "at": "2026-09-24T01:45:10+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "MIND",
+  "what": "mind-v31-closure-candidate-2 (f988e74)"
+ },
+ {
+  "at": "2026-09-24T04:19:06+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-01-phase1-candidate (98636ab)"
+ },
+ {
+  "at": "2026-09-24T04:25:19+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-01-phase1b-candidate (db38ce4)"
+ },
+ {
+  "at": "2026-09-24T04:49:30+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-01-phase1a-hardening-candidate (eddb5da)"
+ },
+ {
+  "at": "2026-09-24T05:34:41+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-02-trust-mesh-candidate (d58cafc)"
+ },
+ {
+  "at": "2026-09-24T07:31:34+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-03-mesh-resilience-candidate (d9efb17)"
+ },
+ {
+  "at": "2026-09-24T07:46:52+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-04-observatory-candidate (394a2ba)"
+ },
+ {
+  "at": "2026-09-24T08:00:26+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-05-reachability-candidate (278ae78)"
+ },
+ {
+  "at": "2026-09-24T08:48:43+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-06-pre-product-trust-mesh-candidate (f630b1f)"
+ },
+ {
+  "at": "2026-09-24T11:06:17+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-07-two-brain-synergy-candidate (95b2488)"
+ },
+ {
+  "at": "2026-09-24T17:46:38+00:00",
+  "event": "CANDIDATE_FROZEN",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-08-federation-candidate-1 (f61c843)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_DIRECTIVE",
+  "system": "*",
+  "what": "Track-1 directive received (10 rulings registered)"
+ },
+ {
+  "at": "2026-09-25T02:05:28+00:00",
+  "event": "LINE_ADVANCED",
+  "system": "UMBRELLA_TRACK2",
+  "what": "umbrella-universal-01 at cadab70"
+ }
+]

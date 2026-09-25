@@ -1,0 +1,255 @@
+"""SYSTEM REGISTRY (§009) + CAPABILITY CENSUS (§010) + PORTFOLIO TRUTH TABLE (§007).
+
+Derived only from: data/intake (machine evidence Track 1 produced), data/seed (which evidence belongs to whom, and
+Founder-stated roles), data/founder (rulings). Nothing here is typed as fact by hand. A capability that has no
+Track-1 evidence is ARTIFACT_MISSING or REPORTED, never IMPLEMENTED.
+"""
+import json
+import os
+
+from .identity import candidate_identity
+from .truth import CAPABILITY_STATES, READINESS_DIMENSIONS
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# MIND platform operations, classified from the passport's own write_boundary / platform laws.
+MIND_WRITE_OPS = {"ingest": "writes MIND's own project store", "anchor": "writes MIND's own story clock",
+                  "register_source": "writes MIND's source register", "reveal_secret": "writes MIND's knowledge store",
+                  "register_ingestor": "mutates the MIND process (not a store)"}
+MIND_READ_OPS = {"doctor": "health self-check (non-mutating)", "report": "reads a derived report",
+                 "resolve_evidence": "resolves one MIND evidence id to its source", "to_json": "serialises state",
+                 "validate_bridge_request": "checks a bridge request's shape and authority (connects nothing)",
+                 "validate_bridge_response": "checks a bridge response's shape and authority (connects nothing)",
+                 "validate_hz_output": "checks a Hollywood Zero output's shape (HZ is not connected)"}
+
+
+def load_json(*parts):
+    with open(os.path.join(ROOT, *parts), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def load_inputs(root=None):
+    base = root or ROOT
+    rd = lambda *p: json.load(open(os.path.join(base, *p), encoding="utf-8"))  # noqa: E731
+    facts = {}
+    fdir = os.path.join(base, "data", "intake", "facts")
+    for n in sorted(os.listdir(fdir)):
+        facts[n[:-5].replace("__", "@")] = rd("data", "intake", "facts", n)
+    artifacts = {}
+    adir = os.path.join(base, "data", "intake", "artifacts")
+    for n in sorted(os.listdir(adir)):
+        artifacts[n[:-5]] = rd("data", "intake", "artifacts", n)
+    return {"seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
+            "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
+            "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
+            "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
+            "observations": rd("data", "seed", "observations.json")["observations"]}
+
+
+def _tag_lines(msg):
+    out = {}
+    for ln in (msg or "").splitlines():
+        if ":" in ln:
+            k, v = ln.split(":", 1)
+            out[k.strip()] = v.strip()
+    return out
+
+
+def _bundle_hash_state(inp, bundle_sha):
+    for name, art in inp["artifacts"].items():
+        for loc, r in _walk(art.get("inspection", {})):
+            if r.get("sha256") == bundle_sha and r.get("kind") == "GIT_BUNDLE":
+                anchored = any(s["ok"] for _, p in _walk(art["inspection"]) for s in p.get("sidecars", [])
+                               if s["claimed"] == bundle_sha)
+                return {"artifact": name, "anchor": "SIDECAR_VERIFIED" if anchored else "UNANCHORED"}
+    return {"artifact": None, "anchor": "NOT_IN_INTAKE"}
+
+
+def _walk(rec, prefix=""):
+    yield prefix or "/", rec
+    for name, sub in (rec.get("nested") or {}).items():
+        yield from _walk(sub, prefix + "/" + name)
+
+
+def _candidate(inp, system, label, fact_id=None, repro_id=None):
+    """One candidate row, with the strongest verification state the evidence supports and no stronger."""
+    fact = inp["facts"].get(fact_id) if fact_id else None
+    repro = inp["repro"].get(repro_id) if repro_id else None
+    if fact and "provenance" in fact:
+        pv = fact["provenance"]
+        commit, tree, bsha, ref = pv["commit"], pv["tree"], pv["bundleSha256"], pv["ref"]
+    elif repro:
+        commit, tree, bsha, ref = repro["commit"], repro["tree"], repro["bundleSha256"], repro_id
+    else:
+        return None
+    confirmed = any(c["commit"] == commit and c["tree"] == tree
+                    for a in inp["artifacts"].values() for c in a.get("identityConfirmed", []))
+    hs = _bundle_hash_state(inp, bsha)
+    row = candidate_identity(system["systemId"], system["repositoryId"], ref, ref, commit, tree, bsha)
+    row.update(label=label, identityState="CONFIRMED" if confirmed else "OBSERVED", hashAnchor=hs["anchor"],
+               artifact=hs["artifact"], reproduced=(repro or {}).get("result", "NOT_RUN"),
+               testsRan=(repro or {}).get("ran"))
+    return row
+
+
+def build_registry(inp):
+    t2 = inp["facts"].get("UMBRELLA@universal-01", {})
+    t2reg = t2.get("portfolioRegistry", {})
+    aliases = inp["seed"]["trackTwoRegistryAliases"]
+    systems = {}
+    for s in inp["seed"]["systems"]:
+        sid = s["systemId"]
+        cands = []
+        for label in ("current", "reviewed"):
+            c = _candidate(inp, s, label, (s.get("facts") or {}).get(label), (s.get("reproductions") or {}).get(label))
+            if c:
+                cands.append(c)
+        reported = t2reg.get(aliases.get(sid, ""), {})
+        readiness = {d: "NOT_ASSESSED" for d in READINESS_DIMENSIONS}
+        readiness["FEDERATION"] = "NONE"
+        readiness["INDEPENDENT_ASSURANCE"] = "NONE"
+        if any(c["reproduced"] == "GREEN" for c in cands):
+            readiness["TECHNOLOGY"] = "BUILDER_TESTED"
+        entry = {
+            "systemId": sid, "name": s["name"], "role": s["role"], "roleSource": "directive §" + s["section"],
+            "trustDomain": s["trustDomain"], "privacyClass": s["privacyClass"], "childFacing": s["childFacing"],
+            "candidates": cands, "readiness": readiness,
+            "connectionState": "NOT_CONFIGURED",       # Track 1 has configured no live transport to any system
+            "recovery": "RESTORABLE_FROM_BUNDLE" if cands else "ARTIFACT_MISSING",
+            "reportedByTrack2": {k: reported.get(k) for k in ("maturity", "review", "notes", "blockers")} if reported else None,
+            "externalBlockers": [], "reviewStatus": "UNKNOWN",
+            "empireParticipant": s["producerKind"] != "TRACK2",
+        }
+        if not cands:
+            entry["externalBlockers"].append("ARTIFACT_MISSING: no artifact for %s has been supplied to Track 1" % s["name"])
+        systems[sid] = entry
+    _enrich_mind(inp, systems)
+    _enrich_track2(inp, systems)
+    return systems
+
+
+def _enrich_mind(inp, systems):
+    m = systems["MIND"]
+    cur = inp["facts"].get("MIND@v31c2", {})
+    tl = _tag_lines(cur.get("tagMessage"))
+    p = cur.get("passport", {})
+    m["reviewStatus"] = "Review 01 attacked d54de94; V3.1 repairs it. %s. %s" % (
+        tl.get("Findings", "findings: UNKNOWN"), "Independent assurance: " + tl.get("Independent assurance", "UNKNOWN"))
+    m["machineIdentity"] = p.get("identity", {}).get("brain")
+    m["externalState"] = p.get("external_state")
+    m["knownLimitations"] = [x["limitation"] for x in p.get("known_limitations", [])]
+    m["claimCeiling"] = p.get("claim_ceiling")
+    m["truthSemantics"] = {"nativeClasses": p.get("outputs", {}).get("truth_classes"),
+                           "atEmpireBoundary": "MODEL_OUTPUT (ruling FR-T1-003: MIND output is never evidence or canon)"}
+    m["authorityCeiling"] = "ADVISORY"
+    m["externalBlockers"].append("Independent review of V3.1 (Review 02) not started")
+    for c in m["candidates"]:
+        if c["hashAnchor"] == "UNANCHORED":
+            m["externalBlockers"].append("Bundle sha256 %s… has no independent checksum: Founder must anchor it" % c["artifactSha256"][:12])
+    systems["MIND"]["readiness"]["INDEPENDENT_ASSURANCE"] = "PARTIAL"   # Review 01 happened on d54de94; none on V3.1
+
+
+def _enrich_track2(inp, systems):
+    t2 = inp["facts"].get("UMBRELLA@universal-01", {})
+    man = t2.get("manifests", {})
+    u = systems["UMBRELLA_TRACK2"]
+    u["reviewStatus"] = "Builder-tested only; not independently reviewed (RESTORE.txt)"
+    u["recovery"] = "RESTORABLE_FROM_BUNDLE (gate needs MIND-MASTER + WHITEBOXX bundles: not supplied)"
+    u["externalBlockers"].append("Umbrella's own gate cannot run: MIND-MASTER.bundle and WHITEBOXX bundle not supplied")
+    wm = man.get("WHITEBOXX_MANIFEST", {})
+    if wm:
+        systems["WHITEBOXX"]["pinnedByTrack2"] = dict(wm.get("candidateIdentity", {}), state="REPORTED")
+    cm = man.get("CAPTAIN_MIND_MANIFEST", {})
+    systems["CAPTAIN_MIND"]["authorityCeiling"] = "COMMUNICATION_ONLY"
+    systems["CAPTAIN_MIND"]["reviewStatus"] = "No review record in any supplied artifact"
+    if cm:
+        systems["CAPTAIN_MIND"]["track2Version"] = cm.get("systemVersion")
+    mm = man.get("MIND_MANIFEST", {})
+    if mm:
+        systems["MIND"]["pinnedByTrack2"] = dict(mm.get("candidateIdentity", {}), platformApi=mm.get("protocolVersions"),
+                                                 state="REPORTED")
+    systems["WHITEBOXX"]["authorityCeiling"] = "VERIFY_ONLY (no business decisions: FR-T1-004)"
+
+
+# --------------------------------------------------------------------------------------------------- capabilities
+def _cap(cid, owner, description, state, **kw):
+    assert state in CAPABILITY_STATES, state
+    c = {"capabilityId": cid, "owner": owner, "description": description, "state": state,
+         "input": kw.get("input", "UNKNOWN"), "output": kw.get("output", "UNKNOWN"),
+         "truthState": kw.get("truth", "UNKNOWN"), "authorityCeiling": kw.get("ceiling", "NONE"),
+         "privacyScope": kw.get("privacy", "UNKNOWN"), "dependencies": kw.get("deps", []),
+         "freshness": kw.get("freshness", "UNKNOWN"), "degraded": kw.get("degraded", "UNKNOWN"),
+         "evidence": kw.get("evidence", []), "maturity": kw.get("maturity", "UNKNOWN"), "writes": kw.get("writes")}
+    return c
+
+
+def build_capabilities(inp, systems):
+    caps = []
+    p = inp["facts"].get("MIND@v31c2", {}).get("passport", {})
+    r = inp["repro"].get("mind-v31-closure-candidate-2", {})
+    ev = ["MIND passport @ mind-v31-closure-candidate-2", "own battery reproduced by Track-1 intake: %s, %s tests"
+          % (r.get("result"), r.get("ran"))]
+    fmt = ", ".join(sorted(p.get("inputs", {}).get("screenplay_formats", {}).keys())) + " + shot-list CSV"
+    fresh = p.get("freshness", {}).get("stale_derived_state", "UNKNOWN")
+    unplug = p.get("unplug_behaviour", "UNKNOWN")
+    ops = p.get("public_callable_surfaces", {}).get("platform_operations", [])
+    for op in ops:
+        if op in MIND_WRITE_OPS:
+            caps.append(_cap("mind." + op, "MIND", MIND_WRITE_OPS[op], "IMPLEMENTED", writes="MIND_OWN_STATE",
+                             input=fmt if op == "ingest" else "operator/Founder-authorised request",
+                             output="MIND store change, via engine refusals", truth="MODEL_OUTPUT", ceiling="OWN_STATE_ONLY",
+                             privacy="PROJECT_CONTENT", freshness=fresh, degraded=unplug, evidence=ev, maturity="BUILDER_TESTED"))
+        elif op in MIND_READ_OPS:
+            caps.append(_cap("mind." + op, "MIND", MIND_READ_OPS[op], "IMPLEMENTED", writes=None,
+                             input="MIND project", output="truth-labelled result", truth="MODEL_OUTPUT", ceiling="ADVISORY",
+                             privacy="PROJECT_CONTENT", freshness=fresh, degraded=unplug, evidence=ev, maturity="BUILDER_TESTED"))
+        else:
+            caps.append(_cap("mind." + op, "MIND", "unclassified platform operation", "UNKNOWN", evidence=ev))
+    caps.append(_cap("mind.hz_exchange", "MIND", "exchange cinematic analyses with Hollywood Zero (%s)"
+                     % ", ".join(p.get("public_callable_surfaces", {}).get("hz_output_kinds", [])), "BLOCKED_EXTERNAL",
+                     deps=["HOLLYWOOD_ZERO"], evidence=["passport external_state.hollywood_zero = %s"
+                                                        % p.get("external_state", {}).get("hollywood_zero")]))
+    caps.append(_cap("mind.general_reasoning", "MIND", "general-purpose reasoning outside screenplays (e.g. portfolio synthesis)",
+                     "NOT_IMPLEMENTED", evidence=["passport identity.brain: %s" % p.get("identity", {}).get("brain"),
+                                                  "passport external_state.model_provider = %s"
+                                                  % p.get("external_state", {}).get("model_provider")]))
+    cr = inp["repro"].get("captain-mind@3018537", {})
+    cm = inp["facts"].get("UMBRELLA@universal-01", {}).get("manifests", {}).get("CAPTAIN_MIND_MANIFEST", {})
+    for cid, spec in (cm.get("capabilities") or {}).items():
+        caps.append(_cap(cid, "CAPTAIN_MIND", "surface %s (identified by Track 2)" % spec.get("surface"),
+                         "IMPLEMENTED" if cr.get("result") == "GREEN" else "REPORTED", truth="MODEL_OUTPUT",
+                         ceiling="COMMUNICATION_ONLY", privacy="CONVERSATION",
+                         evidence=["Track-2 manifest (REPORTED)", "own battery at 3018537 reproduced by Track 1: %s, %s tests"
+                                   % (cr.get("result"), cr.get("ran"))], maturity="BUILDER_TESTED"))
+    wm = inp["facts"].get("UMBRELLA@universal-01", {}).get("manifests", {}).get("WHITEBOXX_MANIFEST", {})
+    for cid, spec in (wm.get("capabilities") or {}).items():
+        caps.append(_cap(cid, "WHITEBOXX", "%s — %s" % (spec.get("surface"), spec.get("limits", "")), "ARTIFACT_MISSING",
+                         ceiling="VERIFY_ONLY", evidence=["Track-2 manifest (REPORTED); artifact not supplied to Track 1"]))
+    for s in inp["seed"]["systems"]:
+        for i, name in enumerate(s.get("statedCapabilities", [])):
+            caps.append(_cap("%s.stated.%02d" % (s["systemId"].lower(), i + 1), s["systemId"], name, "ARTIFACT_MISSING",
+                             privacy=s["privacyClass"], evidence=["Founder directive §%s ('may include'): stated, not observed"
+                                                                  % s["section"]]))
+    ids = [c["capabilityId"] for c in caps]
+    assert len(ids) == len(set(ids)), "duplicate capability ids"
+    return caps
+
+
+def truth_table(inp, systems):
+    rows = []
+    for sid, s in systems.items():
+        cur = next((c for c in s["candidates"] if c["label"] == "current"), None)
+        alts = [c["candidateId"] for c in s["candidates"] if c["label"] != "current"]
+        if s.get("pinnedByTrack2"):
+            alts.append("Track-2 pin %s (%s)" % (s["pinnedByTrack2"].get("tag") or s["pinnedByTrack2"].get("commit", "")[:12],
+                                                 s["pinnedByTrack2"]["state"]))
+        rows.append({
+            "system": sid, "currentCandidate": cur["candidateId"] if cur else "ARTIFACT_MISSING",
+            "commit": cur["commit"] if cur else None, "tree": cur["tree"] if cur else None,
+            "bundle": cur["artifact"] if cur else None, "sha256": cur["artifactSha256"] if cur else None,
+            "source": "Track-1 intake" if cur else "none",
+            "verificationState": ("%s identity, %s hash, battery %s" % (cur["identityState"], cur["hashAnchor"], cur["reproduced"]))
+                                 if cur else "ARTIFACT_MISSING",
+            "historicalAlternatives": alts, "missingMaterial": [b for b in s["externalBlockers"] if "MISSING" in b or "not supplied" in b],
+            "reviewState": s["reviewStatus"], "externalBlockers": s["externalBlockers"]})
+    return rows

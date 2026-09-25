@@ -1,0 +1,1680 @@
+{
+ "edges": [
+  {
+   "from": "FOUNDER",
+   "to": "MIND",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "CAPTAIN_MIND",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "WHITEBOXX",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "CYBERKIDZ",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "HEALTHKIDZ",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "LION_BEAT",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "LION_LAND",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "HOLLYWOOD_ZERO",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "LION_EMPIRE_HQ",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "LION_PAWS",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "FOUNDER",
+   "to": "UMBRELLA_TRACK2",
+   "type": "AUTHORIZES"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.anchor",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.doctor",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.ingest",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.register_ingestor",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.register_source",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.report",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.resolve_evidence",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.reveal_secret",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.to_json",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.validate_bridge_request",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.validate_bridge_response",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.validate_hz_output",
+   "type": "OWNS"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.hz_exchange",
+   "type": "OWNS"
+  },
+  {
+   "from": "mind.hz_exchange",
+   "to": "HOLLYWOOD_ZERO",
+   "type": "REQUIRES"
+  },
+  {
+   "from": "mind.hz_exchange",
+   "to": "HOLLYWOOD_ZERO",
+   "type": "BLOCKED_BY"
+  },
+  {
+   "from": "mind.hz_exchange",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "MIND",
+   "to": "mind.general_reasoning",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.status",
+   "type": "OWNS"
+  },
+  {
+   "from": "WHITEBOXX",
+   "to": "whiteboxx.claim_verdict",
+   "type": "OWNS"
+  },
+  {
+   "from": "whiteboxx.claim_verdict",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "WHITEBOXX",
+   "to": "whiteboxx.protected_gate",
+   "type": "OWNS"
+  },
+  {
+   "from": "whiteboxx.protected_gate",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "WHITEBOXX",
+   "to": "whiteboxx.read_gate",
+   "type": "OWNS"
+  },
+  {
+   "from": "whiteboxx.read_gate",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "WHITEBOXX",
+   "to": "whiteboxx.session",
+   "type": "OWNS"
+  },
+  {
+   "from": "whiteboxx.session",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.01",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.01",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.02",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.02",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.03",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.03",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.04",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.04",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.05",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.05",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.06",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.06",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.07",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.07",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "to": "cyberkidz.stated.08",
+   "type": "OWNS"
+  },
+  {
+   "from": "cyberkidz.stated.08",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "to": "healthkidz.stated.01",
+   "type": "OWNS"
+  },
+  {
+   "from": "healthkidz.stated.01",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "to": "healthkidz.stated.02",
+   "type": "OWNS"
+  },
+  {
+   "from": "healthkidz.stated.02",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "to": "healthkidz.stated.03",
+   "type": "OWNS"
+  },
+  {
+   "from": "healthkidz.stated.03",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "to": "healthkidz.stated.04",
+   "type": "OWNS"
+  },
+  {
+   "from": "healthkidz.stated.04",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "to": "healthkidz.stated.05",
+   "type": "OWNS"
+  },
+  {
+   "from": "healthkidz.stated.05",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "to": "healthkidz.stated.06",
+   "type": "OWNS"
+  },
+  {
+   "from": "healthkidz.stated.06",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.01",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.01",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.02",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.02",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.03",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.03",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.04",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.04",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.05",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.05",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.06",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.06",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.07",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.07",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.08",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.08",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.09",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.09",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_BEAT",
+   "to": "lion_beat.stated.10",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_beat.stated.10",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_LAND",
+   "to": "lion_land.stated.01",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_land.stated.01",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_LAND",
+   "to": "lion_land.stated.02",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_land.stated.02",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_LAND",
+   "to": "lion_land.stated.03",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_land.stated.03",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_LAND",
+   "to": "lion_land.stated.04",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_land.stated.04",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_LAND",
+   "to": "lion_land.stated.05",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_land.stated.05",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_LAND",
+   "to": "lion_land.stated.06",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_land.stated.06",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.01",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.01",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.02",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.02",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.03",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.03",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.04",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.04",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.05",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.05",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.06",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.06",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.07",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.07",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "to": "hollywood_zero.stated.08",
+   "type": "OWNS"
+  },
+  {
+   "from": "hollywood_zero.stated.08",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.01",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.01",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.02",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.02",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.03",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.03",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.04",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.04",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.05",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.05",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.06",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.06",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.07",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.07",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "to": "lion_empire_hq.stated.08",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_empire_hq.stated.08",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.01",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.01",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.02",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.02",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.03",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.03",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.04",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.04",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.05",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.05",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.06",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.06",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.07",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.07",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.08",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.08",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "LION_PAWS",
+   "to": "lion_paws.stated.09",
+   "type": "OWNS"
+  },
+  {
+   "from": "lion_paws.stated.09",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "deliverable": false,
+   "from": "MIND",
+   "to": "captain_mind.status",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "reasons": [
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.doctor",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "reasons": [
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "reasons": [
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "reasons": [
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.report",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.resolve_evidence",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "reasons": [
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.to_json",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_bridge_request",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_bridge_response",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_hz_output",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "from": "WHITEBOXX",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "WHITEBOXX",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "WHITEBOXX",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "WHITEBOXX",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "WHITEBOXX",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "CYBERKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HEALTHKIDZ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_BEAT",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_BEAT",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_BEAT",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_BEAT",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_BEAT",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_LAND",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_LAND",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_LAND",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_LAND",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_LAND",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "HOLLYWOOD_ZERO",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_EMPIRE_HQ",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_PAWS",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_PAWS",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_PAWS",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_PAWS",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "LION_PAWS",
+   "reasons": [
+    "REQUESTER_ARTIFACT_MISSING",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "UMBRELLA_TRACK2",
+   "reasons": [
+    "NOT_AN_EMPIRE_PARTICIPANT",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.anchor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "UMBRELLA_TRACK2",
+   "reasons": [
+    "NOT_AN_EMPIRE_PARTICIPANT",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.ingest",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "UMBRELLA_TRACK2",
+   "reasons": [
+    "NOT_AN_EMPIRE_PARTICIPANT",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_ingestor",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "UMBRELLA_TRACK2",
+   "reasons": [
+    "NOT_AN_EMPIRE_PARTICIPANT",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.register_source",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "UMBRELLA_TRACK2",
+   "reasons": [
+    "NOT_AN_EMPIRE_PARTICIPANT",
+    "WRITE_REQUIRES_FOUNDER_DECISION"
+   ],
+   "to": "mind.reveal_secret",
+   "type": "MAY_NOT_WRITE"
+  },
+  {
+   "from": "MIND",
+   "to": "FOUNDER",
+   "type": "MAY_ADVISE"
+  },
+  {
+   "from": "WHITEBOXX",
+   "state": "ARTIFACT_MISSING",
+   "to": "EMPIRE",
+   "type": "MAY_VERIFY"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "note": "communication only",
+   "to": "FOUNDER",
+   "type": "MAY_ADVISE"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "FOUNDER",
+   "kind": "HUMAN_AUTHORITY"
+  },
+  {
+   "id": "MIND",
+   "kind": "SYSTEM",
+   "state": "PRESENT"
+  },
+  {
+   "id": "CAPTAIN_MIND",
+   "kind": "SYSTEM",
+   "state": "PRESENT"
+  },
+  {
+   "id": "WHITEBOXX",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "CYBERKIDZ",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "HEALTHKIDZ",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "LION_BEAT",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "LION_LAND",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "HOLLYWOOD_ZERO",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "LION_EMPIRE_HQ",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "LION_PAWS",
+   "kind": "SYSTEM",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "UMBRELLA_TRACK2",
+   "kind": "SYSTEM",
+   "state": "PRESENT"
+  },
+  {
+   "id": "mind.anchor",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.doctor",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.ingest",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.register_ingestor",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.register_source",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.report",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.resolve_evidence",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.reveal_secret",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.to_json",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.validate_bridge_request",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.validate_bridge_response",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.validate_hz_output",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "mind.hz_exchange",
+   "kind": "CAPABILITY",
+   "state": "BLOCKED_EXTERNAL"
+  },
+  {
+   "id": "mind.general_reasoning",
+   "kind": "CAPABILITY",
+   "state": "NOT_IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.status",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "whiteboxx.claim_verdict",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "whiteboxx.protected_gate",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "whiteboxx.read_gate",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "whiteboxx.session",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.01",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.02",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.03",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.04",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.05",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.06",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.07",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "cyberkidz.stated.08",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "healthkidz.stated.01",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "healthkidz.stated.02",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "healthkidz.stated.03",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "healthkidz.stated.04",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "healthkidz.stated.05",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "healthkidz.stated.06",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.01",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.02",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.03",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.04",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.05",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.06",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.07",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.08",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.09",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_beat.stated.10",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_land.stated.01",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_land.stated.02",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_land.stated.03",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_land.stated.04",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_land.stated.05",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_land.stated.06",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.01",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.02",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.03",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.04",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.05",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.06",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.07",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "hollywood_zero.stated.08",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.01",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.02",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.03",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.04",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.05",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.06",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.07",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_empire_hq.stated.08",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.01",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.02",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.03",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.04",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.05",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.06",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.07",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.08",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  },
+  {
+   "id": "lion_paws.stated.09",
+   "kind": "CAPABILITY",
+   "state": "ARTIFACT_MISSING"
+  }
+ ]
+}

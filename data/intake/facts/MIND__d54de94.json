@@ -1,0 +1,232 @@
+{
+ "passport": {
+  "authority": {
+   "bridge_responses_carry_authority": "NONE",
+   "decision_requires": "a statement by the founder actor AND of a founder statement type: ['EBRAHIM_APPROVAL', 'EBRAHIM_INSTRUCTION', 'EBRAHIM_PREFERENCE', 'EBRAHIM_REJECTION', 'EBRAHIM_REVOCATION']",
+   "platform_laws": [
+    "CAPTAIN namespace write FORBIDDEN",
+    "HOLLYWOOD ZERO NOT CONNECTED",
+    "Layer III OFF by default; outputs LAB_SIMULATION",
+    "no model provider configured by default (MODEL_NOT_CONFIGURED, never manufactured output)",
+    "every result carries a truth label; every write goes through engine refusals",
+    "bridge/HZ output validators check shape and authority only; validating a message never connects it"
+   ],
+   "statement": "MIND reasons and proposes; it holds no authority. Validating a bridge message connects nothing."
+  },
+  "claim_ceiling": [
+   "not externally validated",
+   "not independently audited or assured",
+   "not security certified",
+   "not filmmaker validated",
+   "not production ready",
+   "does not generalise beyond the tested artifacts",
+   "MU-REALFILM-02 \u00a74 open (independent screenplay required)",
+   "no provider, Hollywood Zero, WHITEBOXX or Captain connection"
+  ],
+  "compatibility": {
+   "bridge_request_must_declare": "platform_api_version",
+   "bridge_response_stamped_with": "1.4.0",
+   "policy": "MAJOR must match; caller MINOR <= platform MINOR (minors are additive); PATCH ignored; missing/malformed fail closed"
+  },
+  "cost_state": "none metered: no model provider is configured",
+  "data_boundary": "project data lives under the workstation's own runtime roots on this machine; nothing is sent elsewhere",
+  "external_state": {
+   "captain_bridge": "NONE",
+   "hollywood_zero": "NOT CONNECTED",
+   "layer_iii": [
+    "OFF"
+   ],
+   "model_provider": "NOT_CONFIGURED",
+   "whiteboxx": "NOT_AVAILABLE (no package in this repository)"
+  },
+  "freshness": {
+   "carry_forward": "per scene by content signature: CARRIED only if unchanged, else NEEDS_REVIEW / mis-attached",
+   "source_currency_authority": "MetaMind source register (advanced with evidence on draft supersession)",
+   "stale_derived_state": "never published; re-derive from the current source version"
+  },
+  "identity": {
+   "brain": "MIND \u2014 cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
+   "candidate_lineage": {
+    "commit": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+    "programme": "MIND-FINAL-CLOSURE-01 (branch mind-final-closure-01)",
+    "tag": "mind-next-02-candidate"
+   },
+   "canonical_baseline": {
+    "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+    "tag": "mind-realfilm-repair-01-candidate"
+   },
+   "exact_commit_and_tree": "bound by the freeze tag message and the handoff (a tree cannot contain its own commit id)",
+   "frozen_predecessor": {
+    "commit": "2c1acbc0fab6ceec4c081864147f6441fd7ae40f",
+    "tag": "mind-internal-complete-01-candidate"
+   }
+  },
+  "independent_assurance": "NONE \u2014 builder self-testing only; not independently audited, reviewed or certified",
+  "inputs": {
+   "ingestors": [
+    "finaldraft",
+    "fountain",
+    "shotlist-csv"
+   ],
+   "introduction_forms_supported": "10 of 15 catalogued forms",
+   "refused": "PDF, Word and any other format (tested refusal)",
+   "screenplay_formats": {
+    ".fdx": "finaldraft",
+    ".fountain": "fountain",
+    ".txt": "fountain"
+   }
+  },
+  "known_limitations": [
+   {
+    "limitation": "Never-introduced speaker whose every line is all-caps is left UNPARSED, not made a character",
+    "owning_test": "test_never_introduced_all_caps_only_speaker_is_unparsed_ACCEPTED_LIMITATION"
+   },
+   {
+    "limitation": "A generic role later identified by name ('the woman' / WOMAN) is not linked to that name",
+    "owning_test": "test_later_identified_generic_role_is_not_linked_RESIDUAL"
+   },
+   {
+    "limitation": "A parenthetical after a cue is not treated as an alias convention",
+    "owning_test": "test_parenthetical_cue_alias_is_not_a_convention_RESIDUAL"
+   },
+   {
+    "limitation": "Ingest is ~quadratic in dialogue lines: one durable whole-store write per line (policy is a Founder decision)",
+    "owning_test": "test_persistence_writes_the_character_store_once_per_dialogue_line_RESIDUAL"
+   },
+   {
+    "limitation": "Internal entity ids are opaque and not guaranteed stable across re-ingestion",
+    "owning_test": "test_internal_ids_are_opaque_not_stable_documented_scope"
+   },
+   {
+    "limitation": "A conflicting belief about a TRUE proposition reads DOES_NOT_KNOW on that proposition (truthful, less specific)",
+    "owning_test": "test_conflicting_belief_about_a_true_proposition_reads_does_not_know_CHARACTERISED"
+   },
+   {
+    "limitation": "Ingest extracts no causal links and no events from prose; causality is operator-entered",
+    "owning_test": "test_ingest_extracts_no_causal_links_or_events_CHARACTERISED"
+   },
+   {
+    "limitation": "Sound effects are never characters (they fall to unparsed or display text)",
+    "owning_test": "test_bare_multiline_sound_effect_is_not_a_character"
+   }
+  ],
+  "network_boundary": {
+   "network_capable_imports_in_product": [
+    "mind_universe/runtime_root.py: import socket (uses: gethostname)",
+    "mind_workstation/hardening.py: from urllib.parse import urlparse"
+   ],
+   "workstation_binds": [
+    "127.0.0.1"
+   ]
+  },
+  "outputs": {
+   "assertive_classes": [
+    "FACT",
+    "CANON",
+    "OBSERVATION"
+   ],
+   "never_truth_claims": [
+    "CREATIVE_JUDGMENT",
+    "PROPOSAL"
+   ],
+   "truth_classes": [
+    "FACT",
+    "CANON",
+    "OBSERVATION",
+    "INFERENCE",
+    "CREATIVE_JUDGMENT",
+    "HYPOTHESIS",
+    "PROPOSAL",
+    "UNKNOWN",
+    "CONFLICTED"
+   ],
+   "unresolved_classes": [
+    "UNKNOWN",
+    "CONFLICTED",
+    "HYPOTHESIS"
+   ]
+  },
+  "passport_version": 1,
+  "persistence_model": {
+   "absent_store": "returns its documented default",
+   "corrupt_store": "refused as 'store is unreadable' \u2014 never read as absent, empty or 404",
+   "stores": "governed JSON stores per project runtime root; durable write per record (see limitations)"
+  },
+  "platform_api_version": "1.4.0",
+  "public_callable_surfaces": {
+   "bridge_domains": [
+    "WORLD",
+    "CHARACTER",
+    "SCENE",
+    "EVIDENCE"
+   ],
+   "engines": [
+    "universe",
+    "knowledge",
+    "film",
+    "character",
+    "causality",
+    "staging",
+    "camera",
+    "editorial",
+    "production",
+    "cross",
+    "decision",
+    "meta1",
+    "meta2",
+    "meta3",
+    "firewall",
+    "evidence",
+    "model",
+    "hz"
+   ],
+   "hz_output_kinds": [
+    "scene_analysis",
+    "character_knowledge_state",
+    "continuity_finding",
+    "causal_graph",
+    "creative_options",
+    "production_observations",
+    "evidence_bundle"
+   ],
+   "platform_operations": [
+    "anchor",
+    "doctor",
+    "ingest",
+    "register_ingestor",
+    "register_source",
+    "report",
+    "resolve_evidence",
+    "reveal_secret",
+    "to_json",
+    "validate_bridge_request",
+    "validate_bridge_response",
+    "validate_hz_output"
+   ],
+   "workstation": "local HTTP UI (Flask), see mind_workstation/app.py"
+  },
+  "recovery": "git clone <bundle> && git checkout <frozen tag> && sh scripts/battery.sh (green requires 'Ran N>0' and 'OK')",
+  "unplug_behaviour": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "why_provenance": {
+   "cast": "every CHARACTER entity persists the evidence that made it one (introduction, cue, alias)",
+   "operator_input": "recorded as OPERATOR evidence, never as screenplay evidence",
+   "unavailable_why": "reported UNRECORDED, never invented"
+  },
+  "write_boundary": {
+   "canon_changes": "only via founder statement through the read-only Authority adapter",
+   "captain": "FORBIDDEN",
+   "mind_writable_owners": [
+    "UNIVERSE",
+    "MIND"
+   ]
+  }
+ },
+ "provenance": {
+  "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+  "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+  "path": "mega/MIND_BRAIN_PASSPORT.json",
+  "ref": "mind-d54de94-review-candidate",
+  "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+ },
+ "tagMessage": "MIND \u2014 FROZEN REVIEW CANDIDATE\n\nCommit d54de9425b7334177eeb4e7c957d0c41d809db09\nTree   cbf9d002cd8f95824ee44508ceede9389aebe233\nBranch mind-final-closure-01\nFrozen on explicit Founder authorization of this exact commit and tree. The builder did not self-authorize.\n\nWHAT THIS SPECIMEN IS\nMIND, a filmmaker's local reasoning workstation: it reads a screenplay (Fountain or Final Draft) and answers questions\nabout the story with the evidence that produced each answer, or refuses. It holds no authority, connects to nothing,\nand is frozen here so that someone who did not build it can attack it.\n\nBUILDER EVIDENCE AT THIS COMMIT\n  Battery ......... 1612 / 1612 through scripts/battery.sh, source identity stable before and after\n  Deliberate defects  programme delta campaign 176 targets: 165 killed by their owning tests, 5 verified directly\n                      (shell/harness targets the harness cannot mark reachable), 0 survivors, 6 no-op controls\n                      untouched, 0 controls killed; repair campaign 3 killed, 2 controls untouched\n  Attacks ......... external contract hardening; hostile input (instruction-like screenplay content, raw markup,\n                    cross-project ids, replayed drafts, hostile project names); epistemic and composition attacks;\n                    corrupt store; malformed records; runner death; disk saturation\n  Recovery ........ two hops from the candidate's own artefacts, battery green in both clones, manifest and Passport\n                    verified inside them, and a recovered product journey including degraded cases\n  Unplug .......... with every optional system absent the core works and says exactly what is absent; with no authority\n                    adapter nothing decides\n  Passport ........ mega/MIND_BRAIN_PASSPORT.json regenerates identically (scripts/mind_brain_passport.py --check)\n  Contract ........ Platform API 1.4.0 with its version policy declared and enforced\n  Package ......... MIND-FINAL-CLOSURE-d54de94.bundle\n                    sha256 4e3812e5ab152a4a471ebaf3d609d1a30cb40caa00c04b2afb91d99eb374c2d2\n  Open findings ... none. Eleven findings were made and repaired in this programme; see\n                    mega/MIND_FINAL_CLOSURE_01_FINDING_REGISTER.md\n  Known limits .... nine, each with an owning test; see the Passport\n\nTWO FINDINGS WORTH THE REVIEWER'S ATTENTION\n  10  The natural-language answers turned ANY scene-lookup failure into \"there is no scene X\", so an unreadable store\n      read as absence. Found by the closing census AFTER the first freeze report; the Founder refused to freeze over it.\n      Repaired on both lookup paths. Commit 4270c7e is preserved, untagged, as the pre-repair candidate.\n  11  The reviewer package's own manifest was stale: it named the commit it was generated at and three of its 31\n      checksums had drifted. Found during the authorized freeze verification of 3c64d82 and reported instead of tagged.\n      The mechanism was repaired and three battery tests now make a stale manifest impossible to ship. Commit 3c64d82 is\n      preserved, untagged, as the previous unfrozen candidate.\n\nPROVENANCE PRESERVED, NOTHING REWRITTEN\n  47f41a4  historical canonical (mind-realfilm-repair-01-candidate)\n  1f20f82  verified predecessor (mind-next-02-candidate)\n  2c1acbc0 MU-FINAL-01 frozen specimen\n  4270c7e  pre-repair closure candidate, never frozen\n  3c64d82  previous closure candidate, never frozen\n\nWHAT THIS SPECIMEN DOES NOT ESTABLISH\n  Not independently audited, assured or reviewed. Not security certified. Not filmmaker validated. Not production ready.\n  Does not generalise beyond the tested artifacts. MU-REALFILM-02 section 4 (an independently authored screenplay) is\n  open. Not connected to any model provider, Hollywood Zero, WHITEBOXX or Captain Commander.\n\nINDEPENDENT ASSURANCE: 0 / PENDING\nThe next programme is an independent hostile review of this frozen specimen, not further MIND construction."
+}

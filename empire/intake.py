@@ -1,0 +1,316 @@
+"""ARTIFACT INTAKE PIPELINE (§060, §062).
+
+RECEIVED -> HASH_VERIFIED -> STRUCTURE_VERIFIED -> IDENTITY_VERIFIED -> CLASSIFIED -> REGISTERED
+-> ELIGIBLE_FOR_ONBOARDING
+
+A package never advances because it opens. Each stage needs its own machine check; the first failed check stops the
+package at the last stage it earned, and the reason is recorded. Archives are read member by member into
+hash-named files: member paths are never used as filesystem paths (no traversal, no overwrite).
+"""
+import hashlib
+import os
+import re
+import shutil
+import subprocess
+import tempfile
+import zipfile
+
+STAGES = ("RECEIVED", "HASH_VERIFIED", "STRUCTURE_VERIFIED", "IDENTITY_VERIFIED", "CLASSIFIED", "REGISTERED",
+          "ELIGIBLE_FOR_ONBOARDING")
+MAX_DEPTH = 3
+SIDECAR = re.compile(r"^([0-9a-f]{64})\s+\*?(.+?)\s*$")
+
+
+class IntakeError(Exception):
+    pass
+
+
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def git(*args, cwd=None, check=True):
+    r = subprocess.run(("git",) + args, cwd=cwd, capture_output=True, text=True,
+                       env=dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_CONFIG_NOSYSTEM="1"))
+    if check and r.returncode != 0:
+        raise IntakeError("git %s failed: %s" % (" ".join(args), r.stderr.strip()[:300]))
+    return r.stdout.strip()
+
+
+def unsafe_member(name):
+    return name.startswith("/") or name.startswith("\\") or ".." in name.replace("\\", "/").split("/") or ":" in name
+
+
+# --------------------------------------------------------------------------------------------------- git bundles
+def inspect_bundle(path, workdir):
+    """Restore a bundle as a full mirror (every ref, not just branches) and describe it from git's own answers."""
+    rec = {"kind": "GIT_BUNDLE", "sha256": sha256_file(path), "size": os.path.getsize(path)}
+    try:
+        heads = git("bundle", "list-heads", path)
+    except IntakeError as e:
+        rec["structureError"] = "not a readable git bundle: %s" % e
+        return rec
+    rec["heads"] = {ref: oid for oid, ref in (ln.split(" ", 1) for ln in heads.splitlines() if " " in ln)}
+    mirror = tempfile.mkdtemp(prefix="bundle-", dir=workdir)
+    try:
+        git("clone", "-q", "--mirror", path, mirror)
+        git("bundle", "verify", path, cwd=mirror)
+        fsck = subprocess.run(["git", "fsck", "--full", "--no-dangling"], cwd=mirror, capture_output=True, text=True)
+        rec["fsck"] = {"ok": fsck.returncode == 0 and not fsck.stdout.strip(),
+                       "output": (fsck.stdout + fsck.stderr).strip()[:500]}
+        refs = git("for-each-ref", "--format=%(refname)", cwd=mirror).splitlines()
+        rec["refsRestored"] = len(refs)
+        rec["refsMissingAfterRestore"] = sorted(set(r for r in rec["heads"] if r != "HEAD") - set(refs))
+        rec["tags"], rec["branches"] = {}, {}
+        for ref in refs:
+            commit = git("rev-parse", ref + "^{commit}", cwd=mirror, check=False)
+            if not commit:
+                continue
+            entry = {"commit": commit, "tree": git("rev-parse", ref + "^{tree}", cwd=mirror)}
+            if ref.startswith("refs/tags/"):
+                entry["objectType"] = git("cat-file", "-t", ref, cwd=mirror)
+                if entry["objectType"] == "tag":
+                    entry["tagObject"] = git("rev-parse", ref, cwd=mirror)
+                    entry["taggerDate"] = git("for-each-ref", "--format=%(taggerdate:iso-strict)", ref, cwd=mirror)
+                    entry["subject"] = git("for-each-ref", "--format=%(contents:subject)", ref, cwd=mirror)[:200]
+                rec["tags"][ref[len("refs/tags/"):]] = entry
+            else:
+                entry["committerDate"] = git("log", "-1", "--format=%cI", ref, cwd=mirror)
+                rec["branches"][ref[len("refs/"):]] = entry
+        if "HEAD" in rec["heads"]:
+            rec["bundleHead"] = rec["heads"]["HEAD"]
+    except IntakeError as e:
+        rec["structureError"] = str(e)
+    finally:
+        shutil.rmtree(mirror, ignore_errors=True)
+    return rec
+
+
+def read_file_at(bundle_path, ref, relpath, workdir):
+    """Read one file from a ref inside a bundle without checking anything out."""
+    mirror = tempfile.mkdtemp(prefix="read-", dir=workdir)
+    try:
+        git("clone", "-q", "--mirror", bundle_path, mirror)
+        return git("show", "%s:%s" % (ref, relpath), cwd=mirror)
+    finally:
+        shutil.rmtree(mirror, ignore_errors=True)
+
+
+def list_dir_at(bundle_path, ref, relpath, workdir):
+    mirror = tempfile.mkdtemp(prefix="ls-", dir=workdir)
+    try:
+        git("clone", "-q", "--mirror", bundle_path, mirror)
+        out = git("ls-tree", "--name-only", "%s:%s" % (ref, relpath), cwd=mirror)
+        return {name: git("show", "%s:%s/%s" % (ref, relpath, name), cwd=mirror) for name in out.splitlines()}
+    finally:
+        shutil.rmtree(mirror, ignore_errors=True)
+
+
+# --------------------------------------------------------------------------------------------------- archives
+def inspect_zip(path, workdir, depth=0):
+    rec = {"kind": "ZIP", "sha256": sha256_file(path), "size": os.path.getsize(path), "entries": [],
+           "sidecars": [], "nested": {}, "unsafeMembers": []}
+    if depth > MAX_DEPTH:
+        rec["structureError"] = "nesting deeper than %d" % MAX_DEPTH
+        return rec
+    try:
+        zf = zipfile.ZipFile(path)
+    except zipfile.BadZipFile as e:
+        rec["structureError"] = "not a zip: %s" % e
+        return rec
+    with zf:
+        bad = zf.testzip()
+        if bad:
+            rec["structureError"] = "CRC failure in member %s" % bad
+            return rec
+        payload = {}
+        for info in zf.infolist():
+            if info.is_dir():
+                continue
+            if unsafe_member(info.filename):
+                rec["unsafeMembers"].append(info.filename)
+                continue
+            data = zf.read(info)
+            digest = hashlib.sha256(data).hexdigest()
+            rec["entries"].append({"name": info.filename, "size": len(data), "sha256": digest})
+            payload[info.filename] = (data, digest)
+    by_base = {}
+    for name, (_, digest) in payload.items():
+        by_base.setdefault(os.path.basename(name), []).append((name, digest))
+    for name, (data, _) in payload.items():
+        if not name.endswith(".sha256"):
+            continue
+        for line in data.decode("utf-8", "replace").splitlines():
+            m = SIDECAR.match(line.strip())
+            if not m:
+                continue
+            claimed, target = m.group(1), os.path.basename(m.group(2))
+            matches = by_base.get(target, [])
+            rec["sidecars"].append({"sidecar": name, "target": target, "claimed": claimed,
+                                    "present": bool(matches),
+                                    "ok": bool(matches) and all(d == claimed for _, d in matches)})
+    if rec["unsafeMembers"]:
+        rec["structureError"] = "unsafe member paths refused: %s" % rec["unsafeMembers"][:5]
+    for name, (data, digest) in payload.items():
+        if name.endswith(".zip") or name.endswith(".bundle"):
+            tmp = os.path.join(workdir, digest + os.path.splitext(name)[1])
+            with open(tmp, "wb") as f:
+                f.write(data)
+            rec["nested"][name] = (inspect_zip(tmp, workdir, depth + 1) if name.endswith(".zip")
+                                   else inspect_bundle(tmp, workdir))
+            rec["nested"][name]["_path"] = tmp
+    return rec
+
+
+def inspect(path, workdir):
+    with open(path, "rb") as f:
+        magic = f.read(16)
+    if magic.startswith(b"PK"):
+        return inspect_zip(path, workdir)
+    if magic.startswith(b"# v2 git bundle") or magic.startswith(b"# v3 git bundle"):
+        return inspect_bundle(path, workdir)
+    return {"kind": "UNKNOWN", "sha256": sha256_file(path), "structureError": "unrecognised format"}
+
+
+def walk_payloads(rec, prefix=""):
+    """Yield (location, record) for every bundle and zip inside an inspected artifact, outermost first."""
+    yield prefix or "/", rec
+    for name, sub in (rec.get("nested") or {}).items():
+        yield from walk_payloads(sub, (prefix + "/" + name) if prefix else name)
+
+
+# --------------------------------------------------------------------------------------------------- stages
+def _hash_stage(rec, anchors):
+    """Every git bundle in the artifact needs an external anchor that matches: a sidecar in the same archive, or an
+    expectation supplied from a separately-sourced document. A mismatch anywhere FAILS; absence stops advancement."""
+    problems, unanchored = [], []
+    for loc, r in walk_payloads(rec):
+        for sc in r.get("sidecars", []):
+            if not sc["present"]:
+                problems.append("sidecar %s names %s which is not in the archive" % (sc["sidecar"], sc["target"]))
+            elif not sc["ok"]:
+                problems.append("CHECKSUM MISMATCH: %s (claimed %s)" % (sc["target"], sc["claimed"][:16]))
+    for loc, r in walk_payloads(rec):
+        if r.get("kind") != "GIT_BUNDLE":
+            continue
+        base = os.path.basename(loc)
+        parent_sidecars = [s for _, p in walk_payloads(rec) for s in p.get("sidecars", []) if s["target"] == base]
+        anchored = any(s["ok"] for s in parent_sidecars)
+        exp = anchors.get(base) or anchors.get(r["sha256"])
+        if exp is not None:
+            if exp != r["sha256"]:
+                problems.append("CHECKSUM MISMATCH: %s is %s, expected %s" % (base, r["sha256"][:16], exp[:16]))
+            anchored = True
+        if not anchored:
+            unanchored.append(base or "(top-level bundle)")
+    return problems, unanchored
+
+
+def _identity_stage(rec, expectations):
+    problems, confirmed = [], []
+    bundles = {os.path.basename(loc): r for loc, r in walk_payloads(rec) if r.get("kind") == "GIT_BUNDLE"}
+    if rec.get("kind") == "GIT_BUNDLE":
+        bundles[""] = rec
+    for exp in expectations:
+        pool = [bundles[exp["bundle"]]] if exp.get("bundle") in bundles else list(bundles.values())
+        found = None
+        for b in pool:
+            if exp.get("tag") and exp["tag"] in b.get("tags", {}):
+                found = b["tags"][exp["tag"]]
+            elif exp.get("branch") and ("heads/" + exp["branch"]) in b.get("branches", {}):
+                found = b["branches"]["heads/" + exp["branch"]]
+            if found:
+                break
+        label = exp.get("tag") or exp.get("branch")
+        if not found:
+            problems.append("claimed ref %s not present" % label)
+            continue
+        mine = ["%s: %s is %s, claimed %s" % (label, k, found.get(k), exp[k])
+                for k in ("commit", "tree", "objectType", "tagObject") if k in exp and exp[k] != found.get(k)]
+        problems.extend(mine)
+        if not mine:
+            confirmed.append({"ref": label, "commit": found["commit"], "tree": found["tree"],
+                              "source": exp.get("source", "unspecified")})
+    for b in bundles.values():
+        if b.get("structureError") or not b.get("fsck", {}).get("ok", False):
+            problems.append("bundle not structurally sound: %s" % (b.get("structureError") or b.get("fsck")))
+        if b.get("refsMissingAfterRestore"):
+            problems.append("refs lost on restore: %s" % b["refsMissingAfterRestore"][:5])
+    return problems, confirmed
+
+
+def run_intake(path, workdir, anchors=None, expectations=None, classification=None, register=False):
+    """Advance an artifact through the stages. Returns a record; never raises for a bad artifact (that is data)."""
+    anchors, expectations = anchors or {}, expectations or []
+    rec = {"artifact": os.path.basename(path), "stagesPassed": ["RECEIVED"], "stoppedAt": None, "problems": [],
+           "notes": []}
+    art = inspect(path, workdir)
+    rec["sha256"], rec["inspection"] = art["sha256"], art
+
+    def stop(stage, problems):
+        rec["stoppedAt"], rec["problems"] = stage, problems
+        return rec
+
+    hash_problems, unanchored = _hash_stage(art, anchors)
+    if hash_problems:
+        return stop("HASH_VERIFIED", hash_problems)
+    if unanchored:
+        rec["notes"].append("hash recorded but UNANCHORED (no independent checksum): %s" % unanchored)
+        rec["hashState"] = "RECORDED_UNANCHORED"
+    else:
+        rec["hashState"] = "VERIFIED_AGAINST_ANCHOR"
+    rec["stagesPassed"].append("HASH_VERIFIED" if not unanchored else "HASH_RECORDED")
+
+    structure = [("%s: %s" % (loc, r["structureError"])) for loc, r in walk_payloads(art) if r.get("structureError")]
+    if structure:
+        return stop("STRUCTURE_VERIFIED", structure)
+    rec["stagesPassed"].append("STRUCTURE_VERIFIED")
+
+    id_problems, confirmed = _identity_stage(art, expectations)
+    rec["identityConfirmed"] = confirmed
+    if id_problems:
+        return stop("IDENTITY_VERIFIED", id_problems)
+    if not expectations:
+        rec["notes"].append("no identity claim to check against: identity is OBSERVED, not confirmed")
+    rec["stagesPassed"].append("IDENTITY_VERIFIED" if expectations else "IDENTITY_OBSERVED")
+
+    if not classification:
+        return stop("CLASSIFIED", ["no classification supplied"])
+    rec["classification"] = classification
+    rec["stagesPassed"].append("CLASSIFIED")
+    if not register:
+        return stop("REGISTERED", ["not registered"])
+    rec["stagesPassed"].append("REGISTERED")
+    blockers = []
+    if rec["hashState"] != "VERIFIED_AGAINST_ANCHOR":
+        blockers.append("no independent checksum anchor")
+    if not expectations:
+        blockers.append("no identity claim confirmed")
+    if classification.get("class") in ("DUPLICATE", "SUPERSEDED", "HISTORICAL"):
+        blockers.append("class %s is preserved, not onboarded" % classification["class"])
+    if classification.get("class") == "TRACK2_REFERENCE":
+        blockers.append("Track-2 material goes through the TRACK2_INTAKE lane, never product onboarding")
+    if blockers:
+        rec["stoppedAt"], rec["eligibilityBlockers"] = "ELIGIBLE_FOR_ONBOARDING", blockers
+        return rec
+    rec["stagesPassed"].append("ELIGIBLE_FOR_ONBOARDING")
+    return rec
+
+
+def strip_paths(rec):
+    """Remove container-local scratch paths so a record is portable and deterministic."""
+    if isinstance(rec, dict):
+        return {k: strip_paths(v) for k, v in rec.items() if k != "_path"}
+    if isinstance(rec, list):
+        return [strip_paths(v) for v in rec]
+    return rec
+
+
+def confirm_duplicate(rec, original_sha256):
+    """A DUPLICATE classification is believed only if the original's exact bytes are a payload of this artifact."""
+    inner = {r["sha256"] for _, r in walk_payloads(rec["inspection"])}
+    return original_sha256 in inner

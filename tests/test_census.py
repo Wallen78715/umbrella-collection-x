@@ -1,0 +1,90 @@
+import unittest
+
+from empire.state import build_state
+from empire.truth import CAPABILITY_STATES, READINESS_VALUES
+from empire.identity import HEX40
+
+S = build_state()
+
+
+def cap(cid):
+    return next(c for c in S["capabilities"] if c["capabilityId"] == cid)
+
+
+class CensusTests(unittest.TestCase):
+    def test_every_capability_state_is_in_the_vocabulary(self):
+        for c in S["capabilities"]:
+            self.assertIn(c["state"], CAPABILITY_STATES)
+
+    def test_implemented_requires_track1_reproduced_evidence(self):
+        for c in S["capabilities"]:
+            if c["state"] in ("IMPLEMENTED", "VERIFIED"):
+                self.assertTrue(any("reproduced by Track" in ev and "GREEN" in ev for ev in c["evidence"]), c)
+
+    def test_mind_capabilities_come_from_its_passport(self):
+        self.assertEqual(cap("mind.ingest")["writes"], "MIND_OWN_STATE")
+        self.assertIsNone(cap("mind.report")["writes"])
+        self.assertEqual(cap("mind.report")["truthState"], "MODEL_OUTPUT")
+        self.assertEqual(cap("mind.hz_exchange")["state"], "BLOCKED_EXTERNAL")
+
+    def test_mind_is_not_a_general_reasoner(self):
+        self.assertEqual(cap("mind.general_reasoning")["state"], "NOT_IMPLEMENTED")
+        self.assertIn("cinematic", S["systems"]["MIND"]["machineIdentity"])
+
+    def test_missing_systems_export_nothing(self):
+        for sid, s in S["systems"].items():
+            if not s["candidates"]:
+                self.assertEqual(S["gates"][sid]["exported"], {}, sid)
+                self.assertEqual(s["recovery"], "ARTIFACT_MISSING")
+                for c in S["capabilities"]:
+                    if c["owner"] == sid:
+                        self.assertIn(c["state"], ("ARTIFACT_MISSING", "REPORTED", "BLOCKED_EXTERNAL"))
+
+    def test_lion_beat_candidate4_not_adopted(self):
+        row = next(r for r in S["truthTable"] if r["system"] == "LION_BEAT")
+        self.assertEqual(row["currentCandidate"], "ARTIFACT_MISSING")
+        self.assertTrue(any(i["kind"] == "STALE_METADATA" and "LION_BEAT" in i["systems"] for i in S["incidents"]))
+
+    def test_shared_recovery_artifact_is_an_incident(self):
+        inc = [i for i in S["incidents"] if i["kind"] == "SOVEREIGNTY_DEPENDENCY"]
+        self.assertTrue(inc and set(inc[0]["systems"]) == {"MIND", "CAPTAIN_MIND"})
+
+    def test_unanchored_bundle_raises_one_incident(self):
+        inc = [i for i in S["incidents"] if i["kind"] == "UNANCHORED_ARTIFACT"]
+        self.assertEqual(len(inc), 1)
+        self.assertEqual(set(inc[0]["systems"]), {"MIND", "CAPTAIN_MIND"})
+        self.assertTrue(inc[0]["needsFounder"])
+        cur = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "current")
+        self.assertIn(cur["artifactSha256"], inc[0]["summary"])
+
+    def test_identities_are_full_machine_ids(self):
+        for s in S["systems"].values():
+            for c in s["candidates"]:
+                self.assertTrue(HEX40.match(c["commit"]) and HEX40.match(c["tree"]))
+                self.assertEqual(len(c["artifactSha256"]), 64)
+
+    def test_unanchored_candidate_is_not_called_confirmed(self):
+        m = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "current")
+        self.assertEqual((m["identityState"], m["hashAnchor"]), ("OBSERVED", "UNANCHORED"))
+        r = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "reviewed")
+        self.assertEqual((r["identityState"], r["hashAnchor"]), ("CONFIRMED", "SIDECAR_VERIFIED"))
+
+    def test_readiness_never_ready_from_tests_alone(self):
+        for s in S["systems"].values():
+            for d, v in s["readiness"].items():
+                self.assertIn(v, READINESS_VALUES)
+                self.assertNotEqual(v, "READY")
+
+    def test_nothing_claims_a_connection(self):
+        for s in S["systems"].values():
+            self.assertNotIn(s["connectionState"], ("CONNECTED", "VERIFIED"))
+
+    def test_track2_reports_stay_reported(self):
+        self.assertEqual(S["systems"]["WHITEBOXX"]["pinnedByTrack2"]["state"], "REPORTED")
+        for c in S["capabilities"]:
+            if c["owner"] == "WHITEBOXX":
+                self.assertEqual(c["state"], "ARTIFACT_MISSING")
+
+
+if __name__ == "__main__":
+    unittest.main()

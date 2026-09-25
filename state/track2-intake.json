@@ -1,0 +1,67 @@
+{
+ "candidate": "umbrella-universal-01",
+ "checks": {
+  "candidateIdentity": "VERIFIED",
+  "compatibilityContract": "PRESENT: manifest versions ['1.0', '1.1']",
+  "exportedApis": "55 python modules under umbrella/",
+  "limitations": "builder-tested only, not independently reviewed",
+  "migrationNotes": "ABSENT (no TRACK-2 -> EMPIRE package has been sent)",
+  "packageSha256": "VERIFIED",
+  "tests": "NOT_RUN: the Track-2 gate needs MIND-MASTER.bundle and the WHITEBOXX bundle (not supplied)",
+  "tree": "OBSERVED (RESTORE.txt claims no tree)"
+ },
+ "overlap": [
+  {
+   "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
+   "function": "portfolio registry",
+   "track1": "empire/census.py",
+   "track2": "umbrella/portfolio/registry.py",
+   "track2Present": true
+  },
+  {
+   "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
+   "function": "artifact intake",
+   "track1": "empire/intake.py",
+   "track2": "umbrella/portfolio/intake.py",
+   "track2Present": true
+  },
+  {
+   "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
+   "function": "no-tech founder answers",
+   "track1": "empire/journeys.py",
+   "track2": "umbrella/portfolio/notech.py",
+   "track2Present": true
+  },
+  {
+   "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
+   "function": "single writer",
+   "track1": "empire/lock.py",
+   "track2": "umbrella/portfolio/writer.py",
+   "track2Present": true
+  },
+  {
+   "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
+   "function": "truth vocabulary",
+   "track1": "empire/truth.py",
+   "track2": "umbrella/federation/truth.py",
+   "track2Present": true
+  },
+  {
+   "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
+   "function": "capability graph",
+   "track1": "empire/fabric.py",
+   "track2": "umbrella/mesh/graph.py",
+   "track2Present": true
+  },
+  {
+   "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01",
+   "function": "system manifests / edge contract",
+   "track1": "empire/edgegate.py",
+   "track2": "umbrella/manifests.py",
+   "track2Present": true
+  }
+ ],
+ "package": "UMBRELLA-BUNDLE__1_.zip",
+ "verdict": "NOT_ADOPTABLE_YET",
+ "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here."
+}

@@ -1,0 +1,153 @@
+[
+ {
+  "evidence": [
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__2_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__3_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__4_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__5_.zip.json"
+  ],
+  "id": "INC-001",
+  "kind": "DUPLICATE_UPLOAD",
+  "needsFounder": false,
+  "regression": "tests/test_intake.py::test_duplicate_claim_is_hash_checked",
+  "severity": "LOW",
+  "status": "OPEN",
+  "summary": "4 of 7 uploads are byte-identical re-wrappings of another upload",
+  "systems": []
+ },
+ {
+  "evidence": [
+   "intake hashState RECORDED_UNANCHORED"
+  ],
+  "id": "INC-002",
+  "kind": "UNANCHORED_ARTIFACT",
+  "needsFounder": true,
+  "regression": "tests/test_census.py::test_unanchored_bundle_raises_one_incident",
+  "severity": "MEDIUM",
+  "status": "OPEN",
+  "summary": "bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2, CAPTAIN_MIND captain-mind@3018537",
+  "systems": [
+   "CAPTAIN_MIND",
+   "MIND"
+  ]
+ },
+ {
+  "evidence": [
+   "registry candidates share artifactSha256"
+  ],
+  "id": "INC-003",
+  "kind": "SOVEREIGNTY_DEPENDENCY",
+  "needsFounder": false,
+  "regression": "tests/test_census.py::test_shared_recovery_artifact_is_an_incident",
+  "severity": "MEDIUM",
+  "status": "OPEN",
+  "summary": "MIND and CAPTAIN_MIND share one recovery artifact (bundle 6f1a07532165…): CAPTAIN_MIND cannot be restored without the other's bundle, so its recovery package is not independent (directive §083)",
+  "systems": [
+   "MIND",
+   "CAPTAIN_MIND"
+  ]
+ },
+ {
+  "evidence": [
+   "facts/UMBRELLA__universal-01.json manifests.MIND_MANIFEST",
+   "facts/MIND__v31c2.json provenance"
+  ],
+  "id": "INC-004",
+  "kind": "STALE_CANDIDATE",
+  "needsFounder": false,
+  "regression": "tests/test_gates.py::test_stale_candidate_refused",
+  "severity": "HIGH",
+  "status": "OPEN",
+  "summary": "Track-2 UMBRELLA pins MIND at mind-realfilm-repair-01-candidate (47f41a4, platform API 1.3.0); the current MIND candidate is mind-v31-closure-candidate-2 (f988e74, API 1.4.0)",
+  "systems": [
+   "UMBRELLA_TRACK2",
+   "MIND"
+  ]
+ },
+ {
+  "evidence": [
+   "directive §013, §034",
+   "passport identity.brain",
+   "capability mind.general_reasoning = NOT_IMPLEMENTED"
+  ],
+  "id": "INC-005",
+  "kind": "PROSE_MACHINE_DISAGREEMENT",
+  "needsFounder": true,
+  "regression": "tests/test_journeys.py::test_brief_does_not_fake_mind_synthesis",
+  "severity": "HIGH",
+  "status": "OPEN",
+  "summary": "The directive describes MIND as a general THINK/MODEL/EXPLAIN brain and plans portfolio synthesis on it; MIND's own passport says: MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if). Portfolio synthesis is NOT_IMPLEMENTED on MIND.",
+  "systems": [
+   "MIND"
+  ]
+ },
+ {
+  "evidence": [
+   "facts/UMBRELLA__universal-01.json portfolioRegistry.LION_BEAT"
+  ],
+  "id": "INC-006",
+  "kind": "STALE_METADATA",
+  "needsFounder": true,
+  "regression": "tests/test_census.py::test_lion_beat_candidate4_not_adopted",
+  "severity": "MEDIUM",
+  "status": "OPEN",
+  "summary": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'; ruling FR-T1-006 forbids Candidate-4-era metadata overriding the current ruled candidate, and no Lion Beat artifact was supplied: current candidate is UNKNOWN",
+  "systems": [
+   "LION_BEAT"
+  ]
+ },
+ {
+  "evidence": [
+   "registry recovery = ARTIFACT_MISSING"
+  ],
+  "id": "INC-007",
+  "kind": "MISSING_ARTIFACT",
+  "needsFounder": false,
+  "regression": "tests/test_census.py::test_missing_systems_export_nothing",
+  "severity": "MEDIUM",
+  "status": "OPEN",
+  "summary": "8 Empire systems have no artifact in Track 1",
+  "systems": [
+   "WHITEBOXX",
+   "CYBERKIDZ",
+   "HEALTHKIDZ",
+   "LION_BEAT",
+   "LION_LAND",
+   "HOLLYWOOD_ZERO",
+   "LION_EMPIRE_HQ",
+   "LION_PAWS"
+  ]
+ },
+ {
+  "evidence": [
+   "UMBRELLA-HANDOFF.md pins",
+   "materialize.py refuses substitutes"
+  ],
+  "id": "INC-008",
+  "kind": "MISSING_BUNDLE",
+  "needsFounder": false,
+  "regression": "tests/test_state.py::test_track2_lane_blocks_without_pins",
+  "severity": "MEDIUM",
+  "status": "OPEN",
+  "summary": "Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied",
+  "systems": [
+   "UMBRELLA_TRACK2",
+   "WHITEBOXX"
+  ]
+ },
+ {
+  "evidence": [
+   "battery stderr at mind-d54de94-review-candidate, observed 2026-09-25 in this build session"
+  ],
+  "id": "INC-009",
+  "kind": "OWNING_SYSTEM_FINDING",
+  "needsFounder": false,
+  "regression": "belongs to MIND Review 02, not to Track 1",
+  "severity": "LOW",
+  "status": "OPEN",
+  "summary": "MIND battery hygiene guard (scripts/battery.sh) matches only open(...).read/write chains; tests/test_mind_next_02_corrupt_store.py:95 uses json.load(open(path)) and json.dump(d, open(path, 'w')), which the guard does not catch (ResourceWarning: unclosed file during the d54de94 battery)",
+  "systems": [
+   "MIND"
+  ]
+ }
+]

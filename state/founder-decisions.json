@@ -1,0 +1,26 @@
+[
+ {
+  "category": "repository integrity problem",
+  "id": "D-INC-002",
+  "meanwhile": "V3.1 is registered as MIXED and held out of onboarding; the reviewed d54de94 specimen is the onboardable MIND.",
+  "question": "Confirm the checksum of the MIND V3.1 candidate-2 bundle you sent (sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e). It also carries Captain Mind."
+ },
+ {
+  "category": "product meaning",
+  "id": "D-INC-005",
+  "meanwhile": "Founder briefs are raw machine state, labelled 'no MIND synthesis'.",
+  "question": "MIND is a screenplay reasoning engine, not a general brain. Should Empire synthesis (Founder brief, CEO intelligence) come from a different system, or should MIND's scope be widened in a separate MIND programme?"
+ },
+ {
+  "category": "canon",
+  "id": "D-INC-006",
+  "meanwhile": "Lion Beat's candidate is UNKNOWN; 'Candidate 4' is not adopted.",
+  "question": "Which Lion Beat candidate is the current ruled one? Please send its bundle."
+ },
+ {
+  "category": "high-impact authority ambiguity",
+  "id": "D-FR-T1-010",
+  "meanwhile": "Proceed without further questions. Because the uploaded Umbrella bundle's label (Track 1 or Track 2) was not stated, Track 1 takes the choice that is safe under both readings: a fresh Track-1 repository; the Umbrella bundle is a frozen, read-only intake. Reversible: if the Founder rules the Umbrella line IS Track 1, this repository becomes an Empire layer to be adopted onto it through the convergence process.",
+  "question": "Is the uploaded Umbrella bundle the Track-2 line (Track 1 treats it as read-only), or should Track 1 continue on it?"
+ }
+]

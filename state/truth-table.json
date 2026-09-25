@@ -1,0 +1,200 @@
+[
+ {
+  "bundle": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
+  "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
+  "currentCandidate": "mind-v31-closure-candidate-2",
+  "externalBlockers": [
+   "Independent review of V3.1 (Review 02) not started",
+   "Bundle sha256 6f1a07532165… has no independent checksum: Founder must anchor it"
+  ],
+  "historicalAlternatives": [
+   "mind-d54de94-review-candidate",
+   "Track-2 pin mind-realfilm-repair-01-candidate (REPORTED)"
+  ],
+  "missingMaterial": [],
+  "reviewState": "Review 01 attacked d54de94; V3.1 repairs it. 43, builder-verified 43; Review 02 PENDING for every finding. Independent assurance: NONE (builder self-verification only)",
+  "sha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
+  "source": "Track-1 intake",
+  "system": "MIND",
+  "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c",
+  "verificationState": "OBSERVED identity, UNANCHORED hash, battery GREEN"
+ },
+ {
+  "bundle": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
+  "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+  "currentCandidate": "captain-mind@3018537",
+  "externalBlockers": [],
+  "historicalAlternatives": [],
+  "missingMaterial": [],
+  "reviewState": "No review record in any supplied artifact",
+  "sha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
+  "source": "Track-1 intake",
+  "system": "CAPTAIN_MIND",
+  "tree": "5960465fa527f7f1c02279d3734e1982a070bd15",
+  "verificationState": "OBSERVED identity, UNANCHORED hash, battery GREEN"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [
+   "Track-2 pin whiteboxx-pre-external-01 (present in the estate bundle only; see finding F-W2) (REPORTED)"
+  ],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "WHITEBOXX",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "CYBERKIDZ",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for HealthKidz has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for HealthKidz has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "HEALTHKIDZ",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "LION_BEAT",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for Lion Land has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for Lion Land has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "LION_LAND",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for Hollywood Zero has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for Hollywood Zero has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "HOLLYWOOD_ZERO",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for Lion Empire / HQ has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for Lion Empire / HQ has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "LION_EMPIRE_HQ",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": null,
+  "commit": null,
+  "currentCandidate": "ARTIFACT_MISSING",
+  "externalBlockers": [
+   "ARTIFACT_MISSING: no artifact for Lion Paws has been supplied to Track 1"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "ARTIFACT_MISSING: no artifact for Lion Paws has been supplied to Track 1"
+  ],
+  "reviewState": "UNKNOWN",
+  "sha256": null,
+  "source": "none",
+  "system": "LION_PAWS",
+  "tree": null,
+  "verificationState": "ARTIFACT_MISSING"
+ },
+ {
+  "bundle": "UMBRELLA-BUNDLE__1_.zip",
+  "commit": "cadab704cfca20e859eae868d47119f38de72895",
+  "currentCandidate": "umbrella-universal-01",
+  "externalBlockers": [
+   "Umbrella's own gate cannot run: MIND-MASTER.bundle and WHITEBOXX bundle not supplied"
+  ],
+  "historicalAlternatives": [],
+  "missingMaterial": [
+   "Umbrella's own gate cannot run: MIND-MASTER.bundle and WHITEBOXX bundle not supplied"
+  ],
+  "reviewState": "Builder-tested only; not independently reviewed (RESTORE.txt)",
+  "sha256": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
+  "source": "Track-1 intake",
+  "system": "UMBRELLA_TRACK2",
+  "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8",
+  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN"
+ }
+]

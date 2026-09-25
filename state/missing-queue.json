@@ -1,0 +1,66 @@
+[
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": {
+   "bundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+   "commit": "469293d8642844288186b33772b48ec6c1871119",
+   "state": "REPORTED",
+   "tag": "whiteboxx-pre-external-01 (present in the estate bundle only; see finding F-W2)",
+   "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
+  },
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "WHITEBOXX"
+ },
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": null,
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "CYBERKIDZ"
+ },
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": null,
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "HEALTHKIDZ"
+ },
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": null,
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "LION_BEAT"
+ },
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": null,
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "LION_LAND"
+ },
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": null,
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "HOLLYWOOD_ZERO"
+ },
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": null,
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "LION_EMPIRE_HQ"
+ },
+ {
+  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "pinnedElsewhere": null,
+  "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
+  "system": "LION_PAWS"
+ },
+ {
+  "needed": "MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)",
+  "scaffold": "TRACK2_INTAKE lane records the gap",
+  "system": "UMBRELLA_TRACK2 dependencies"
+ },
+ {
+  "needed": "the master archive named in directive §004",
+  "scaffold": "intake pipeline ready; seed entries needed per artifact",
+  "system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25"
+ }
+]

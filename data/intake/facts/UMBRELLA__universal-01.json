@@ -1,0 +1,1506 @@
+{
+ "epistemicState": "REPORTED",
+ "manifests": {
+  "CAPTAIN_MIND_MANIFEST": {
+   "candidateIdentity": {
+    "bundleSha256": "f54f6cbc06aeccb3f6907697e276d6a4e7dbadc94d01c90994aa8447c50ec181",
+    "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "tag": "(none) -- Captain Commander base preserved inside the MIND bundle",
+    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+   },
+   "capabilities": {
+    "captain_mind.status": {
+     "kind": "READ",
+     "requires": [
+      "SESSION",
+      "SCOPE"
+     ],
+     "surface": "captain_mind.kernel.CaptainMind.status()"
+    }
+   },
+   "evidenceContract": {
+    "note": "in Captain's own state dir",
+    "operation": "Captain's own hash-chained audit ledger"
+   },
+   "failureModes": [
+    "UNAVAILABLE",
+    "INCOMPATIBLE",
+    "FAILED"
+   ],
+   "healthContract": {
+    "mutates": "own state only",
+    "operation": "CaptainMind.status() -> audit chain verification"
+   },
+   "manifestVersion": "1.1",
+   "notConnected": {
+    "CommandPipeline.execute": "NOT_CONNECTED -- accepts commands only from EBRAHIM; Umbrella never issues them",
+    "communication with people": "NOT_CONNECTED -- by Captain's OWN capability truth (captain_voice, CAPTAIN_VOICE)",
+    "executive / mission / research / discovery engines": "NOT_CONNECTED -- read-only onboarding stage"
+   },
+   "protocolVersions": {
+    "surface": "CaptainMind.status() only; the EBRAHIM-only command pipeline is NOT connected"
+   },
+   "role": "COMMUNICATION",
+   "systemId": "CAPTAIN_MIND",
+   "systemVersion": "Captain Mind CM-04B (commit message); identity reports 0.1.0-CM01A"
+  },
+  "MIND_MANIFEST": {
+   "candidateIdentity": {
+    "bundleSha256": "f54f6cbc06aeccb3f6907697e276d6a4e7dbadc94d01c90994aa8447c50ec181",
+    "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+    "tag": "mind-realfilm-repair-01-candidate",
+    "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+   },
+   "capabilities": {
+    "mind.anchor": {
+     "enforcement": "UMBRELLA_ENFORCED",
+     "kind": "PROTECTED_WRITE",
+     "requires": [
+      "SESSION",
+      "SCOPE",
+      "WHITEBOXX_AUTHORIZATION",
+      "FOUNDER_CONFIRMATION"
+     ],
+     "surface": "MindPlatform.anchor(scene_ref, story_time, evidence_id, reason, supersede)"
+    },
+    "mind.ask": {
+     "kind": "READ",
+     "requires": [
+      "SESSION",
+      "SCOPE"
+     ],
+     "surface": "mind_language.nl.ask(platform, question)"
+    },
+    "mind.ingest": {
+     "enforcement": "UMBRELLA_ENFORCED",
+     "kind": "PROTECTED_WRITE",
+     "requires": [
+      "SESSION",
+      "SCOPE",
+      "WHITEBOXX_AUTHORIZATION",
+      "FOUNDER_CONFIRMATION"
+     ],
+     "surface": "MindPlatform.ingest(text, fmt, name)"
+    },
+    "mind.register_source": {
+     "enforcement": "UMBRELLA_ENFORCED",
+     "kind": "PROTECTED_WRITE",
+     "requires": [
+      "SESSION",
+      "SCOPE",
+      "WHITEBOXX_AUTHORIZATION",
+      "FOUNDER_CONFIRMATION"
+     ],
+     "surface": "MindPlatform.register_source(source_id, kind, version, supplied_by, description)"
+    },
+    "mind.report": {
+     "kind": "READ",
+     "kinds": {
+      "audience-lead": [
+       "character_id",
+       "scene_ref"
+      ],
+      "clock": [],
+      "continuity": [],
+      "epistemic-audit": [],
+      "evidence-audit": [],
+      "knowledge-audit": [
+       "scene_ref"
+      ],
+      "scenes": [],
+      "scorecard": []
+     },
+     "requires": [
+      "SESSION",
+      "SCOPE"
+     ],
+     "surface": "MindPlatform.report(kind)"
+    },
+    "mind.reveal_secret": {
+     "enforcement": "UMBRELLA_ENFORCED",
+     "kind": "PROTECTED_WRITE",
+     "requires": [
+      "SESSION",
+      "SCOPE",
+      "WHITEBOXX_AUTHORIZATION",
+      "FOUNDER_CONFIRMATION"
+     ],
+     "surface": "MindPlatform.reveal_secret(...)"
+    }
+   },
+   "evidenceContract": {
+    "note": "entity ids are NOT stable across re-ingestion; never used as foreign keys",
+    "operation": "MindPlatform.resolve_evidence(evidence_id)"
+   },
+   "failureModes": [
+    "UNAVAILABLE",
+    "INCOMPATIBLE",
+    "DECLINED",
+    "REFUSED",
+    "FAILED"
+   ],
+   "healthContract": {
+    "mutates": false,
+    "operation": "MindPlatform.doctor()"
+   },
+   "manifestVersion": "1.0",
+   "notConnected": {
+    "Captain write": "FORBIDDEN on MIND's own side",
+    "Hollywood Zero": "NOT_CONNECTED on MIND's own side",
+    "model provider": "NOT_CONFIGURED on MIND's own side",
+    "register_ingestor": "NOT_CONNECTED -- mutates the process, not the store; no bridge need",
+    "workstation HTTP (42 routes)": "NOT_CONNECTED -- UMBRELLA uses the Platform API only"
+   },
+   "protocolVersions": {
+    "PLATFORM_API_VERSION": "1.3.0"
+   },
+   "role": "REASONING",
+   "systemId": "MIND",
+   "systemVersion": "mind-realfilm-repair-01-candidate",
+   "truthClasses": [
+    "OBSERVATION",
+    "DERIVED_VIEW",
+    "UNKNOWN",
+    "FALSE_BELIEF",
+    "SINCERE_BUT_FALSE",
+    "POSSIBLE_LIE_OR_ERROR",
+    "NEEDS_REVIEW",
+    "MIS_ATTACHED",
+    "ORPHANED",
+    "STALE"
+   ]
+  },
+  "WHITEBOXX_MANIFEST": {
+   "candidateIdentity": {
+    "bundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+    "commit": "469293d8642844288186b33772b48ec6c1871119",
+    "tag": "whiteboxx-pre-external-01 (present in the estate bundle only; see finding F-W2)",
+    "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
+   },
+   "capabilities": {
+    "whiteboxx.claim_verdict": {
+     "kind": "AUTHORITY",
+     "limits": "adjudicates provenance and currentness of an OPAQUE reference; never content, never truth (is_true is always null)",
+     "qualification": "HISTORICAL in WHITEBOXX's own manifest; re-qualified by scripts/requalify_kernel.py before use",
+     "surface": "kernel/ceiling.py make_reference, submit, accept_kernel_claim + kernel/whitebox_kernel.py accept_claim"
+    },
+    "whiteboxx.protected_gate": {
+     "kind": "AUTHORITY",
+     "surface": "backbone.loop.AuthorityEnvelope + backbone.loop.execute"
+    },
+    "whiteboxx.read_gate": {
+     "kind": "AUTHORITY",
+     "surface": "backbone.loop.BackboneRequest(path=READ).narrow"
+    },
+    "whiteboxx.session": {
+     "kind": "AUTHORITY",
+     "surface": "backbone.session.login / Session.state"
+    }
+   },
+   "evidenceContract": {
+    "note": "in-memory only in the frozen code",
+    "operation": "backbone.loop.result_to_observation"
+   },
+   "failureModes": [
+    "UNAVAILABLE",
+    "INCOMPATIBLE",
+    "REFUSED",
+    "NOT_EXECUTED",
+    "FAILED",
+    "UNKNOWN"
+   ],
+   "healthContract": {
+    "mutates": false,
+    "operation": "host hello: frozen identity + import of backbone"
+   },
+   "manifestVersion": "1.0",
+   "notConnected": {
+    "BRAIN / CORTEX / COMMAND / COCKPIT cognition": "NOT_CONNECTED -- never presented as reasoning (Founder ruling)",
+    "SNAP / HOME hardware": "EXTERNAL_DEPENDENCY -- specified, not built",
+    "confirm_by_human() as evidence of a human act": "REFUSED -- UMBRELLA's Founder channel is the only confirmation source",
+    "product/ui_server.py (First Signal UI)": "NOT_CONNECTED -- not an authority service"
+   },
+   "protocolVersions": {
+    "backbone": "backbone/loop.py + backbone/session.py at the frozen tree"
+   },
+   "role": "AUTHORITY",
+   "systemId": "WHITEBOXX",
+   "systemVersion": "whiteboxx-pre-external-01"
+  }
+ },
+ "modules": [
+  "umbrella/__init__.py",
+  "umbrella/adapters.py",
+  "umbrella/canonical.py",
+  "umbrella/claims.py",
+  "umbrella/degraded.py",
+  "umbrella/federation/__init__.py",
+  "umbrella/federation/captain.py",
+  "umbrella/federation/communicator.py",
+  "umbrella/federation/decision.py",
+  "umbrella/federation/envelope.py",
+  "umbrella/federation/journey.py",
+  "umbrella/federation/truth.py",
+  "umbrella/founder.py",
+  "umbrella/founder_keys.py",
+  "umbrella/lab/__init__.py",
+  "umbrella/lab/captain_explain.py",
+  "umbrella/lab/claim_check.py",
+  "umbrella/lab/secrets.py",
+  "umbrella/lab/ui_qa.py",
+  "umbrella/ledger.py",
+  "umbrella/manifests.py",
+  "umbrella/mesh/__init__.py",
+  "umbrella/mesh/core.py",
+  "umbrella/mesh/core_client.py",
+  "umbrella/mesh/envelope.py",
+  "umbrella/mesh/evidence.py",
+  "umbrella/mesh/fabric.py",
+  "umbrella/mesh/graph.py",
+  "umbrella/mesh/observatory.py",
+  "umbrella/mission.py",
+  "umbrella/orchestrator.py",
+  "umbrella/portfolio/__init__.py",
+  "umbrella/portfolio/adapter_contract.py",
+  "umbrella/portfolio/content.py",
+  "umbrella/portfolio/intake.py",
+  "umbrella/portfolio/knowledge.py",
+  "umbrella/portfolio/notech.py",
+  "umbrella/portfolio/packet.py",
+  "umbrella/portfolio/policy.py",
+  "umbrella/portfolio/registry.py",
+  "umbrella/portfolio/work.py",
+  "umbrella/portfolio/writer.py",
+  "umbrella/protocol.py",
+  "umbrella/rpc.py",
+  "umbrella/session_capability.py",
+  "umbrella/workers/__init__.py",
+  "umbrella/workers/captain_host.py",
+  "umbrella/workers/captain_lab_host.py",
+  "umbrella/workers/core_host.py",
+  "umbrella/workers/edge_host.py",
+  "umbrella/workers/host_common.py",
+  "umbrella/workers/mind_host.py",
+  "umbrella/workers/synthetic_communicator_host.py",
+  "umbrella/workers/synthetic_node_host.py",
+  "umbrella/workers/whiteboxx_host.py"
+ ],
+ "portfolioRegistry": {
+  "BRIGHTLIGHT_HQ": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "OPERATIONS",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Brightlight HQ",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "BUILDER_OPUS_55": {
+   "blockers": [],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "authored every commit on the umbrella lines as 'umbrella-builder (Claude Opus 5.5)'",
+    "value": "FUNCTIONAL"
+   },
+   "name": "Builder agent: Claude Opus 5.5 (this session)",
+   "notes": [],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CAPTAIN_COMMAND_BRIDGE": {
+   "blockers": [
+    "ARTIFACT_MISSING: repo captain-command-bridge (SOURCE e165349, CHECKPOINT d4f24c3) not supplied"
+   ],
+   "capabilities": [],
+   "class": "COMPONENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "searched: MIND bundle: all 123 refs / 284 commits (file names in all history, contents at every ref tip); WHITEBOXX-1/2/3-AV-3.zip: every text file, nested archives to depth 3",
+    "value": "ARTIFACT_MISSING"
+   },
+   "name": "Captain Command Bridge (client half, Captain <-> Hollywood Zero)",
+   "notes": [
+    "known BY REFERENCE from CAPTAIN-MIND-EXECUTION-LEDGER.md CM-02A, which records 57/57 tests and 24/24 mutants (claims, not reproduced here)"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CAPTAIN_HQ": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "OPERATIONS",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Captain Commander HQ / Lion Empire HQ",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "Founder-stated historical modules (unverified): Command Bridge, Recon, Forge, Library, Vault, Broadcast Studio, Agent Network, Mission Board, Product Pipeline, Design Forge, ApprovalGate, Activity Feed, Empire Mode, N8NHealthTile, ReadinessPanel, HealthCheckPanel, ProductFactoryPlus, CopyPackBuilder, CommanderConsole",
+    "discovery (docs/portfolio/discovery.json): 6 modules PARTIAL (in Captain Mind or by reference), 15 MISSING from every artefact supplied; state RECOVERY_REQUIRED"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CAPTAIN_HQ_OPS": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "OPERATIONS",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "FROZEN"
+   },
+   "name": "Captain HQ Ops",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "REPORTED: v1.0.1 @abbf457 inside Lion Empire Core"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CAPTAIN_MIND": {
+   "blockers": [
+    "CAPABILITY_GAP: VOICE and BODY layers NOT CONNECTED: Captain cannot yet communicate with people",
+    "DOCUMENTATION: in-tree CAPTAIN-MIND-CHECKPOINT.json is stale: it describes CM-01H (214 tests, FROZEN), the commit is CM-04B (707 tests); 'FROZEN' is not established for CM-04B",
+    "UNKNOWN: later Captain Mind lineage, if any, is UNKNOWN in this session"
+   ],
+   "capabilities": [
+    "identity kernel",
+    "authority (EBRAHIM-only approvals)",
+    "capability truth registry",
+    "memory core",
+    "missions",
+    "Commander Vault (VAULT layer NOT CONNECTED)",
+    "planning: LocalDeterministicPlanner (not an LLM)"
+   ],
+   "class": "BRAIN",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "own battery reproduced: ['Ran 707 tests in 8.232s / OK']",
+    "value": "FUNCTIONAL"
+   },
+   "name": "Captain Commander Intelligence (Captain Mind CM-04B)",
+   "notes": [],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "OBSERVED",
+    "evidence": "intake 13d92566bbd8ac76 (Captain Commander base preserved inside the MIND bundle)",
+    "value": {
+     "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+     "files": 87,
+     "sha256": "f54f6cbc06aeccb3f6907697e276d6a4e7dbadc94d01c90994aa8447c50ec181",
+     "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+    }
+   },
+   "stage": "REGISTERED"
+  },
+  "CC_TELEVISION": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Captain Commander television / trilogy",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CC_UNIVERSE": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Captain Commander Universe / World",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CINEMATIC_MIND": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "BRAIN",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Cinematic Mind",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "Founder classification R-03-005 (USER_STATED): a separate specialized cinematic/creative intelligence for Hollywood Zero; distinct from MIND and WHITEBOXX; not an authority root; not canon authority; not merged into Hollywood Zero; READ_ONLY / ARTIFACT_VERIFICATION_REQUIRED"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "COMMANDER_VAULT": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "COMPONENT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "FROZEN"
+   },
+   "name": "Commander Vault",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "REPORTED: V1.2 @577b9c2 inside Lion Empire Core"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "COMMERCE": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "EXTERNAL_ADAPTER",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Commerce / Etsy workflows",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CYBERKIDZ": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "FROZEN"
+   },
+   "name": "CyberKidz",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "CYBERSENIOR": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "CyberSenior",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HEALTHKIDZ": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "HealthKidz",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HEARTAID": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "HeartAid",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "stricter truth and authority ceilings required (\u00a7073)"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HOLLYWOOD_ZERO": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "EXPERIMENTAL"
+   },
+   "name": "Hollywood Zero",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "identity known BY REFERENCE only: source 648e632, checkpoint eba9b11, tag hz-zero-x-sprint-01 (recorded in MIND's and Captain Mind's ledgers)"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_EDUCATION": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "EDUCATION_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_HEALTH": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "HEALTH_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_OPERATIONS": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "OPERATIONS_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_PRODUCT": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "PRODUCT_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_RESEARCH": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "RESEARCH_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_SAFETY": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "SAFETY_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_STORY": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "STORY_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HQ_LION_STRATEGY": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "UNKNOWN: canonical role awaits the Lion Empire / Captain HQ artefacts (R-03-004)"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 42 (HQ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "STRATEGY_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority",
+    "as the Founder's canonical AI-lion role: ROLE_CANON_REQUIRED (ruling R-03-004) until verified against the real Lion Empire / Captain HQ artefacts; Captain Mind's code is a candidate source, not the canon"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_EDIT": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "EDIT_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_PIPELINE": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "PIPELINE_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_PREVIS": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "PREVIS_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_RELEASE": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "RELEASE_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_RENDER": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "RENDER_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_SCRIPT": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "SCRIPT_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_SOUND": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "SOUND_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "HZ_LION_VFX": {
+   "blockers": [
+    "CAPABILITY_GAP: no runtime agent -- modelled in Captain Mind only",
+    "EXTERNAL: Hollywood Zero NOT CONNECTED -- modeled role only, no production execution"
+   ],
+   "capabilities": [],
+   "class": "AGENT",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "captain_mind/capability_engine.py @ 3018537 line 45 (HZ_LIONS)",
+    "value": "MODELED"
+   },
+   "name": "VFX_LION",
+   "notes": [
+    "authority RECOMMEND_ONLY: a specialist may recommend; Captain synthesizes; Ebrahim remains final authority"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "LION_BEAT": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "REVIEW_CANDIDATE"
+   },
+   "name": "Lion Beat",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "Founder states Candidate 4"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "LION_EMPIRE_CORE": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "OPERATIONS",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "FROZEN"
+   },
+   "name": "Lion Empire Core",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session",
+    "REPORTED from another chat (2026-09-25): CLOSED / RECOVERABLE / HANDOFF READY; contains Commander Vault V1.2 @577b9c2 and Captain HQ Ops v1.0.1 @abbf457; Captain Mind excluded; Etsy/Printify/n8n NOT_CONNECTED; independent review not performed -- none of this verified here"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "LION_LAND": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Lion Land",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "MEDICAL_MERCY": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Medical Mercy",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "MIND": {
+   "blockers": [],
+   "capabilities": [
+    "reason",
+    "analyze",
+    "compare",
+    "explain",
+    "identify uncertainty (Platform API 1.3.0)"
+   ],
+   "class": "BRAIN",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "tag mind-realfilm-repair-01-candidate; 1361 tests reproduced (Phase 0)",
+    "value": "FROZEN"
+   },
+   "name": "MIND",
+   "notes": [],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "OBSERVED",
+    "evidence": "intake 3ad978d87c173dd0",
+    "value": {
+     "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+     "files": 624,
+     "sha256": "f54f6cbc06aeccb3f6907697e276d6a4e7dbadc94d01c90994aa8447c50ec181",
+     "tags": [
+      "mind-realfilm-repair-01-candidate"
+     ],
+     "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+    }
+   },
+   "stage": "REGISTERED"
+  },
+  "N8N": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "EXTERNAL_ADAPTER",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "n8n workflow automation",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "UMBRELLA": {
+   "blockers": [],
+   "capabilities": [
+    "bridge",
+    "trust mesh",
+    "two-brain synergy",
+    "federation law",
+    "portfolio registry"
+   ],
+   "class": "INFRASTRUCTURE",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "tags umbrella-01..07; review kit for umbrella-06 verified",
+    "value": "REVIEW_CANDIDATE"
+   },
+   "name": "Umbrella",
+   "notes": [],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "OBSERVED",
+    "evidence": "this repository's candidate tag",
+    "value": {
+     "commit": "f61c8430f8a4c2bfb75f2150c4bf1144390e9fa3",
+     "tag": "umbrella-08-federation-candidate-1",
+     "tree": "1631ca36faa76b03a0aab1cf4b2a76da8d9a3ec1"
+    }
+   },
+   "stage": "REGISTERED"
+  },
+  "WATERCUBZ": {
+   "blockers": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "capabilities": [],
+   "class": "PRODUCT",
+   "maturity": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "PARTIAL"
+   },
+   "name": "Watercubz",
+   "notes": [
+    "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "UNKNOWN",
+    "evidence": null,
+    "value": null
+   },
+   "stage": "REGISTERED"
+  },
+  "WHITEBOXX": {
+   "blockers": [],
+   "capabilities": [
+    "authorize (backbone)",
+    "adjudicate claim provenance and currentness (kernel, re-qualified)"
+   ],
+   "class": "BRAIN",
+   "maturity": {
+    "class": "OBSERVED",
+    "evidence": "WHITEBOXX canonical index: PRE-EXTERNAL-01 CURRENT; 65/67 batteries as shipped, 67/67 with search-path fix (F-W1)",
+    "value": "FROZEN"
+   },
+   "name": "WHITEBOXX",
+   "notes": [
+    "two 'finals' exist: product-01-final a26eb16 (00_FINAL_FOUNDER_INDEX) and pre-external-01 469293d; resolved by WHITEBOXX's own canonical index (PRE-EXTERNAL-01 CURRENT)",
+    "WHITEBOXX family packages in archives 2-3 (commercial, physical, cockpit, constellation, three-brain stack, ...) are REGISTERED as lineage, not re-verified individually",
+    "canonical CURRENT items not present in this session: FULL-BUNDLE, START-BUNDLE, PART-1/2A/2B, ALL-COMPRESSED"
+   ],
+   "review": {
+    "class": "USER_STATED",
+    "evidence": null,
+    "value": "NOT_STARTED"
+   },
+   "source": {
+    "class": "OBSERVED",
+    "evidence": "intake faebae5b42317976",
+    "value": {
+     "commit": "469293d8642844288186b33772b48ec6c1871119",
+     "files": 658,
+     "sha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+     "tags": [],
+     "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
+    }
+   },
+   "stage": "REGISTERED"
+  }
+ },
+ "provenance": {
+  "bundleSha256": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
+  "commit": "cadab704cfca20e859eae868d47119f38de72895",
+  "paths": [
+   "umbrella/manifests.py",
+   "docs/portfolio/registry/*.json"
+  ],
+  "ref": "umbrella-universal-01",
+  "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8"
+ },
+ "testFiles": [
+  "tests/fixtures/double_reply_host.py",
+  "tests/fixtures/fake_mind_host.py",
+  "tests/fixtures/mind_oracle.py",
+  "tests/harness.py",
+  "tests/mutation.py",
+  "tests/probe/sitecustomize.py",
+  "tests/reachability.py",
+  "tests/test_captain.py",
+  "tests/test_cockpit.py",
+  "tests/test_content.py",
+  "tests/test_degraded.py",
+  "tests/test_derived.py",
+  "tests/test_federation.py",
+  "tests/test_founder_keys.py",
+  "tests/test_founder_kit.py",
+  "tests/test_intake.py",
+  "tests/test_journeys.py",
+  "tests/test_knowledge.py",
+  "tests/test_lab.py",
+  "tests/test_mesh.py",
+  "tests/test_notech.py",
+  "tests/test_packets.py",
+  "tests/test_policy.py",
+  "tests/test_portfolio.py",
+  "tests/test_safety.py",
+  "tests/test_secrets.py",
+  "tests/test_synergy.py",
+  "tests/test_umbrella.py",
+  "tests/test_work.py",
+  "tests/test_writer.py"
+ ]
+}

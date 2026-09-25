@@ -1,0 +1,311 @@
+{
+ "CAPTAIN_MIND": {
+  "authorityCeiling": "COMMUNICATION_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {
+   "captain_mind.status": {
+    "ceiling": "COMMUNICATION_ONLY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   }
+  },
+  "identity": {
+   "candidateId": "captain-mind@3018537",
+   "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+   "identityKey": "b9530362b0f369e7606e4f68",
+   "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+  },
+  "privacy": {
+   "acceptsChildData": false,
+   "class": "CONVERSATION",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "CONTRACT_ONLY",
+  "superseded": [],
+  "systemId": "CAPTAIN_MIND",
+  "truthCeiling": "MODEL_OUTPUT"
+ },
+ "CYBERKIDZ": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": true,
+   "class": "CHILD_DATA",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "CYBERKIDZ",
+  "truthCeiling": "OBSERVED"
+ },
+ "HEALTHKIDZ": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": true,
+   "class": "CHILD_DATA",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "HEALTHKIDZ",
+  "truthCeiling": "OBSERVED"
+ },
+ "HOLLYWOOD_ZERO": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": false,
+   "class": "PROJECT_CONTENT",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "HOLLYWOOD_ZERO",
+  "truthCeiling": "OBSERVED"
+ },
+ "LION_BEAT": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": true,
+   "class": "CHILD_DATA",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "LION_BEAT",
+  "truthCeiling": "OBSERVED"
+ },
+ "LION_EMPIRE_HQ": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": false,
+   "class": "FOUNDER_PRIVATE",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "LION_EMPIRE_HQ",
+  "truthCeiling": "OBSERVED"
+ },
+ "LION_LAND": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": true,
+   "class": "CHILD_DATA",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "LION_LAND",
+  "truthCeiling": "OBSERVED"
+ },
+ "LION_PAWS": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": true,
+   "class": "CHILD_DATA",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "LION_PAWS",
+  "truthCeiling": "OBSERVED"
+ },
+ "MIND": {
+  "authorityCeiling": "ADVISORY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {
+   "mind.anchor": {
+    "ceiling": "OWN_STATE_ONLY",
+    "kind": "WRITE",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.doctor": {
+    "ceiling": "ADVISORY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.ingest": {
+    "ceiling": "OWN_STATE_ONLY",
+    "kind": "WRITE",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.register_ingestor": {
+    "ceiling": "OWN_STATE_ONLY",
+    "kind": "WRITE",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.register_source": {
+    "ceiling": "OWN_STATE_ONLY",
+    "kind": "WRITE",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.report": {
+    "ceiling": "ADVISORY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.resolve_evidence": {
+    "ceiling": "ADVISORY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.reveal_secret": {
+    "ceiling": "OWN_STATE_ONLY",
+    "kind": "WRITE",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.to_json": {
+    "ceiling": "ADVISORY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.validate_bridge_request": {
+    "ceiling": "ADVISORY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.validate_bridge_response": {
+    "ceiling": "ADVISORY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   },
+   "mind.validate_hz_output": {
+    "ceiling": "ADVISORY",
+    "kind": "READ",
+    "state": "IMPLEMENTED",
+    "truthState": "MODEL_OUTPUT"
+   }
+  },
+  "identity": {
+   "candidateId": "mind-v31-closure-candidate-2",
+   "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
+   "identityKey": "e0fbc1e682986d2e56b03d4d",
+   "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"
+  },
+  "privacy": {
+   "acceptsChildData": false,
+   "class": "PROJECT_CONTENT",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {
+   "platformApi": "1.4.0",
+   "policy": "MAJOR match, caller MINOR <= platform MINOR, fail closed"
+  },
+  "status": "CONTRACT_ONLY",
+  "superseded": [
+   "981f56d691bdb78c1da4919d"
+  ],
+  "systemId": "MIND",
+  "truthCeiling": "MODEL_OUTPUT"
+ },
+ "UMBRELLA_TRACK2": {
+  "authorityCeiling": "OWN_STATE_ONLY",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": {
+   "candidateId": "umbrella-universal-01",
+   "commit": "cadab704cfca20e859eae868d47119f38de72895",
+   "identityKey": "2482db51a060dd7624daa1ea",
+   "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8"
+  },
+  "privacy": {
+   "acceptsChildData": false,
+   "class": "NONE",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "UMBRELLA_TRACK2",
+  "truthCeiling": "OBSERVED"
+ },
+ "WHITEBOXX": {
+  "authorityCeiling": "VERIFY_ONLY (no business decisions: FR-T1-004)",
+  "connectionState": "NOT_CONFIGURED",
+  "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
+  "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
+  "exported": {},
+  "identity": null,
+  "privacy": {
+   "acceptsChildData": false,
+   "class": "SECURITY_EVIDENCE",
+   "minimumContext": true
+  },
+  "provenanceRequired": true,
+  "schemaVersions": {},
+  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+  "superseded": [],
+  "systemId": "WHITEBOXX",
+  "truthCeiling": "VERIFIED_EVIDENCE"
+ }
+}

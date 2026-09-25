@@ -1,0 +1,256 @@
+{
+ "passport": {
+  "authority": {
+   "bridge_responses_carry_authority": "NONE",
+   "decision_requires": "a statement by the founder actor AND of a founder statement type: ['EBRAHIM_APPROVAL', 'EBRAHIM_INSTRUCTION', 'EBRAHIM_REJECTION', 'EBRAHIM_REVOCATION']",
+   "platform_laws": [
+    "CAPTAIN namespace write FORBIDDEN",
+    "HOLLYWOOD ZERO NOT CONNECTED",
+    "Layer III OFF by default; outputs LAB_SIMULATION",
+    "no model provider configured by default (MODEL_NOT_CONFIGURED, never manufactured output)",
+    "every result carries a truth label; every write goes through engine refusals",
+    "bridge/HZ output validators check shape and authority only; validating a message never connects it"
+   ],
+   "statement": "MIND reasons and proposes; it holds no authority. Validating a bridge message connects nothing."
+  },
+  "claim_ceiling": [
+   "not externally validated",
+   "not independently audited or assured",
+   "not security certified",
+   "not filmmaker validated",
+   "not production ready",
+   "does not generalise beyond the tested artifacts",
+   "MU-REALFILM-02 \u00a74 open (independent screenplay required)",
+   "no provider, Hollywood Zero, WHITEBOXX or Captain connection"
+  ],
+  "compatibility": {
+   "bridge_request_must_declare": "platform_api_version",
+   "bridge_response_stamped_with": "1.4.0",
+   "policy": "MAJOR must match; caller MINOR <= platform MINOR (minors are additive); PATCH ignored; missing/malformed fail closed"
+  },
+  "cost_state": "none metered: no model provider is configured",
+  "data_boundary": "project data lives under the workstation's own runtime roots on this machine; nothing is sent elsewhere",
+  "external_state": {
+   "captain_bridge": "NONE",
+   "hollywood_zero": "NOT CONNECTED",
+   "layer_iii": [
+    "OFF"
+   ],
+   "model_provider": "NOT_CONFIGURED",
+   "whiteboxx": "NOT_AVAILABLE (no package in this repository)"
+  },
+  "freshness": {
+   "carry_forward": "per scene by content signature: CARRIED only if unchanged, else NEEDS_REVIEW / mis-attached",
+   "source_currency_authority": "MetaMind source register (advanced with evidence on draft supersession)",
+   "stale_derived_state": "never published; re-derive from the current source version"
+  },
+  "identity": {
+   "brain": "MIND \u2014 cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
+   "candidate_lineage": {
+    "commit": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+    "programme": "MIND-FINAL-CLOSURE-01 (branch mind-final-closure-01)",
+    "tag": "mind-next-02-candidate"
+   },
+   "canonical_baseline": {
+    "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+    "tag": "mind-realfilm-repair-01-candidate"
+   },
+   "exact_commit_and_tree": "bound by the freeze tag message and the handoff (a tree cannot contain its own commit id)",
+   "frozen_predecessor": {
+    "commit": "2c1acbc0fab6ceec4c081864147f6441fd7ae40f",
+    "tag": "mind-internal-complete-01-candidate"
+   }
+  },
+  "independent_assurance": "NONE \u2014 builder self-testing only; not independently audited, reviewed or certified",
+  "inputs": {
+   "ingestors": [
+    "finaldraft",
+    "fountain",
+    "shotlist-csv"
+   ],
+   "introduction_forms_supported": "10 of 15 catalogued forms",
+   "refused": "PDF, Word and any other format (tested refusal)",
+   "screenplay_formats": {
+    ".fdx": "finaldraft",
+    ".fountain": "fountain",
+    ".txt": "fountain"
+   }
+  },
+  "known_limitations": [
+   {
+    "limitation": "Never-introduced speaker whose every line is all-caps is left UNPARSED, not made a character",
+    "owning_test": "test_never_introduced_all_caps_only_speaker_is_unparsed_ACCEPTED_LIMITATION"
+   },
+   {
+    "limitation": "A generic role later identified by name ('the woman' / WOMAN) is not linked to that name",
+    "owning_test": "test_later_identified_generic_role_is_not_linked_RESIDUAL"
+   },
+   {
+    "limitation": "A parenthetical after a cue is not treated as an alias convention",
+    "owning_test": "test_parenthetical_cue_alias_is_not_a_convention_RESIDUAL"
+   },
+   {
+    "limitation": "Ingest re-serialises the character store in memory once per dialogue line (~quadratic CPU); the durable write happens once, when the staged import commits (Founder decision D5)",
+    "owning_test": "test_persistence_writes_the_character_store_once_per_dialogue_line_RESIDUAL"
+   },
+   {
+    "limitation": "Internal entity ids are opaque and not guaranteed stable across re-ingestion",
+    "owning_test": "test_internal_ids_are_opaque_not_stable_documented_scope"
+   },
+   {
+    "limitation": "A conflicting belief about a TRUE proposition reads DOES_NOT_KNOW on that proposition (truthful, less specific)",
+    "owning_test": "test_conflicting_belief_about_a_true_proposition_reads_does_not_know_CHARACTERISED"
+   },
+   {
+    "limitation": "Ingest extracts no causal links and no events from prose; causality is operator-entered",
+    "owning_test": "test_ingest_extracts_no_causal_links_or_events_CHARACTERISED"
+   },
+   {
+    "limitation": "Sound effects are never characters (they fall to unparsed or display text)",
+    "owning_test": "test_bare_multiline_sound_effect_is_not_a_character"
+   },
+   {
+    "limitation": "With no recorded way to know, MIND assumes a character does not know: an explicit INFERENCE, never an observation (Founder decision D1). Ingestion records no acquisitions, so every imported character starts 'not recorded as knowing'",
+    "owning_test": "test_absence_reads_as_an_assumption_never_an_observation"
+   },
+   {
+    "limitation": "A declared secret holder reads KNOWS from the secret's definition time with no acquisition; how and when they learned it is not recorded",
+    "owning_test": "test_a_declared_holder_knows_by_declaration_and_is_never_in_the_dark"
+   },
+   {
+    "limitation": "The continuity all-clear does not check a character's presence across scenes; its wording states that scope (Founder decision D4)",
+    "owning_test": "test_continuity_all_clear_states_its_scope"
+   },
+   {
+    "limitation": "An interrupted import's audit entries stay in the append-only ledger, bracketed by IMPORT_STAGED and IMPORT_ROLLED_BACK; its data is never applied (Founder decision D5)",
+    "owning_test": "test_a_refused_import_applies_nothing_and_the_audit_says_so"
+   },
+   {
+    "limitation": "A Fountain cue in a caseless script (Arabic, Hebrew, CJK ...) needs the @ marker; unforced it is refused and recorded (Founder decision D3)",
+    "owning_test": "test_every_case_meets_its_contract"
+   },
+   {
+    "limitation": "The look-alike defence refuses a single-script name spelled entirely with Latin look-alike letters, even a genuine one (a Greek or Cyrillic name such as TOM written in those scripts)",
+    "owning_test": "test_every_case_meets_its_contract"
+   }
+  ],
+  "network_boundary": {
+   "network_capable_imports_in_product": [
+    "mind_universe/runtime_root.py: import socket (uses: gethostname)",
+    "mind_workstation/hardening.py: from urllib.parse import urlparse"
+   ],
+   "workstation_binds": [
+    "127.0.0.1"
+   ]
+  },
+  "outputs": {
+   "assertive_classes": [
+    "FACT",
+    "CANON",
+    "OBSERVATION"
+   ],
+   "never_truth_claims": [
+    "CREATIVE_JUDGMENT",
+    "PROPOSAL"
+   ],
+   "truth_classes": [
+    "FACT",
+    "CANON",
+    "OBSERVATION",
+    "INFERENCE",
+    "CREATIVE_JUDGMENT",
+    "HYPOTHESIS",
+    "PROPOSAL",
+    "UNKNOWN",
+    "CONFLICTED"
+   ],
+   "unresolved_classes": [
+    "UNKNOWN",
+    "CONFLICTED",
+    "HYPOTHESIS"
+   ]
+  },
+  "passport_version": 1,
+  "persistence_model": {
+   "absent_store": "returns its documented default",
+   "corrupt_store": "refused as 'store is unreadable' \u2014 never read as absent, empty or 404",
+   "stores": "governed JSON stores per project runtime root; durable write per record (see limitations)"
+  },
+  "platform_api_version": "1.4.0",
+  "public_callable_surfaces": {
+   "bridge_domains": [
+    "WORLD",
+    "CHARACTER",
+    "SCENE",
+    "EVIDENCE"
+   ],
+   "engines": [
+    "universe",
+    "knowledge",
+    "film",
+    "character",
+    "causality",
+    "staging",
+    "camera",
+    "editorial",
+    "production",
+    "cross",
+    "decision",
+    "meta1",
+    "meta2",
+    "meta3",
+    "firewall",
+    "evidence",
+    "model",
+    "hz"
+   ],
+   "hz_output_kinds": [
+    "scene_analysis",
+    "character_knowledge_state",
+    "continuity_finding",
+    "causal_graph",
+    "creative_options",
+    "production_observations",
+    "evidence_bundle"
+   ],
+   "platform_operations": [
+    "anchor",
+    "doctor",
+    "ingest",
+    "register_ingestor",
+    "register_source",
+    "report",
+    "resolve_evidence",
+    "reveal_secret",
+    "to_json",
+    "validate_bridge_request",
+    "validate_bridge_response",
+    "validate_hz_output"
+   ],
+   "workstation": "local HTTP UI (Flask), see mind_workstation/app.py"
+  },
+  "recovery": "git clone <bundle> && git checkout <frozen tag> && sh scripts/battery.sh (green requires 'Ran N>0' and 'OK')",
+  "unplug_behaviour": "with every optional system absent the core ingests and reasons; absent authority adapter => nothing decides",
+  "why_provenance": {
+   "cast": "every CHARACTER entity persists the evidence that made it one (introduction, cue, alias)",
+   "operator_input": "recorded as OPERATOR evidence, never as screenplay evidence",
+   "unavailable_why": "reported UNRECORDED, never invented"
+  },
+  "write_boundary": {
+   "canon_changes": "only via founder statement through the read-only Authority adapter",
+   "captain": "FORBIDDEN",
+   "mind_writable_owners": [
+    "UNIVERSE",
+    "MIND"
+   ]
+  }
+ },
+ "provenance": {
+  "bundleSha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
+  "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
+  "path": "mega/MIND_BRAIN_PASSPORT.json",
+  "ref": "mind-v31-closure-candidate-2",
+  "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"
+ },
+ "tagMessage": "MIND V3.1 closure repair candidate 2 (generated from machine truth by scripts/mind_v31_handoff.py)\nSupersedes mind-v31-closure-candidate: adds Founder decisions D8 (fail closed without an authority reader) and D9 (shot-list surplus recorded)\nFrozen specimen reviewed: mind-d54de94-review-candidate (d54de9425b73)\nTests in the battery: 1753\nKnown limitations in the Brain Passport: 14\nFindings: 43, builder-verified 43; Review 02 PENDING for every finding\nFounder decisions: D1 B, D2 B, D3 B, D4 A, D5 B, D6 B, D7 C, D8 A, D9 B\nIndependent assurance: NONE (builder self-verification only)"
+}
