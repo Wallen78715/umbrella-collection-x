@@ -257,6 +257,8 @@ MUTANTS = [
      '"bridgesNotFaked": True,', "tests.test_lionland_live", "a world claiming live bridges to other Lion products passes"),
     ("M114", "empire/lionland_live.py", '"secretsNeverRevealed": all(set(s) <= {"name", "present"} for s in secrets),',
      '"secretsNeverRevealed": True,', "tests.test_lionland_live", "diagnostics revealing a secret's value pass"),
+    ("M115", "empire/census.py", '    if (repro.get("commit"), repro.get("tree")) != (commit, tree):', "    if False:",
+     "tests.test_census_units", "a reproduction at another commit is credited to the candidate (H23)"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

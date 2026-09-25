@@ -189,7 +189,14 @@
     "state": "REPORTED"
    }
   ],
-  "discrepancies": [],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-018",
+    "key": "OWNING_SYSTEM_FINDING:HEALTHKIDZ",
+    "summary": "HealthKidz v5.6.0's canonical gate at the frozen tag (bfa1e74) is bound to the builder's workspace: healthkidz/master/master_gate.py sets ROOT = \"/home/claude/lionland\"; gate.py calls /home/claude/clicker/click.js and /home/claude/preview-check; tools/canonical.py reads /home/claude/v51src; 61 tracked files reference /home/claude, and a compiled healthkidz/__pycache__/harness.cpython-312.pyc is committed. Run from any other location, the frozen gate verifies whatever sits at /home/claude/lionland - possibly a different tree - rather than the restored one. The gate also runs git checkout / git clean on evidence files and writes evidence into its own tree. MITIGATED BY THE PRODUCT ITSELF: the Transfer Seal R1 (983dca2) exists to 'restore and verify it anywhere', declares its product files byte-identical to the frozen tag, and provides verify.sh plus an HK_ROOT-aware master gate; it discloses what stays non-portable (the historical teflon battery needs v51src at 15bc5e7, not in the package; teflon.py writes scratch to /home/claude/v51mutant). Track 1 will reproduce through that route and check the byte-identity claim mechanically."
+   }
+  ],
   "exportSurface": {
    "exported": [],
    "passport": "NO_VERIFIED_PASSPORT_PROBE",

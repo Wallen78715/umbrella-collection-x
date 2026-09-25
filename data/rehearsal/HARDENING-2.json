@@ -51,6 +51,12 @@
    "finding": "customs kept its own copy of the acceptable anchor states, so a new state (RECORDED_HASH_VERIFIED) made customs and census disagree about the same bundle",
    "fix": "customs uses census.ANCHORED: one source of truth",
    "guard": "tests/test_customs.py, M108"
+  },
+  {
+   "id": "H23",
+   "finding": "census credited a candidate with any reproduction filed under its name, without checking the reproduction ran at that candidate's commit and tree (all records matched by construction; HealthKidz's portable route runs at its transfer head 983dca2, not its frozen product bfa1e74, and would have been credited silently)",
+   "fix": "a reproduction counts only at the candidate's own commit and tree; otherwise REPRODUCED_AT_OTHER_COMMIT, which never admits",
+   "guard": "tests/test_census_units.py, M115"
   }
  ]
 }

@@ -104,6 +104,16 @@ def _walk(rec):
         yield from _walk(sub)
 
 
+def _reproduced(repro, commit, tree):
+    """H23: a reproduction counts for a candidate only when it ran at THAT candidate's commit and tree; a run at another
+    commit (for example a product's transfer or recovery route) is recorded as such and never admits."""
+    if not repro:
+        return "NOT_RUN"
+    if (repro.get("commit"), repro.get("tree")) != (commit, tree):
+        return "REPRODUCED_AT_OTHER_COMMIT"
+    return repro.get("result", "NOT_RUN")
+
+
 def _candidate(inp, system, label, fact_id=None, repro_id=None):
     """One candidate row, with the strongest verification state the evidence supports and no stronger."""
     fact = inp["facts"].get(fact_id) if fact_id else None
@@ -122,7 +132,7 @@ def _candidate(inp, system, label, fact_id=None, repro_id=None):
     by_pin = bool(repro and repro.get("pinSource") and repro.get("result") == "GREEN")
     row.update(label=label, identityState="CONFIRMED" if confirmed else ("CONFIRMED_BY_PIN" if by_pin else "OBSERVED"),
                hashAnchor=hs["anchor"],
-               artifact=hs["artifact"], reproduced=(repro or {}).get("result", "NOT_RUN"),
+               artifact=hs["artifact"], reproduced=_reproduced(repro, commit, tree),
                testsRan=(repro or {}).get("ran"))
     return row
 

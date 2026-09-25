@@ -45,6 +45,17 @@ class CaptainSelfCensusTests(unittest.TestCase):
 
 
 class RegistryBranchTests(unittest.TestCase):
+    def test_a_reproduction_counts_only_at_the_candidates_own_commit_and_tree(self):
+        inp = fresh()
+        base = C.build_registry(inp)["LION_LAND"]["candidates"][0]["reproduced"]
+        self.assertEqual(base, "GREEN")
+        inp["repro"]["lion-land-169a581"]["commit"] = "0" * 40                  # a run somewhere else
+        self.assertEqual(C.build_registry(inp)["LION_LAND"]["candidates"][0]["reproduced"], "REPRODUCED_AT_OTHER_COMMIT")
+        self.assertNotEqual(C.build_registry(inp)["LION_LAND"].get("admitted"), base)   # and it never admits
+        inp = fresh()
+        inp["repro"]["lion-land-169a581"]["tree"] = "0" * 40                    # same commit, other tree
+        self.assertEqual(C.build_registry(inp)["LION_LAND"]["candidates"][0]["reproduced"], "REPRODUCED_AT_OTHER_COMMIT")
+
     def test_technology_readiness_needs_a_green_battery(self):
         inp = fresh()
         for r in inp["repro"].values():
