@@ -41,6 +41,19 @@ class CustomsDetailTests(unittest.TestCase):
         self.assertIn("held", R["MIND"]["why"])
         self.assertNotIn("held", R["CAPTAIN_MIND"]["why"])
 
+    def test_capability_probe_line_and_discrepancies_in_customs(self):
+        line = next(o["capabilityProbe"] for o in R["MIND"]["observed"] if "capabilityProbe" in o)
+        self.assertIn("EXERCISED 7/7", line)
+        self.assertIn("unknown format refused: True", line)
+        self.assertIn("declared limitations observed: 2/2", line)
+        s = copy.deepcopy(S)
+        s["capabilityProbes"]["MIND"]["discrepancies"] = ["declared limitation no longer observed: x"]
+        keys = [d["key"] for d in report(s, "MIND")["discrepancies"]]
+        self.assertIn("CAPABILITY_DISCREPANCY:MIND", keys)
+        s.pop("capabilityProbes")                                                  # older states have no probes at all
+        self.assertFalse([o for o in report(s, "MIND")["observed"] if "capabilityProbe" in o])
+        self.assertFalse([o for o in R["LION_BEAT"]["observed"] if "capabilityProbe" in o])
+
     def test_candidates_without_a_current_label_still_get_a_verdict(self):
         s = copy.deepcopy(S)
         for c in s["systems"]["CAPTAIN_MIND"]["candidates"]:

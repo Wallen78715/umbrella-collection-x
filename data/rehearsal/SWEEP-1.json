@@ -7,7 +7,7 @@
    "KILLED": 47
   },
   "empire/census.py": {
-   "KILLED": 67
+   "KILLED": 74
   },
   "empire/edgegate.py": {
    "KILLED": 62
@@ -41,13 +41,13 @@
    "KILLED": 33
   },
   "empire/journeys.py": {
-   "KILLED": 24
+   "KILLED": 26
   },
   "empire/fabric.py": {
    "KILLED": 71
   },
   "empire/customs.py": {
-   "KILLED": 20
+   "KILLED": 23
   },
   "empire/cost.py": {
    "KILLED": 16
@@ -78,9 +78,12 @@
   },
   "empire/cockpit.py": {
    "KILLED": 19
+  },
+  "empire/capability_probe.py": {
+   "KILLED": 7
   }
  },
- "totalSites": 742,
+ "totalSites": 761,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -91,10 +94,10 @@
   "empire/assets.py": 8,
   "empire/probe_common.py": 2,
   "empire/intake.py": 10,
-  "empire/census.py": 33,
+  "empire/census.py": 34,
   "empire/journeys.py": 2,
   "empire/fabric.py": 7,
-  "empire/customs.py": 13,
+  "empire/customs.py": 16,
   "empire/cost.py": 6,
   "empire/identity.py": 4,
   "empire/query.py": 18,
@@ -131,5 +134,11 @@
  "limits": [
   "the sweep parses Python source, so code embedded in strings (the probes' child scripts, the Track-2 runner script, the cockpit's search JavaScript) is covered only by hand mutants, not systematically"
  ],
- "complete": "all 25 modules with logic are swept; empire/state.py (composition only) and empire/harness.py (covered by M65) have no sites of their own worth sweeping"
+ "complete": "all 25 modules with logic are swept; empire/state.py (composition only) and empire/harness.py (covered by M65) have no sites of their own worth sweeping",
+ "resweptAfterFR-T1-034": [
+  "empire/census.py",
+  "empire/customs.py",
+  "empire/journeys.py",
+  "empire/fabric.py"
+ ]
 }

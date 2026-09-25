@@ -31,7 +31,7 @@ OWNERS = {
     "empire/probe_common.py": ["tests.test_mind_live", "tests.test_captain_live"],
     "empire/lock.py": ["tests.test_lock"],
     "empire/intake.py": ["tests.test_intake", "tests.test_fuzz", "tests.test_upload_kit", "tests.test_intake_script"],
-    "empire/customs.py": ["tests.test_customs", "tests.test_report_units"],
+    "empire/customs.py": ["tests.test_customs", "tests.test_report_units", "tests.test_capability_probe"],
     "empire/cost.py": ["tests.test_cost", "tests.test_report_units"],
     "empire/query.py": ["tests.test_query", "tests.test_query_units", "tests.test_campaigns"],
     "empire/campaigns.py": ["tests.test_campaigns"],
@@ -48,7 +48,7 @@ OWNERS = {
                          "tests.test_state",
                          "tests.test_campaigns", "tests.test_captain_live"],
     "empire/census.py": ["tests.test_census", "tests.test_census_units", "tests.test_gates", "tests.test_customs",
-                         "tests.test_cost"],
+                         "tests.test_cost", "tests.test_capability_probe"],
 }
 FLIP = {ast.Eq: ast.NotEq, ast.NotEq: ast.Eq, ast.Lt: ast.GtE, ast.GtE: ast.Lt, ast.Gt: ast.LtE, ast.LtE: ast.Gt,
         ast.In: ast.NotIn, ast.NotIn: ast.In, ast.Is: ast.IsNot, ast.IsNot: ast.Is}

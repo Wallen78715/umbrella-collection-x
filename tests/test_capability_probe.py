@@ -71,6 +71,16 @@ class CapabilityWiringTests(unittest.TestCase):
         self.assertNotIn("exercised", caps["mind.anchor"])                    # not exercised, not claimed
         self.assertEqual(caps["mind.ingest"]["state"], "IMPLEMENTED")         # exercising never promotes the state
 
+    def test_an_inconsistent_record_cannot_claim_an_unlabelled_operation(self):
+        inp = copy.deepcopy(C.load_inputs())
+        inp["capabilityProbes"][0]["ops"]["report.clock"]["truth"] = None          # EXERCISED on paper, unlabelled in fact
+        caps = {c["capabilityId"]: c for c in C.build_capabilities(inp, C.build_registry(inp))}
+        self.assertNotIn("exercised", caps["mind.report"])
+        self.assertIn("exercised", caps["mind.ingest"])
+        inp["capabilityProbes"][0]["ops"]["ingest"]["ok"] = False                 # labelled but failed
+        caps = {c["capabilityId"]: c for c in C.build_capabilities(inp, C.build_registry(inp))}
+        self.assertNotIn("exercised", caps["mind.ingest"])
+
     def test_a_failed_probe_adds_nothing(self):
         inp = copy.deepcopy(C.load_inputs())
         for p in inp["capabilityProbes"]:

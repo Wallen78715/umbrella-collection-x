@@ -7,11 +7,11 @@ Portfolio federation for Lion Brand Studios, built by the collection account und
 
 ```sh
 git clone umbrella-empire-track1.bundle empire && cd empire
-git checkout track1-empire-01-candidate-10
+git checkout track1-empire-01-candidate-12
 python3 scripts/battery.py --strict      # expect: Ran N tests / OK, DERIVED STATE MATCHES, TRACK-1 BATTERY: GREEN
 python3 scripts/mutation.py              # (run in slices of ids if a command is time-limited)
 python3 scripts/sweep.py empire/edgegate.py   # systematic sweep of one module; resumable
-# expect: MUTATION: 88/88 KILLED
+# expect: MUTATION: 91/91 KILLED
 ```
 
 Re-running intake or the live MIND probe needs the original uploads:
@@ -25,6 +25,7 @@ Everything else is derived from the committed evidence in `data/`, so the reposi
 | `data/intake/` | Machine evidence: one record per upload, reproduction results, facts read from bundles (with bundle sha, ref, path) |
 | `data/seed/` | Which evidence belongs to which system; Founder-stated roles; builder observations |
 | `data/founder/` | Founder ruling register (exact wording) and decision register (empty: nothing authorised) |
+| `data/capabilities/` | Dated capability probes: what an admitted system DID on synthetic input (never admission evidence) |
 | `data/probes/` | Dated read-only live probes of MIND and Captain Mind (a probe is a moment, not a connection) |
 | `founder-kit/` | `prepare_upload.py` (checksums, verified splitting) and how to make checksum files without Python |
 | `data/rehearsal/` | SIMULATED Master Archive rehearsal (R1-R3), capacity, hardening (H1-H14) and the systematic mutation sweep |
