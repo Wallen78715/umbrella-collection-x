@@ -1,0 +1,23 @@
+{
+ "_about": "Capacity measurement of Master Archive intake (FR-T1-031), SIMULATED estate. Evidence about the machine, not about the portfolio.",
+ "id": "CAPACITY-1",
+ "date": "2026-09-25",
+ "estate": "1 GiB of incompressible media plus the real MIND review and Umbrella packages, zipped (stored), split by founder-kit into 5 parts of 256 MiB",
+ "environment": {
+  "cpus": 1,
+  "memoryGiB": 3,
+  "diskFreeGiB": 9.8
+ },
+ "result": {
+  "intakeSeconds": 16.4,
+  "peakMemoryMiB": 25,
+  "reassembly": "REASSEMBLED",
+  "estate": "ESTATE_ARCHIVE",
+  "members": [
+   "VERIFIED (MIND review)",
+   "TRACK2_REFERENCE (Umbrella)"
+  ]
+ },
+ "reading": "about 16 s per GiB with flat memory: an estate of roughly 18 GiB fits one 300-second builder command. Battery reproductions (about 2.5 minutes for the three MIND/Captain batteries) run as a separate step.",
+ "changeNeeded": "none"
+}
