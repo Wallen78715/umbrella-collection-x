@@ -67,7 +67,7 @@ class CensusTests(unittest.TestCase):
         m = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "current")
         self.assertEqual((m["identityState"], m["hashAnchor"]), ("OBSERVED", "UNANCHORED"))
         r = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "reviewed")
-        self.assertEqual((r["identityState"], r["hashAnchor"]), ("CONFIRMED", "SIDECAR_VERIFIED"))
+        self.assertEqual((r["identityState"], r["hashAnchor"]), ("CONFIRMED", "SIDECAR_AND_EXTERNAL_VERIFIED"))
 
     def test_readiness_never_ready_from_tests_alone(self):
         for s in S["systems"].values():

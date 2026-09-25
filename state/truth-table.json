@@ -195,6 +195,6 @@
   "source": "Track-1 intake",
   "system": "UMBRELLA_TRACK2",
   "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8",
-  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN"
+  "verificationState": "CONFIRMED identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery NOT_RUN"
  }
 ]

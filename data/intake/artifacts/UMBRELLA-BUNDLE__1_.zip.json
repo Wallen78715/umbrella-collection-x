@@ -8,6 +8,12 @@
  "eligibilityBlockers": [
   "Track-2 material goes through the TRACK2_INTAKE lane, never product onboarding"
  ],
+ "externalAnchors": [
+  {
+   "anchorFile": "UMBRELLA-BUNDLE_zip.sha256",
+   "claimedName": "UMBRELLA-BUNDLE.zip"
+  }
+ ],
  "hashState": "VERIFIED_AGAINST_ANCHOR",
  "identityConfirmed": [
   {

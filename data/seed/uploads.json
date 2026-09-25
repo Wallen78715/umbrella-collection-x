@@ -1,46 +1,132 @@
 {
-  "_about": "Hand-authored intake seed. Every identity claim below is copied from a document that travelled WITH or ALONGSIDE the artifact (cited in 'source'); the intake pipeline checks each claim against git. Classifications are Track-1 decisions and say why.",
-  "uploads": {
-    "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip": {
-      "anchors": {},
-      "expectations": [
-        {"bundle": "MIND-INDEPENDENT-REVIEW-d54de94.bundle", "tag": "mind-d54de94-review-candidate", "objectType": "tag",
-         "tagObject": "0e57025d29074275cce428da6e4258575fe2c358", "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
-         "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233", "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md (in the same zip)"},
-        {"bundle": "MIND-FINAL-CLOSURE-d54de94.bundle", "branch": "mind-final-closure-01",
-         "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09", "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233",
-         "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md: 'Earlier bundle (same commit, predates the tag, unchanged)'"}
-      ],
-      "classification": {"class": "VERIFIED", "role": "MIND_REVIEWED_SPECIMEN",
-        "why": "The frozen specimen Review 01 attacked. Superseded as CURRENT candidate by V3.1 candidate-2 (which descends from it), but preserved as the reviewed baseline. The inner MIND-FINAL-CLOSURE bundle is the same commit without the tag: HISTORICAL."}
+ "_about": "Hand-authored intake seed. Every identity claim below is copied from a document that travelled WITH or ALONGSIDE the artifact (cited in 'source'); the intake pipeline checks each claim against git. Classifications are Track-1 decisions and say why.",
+ "uploads": {
+  "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip": {
+   "anchors": {},
+   "expectations": [
+    {
+     "bundle": "MIND-INDEPENDENT-REVIEW-d54de94.bundle",
+     "tag": "mind-d54de94-review-candidate",
+     "objectType": "tag",
+     "tagObject": "0e57025d29074275cce428da6e4258575fe2c358",
+     "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233",
+     "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md (in the same zip)"
     },
-    "files__2_.zip": {
-      "anchors": {},
-      "expectations": [],
-      "classification": {"class": "DUPLICATE", "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
-        "why": "A wrapper whose inner zip is byte-identical (sha256) to the review package upload; its sidecar matches."}
+    {
+     "bundle": "MIND-FINAL-CLOSURE-d54de94.bundle",
+     "branch": "mind-final-closure-01",
+     "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233",
+     "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md: 'Earlier bundle (same commit, predates the tag, unchanged)'"
+    }
+   ],
+   "classification": {
+    "class": "VERIFIED",
+    "role": "MIND_REVIEWED_SPECIMEN",
+    "why": "The frozen specimen Review 01 attacked. Superseded as CURRENT candidate by V3.1 candidate-2 (which descends from it), but preserved as the reviewed baseline. The inner MIND-FINAL-CLOSURE bundle is the same commit without the tag: HISTORICAL."
+   }
+  },
+  "files__2_.zip": {
+   "anchors": {},
+   "expectations": [],
+   "classification": {
+    "class": "DUPLICATE",
+    "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "why": "A wrapper whose inner zip is byte-identical (sha256) to the review package upload; its sidecar matches."
+   }
+  },
+  "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip": {
+   "anchors": {},
+   "expectations": [
+    {
+     "tag": "mind-d54de94-review-candidate",
+     "objectType": "tag",
+     "tagObject": "0e57025d29074275cce428da6e4258575fe2c358",
+     "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233",
+     "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md (the reviewed specimen must travel unchanged in the repair line)"
+    }
+   ],
+   "classification": {
+    "class": "MIXED",
+    "role": "MIND_CURRENT_CANDIDATE",
+    "why": "Newest MIND candidate (tag mind-v31-closure-candidate-2). Builder-verified only; Review 02 pending. Its own identity is OBSERVED from the bundle, not confirmed by any independent document, and the bundle has no checksum sidecar: MIXED until the Founder anchors the sha256."
+   }
+  },
+  "UMBRELLA-BUNDLE__1_.zip": {
+   "anchors": {},
+   "expectations": [
+    {
+     "branch": "umbrella-universal-01",
+     "commit": "cadab704cfca20e859eae868d47119f38de72895",
+     "source": "UMBRELLA-BUNDLE/RESTORE.txt"
     },
-    "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip": {
-      "anchors": {},
-      "expectations": [
-        {"tag": "mind-d54de94-review-candidate", "objectType": "tag", "tagObject": "0e57025d29074275cce428da6e4258575fe2c358",
-         "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09", "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233",
-         "source": "MIND-INDEPENDENT-REVIEW-PACKAGE.md (the reviewed specimen must travel unchanged in the repair line)"}
-      ],
-      "classification": {"class": "MIXED", "role": "MIND_CURRENT_CANDIDATE",
-        "why": "Newest MIND candidate (tag mind-v31-closure-candidate-2). Builder-verified only; Review 02 pending. Its own identity is OBSERVED from the bundle, not confirmed by any independent document, and the bundle has no checksum sidecar: MIXED until the Founder anchors the sha256."}
-    },
-    "UMBRELLA-BUNDLE__1_.zip": {
-      "anchors": {},
-      "expectations": [
-        {"branch": "umbrella-universal-01", "commit": "cadab704cfca20e859eae868d47119f38de72895", "source": "UMBRELLA-BUNDLE/RESTORE.txt"},
-        {"tag": "umbrella-08-federation-candidate-1", "commit": "f61c8430f8a4c2bfb75f2150c4bf1144390e9fa3", "source": "UMBRELLA-BUNDLE/RESTORE.txt"}
-      ],
-      "classification": {"class": "TRACK2_REFERENCE", "role": "UMBRELLA_ORIGINAL_LINE",
-        "why": "The original UMBRELLA builder's repository. Track 1 never writes it (directive section 003). Read as a frozen intake: its manifests and portfolio registry are imported as REPORTED claims with provenance, never as Track-1 fact."}
-    },
-    "files__3_.zip": {"anchors": {}, "expectations": [], "classification": {"class": "DUPLICATE", "duplicateOf": "UMBRELLA-BUNDLE__1_.zip", "why": "Inner zip byte-identical to the Umbrella upload."}},
-    "files__4_.zip": {"anchors": {}, "expectations": [], "classification": {"class": "DUPLICATE", "duplicateOf": "UMBRELLA-BUNDLE__1_.zip", "why": "Inner zip byte-identical to the Umbrella upload."}},
-    "files__5_.zip": {"anchors": {}, "expectations": [], "classification": {"class": "DUPLICATE", "duplicateOf": "UMBRELLA-BUNDLE__1_.zip", "why": "Inner zip byte-identical to the Umbrella upload."}}
+    {
+     "tag": "umbrella-08-federation-candidate-1",
+     "commit": "f61c8430f8a4c2bfb75f2150c4bf1144390e9fa3",
+     "source": "UMBRELLA-BUNDLE/RESTORE.txt"
+    }
+   ],
+   "classification": {
+    "class": "TRACK2_REFERENCE",
+    "role": "UMBRELLA_ORIGINAL_LINE",
+    "why": "The original UMBRELLA builder's repository. Track 1 never writes it (directive section 003). Read as a frozen intake: its manifests and portfolio registry are imported as REPORTED claims with provenance, never as Track-1 fact."
+   }
+  },
+  "files__3_.zip": {
+   "anchors": {},
+   "expectations": [],
+   "classification": {
+    "class": "DUPLICATE",
+    "duplicateOf": "UMBRELLA-BUNDLE__1_.zip",
+    "why": "Inner zip byte-identical to the Umbrella upload."
+   }
+  },
+  "files__4_.zip": {
+   "anchors": {},
+   "expectations": [],
+   "classification": {
+    "class": "DUPLICATE",
+    "duplicateOf": "UMBRELLA-BUNDLE__1_.zip",
+    "why": "Inner zip byte-identical to the Umbrella upload."
+   }
+  },
+  "files__5_.zip": {
+   "anchors": {},
+   "expectations": [],
+   "classification": {
+    "class": "DUPLICATE",
+    "duplicateOf": "UMBRELLA-BUNDLE__1_.zip",
+    "why": "Inner zip byte-identical to the Umbrella upload."
+   }
+  },
+  "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip": {
+   "anchors": {},
+   "expectations": [],
+   "classification": {
+    "class": "DUPLICATE",
+    "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "why": "Second and third upload of the review package: byte-identical (sha256)."
+   }
+  },
+  "MIND-INDEPENDENT-REVIEW-d54de94__2___1_.zip": {
+   "anchors": {},
+   "expectations": [],
+   "classification": {
+    "class": "DUPLICATE",
+    "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "why": "Second and third upload of the review package: byte-identical (sha256)."
+   }
+  },
+  "files__1_.zip": {
+   "anchors": {},
+   "expectations": [],
+   "classification": {
+    "class": "DUPLICATE",
+    "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "why": "Byte-identical to files__2_.zip: a wrapper around the review package."
+   }
   }
+ }
 }

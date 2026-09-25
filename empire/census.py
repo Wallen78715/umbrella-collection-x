@@ -61,12 +61,15 @@ def _tag_lines(msg):
 
 
 def _bundle_hash_state(inp, bundle_sha):
-    for name, art in inp["artifacts"].items():
+    ranked = sorted(inp["artifacts"].items(), key=lambda kv: (kv[1].get("classification") or {}).get("class") == "DUPLICATE")
+    for name, art in ranked:
         for loc, r in _walk(art.get("inspection", {})):
             if r.get("sha256") == bundle_sha and r.get("kind") == "GIT_BUNDLE":
                 anchored = any(s["ok"] for _, p in _walk(art["inspection"]) for s in p.get("sidecars", [])
                                if s["claimed"] == bundle_sha)
-                return {"artifact": name, "anchor": "SIDECAR_VERIFIED" if anchored else "UNANCHORED"}
+                ext = bool(inp["index"].get(name, {}).get("externalAnchors"))
+                return {"artifact": name, "anchor": ("SIDECAR_AND_EXTERNAL_VERIFIED" if anchored and ext else
+                                                     "SIDECAR_VERIFIED" if anchored else "UNANCHORED")}
     return {"artifact": None, "anchor": "NOT_IN_INTAKE"}
 
 

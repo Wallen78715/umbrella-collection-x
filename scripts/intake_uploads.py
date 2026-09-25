@@ -18,7 +18,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from empire.intake import run_intake, strip_paths, walk_payloads, git, confirm_duplicate  # noqa: E402
+from empire.intake import run_intake, strip_paths, walk_payloads, git, confirm_duplicate, read_anchor_file, match_anchors  # noqa: E402
 from empire.reproduce import reproduce  # noqa: E402
 
 OUT = os.path.join(ROOT, "data", "intake")
@@ -105,9 +105,13 @@ def main():
     workdir = tempfile.mkdtemp(prefix="track1-intake-")
     records, index = {}, {}
     try:
+        anchors_found = []
         for name in sorted(os.listdir(a.uploads)):
             path = os.path.join(a.uploads, name)
             if not os.path.isfile(path):
+                continue
+            if name.endswith(".sha256"):
+                anchors_found.append(read_anchor_file(path))
                 continue
             s = seed.get(name)
             rec = run_intake(path, workdir, anchors=(s or {}).get("anchors"), expectations=(s or {}).get("expectations"),
@@ -126,7 +130,15 @@ def main():
                 if not rec["duplicateCheck"]["confirmed"]:
                     rec["problems"].append("DUPLICATE claim not confirmed by hash")
                     rec["stoppedAt"] = "CLASSIFIED"
+        # standalone checksum files anchor OUTER packages; matched by content hash, never by file name
+        anchor_index, unmatched = match_anchors(anchors_found, {n: r["sha256"] for n, r in records.items()})
+        for x in anchor_index:
+            for h in x["matchedUploads"]:
+                records[h].setdefault("externalAnchors", []).append({"anchorFile": x["anchorFile"], "claimedName": x["name"]})
+        dump(os.path.join(OUT, "ANCHORS.json"), {"anchors": anchor_index, "unmatched": unmatched})
         repro = {}
+        if not a.reproduce and os.path.exists(os.path.join(OUT, "reproductions.json")):
+            pass            # previous reproductions stay the evidence; they are pinned by commit+tree, not by upload name
         if a.reproduce:
             env = {"python": platform.python_version(), "git": git("--version"), "platform": platform.platform()}
             cmd = ("sh scripts/battery.sh && python3 scripts/mind_brain_passport.py --check && "
@@ -155,7 +167,7 @@ def main():
         for name, rec in records.items():
             rec.pop("_raw")
             dump(os.path.join(OUT, "artifacts", name + ".json"), strip_paths(rec))
-            index[name] = {"sha256": rec["sha256"], "stagesPassed": rec["stagesPassed"], "stoppedAt": rec["stoppedAt"],
+            index[name] = {"externalAnchors": rec.get("externalAnchors", []), "sha256": rec["sha256"], "stagesPassed": rec["stagesPassed"], "stoppedAt": rec["stoppedAt"],
                            "class": (rec.get("classification") or {}).get("class"), "problems": rec["problems"],
                            "blockers": rec.get("eligibilityBlockers", [])}
         dump(os.path.join(OUT, "INDEX.json"), index)

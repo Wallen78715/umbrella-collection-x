@@ -1,0 +1,51 @@
+{
+ "anchors": [
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip.sha256",
+   "anchorFileSha256": "7f6ac5b6bfd3093681b4085a9a4ae85267de4e55be4e540dcf2ab80fbbbd7987",
+   "matchedUploads": [
+    "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
+    "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "MIND-INDEPENDENT-REVIEW-d54de94__2___1_.zip"
+   ],
+   "name": "MIND-INDEPENDENT-REVIEW-d54de94.zip",
+   "nameMatches": false,
+   "sha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802"
+  },
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip__1_.sha256",
+   "anchorFileSha256": "7f6ac5b6bfd3093681b4085a9a4ae85267de4e55be4e540dcf2ab80fbbbd7987",
+   "matchedUploads": [
+    "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
+    "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "MIND-INDEPENDENT-REVIEW-d54de94__2___1_.zip"
+   ],
+   "name": "MIND-INDEPENDENT-REVIEW-d54de94.zip",
+   "nameMatches": false,
+   "sha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802"
+  },
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip__2_.sha256",
+   "anchorFileSha256": "7f6ac5b6bfd3093681b4085a9a4ae85267de4e55be4e540dcf2ab80fbbbd7987",
+   "matchedUploads": [
+    "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
+    "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "MIND-INDEPENDENT-REVIEW-d54de94__2___1_.zip"
+   ],
+   "name": "MIND-INDEPENDENT-REVIEW-d54de94.zip",
+   "nameMatches": false,
+   "sha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802"
+  },
+  {
+   "anchorFile": "UMBRELLA-BUNDLE_zip.sha256",
+   "anchorFileSha256": "497f1741f89ad7d0316898305fdac9264300907e52234ed28dc259dfe3489c9f",
+   "matchedUploads": [
+    "UMBRELLA-BUNDLE__1_.zip"
+   ],
+   "name": "UMBRELLA-BUNDLE.zip",
+   "nameMatches": false,
+   "sha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b"
+  }
+ ],
+ "unmatched": []
+}

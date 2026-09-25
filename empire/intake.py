@@ -314,3 +314,29 @@ def confirm_duplicate(rec, original_sha256):
     """A DUPLICATE classification is believed only if the original's exact bytes are a payload of this artifact."""
     inner = {r["sha256"] for _, r in walk_payloads(rec["inspection"])}
     return original_sha256 in inner
+
+
+def read_anchor_file(path):
+    """A standalone checksum file: '<sha256>  <name>' per line. Returns its own hash and every well-formed claim."""
+    claims = []
+    with open(path, encoding="utf-8", errors="replace") as f:
+        for ln in f:
+            m = SIDECAR.match(ln.strip())
+            if m:
+                claims.append({"sha256": m.group(1), "name": os.path.basename(m.group(2))})
+    return {"file": os.path.basename(path), "sha256": sha256_file(path), "claims": claims}
+
+
+def match_anchors(anchor_files, upload_shas):
+    """upload_shas: {upload_name: sha256}. Matching is by CONTENT; a name match is recorded, never required, and a
+    claim that matches nothing is reported as unmatched (it anchors nothing)."""
+    by_sha = {}
+    for n, h in upload_shas.items():
+        by_sha.setdefault(h, []).append(n)
+    out = []
+    for af in anchor_files:
+        for c in af["claims"]:
+            hits = sorted(by_sha.get(c["sha256"], []))
+            out.append(dict(c, anchorFile=af["file"], anchorFileSha256=af["sha256"], matchedUploads=hits,
+                            nameMatches=c["name"] in hits))
+    return out, [x for x in out if not x["matchedUploads"]]

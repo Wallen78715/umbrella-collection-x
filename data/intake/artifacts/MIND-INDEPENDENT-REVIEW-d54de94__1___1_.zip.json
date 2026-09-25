@@ -1,0 +1,2041 @@
+{
+ "artifact": "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip",
+ "classification": {
+  "class": "DUPLICATE",
+  "duplicateOf": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+  "why": "Second and third upload of the review package: byte-identical (sha256)."
+ },
+ "duplicateCheck": {
+  "confirmed": true,
+  "original": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip"
+ },
+ "eligibilityBlockers": [
+  "no identity claim confirmed",
+  "class DUPLICATE is preserved, not onboarded"
+ ],
+ "externalAnchors": [
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip.sha256",
+   "claimedName": "MIND-INDEPENDENT-REVIEW-d54de94.zip"
+  },
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip__1_.sha256",
+   "claimedName": "MIND-INDEPENDENT-REVIEW-d54de94.zip"
+  },
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip__2_.sha256",
+   "claimedName": "MIND-INDEPENDENT-REVIEW-d54de94.zip"
+  }
+ ],
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [],
+ "inspection": {
+  "entries": [
+   {
+    "name": "MIND-INDEPENDENT-REVIEW-d54de94.bundle",
+    "sha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+    "size": 2587665
+   },
+   {
+    "name": "MIND-INDEPENDENT-REVIEW-d54de94_bundle.sha256",
+    "sha256": "79c6018eceacf82e595b785917ff80b72d89e160b7d9c30c29dbbb9bb8fcefd4",
+    "size": 105
+   },
+   {
+    "name": "MIND-INDEPENDENT-REVIEW-PACKAGE.md",
+    "sha256": "9061941994674c653f4db2654912fe9c6e004dd71338d558e9b105ada54ae606",
+    "size": 4430
+   },
+   {
+    "name": "MIND-FINAL-CLOSURE-01-HANDOFF.md",
+    "sha256": "1164ef62d95d28eff6d04960545a0e269ee303b2b679edee1c6d802a5d97a8f1",
+    "size": 7705
+   },
+   {
+    "name": "MIND_CLOSURE_PAGE.md",
+    "sha256": "3011380f113a634de7839760ae2fac2672b62b3f21f5ab18cb7b4c91fecae8e0",
+    "size": 4342
+   },
+   {
+    "name": "MIND_FINAL_CLOSURE_01_FINDING_REGISTER.md",
+    "sha256": "f77f483fa0bed64a944985fe4a396f02004bfdc0be944347a1166f5b5a4e1fe3",
+    "size": 2961
+   },
+   {
+    "name": "MIND_FINAL_CLOSURE_01_CLAIM_AND_DEPENDENCY_REGISTERS.md",
+    "sha256": "c1e39aeeb78cf12611a476c4a314504efd0b8a03a89153b5c89ae7eee1cf3174",
+    "size": 9129
+   },
+   {
+    "name": "MIND_BRAIN_PASSPORT.json",
+    "sha256": "3cc4fa28d7d322345d545497e13136481a2ded2ae857de505c898020671c7ebd",
+    "size": 7613
+   },
+   {
+    "name": "MIND-FINAL-CLOSURE-d54de94.bundle",
+    "sha256": "4e3812e5ab152a4a471ebaf3d609d1a30cb40caa00c04b2afb91d99eb374c2d2",
+    "size": 2585456
+   },
+   {
+    "name": "MIND-FINAL-CLOSURE-d54de94_bundle.sha256",
+    "sha256": "253fc1d1967f4c5bb40b440c6f3abd8644ade1c915ec1a723228382948f37371",
+    "size": 100
+   }
+  ],
+  "kind": "ZIP",
+  "nested": {
+   "MIND-FINAL-CLOSURE-d54de94.bundle": {
+    "branches": {
+     "heads/forge/mind-rehearsal-02": {
+      "commit": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+      "committerDate": "2026-09-16T21:20:07+00:00",
+      "tree": "d26a3f83b0171b6a97b736bf34c6c20c7105b335"
+     },
+     "heads/forge/mind-universe-01": {
+      "commit": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+      "committerDate": "2026-09-14T15:53:21+00:00",
+      "tree": "0dc93ee1898209c2df5a826876ebe9a23ea0b00f"
+     },
+     "heads/forge/mind-universe-mega-final-01": {
+      "commit": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+      "committerDate": "2026-09-14T20:27:13+00:00",
+      "tree": "02b62403d5e5c48020ed30435ebd78ff4f7d9f25"
+     },
+     "heads/forge/mind-universe-platform-01": {
+      "commit": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+      "committerDate": "2026-09-16T17:01:56+00:00",
+      "tree": "03ba4b9a279510124d3102fe17ac5d24eefce235"
+     },
+     "heads/incident/pre01-unobserved-execution": {
+      "commit": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+      "committerDate": "2026-09-21T17:22:27+00:00",
+      "tree": "3d5e8d5eecfe426aeba6c9a05b2533e56617fb72"
+     },
+     "heads/master": {
+      "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+      "committerDate": "2026-09-06T22:51:57+00:00",
+      "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+     },
+     "heads/mind-final-closure-01": {
+      "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+      "committerDate": "2026-09-22T22:22:41+00:00",
+      "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+     },
+     "heads/mind-master": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "committerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "heads/mind-next-01": {
+      "commit": "afeed0c34ba03eaaaa52ea67de27a3a0a4d48215",
+      "committerDate": "2026-09-20T06:21:39+00:00",
+      "tree": "58318b356dfd338acfb1252aab80cd2659f6e9b2"
+     },
+     "heads/mind-next-02": {
+      "commit": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+      "committerDate": "2026-09-21T12:44:38+00:00",
+      "tree": "e8cfaed4e3adfd5f436f6971eac498c645142960"
+     },
+     "heads/mind-pre-external-01": {
+      "commit": "c5ac9ba9b901e850bffac8789194130333b93e33",
+      "committerDate": "2026-09-21T18:09:41+00:00",
+      "tree": "5fe7616af00049b43b5f65c77fdbed9f1cf8d465"
+     },
+     "heads/mu-draft-01": {
+      "commit": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+      "committerDate": "2026-09-18T19:32:10+00:00",
+      "tree": "0dcd99e01bfdbdfc34dc63445f876c48d25144b3"
+     },
+     "heads/mu-final-01": {
+      "commit": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+      "committerDate": "2026-09-19T01:05:53+00:00",
+      "tree": "7878d9e9228fad9aa1d98384a3eeca06c7fa534c"
+     },
+     "heads/mu-model-01": {
+      "commit": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+      "committerDate": "2026-09-17T19:04:09+00:00",
+      "tree": "f38803e43aac74c52306e5db8bf706e2dae35e72"
+     },
+     "heads/mu-realfilm-01": {
+      "commit": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+      "committerDate": "2026-09-19T02:56:46+00:00",
+      "tree": "feadca45a7669fef8b70ab39f2c0e65936e8c6c0"
+     },
+     "heads/mu-realfilm-02": {
+      "commit": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+      "committerDate": "2026-09-19T10:17:33+00:00",
+      "tree": "25ecd54f58e5ee181f685db78aeb4ada407e9636"
+     },
+     "heads/mu-realfilm-repair-01": {
+      "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+      "committerDate": "2026-09-19T08:23:47+00:00",
+      "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+     },
+     "heads/mu-realfilm-repair-02": {
+      "commit": "80094c291ed3f6ee4acab22650037d6061dd6e06",
+      "committerDate": "2026-09-19T16:06:07+00:00",
+      "tree": "cfcea7d24477d2862a0759c4a1069c489fa24392"
+     },
+     "heads/mu-realfilm-repair-03": {
+      "commit": "9a2768a4ba63542b7fc6e9b355c75c4282c01ea3",
+      "committerDate": "2026-09-19T20:40:57+00:00",
+      "tree": "2d802f5a77b991eb07955e6c05d9ccc983b0f6ec"
+     },
+     "heads/mu-workstation-01": {
+      "commit": "0f3fbbd4c512a81478261056966a5c75a5637803",
+      "committerDate": "2026-09-17T03:09:05+00:00",
+      "tree": "2adaa2415efb3b9edc72a08c57f9dc2020a88ad9"
+     },
+     "incident/pre01-foreign-e866b1b": {
+      "commit": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+      "committerDate": "2026-09-21T17:22:27+00:00",
+      "tree": "3d5e8d5eecfe426aeba6c9a05b2533e56617fb72"
+     },
+     "incident/pre01-live-writer-c5ac9ba": {
+      "commit": "c5ac9ba9b901e850bffac8789194130333b93e33",
+      "committerDate": "2026-09-21T18:09:41+00:00",
+      "tree": "5fe7616af00049b43b5f65c77fdbed9f1cf8d465"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "committerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "remotes/origin/forge/mind-rehearsal-02": {
+      "commit": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+      "committerDate": "2026-09-16T21:20:07+00:00",
+      "tree": "d26a3f83b0171b6a97b736bf34c6c20c7105b335"
+     },
+     "remotes/origin/forge/mind-universe-01": {
+      "commit": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+      "committerDate": "2026-09-14T15:53:21+00:00",
+      "tree": "0dc93ee1898209c2df5a826876ebe9a23ea0b00f"
+     },
+     "remotes/origin/forge/mind-universe-mega-final-01": {
+      "commit": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+      "committerDate": "2026-09-14T20:27:13+00:00",
+      "tree": "02b62403d5e5c48020ed30435ebd78ff4f7d9f25"
+     },
+     "remotes/origin/forge/mind-universe-platform-01": {
+      "commit": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+      "committerDate": "2026-09-16T17:01:56+00:00",
+      "tree": "03ba4b9a279510124d3102fe17ac5d24eefce235"
+     },
+     "remotes/origin/master": {
+      "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+      "committerDate": "2026-09-06T22:51:57+00:00",
+      "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+     },
+     "remotes/origin/mind-master": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "committerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "remotes/origin/mu-draft-01": {
+      "commit": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+      "committerDate": "2026-09-18T19:32:10+00:00",
+      "tree": "0dcd99e01bfdbdfc34dc63445f876c48d25144b3"
+     },
+     "remotes/origin/mu-final-01": {
+      "commit": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+      "committerDate": "2026-09-19T01:05:53+00:00",
+      "tree": "7878d9e9228fad9aa1d98384a3eeca06c7fa534c"
+     },
+     "remotes/origin/mu-model-01": {
+      "commit": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+      "committerDate": "2026-09-17T19:04:09+00:00",
+      "tree": "f38803e43aac74c52306e5db8bf706e2dae35e72"
+     },
+     "remotes/origin/mu-realfilm-01": {
+      "commit": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+      "committerDate": "2026-09-19T02:56:46+00:00",
+      "tree": "feadca45a7669fef8b70ab39f2c0e65936e8c6c0"
+     },
+     "remotes/origin/mu-realfilm-02": {
+      "commit": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+      "committerDate": "2026-09-19T10:17:33+00:00",
+      "tree": "25ecd54f58e5ee181f685db78aeb4ada407e9636"
+     },
+     "remotes/origin/mu-realfilm-repair-01": {
+      "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+      "committerDate": "2026-09-19T08:23:47+00:00",
+      "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+     },
+     "remotes/origin/mu-workstation-01": {
+      "commit": "0f3fbbd4c512a81478261056966a5c75a5637803",
+      "committerDate": "2026-09-17T03:09:05+00:00",
+      "tree": "2adaa2415efb3b9edc72a08c57f9dc2020a88ad9"
+     }
+    },
+    "bundleHead": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "refs/heads/forge/mind-rehearsal-02": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+     "refs/heads/forge/mind-universe-01": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+     "refs/heads/forge/mind-universe-mega-final-01": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+     "refs/heads/forge/mind-universe-platform-01": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+     "refs/heads/incident/pre01-unobserved-execution": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+     "refs/heads/master": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+     "refs/heads/mind-final-closure-01": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "refs/heads/mind-master": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+     "refs/heads/mind-next-01": "afeed0c34ba03eaaaa52ea67de27a3a0a4d48215",
+     "refs/heads/mind-next-02": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+     "refs/heads/mind-pre-external-01": "c5ac9ba9b901e850bffac8789194130333b93e33",
+     "refs/heads/mu-draft-01": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+     "refs/heads/mu-final-01": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+     "refs/heads/mu-model-01": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+     "refs/heads/mu-realfilm-01": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+     "refs/heads/mu-realfilm-02": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+     "refs/heads/mu-realfilm-repair-01": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+     "refs/heads/mu-realfilm-repair-02": "80094c291ed3f6ee4acab22650037d6061dd6e06",
+     "refs/heads/mu-realfilm-repair-03": "9a2768a4ba63542b7fc6e9b355c75c4282c01ea3",
+     "refs/heads/mu-workstation-01": "0f3fbbd4c512a81478261056966a5c75a5637803",
+     "refs/incident/pre01-foreign-e866b1b": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+     "refs/incident/pre01-live-writer-c5ac9ba": "c5ac9ba9b901e850bffac8789194130333b93e33",
+     "refs/remotes/origin/HEAD": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+     "refs/remotes/origin/forge/mind-rehearsal-02": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+     "refs/remotes/origin/forge/mind-universe-01": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+     "refs/remotes/origin/forge/mind-universe-mega-final-01": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+     "refs/remotes/origin/forge/mind-universe-platform-01": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+     "refs/remotes/origin/master": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+     "refs/remotes/origin/mind-master": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+     "refs/remotes/origin/mu-draft-01": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+     "refs/remotes/origin/mu-final-01": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+     "refs/remotes/origin/mu-model-01": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+     "refs/remotes/origin/mu-realfilm-01": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+     "refs/remotes/origin/mu-realfilm-02": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+     "refs/remotes/origin/mu-realfilm-repair-01": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+     "refs/remotes/origin/mu-workstation-01": "0f3fbbd4c512a81478261056966a5c75a5637803",
+     "refs/tags/captain-mind-capability-02e": "a4c97f485bf3ba5c3c887248108f8d9f8fde49d3",
+     "refs/tags/captain-mind-cognitive-research-04b": "c39b78d070f7d0e36df892919447941737526cf1",
+     "refs/tags/captain-mind-commander-vault-02h": "0df91867ec6c49d7b1c3664423c4706371fd769c",
+     "refs/tags/captain-mind-deep-mind-04a": "4febc945e5abfbe817aca529b207f67990641e89",
+     "refs/tags/captain-mind-discovery-02d": "8cb91332b9ea5dc5ba868493e9d26b6dc8aea4ee",
+     "refs/tags/captain-mind-executive-02b": "6a8207c7befb54d7cc124cd9b0dd99e4439f26df",
+     "refs/tags/captain-mind-executive-integration-02f": "47c3c2644eb93d2e7d9384683bf5af303cd08abb",
+     "refs/tags/captain-mind-operational-runtime-02g": "ffeacf16819bb4575c08fe7eaeb550dbd6d862c0",
+     "refs/tags/captain-mind-real-world-powers-03b": "03e59fbfb2e725f0f74129c290069b668241ab53",
+     "refs/tags/captain-mind-sprint-01": "a889b8111740adde92dcd15f96cf879ba9672180",
+     "refs/tags/captain-mind-strategic-02c": "ad3135110ca0b214524e6d0f7df1d3ffb5283cbf",
+     "refs/tags/captain-mind-universal-adapters-03a": "755150bfe853762fdc57e1f347305b090c9bd630",
+     "refs/tags/captain-mind-vault-surfaces-02fv": "7419b781f03bf31eb59fd8dbae94291572fc0f40",
+     "refs/tags/mind-connection-surface-candidate": "038a6bc12171ef50115841f2dd7be647a852ddb4",
+     "refs/tags/mind-connection-surface-evidence": "50e27182b7209f4fc8f06697917c081fb20d8555",
+     "refs/tags/mind-final-closure-candidate": "332f0962bc76d10d326d64d00d3e3a53e4cd62fd",
+     "refs/tags/mind-final-closure-evidence": "416881c655ef632853ba6eb8819193d3402b549b",
+     "refs/tags/mind-finaldraft-candidate": "70f2e9e25743f817863b4148a49ee36df5f563cf",
+     "refs/tags/mind-finaldraft-evidence": "6b1375e05d5fe857dc2ff9afbbd352c5f61d0d6b",
+     "refs/tags/mind-housekeeping-candidate": "00f65ee93573692014231a749872f0a63966a25d",
+     "refs/tags/mind-housekeeping-evidence": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+     "refs/tags/mind-internal-complete-01-candidate": "ee358c81917d3d08bf5b261ef5ba2ff02ccae728",
+     "refs/tags/mind-internal-complete-01-evidence": "7aa584787e9af1acdb37e8f2e760021e72001c45",
+     "refs/tags/mind-master-handoff": "f3fb57e8aaa319221d022440df6e03d74816a773",
+     "refs/tags/mind-next-02-candidate": "2d109ea8ac660d0de4a50207bd9b93cf0cfe34eb",
+     "refs/tags/mind-realfilm-repair-01-candidate": "c7fb71458c0d4eaeb6c980ca8f3e5df62b7cb721",
+     "refs/tags/mind-rehearsal-02-candidate": "e21bfa1bf8c548ef741dae182a0e583ac334f9ae",
+     "refs/tags/mind-rehearsal-02-evidence": "a2dc5236b9071a3c5ea7953b2a67099307467848",
+     "refs/tags/mind-rehearsal-02b-candidate": "bb9d17a0efccf63f6c79e08537a6ebc4b99fa6cd",
+     "refs/tags/mind-rehearsal-02b-evidence": "b294dc9bfcd055d64e5fb3011f64d95f2b1bb5c8",
+     "refs/tags/mind-rehearsal-02d32-candidate": "57acaaa577e1a8b9b22a249e5495204567f81a18",
+     "refs/tags/mind-rehearsal-02d32-evidence": "9f9f44579f78714de991e684733a5c98e9143979",
+     "refs/tags/mind-rehearsal-02i-candidate": "fd8a5550cc6ba1cd813f4b09df4f6069341733fc",
+     "refs/tags/mind-rehearsal-02i-evidence": "73121f4d7e3b20fb240d18b4934c1b1d3d3f7657",
+     "refs/tags/mind-universe-l1-l2-candidate": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+     "refs/tags/mind-universe-l1-l2-cli-candidate": "83bef430b8c9d73dbadf0d06c3ab86ba3b1bbaad",
+     "refs/tags/mind-universe-l1-l2-delta-candidate": "29bd8da962a46fb5d0bfd381dcd637697f5910bc",
+     "refs/tags/mind-universe-l1-l2-draft-candidate": "affe1e4ca3e051ec9a12543c63cd36788f60b010",
+     "refs/tags/mind-universe-l1-l2-evidence": "eea25510ab98116bf0911a2a1e5238bb5200e2ae",
+     "refs/tags/mind-universe-l1-l2-evr-candidate": "6eb7436228fc89c680b2bb75c36db20177ba3f57",
+     "refs/tags/mind-universe-l1-l2-ing2-candidate": "8de982b616eaa32582eabcf18c6fb26d9b914028",
+     "refs/tags/mind-universe-m0": "efcd8b4d68436deac400d113d88179adc8faeafb",
+     "refs/tags/mind-universe-m0-candidate": "7ceb1162058012ee963b40dc9168f916fbcae645",
+     "refs/tags/mind-universe-platform-01-candidate": "ba52b259d4cd6fbcf5cb4404be5cfabfbb463a75",
+     "refs/tags/mind-universe-platform-01-evidence": "ec58fac2c2fdf1c0f0a0a918e1dfaf4233e10ddc",
+     "refs/tags/mind-universe-platform-01-gatescripts-candidate": "6c735bd5391ea84fb489a13b78506d78ae0814bb",
+     "refs/tags/mind-universe-platform-01-gatescripts-evidence": "fa508f4f860f120693b0ee3ad236d0a23aa29a93",
+     "refs/tags/mind-universe-platform-01-rehearsal-candidate": "c30e69efd2879ffeaed89251f03411be3f4efd8a",
+     "refs/tags/mind-universe-platform-01-rehearsal-evidence": "a887d9956524f104f0aa5bac0fff2594ad879307",
+     "refs/tags/mind-universe-u1-m3-candidate": "1b3a969f81da059f4a76da5e96150f2518db1e2c",
+     "refs/tags/mind-universe-u1-m3-evidence": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+     "refs/tags/mu-adversarial-01-candidate": "d476c229801f995ebadc7e59a6814555f7b08673",
+     "refs/tags/mu-adversarial-01-evidence": "1302b2cc3674dfa8e5e9727db5184d005d52f838",
+     "refs/tags/mu-ask-01-candidate": "2195316c8dd57716124a3e2148e3d80f93579541",
+     "refs/tags/mu-ask-01-evidence": "b17fd9c22f29daeef15fea379b0fcf0d680dddb8",
+     "refs/tags/mu-connect-01-candidate": "91d9a6c7d4c7db70bcf9f9bfd423d97a24f525f5",
+     "refs/tags/mu-connect-01-evidence": "74ae2eaf6914869100e91f13cef0b133ea768d05",
+     "refs/tags/mu-draft-01-candidate": "4612e677f5985b0b0a6726013783537c6f9958f1",
+     "refs/tags/mu-draft-01-evidence": "88c34563b35fe959e0fb11af68efebdefea4e8c8",
+     "refs/tags/mu-draft-02-candidate": "fff119bcdd3bb286aa6889dceb95e8f2beb10f11",
+     "refs/tags/mu-draft-02-evidence": "4f03f8c87298298379eb8dbf0aace4cfdf9904c6",
+     "refs/tags/mu-draft-03-candidate": "3e5c3fe7f853ecbd96663dea6ad08dab33570539",
+     "refs/tags/mu-draft-03-evidence": "f662eb53a3c8f04a0936610eee87fe2b5781a727",
+     "refs/tags/mu-draft-04-candidate": "17031f0930fe7717bbb270777422af1f8551dd84",
+     "refs/tags/mu-draft-04-evidence": "e261475eb51d6e86c595ad8571efcffd1c9c8d85",
+     "refs/tags/mu-harden-02-candidate": "f657189283fcd84efd5ddc74a9e8f55aa7e7d6fa",
+     "refs/tags/mu-harden-02-evidence": "311df5783707056ec4ecb843958df42c67060678",
+     "refs/tags/mu-hardening-01-candidate": "8098c1ec9c8d87392906b475d26ca283bce44153",
+     "refs/tags/mu-hardening-01-evidence": "036bb68f18c69c3b202f6496e812129ba4e37f7d",
+     "refs/tags/mu-mega-final-01-builder-candidate": "0358d5896db382a5b7cd56266de3591f33f79549",
+     "refs/tags/mu-mega-final-01-evidence": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+     "refs/tags/mu-meta-01-candidate": "8703f8a140c6e7f17f76db54208ab384e49bc1ea",
+     "refs/tags/mu-meta-01-evidence": "027ae44ad0446b0955ffe19e2ae571f2b04b2c29",
+     "refs/tags/mu-meta-02-candidate": "e80104aea00ffbe34d4fadd9cfc144b17204b34d",
+     "refs/tags/mu-meta-02-evidence": "c3af7b231d9d54f3e06574ad879dfe7a60c958df",
+     "refs/tags/mu-model-01-candidate": "0c3afbbff4d7f26260516bd5dd50b44580dfc685",
+     "refs/tags/mu-model-01-evidence": "c49b5c435fb4f09f87bf0782bbcbc5d960ac907a",
+     "refs/tags/mu-model-02-candidate": "64fe750582e89b00c0a88c2d1560bbd9dc750f48",
+     "refs/tags/mu-model-02-evidence": "0503370889113d0bb46078a1197735d61adb26bc",
+     "refs/tags/mu-model-03-candidate": "61aa914dd7ceae9f18f8a1ea86f9e5920d9cf176",
+     "refs/tags/mu-model-03-evidence": "0455db7f58d6c9e611aa667de04d7a14c2384eda",
+     "refs/tags/mu-production-01-candidate": "2fbc5ede361eb520539fd73c58331438d7fb9ae6",
+     "refs/tags/mu-production-01-evidence": "e3071938cc90deec452e79252a2ecad1b6b45852",
+     "refs/tags/mu-production-02-candidate": "e93ef26a114b3ae388cd8a3a34bad6bb50149cc5",
+     "refs/tags/mu-production-02-evidence": "98ba80b77da2906ae9269ad91f85c30d8437f28f",
+     "refs/tags/mu-production-03-candidate": "ccc334c7e92e938c7483c923c5df1f40ce3a2079",
+     "refs/tags/mu-production-03-evidence": "8118546fd4a585dbbca85f6d13cc9111626c093a",
+     "refs/tags/mu-scale-01-candidate": "7a0f34a80adf3005327990ec73553ff20d399b79",
+     "refs/tags/mu-scale-01-evidence": "79f5c17fddebb80b2e6fd9e0da3d865ceca74a31",
+     "refs/tags/mu-workstation-01-candidate": "a54d2746bbe95ef2fd57925011241abdda8b5558",
+     "refs/tags/mu-workstation-01-evidence": "8433c1435a226f36d1d854cddc5decadca786801",
+     "refs/tags/mu-workstation-02-candidate": "fc2e73dce41e44330921147218601b22980bf262",
+     "refs/tags/mu-workstation-02-evidence": "75622c969398a93a69964d61616f68d8cf0ebfd9",
+     "refs/tags/mu-workstation-03-candidate": "2378340a878d94bda94af9d418e694715e9d0bb9",
+     "refs/tags/mu-workstation-03-evidence": "238a31f818aa74d270c6dcda6138d611012dd1fe",
+     "refs/tags/mu-workstation-04-candidate": "436d745b0584afa8702d3df3e59470f4392a1b64",
+     "refs/tags/mu-workstation-04-evidence": "43a8ee67d29a8aedfc5fdc223b419da92ef49a15",
+     "refs/tags/mu-workstation-05-candidate": "198be246afc43657e829ed799d02c80360ebe289",
+     "refs/tags/mu-workstation-05-evidence": "925a2f8ed3afc1cc6bdbc998601c3d7aa41e088c",
+     "refs/tags/mu-workstation-06-candidate": "5bcf5cc998f3c3c7b134c91526ed346c3c64348f",
+     "refs/tags/mu-workstation-06-evidence": "49c30eea72d5c095cb237fa9087e468278ebbfd7",
+     "refs/tags/mu-workstation-07-candidate": "ab69e437d2874a440d034fff7cae4ead0f5b9436",
+     "refs/tags/mu-workstation-07-evidence": "42ff9c1866626fcf20f51f5e9cc14a9c4b3a714e",
+     "refs/tags/mu-workstation-08-candidate": "d0e75e9ec58e55e01d81b340fb5f96b76727a93d",
+     "refs/tags/mu-workstation-08-evidence": "09da930b77e86836e9e12555401b9b8ffdcbad59",
+     "refs/tags/mu-workstation-09-candidate": "23d92807291b5724597afe491074bdcf22caa7e4",
+     "refs/tags/mu-workstation-09-evidence": "1290df4e16737900d2936285c866a913812e57e8",
+     "refs/tags/mu-workstation-10-candidate": "3f0c918e7a3a06151618f27b3f0a7166708308c7",
+     "refs/tags/mu-workstation-10-evidence": "9b951bacc3ce2593834fee6165c340179528fd1c",
+     "refs/tags/mu-workstation-11-candidate": "21d4ba1e138d0476e8a876ce6844cb4c3c857258",
+     "refs/tags/mu-workstation-11-evidence": "91b08ad4d6c9dea411675210661938907096b7dc"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 147,
+    "sha256": "4e3812e5ab152a4a471ebaf3d609d1a30cb40caa00c04b2afb91d99eb374c2d2",
+    "size": 2585456,
+    "tags": {
+     "captain-mind-capability-02e": {
+      "commit": "1ce246d19c350f6bde5c908857288da505afeb42",
+      "objectType": "tag",
+      "subject": "CM-02E FROZEN: Capability Evolution Engine. 401/401 x3, digest 7c1a5fe30abb4eaca96321690e2d7040026fe589cfffce950da846259e4dca83, 131/131 mutants, D1-D27 cumulative 0 open, ten-year lab SYNTHETIC, nort",
+      "tagObject": "a4c97f485bf3ba5c3c887248108f8d9f8fde49d3",
+      "taggerDate": "2026-09-06T04:32:16+00:00",
+      "tree": "6e627e38d7aa25b3bb6d4827796d65c89650e128"
+     },
+     "captain-mind-cognitive-research-04b": {
+      "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+      "objectType": "tag",
+      "subject": "CM-04B FROZEN: Cognitive Research Lab. 707/707 x3, digest 9027d02fd3a6307fb05bfd59a252b74f5869c5e9d5a4e0e7f17a859557682d56, 288/288 mutants, D1-D45 0 open. SELF-IMPROVEMENT!=SELF-AUTHORIZATION; gaming",
+      "tagObject": "c39b78d070f7d0e36df892919447941737526cf1",
+      "taggerDate": "2026-09-06T22:52:21+00:00",
+      "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+     },
+     "captain-mind-commander-vault-02h": {
+      "commit": "db288d6cc5019568e61187681dd6fac5a0d02276",
+      "objectType": "tag",
+      "subject": "CM-02H FROZEN: The Commander Vault. 550/550 x3, digest c46516817e677aa7a5bd8cff3444bb2c787dfb0990379afbb28553f27a8ab472, 224/224 mutants, D1-D36 0 open. \u00a7000-\u00a7069 founder / \u00a7070-\u00a7175 Captain-authored,",
+      "tagObject": "0df91867ec6c49d7b1c3664423c4706371fd769c",
+      "taggerDate": "2026-09-06T14:50:39+00:00",
+      "tree": "ec588e9585884c0ee879ddabe13834ad05213025"
+     },
+     "captain-mind-deep-mind-04a": {
+      "commit": "dda8b7946d537dc1aacc9380b681c95d1916b0d3",
+      "objectType": "tag",
+      "subject": "CM-04A FROZEN: Captain Deep Mind & Cognitive Citadel. 674/674 x3, digest 433ce575842a80ef9209fef069ecc716d44d7c02bda0a43ca942c26ac3b48195, 278/278 mutants, D1-D44 0 open. Cognitive architecture PROVEN",
+      "tagObject": "4febc945e5abfbe817aca529b207f67990641e89",
+      "taggerDate": "2026-09-06T20:39:05+00:00",
+      "tree": "f31613bad5e26fc554b75c75e06b62c077ffb5d4"
+     },
+     "captain-mind-discovery-02d": {
+      "commit": "b356005289b786bfed2589d864f93cfd621707ae",
+      "objectType": "tag",
+      "subject": "CM-02D accepted: Captain Discovery Engine. SOURCE d35fccd, CHECKPOINT b356005. Battery 341/341 x3 exact-candidate; mutation 98/98 (sliced runs, all verdicts recorded); defects D20-D22 fixed, cumulativ",
+      "tagObject": "8cb91332b9ea5dc5ba868493e9d26b6dc8aea4ee",
+      "taggerDate": "2026-09-06T03:56:30+00:00",
+      "tree": "1767d89c511ffb8c8dfd5695373d80a6b6259ae0"
+     },
+     "captain-mind-executive-02b": {
+      "commit": "faa45cf050d01f85fea988981baace3c032e364b",
+      "objectType": "tag",
+      "subject": "CM-02B accepted: Captain Executive Operating Intelligence. SOURCE 1148adb, CHECKPOINT faa45cf. Battery 256/256 x3 exact-candidate; mutation 63/63; defects D1-D16 fixed, 0 open. Sprint-01 tag 6ecc4c0 u",
+      "tagObject": "6a8207c7befb54d7cc124cd9b0dd99e4439f26df",
+      "taggerDate": "2026-09-06T01:34:52+00:00",
+      "tree": "7a85dd116d38dbeeda5b7539a77546e01a3923d9"
+     },
+     "captain-mind-executive-integration-02f": {
+      "commit": "e002d8fd48edd7b9d4393536483f554be2d7472f",
+      "objectType": "tag",
+      "subject": "CM-02F FROZEN: Executive Integration & Founder Command Surface. 448/448 x3, digest f49c09e9420c03979950663ec77da12da471dfb1ba6ca03a9814852e70cf1d43, 166/166 mutants, D1-D32 cumulative 0 open, five-yea",
+      "tagObject": "47c3c2644eb93d2e7d9384683bf5af303cd08abb",
+      "taggerDate": "2026-09-06T05:55:56+00:00",
+      "tree": "a2a387625eb6928c1057dd648e0c7b06a0a211d8"
+     },
+     "captain-mind-operational-runtime-02g": {
+      "commit": "5e171f188d63587a7de2cccacc9035fffb2db266",
+      "objectType": "tag",
+      "subject": "CM-02G FROZEN: Captain Operational Runtime. 516/516 x3, digest b4acdd4053e38f72562d4237a5c969ab2e24000a3ca150f9cc79a97e3bd63be6, 208/208 mutants, D1-D35 0 open. \u00a7133+ founder-authorized reconstruction",
+      "tagObject": "ffeacf16819bb4575c08fe7eaeb550dbd6d862c0",
+      "taggerDate": "2026-09-06T13:52:33+00:00",
+      "tree": "1304d87a5d0448a5baf37a1c76996c5315164e46"
+     },
+     "captain-mind-real-world-powers-03b": {
+      "commit": "5df5527255a11cf49afd350d953d98f551769b32",
+      "objectType": "tag",
+      "subject": "CM-03B FROZEN: Real-World Powers I. 625/625 x3, digest 243be55feb9597eb0ee1b2ca0eb744db931294e5f21d88c7b77c73acac17747d, 262/262 mutants, D1-D40 0 open. Real providers NOT CONNECTED (egress disabled);",
+      "tagObject": "03e59fbfb2e725f0f74129c290069b668241ab53",
+      "taggerDate": "2026-09-06T18:02:32+00:00",
+      "tree": "7fca022cdee05f2e4239d685088f3c0e9b1857a1"
+     },
+     "captain-mind-sprint-01": {
+      "commit": "6ecc4c0be78a4c229d5701c82a91d2234030b817",
+      "objectType": "tag",
+      "subject": "Captain Mind Sprint 01 \u2014 Mind Kernel + Memory Core + Creator Intelligence + Executive Brain + Model Brain + Skill Engine + Self-Evaluation, full-sprint Teflon. 214/214 x3 exact-candidate. 45/45 mutant",
+      "tagObject": "a889b8111740adde92dcd15f96cf879ba9672180",
+      "taggerDate": "2026-09-05T23:56:38+00:00",
+      "tree": "54fe4768c95860793d825c9c0cc398adf717e0fc"
+     },
+     "captain-mind-strategic-02c": {
+      "commit": "6334913c304aed4ccdce840272083314712ed907",
+      "objectType": "tag",
+      "subject": "CM-02C accepted: Strategic Research & Executive Loop. SOURCE 97b7804, CHECKPOINT 6334913. Battery 300/300 x3 exact-candidate; mutation 80/80; defects D1-D19 fixed, 0 open. Prior tags untouched.",
+      "tagObject": "ad3135110ca0b214524e6d0f7df1d3ffb5283cbf",
+      "taggerDate": "2026-09-06T02:30:36+00:00",
+      "tree": "b7b5172d8b51d0692ddc3334bfef7ed7ef729c44"
+     },
+     "captain-mind-universal-adapters-03a": {
+      "commit": "842422c41e14363b1fe4536ed849e5e1b4b21f92",
+      "objectType": "tag",
+      "subject": "CM-03A FROZEN: Universal Adapter Governance (CUAS). 591/591 x3, digest deaf9240cbe741059dc7e47ba506a18056471f4d983adac7fe97eeafd1aa2496, 244/244 mutants, D1-D38 0 open. \u00a7000-\u00a7066 founder / \u00a7067-\u00a7140 C",
+      "tagObject": "755150bfe853762fdc57e1f347305b090c9bd630",
+      "taggerDate": "2026-09-06T16:43:56+00:00",
+      "tree": "7b778b3bd999e6edd1af11505e3e4279cc255f14"
+     },
+     "captain-mind-vault-surfaces-02fv": {
+      "commit": "c04619498d300e177a5797944218bbdf7d7e0a61",
+      "objectType": "tag",
+      "subject": "CM-02FV FROZEN: Vault read surfaces. 463/463 x3, digest 5222d6889ff43a55ea6fda118ecc779798e96fa9533820c8984fa12c1ba5f46d, 176/176 mutants, D1-D32 0 open. CM-02G held awaiting retransmission.",
+      "tagObject": "7419b781f03bf31eb59fd8dbae94291572fc0f40",
+      "taggerDate": "2026-09-06T12:05:05+00:00",
+      "tree": "53549665a1bd16e9db9fa366dbca6938aac1a699"
+     },
+     "mind-connection-surface-candidate": {
+      "commit": "038a6bc12171ef50115841f2dd7be647a852ddb4",
+      "objectType": "commit",
+      "tree": "b0e70c51f43fa50f7a633501272ec94cf66e5a55"
+     },
+     "mind-connection-surface-evidence": {
+      "commit": "50e27182b7209f4fc8f06697917c081fb20d8555",
+      "objectType": "commit",
+      "tree": "4f0c93d15180bffc914dbe1d052a21d7244e5f99"
+     },
+     "mind-final-closure-candidate": {
+      "commit": "332f0962bc76d10d326d64d00d3e3a53e4cd62fd",
+      "objectType": "commit",
+      "tree": "58a5adadefabb296062bc9178f3ef81cf7f20489"
+     },
+     "mind-final-closure-evidence": {
+      "commit": "416881c655ef632853ba6eb8819193d3402b549b",
+      "objectType": "commit",
+      "tree": "f6ff19297a2492fbd0d97752e55827e103ed64c7"
+     },
+     "mind-finaldraft-candidate": {
+      "commit": "70f2e9e25743f817863b4148a49ee36df5f563cf",
+      "objectType": "commit",
+      "tree": "da917b47a6760dbc1da97b39cc9c4844de2fe5e4"
+     },
+     "mind-finaldraft-evidence": {
+      "commit": "6b1375e05d5fe857dc2ff9afbbd352c5f61d0d6b",
+      "objectType": "commit",
+      "tree": "0fef4746c526af40a82df0daace15a2173c63b96"
+     },
+     "mind-housekeeping-candidate": {
+      "commit": "00f65ee93573692014231a749872f0a63966a25d",
+      "objectType": "commit",
+      "tree": "36168aec7d61592d21cbecb2d0f3e638f0d07dc8"
+     },
+     "mind-housekeeping-evidence": {
+      "commit": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+      "objectType": "commit",
+      "tree": "03ba4b9a279510124d3102fe17ac5d24eefce235"
+     },
+     "mind-internal-complete-01-candidate": {
+      "commit": "2c1acbc0fab6ceec4c081864147f6441fd7ae40f",
+      "objectType": "tag",
+      "subject": "MIND internal completion candidate \u2014 MU-FINAL-01.",
+      "tagObject": "ee358c81917d3d08bf5b261ef5ba2ff02ccae728",
+      "taggerDate": "2026-09-19T01:05:40+00:00",
+      "tree": "d8a027b026719da11d04c108d63a1157a69bc845"
+     },
+     "mind-internal-complete-01-evidence": {
+      "commit": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+      "objectType": "tag",
+      "subject": "Evidence commit for candidate 2c1acbc (MU-FINAL-01)",
+      "tagObject": "7aa584787e9af1acdb37e8f2e760021e72001c45",
+      "taggerDate": "2026-09-19T01:05:53+00:00",
+      "tree": "7878d9e9228fad9aa1d98384a3eeca06c7fa534c"
+     },
+     "mind-master-handoff": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "objectType": "tag",
+      "subject": "MIND master handoff \u2014 canonical bundle point for transfer to the Vault / Captain Commander room",
+      "tagObject": "f3fb57e8aaa319221d022440df6e03d74816a773",
+      "taggerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "mind-next-02-candidate": {
+      "commit": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+      "objectType": "tag",
+      "subject": "MIND-NEXT-02 candidate \u2014 frozen under its directive's \u00a7024.",
+      "tagObject": "2d109ea8ac660d0de4a50207bd9b93cf0cfe34eb",
+      "taggerDate": "2026-09-21T12:47:36+00:00",
+      "tree": "e8cfaed4e3adfd5f436f6971eac498c645142960"
+     },
+     "mind-realfilm-repair-01-candidate": {
+      "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+      "objectType": "tag",
+      "subject": "MIND repair candidate \u2014 MU-REALFILM-REPAIR-01.",
+      "tagObject": "c7fb71458c0d4eaeb6c980ca8f3e5df62b7cb721",
+      "taggerDate": "2026-09-21T20:14:38+00:00",
+      "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+     },
+     "mind-rehearsal-02-candidate": {
+      "commit": "e21bfa1bf8c548ef741dae182a0e583ac334f9ae",
+      "objectType": "commit",
+      "tree": "c5a8a2578ceda6e298b89110423496d4deab308e"
+     },
+     "mind-rehearsal-02-evidence": {
+      "commit": "a2dc5236b9071a3c5ea7953b2a67099307467848",
+      "objectType": "commit",
+      "tree": "056f32ba40e963ce3239eb9e7f6fbf4f31196e75"
+     },
+     "mind-rehearsal-02b-candidate": {
+      "commit": "bb9d17a0efccf63f6c79e08537a6ebc4b99fa6cd",
+      "objectType": "commit",
+      "tree": "f6449233a80c2976ef3bd72ecd3066ee82412667"
+     },
+     "mind-rehearsal-02b-evidence": {
+      "commit": "b294dc9bfcd055d64e5fb3011f64d95f2b1bb5c8",
+      "objectType": "commit",
+      "tree": "a3b3b39b7e33bf3c35735f54b0df668dbb330ba1"
+     },
+     "mind-rehearsal-02d32-candidate": {
+      "commit": "57acaaa577e1a8b9b22a249e5495204567f81a18",
+      "objectType": "commit",
+      "tree": "961b9dd4546f06c717eed398c2c3fb19b007cf8a"
+     },
+     "mind-rehearsal-02d32-evidence": {
+      "commit": "9f9f44579f78714de991e684733a5c98e9143979",
+      "objectType": "commit",
+      "tree": "c20ffbe8b8cafb1751796bc1d64afeb33db449c0"
+     },
+     "mind-rehearsal-02i-candidate": {
+      "commit": "fd8a5550cc6ba1cd813f4b09df4f6069341733fc",
+      "objectType": "commit",
+      "tree": "c55448e6aca8b9fdd436f3b46f77a7edc07f733a"
+     },
+     "mind-rehearsal-02i-evidence": {
+      "commit": "73121f4d7e3b20fb240d18b4934c1b1d3d3f7657",
+      "objectType": "commit",
+      "tree": "f84a3fd0b10dbd13255053cfe05eb7fbd5fd294a"
+     },
+     "mind-universe-l1-l2-candidate": {
+      "commit": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+      "objectType": "commit",
+      "tree": "191cc349e221b0062188f41707ef696259f9149b"
+     },
+     "mind-universe-l1-l2-cli-candidate": {
+      "commit": "83bef430b8c9d73dbadf0d06c3ab86ba3b1bbaad",
+      "objectType": "commit",
+      "tree": "4f0f4fb5f9cc8f8415b1a0099972b3e9add6cdf2"
+     },
+     "mind-universe-l1-l2-delta-candidate": {
+      "commit": "29bd8da962a46fb5d0bfd381dcd637697f5910bc",
+      "objectType": "commit",
+      "tree": "c153ff49339523f7a352329d21d27fb3498052aa"
+     },
+     "mind-universe-l1-l2-draft-candidate": {
+      "commit": "affe1e4ca3e051ec9a12543c63cd36788f60b010",
+      "objectType": "commit",
+      "tree": "3aa439d9e72ca040322ac2f8b5eed7d0a572dd8f"
+     },
+     "mind-universe-l1-l2-evidence": {
+      "commit": "eea25510ab98116bf0911a2a1e5238bb5200e2ae",
+      "objectType": "commit",
+      "tree": "867d91f67d44834b099d4307680456c62bc7219f"
+     },
+     "mind-universe-l1-l2-evr-candidate": {
+      "commit": "6eb7436228fc89c680b2bb75c36db20177ba3f57",
+      "objectType": "commit",
+      "tree": "171f16153c795fc88f27cb34e94960fe5daddf05"
+     },
+     "mind-universe-l1-l2-ing2-candidate": {
+      "commit": "8de982b616eaa32582eabcf18c6fb26d9b914028",
+      "objectType": "commit",
+      "tree": "4bc8bf37c2287abcc96e2e3c9ea119538c517f63"
+     },
+     "mind-universe-m0": {
+      "commit": "efcd8b4d68436deac400d113d88179adc8faeafb",
+      "objectType": "commit",
+      "tree": "72acea3f48eb7f261bb0eafa16b0af7ad6c40782"
+     },
+     "mind-universe-m0-candidate": {
+      "commit": "7ceb1162058012ee963b40dc9168f916fbcae645",
+      "objectType": "commit",
+      "tree": "9166693454732fa7ce935ed9550fd7d28add52e1"
+     },
+     "mind-universe-platform-01-candidate": {
+      "commit": "ba52b259d4cd6fbcf5cb4404be5cfabfbb463a75",
+      "objectType": "commit",
+      "tree": "ce81326509387d98076949fafc78999e48ee1c40"
+     },
+     "mind-universe-platform-01-evidence": {
+      "commit": "ec58fac2c2fdf1c0f0a0a918e1dfaf4233e10ddc",
+      "objectType": "commit",
+      "tree": "a7d0781a35eaa549951651d93fdfc5ad4ce47e48"
+     },
+     "mind-universe-platform-01-gatescripts-candidate": {
+      "commit": "6c735bd5391ea84fb489a13b78506d78ae0814bb",
+      "objectType": "commit",
+      "tree": "873958001f65a7f5bbfb83558ce1ad4dd9da115f"
+     },
+     "mind-universe-platform-01-gatescripts-evidence": {
+      "commit": "fa508f4f860f120693b0ee3ad236d0a23aa29a93",
+      "objectType": "commit",
+      "tree": "7eb3612fa4bb3dd99ce5eafba4dd8a16f125266f"
+     },
+     "mind-universe-platform-01-rehearsal-candidate": {
+      "commit": "c30e69efd2879ffeaed89251f03411be3f4efd8a",
+      "objectType": "commit",
+      "tree": "6e0a065bbf0651a8658e2fba4c2dfb55b8da9960"
+     },
+     "mind-universe-platform-01-rehearsal-evidence": {
+      "commit": "a887d9956524f104f0aa5bac0fff2594ad879307",
+      "objectType": "commit",
+      "tree": "68d2d9531976ffae6084217f1c6508e9a598e538"
+     },
+     "mind-universe-u1-m3-candidate": {
+      "commit": "1b3a969f81da059f4a76da5e96150f2518db1e2c",
+      "objectType": "commit",
+      "tree": "550b43fd6ffae501f4de5c8fdcc9f32951ddfb9a"
+     },
+     "mind-universe-u1-m3-evidence": {
+      "commit": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+      "objectType": "commit",
+      "tree": "191cc349e221b0062188f41707ef696259f9149b"
+     },
+     "mu-adversarial-01-candidate": {
+      "commit": "d476c229801f995ebadc7e59a6814555f7b08673",
+      "objectType": "commit",
+      "tree": "f185690bcf44b0ebf4ec470d47f3605fc358da0e"
+     },
+     "mu-adversarial-01-evidence": {
+      "commit": "1302b2cc3674dfa8e5e9727db5184d005d52f838",
+      "objectType": "commit",
+      "tree": "f888dffc9cff55d3b96dd22eb6810efcc3f25236"
+     },
+     "mu-ask-01-candidate": {
+      "commit": "2195316c8dd57716124a3e2148e3d80f93579541",
+      "objectType": "commit",
+      "tree": "c3a17148b92e976dfb46812b0479837d926bd50f"
+     },
+     "mu-ask-01-evidence": {
+      "commit": "b17fd9c22f29daeef15fea379b0fcf0d680dddb8",
+      "objectType": "commit",
+      "tree": "75d62990c3bee3c386949d946a739a740287e317"
+     },
+     "mu-connect-01-candidate": {
+      "commit": "91d9a6c7d4c7db70bcf9f9bfd423d97a24f525f5",
+      "objectType": "commit",
+      "tree": "74d7ed929bb9bb1b658afa4794e8709c70da34df"
+     },
+     "mu-connect-01-evidence": {
+      "commit": "74ae2eaf6914869100e91f13cef0b133ea768d05",
+      "objectType": "commit",
+      "tree": "9a37d6d666b08a3ad446827660621a8dcc228c77"
+     },
+     "mu-draft-01-candidate": {
+      "commit": "4612e677f5985b0b0a6726013783537c6f9958f1",
+      "objectType": "commit",
+      "tree": "ff59cef0de5607ce7904a95bb077f9896d35d3de"
+     },
+     "mu-draft-01-evidence": {
+      "commit": "88c34563b35fe959e0fb11af68efebdefea4e8c8",
+      "objectType": "commit",
+      "tree": "6bacf77561a0ced0689aade5c915db8a967e9eab"
+     },
+     "mu-draft-02-candidate": {
+      "commit": "fff119bcdd3bb286aa6889dceb95e8f2beb10f11",
+      "objectType": "commit",
+      "tree": "7917b0929ffea75b2e7b608261f3852d4a32b87c"
+     },
+     "mu-draft-02-evidence": {
+      "commit": "4f03f8c87298298379eb8dbf0aace4cfdf9904c6",
+      "objectType": "commit",
+      "tree": "b612ceb31d9e62b6eacf94ba4157adde5f540a3f"
+     },
+     "mu-draft-03-candidate": {
+      "commit": "3e5c3fe7f853ecbd96663dea6ad08dab33570539",
+      "objectType": "commit",
+      "tree": "65981e7382c4c9dbcfb27261ec7799a7c39c329d"
+     },
+     "mu-draft-03-evidence": {
+      "commit": "f662eb53a3c8f04a0936610eee87fe2b5781a727",
+      "objectType": "commit",
+      "tree": "b885d7b98d4d01a28eeb9266b7f4544bc7bb3990"
+     },
+     "mu-draft-04-candidate": {
+      "commit": "17031f0930fe7717bbb270777422af1f8551dd84",
+      "objectType": "commit",
+      "tree": "fc82f999399b82d26831710f0edea68d2421782e"
+     },
+     "mu-draft-04-evidence": {
+      "commit": "e261475eb51d6e86c595ad8571efcffd1c9c8d85",
+      "objectType": "commit",
+      "tree": "eccc2f375061615aefd1922972cb8cd1849ade91"
+     },
+     "mu-harden-02-candidate": {
+      "commit": "f657189283fcd84efd5ddc74a9e8f55aa7e7d6fa",
+      "objectType": "commit",
+      "tree": "fb62c6740795c1c12427e61b49c7d3506f2882ac"
+     },
+     "mu-harden-02-evidence": {
+      "commit": "311df5783707056ec4ecb843958df42c67060678",
+      "objectType": "commit",
+      "tree": "b065f8b66ac8b9f6887c1446171dfd885229dbfd"
+     },
+     "mu-hardening-01-candidate": {
+      "commit": "8098c1ec9c8d87392906b475d26ca283bce44153",
+      "objectType": "commit",
+      "tree": "6e2a20aeb1507d362fd4ba98dc7f7d78dfd1cf97"
+     },
+     "mu-hardening-01-evidence": {
+      "commit": "036bb68f18c69c3b202f6496e812129ba4e37f7d",
+      "objectType": "commit",
+      "tree": "79e8c89893e54631eeb1e5e0fb03043bd336c2a1"
+     },
+     "mu-mega-final-01-builder-candidate": {
+      "commit": "0358d5896db382a5b7cd56266de3591f33f79549",
+      "objectType": "commit",
+      "tree": "194fa15d499185669a2ddfa00bcba64c2386c702"
+     },
+     "mu-mega-final-01-evidence": {
+      "commit": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+      "objectType": "commit",
+      "tree": "02b62403d5e5c48020ed30435ebd78ff4f7d9f25"
+     },
+     "mu-meta-01-candidate": {
+      "commit": "8703f8a140c6e7f17f76db54208ab384e49bc1ea",
+      "objectType": "commit",
+      "tree": "3fbbecfa490c39fe6dd652915d509554c57d92b7"
+     },
+     "mu-meta-01-evidence": {
+      "commit": "027ae44ad0446b0955ffe19e2ae571f2b04b2c29",
+      "objectType": "commit",
+      "tree": "1f3dd17a57f22321a967bccee97bdb2f278b5dbb"
+     },
+     "mu-meta-02-candidate": {
+      "commit": "e80104aea00ffbe34d4fadd9cfc144b17204b34d",
+      "objectType": "commit",
+      "tree": "0a594eaef544c69b6f6607b555a3bd1c34af7e7e"
+     },
+     "mu-meta-02-evidence": {
+      "commit": "c3af7b231d9d54f3e06574ad879dfe7a60c958df",
+      "objectType": "commit",
+      "tree": "0c2645e242dcbc9cc38ec097f7e4b740206a6717"
+     },
+     "mu-model-01-candidate": {
+      "commit": "0c3afbbff4d7f26260516bd5dd50b44580dfc685",
+      "objectType": "commit",
+      "tree": "78270f3428c11d129c6afe1d91f72073a55a33e2"
+     },
+     "mu-model-01-evidence": {
+      "commit": "c49b5c435fb4f09f87bf0782bbcbc5d960ac907a",
+      "objectType": "commit",
+      "tree": "51976355a7cc5aa3b88d03a8a4669157d7fab9ea"
+     },
+     "mu-model-02-candidate": {
+      "commit": "64fe750582e89b00c0a88c2d1560bbd9dc750f48",
+      "objectType": "commit",
+      "tree": "6a3e37803bfd862788fd8acb3c1d2af8861c0d83"
+     },
+     "mu-model-02-evidence": {
+      "commit": "0503370889113d0bb46078a1197735d61adb26bc",
+      "objectType": "commit",
+      "tree": "fc8cda9c233ce3243b3419d509c5d00688e8886a"
+     },
+     "mu-model-03-candidate": {
+      "commit": "61aa914dd7ceae9f18f8a1ea86f9e5920d9cf176",
+      "objectType": "commit",
+      "tree": "2641801e5ca400e8a76167f9903240d60f60d73a"
+     },
+     "mu-model-03-evidence": {
+      "commit": "0455db7f58d6c9e611aa667de04d7a14c2384eda",
+      "objectType": "commit",
+      "tree": "8f122d48a9dbf4c911b69c21330524a2392ead80"
+     },
+     "mu-production-01-candidate": {
+      "commit": "2fbc5ede361eb520539fd73c58331438d7fb9ae6",
+      "objectType": "commit",
+      "tree": "3c2b06830622700663f2ce5ab3c634340a4dfc04"
+     },
+     "mu-production-01-evidence": {
+      "commit": "e3071938cc90deec452e79252a2ecad1b6b45852",
+      "objectType": "commit",
+      "tree": "4c5b293ea5d2231a675c1541b36fcfaf194c370b"
+     },
+     "mu-production-02-candidate": {
+      "commit": "e93ef26a114b3ae388cd8a3a34bad6bb50149cc5",
+      "objectType": "commit",
+      "tree": "4af3c36c208d410686c56d502fc2f562b1d89284"
+     },
+     "mu-production-02-evidence": {
+      "commit": "98ba80b77da2906ae9269ad91f85c30d8437f28f",
+      "objectType": "commit",
+      "tree": "461453edb5194a7f3e3a0782263fbe7b7a4a091c"
+     },
+     "mu-production-03-candidate": {
+      "commit": "ccc334c7e92e938c7483c923c5df1f40ce3a2079",
+      "objectType": "commit",
+      "tree": "d74ace5dbf316572672ec9801304439e57c6cd22"
+     },
+     "mu-production-03-evidence": {
+      "commit": "8118546fd4a585dbbca85f6d13cc9111626c093a",
+      "objectType": "commit",
+      "tree": "fca363e15651cc5ed13fc761985e1dfa7f116a73"
+     },
+     "mu-scale-01-candidate": {
+      "commit": "7a0f34a80adf3005327990ec73553ff20d399b79",
+      "objectType": "commit",
+      "tree": "7832b68df7c5ded5844aa7a77fc2b06985d504a7"
+     },
+     "mu-scale-01-evidence": {
+      "commit": "79f5c17fddebb80b2e6fd9e0da3d865ceca74a31",
+      "objectType": "commit",
+      "tree": "33df154b6639b8790bc65d15bb37f7cc5a264314"
+     },
+     "mu-workstation-01-candidate": {
+      "commit": "a54d2746bbe95ef2fd57925011241abdda8b5558",
+      "objectType": "commit",
+      "tree": "7319fed610c62cb0f9fa4833a07eae1f262bc729"
+     },
+     "mu-workstation-01-evidence": {
+      "commit": "8433c1435a226f36d1d854cddc5decadca786801",
+      "objectType": "commit",
+      "tree": "a87c36d3cb94558c7d1f6c8ebdbbd651ffec730a"
+     },
+     "mu-workstation-02-candidate": {
+      "commit": "fc2e73dce41e44330921147218601b22980bf262",
+      "objectType": "commit",
+      "tree": "c7c51c44a33c66268230cf70c466168d6b4d6b25"
+     },
+     "mu-workstation-02-evidence": {
+      "commit": "75622c969398a93a69964d61616f68d8cf0ebfd9",
+      "objectType": "commit",
+      "tree": "8a97f53b405ac01406bcf19219aa919ee044d407"
+     },
+     "mu-workstation-03-candidate": {
+      "commit": "2378340a878d94bda94af9d418e694715e9d0bb9",
+      "objectType": "commit",
+      "tree": "08d2d37127a052acb3beef1c700a2d6631e84a68"
+     },
+     "mu-workstation-03-evidence": {
+      "commit": "238a31f818aa74d270c6dcda6138d611012dd1fe",
+      "objectType": "commit",
+      "tree": "3b32df28fbdee4e61d0ffd349ff0714bb53e0bdf"
+     },
+     "mu-workstation-04-candidate": {
+      "commit": "436d745b0584afa8702d3df3e59470f4392a1b64",
+      "objectType": "commit",
+      "tree": "8437986e115b9d5fb1be8f86651d0f47933b8a54"
+     },
+     "mu-workstation-04-evidence": {
+      "commit": "43a8ee67d29a8aedfc5fdc223b419da92ef49a15",
+      "objectType": "commit",
+      "tree": "85d7c0fc635e840bf8d797cbfb39eb42a708a1fb"
+     },
+     "mu-workstation-05-candidate": {
+      "commit": "198be246afc43657e829ed799d02c80360ebe289",
+      "objectType": "commit",
+      "tree": "133a8ae64c4d069afa4313798d7dd89ce2b97c6e"
+     },
+     "mu-workstation-05-evidence": {
+      "commit": "925a2f8ed3afc1cc6bdbc998601c3d7aa41e088c",
+      "objectType": "commit",
+      "tree": "13715b2fbf930c294db4048a43b8309accb081da"
+     },
+     "mu-workstation-06-candidate": {
+      "commit": "5bcf5cc998f3c3c7b134c91526ed346c3c64348f",
+      "objectType": "commit",
+      "tree": "7d8e66f2f6891a29b5cd422054aa0682135c6cf9"
+     },
+     "mu-workstation-06-evidence": {
+      "commit": "49c30eea72d5c095cb237fa9087e468278ebbfd7",
+      "objectType": "commit",
+      "tree": "68fad7ed24353999c75aff0246afa48dcd29bd0d"
+     },
+     "mu-workstation-07-candidate": {
+      "commit": "ab69e437d2874a440d034fff7cae4ead0f5b9436",
+      "objectType": "commit",
+      "tree": "b556f18aec767ff53f34307229d80e917cba2e2f"
+     },
+     "mu-workstation-07-evidence": {
+      "commit": "42ff9c1866626fcf20f51f5e9cc14a9c4b3a714e",
+      "objectType": "commit",
+      "tree": "bdbe717aa3f011061c8e2023b2c7e31dac710208"
+     },
+     "mu-workstation-08-candidate": {
+      "commit": "d0e75e9ec58e55e01d81b340fb5f96b76727a93d",
+      "objectType": "commit",
+      "tree": "bf7228e0b2231c90a2dff85e9636bad4d4d900f0"
+     },
+     "mu-workstation-08-evidence": {
+      "commit": "09da930b77e86836e9e12555401b9b8ffdcbad59",
+      "objectType": "commit",
+      "tree": "2658f417cbfe86197888a2d7e3c72ccad1760b1d"
+     },
+     "mu-workstation-09-candidate": {
+      "commit": "23d92807291b5724597afe491074bdcf22caa7e4",
+      "objectType": "commit",
+      "tree": "b7bec43d8efd51f15e4edd6d5a7bb57a0ae81800"
+     },
+     "mu-workstation-09-evidence": {
+      "commit": "1290df4e16737900d2936285c866a913812e57e8",
+      "objectType": "commit",
+      "tree": "fe344518ad41e4497719dba6a900b9c5b7bcb7ab"
+     },
+     "mu-workstation-10-candidate": {
+      "commit": "3f0c918e7a3a06151618f27b3f0a7166708308c7",
+      "objectType": "commit",
+      "tree": "497ef21db021e6a1b880b4461d6bafe4ef258951"
+     },
+     "mu-workstation-10-evidence": {
+      "commit": "9b951bacc3ce2593834fee6165c340179528fd1c",
+      "objectType": "commit",
+      "tree": "fa14b09a6271f89c407a2e4530ba1ba6eb970e91"
+     },
+     "mu-workstation-11-candidate": {
+      "commit": "21d4ba1e138d0476e8a876ce6844cb4c3c857258",
+      "objectType": "commit",
+      "tree": "445e0f566b4dfb1f291ff6cb1e06abf833c90925"
+     },
+     "mu-workstation-11-evidence": {
+      "commit": "91b08ad4d6c9dea411675210661938907096b7dc",
+      "objectType": "commit",
+      "tree": "bd7b84e57dc7651d60cd88e2a1aca46b3dfa1dc3"
+     }
+    }
+   },
+   "MIND-INDEPENDENT-REVIEW-d54de94.bundle": {
+    "branches": {
+     "heads/forge/mind-rehearsal-02": {
+      "commit": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+      "committerDate": "2026-09-16T21:20:07+00:00",
+      "tree": "d26a3f83b0171b6a97b736bf34c6c20c7105b335"
+     },
+     "heads/forge/mind-universe-01": {
+      "commit": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+      "committerDate": "2026-09-14T15:53:21+00:00",
+      "tree": "0dc93ee1898209c2df5a826876ebe9a23ea0b00f"
+     },
+     "heads/forge/mind-universe-mega-final-01": {
+      "commit": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+      "committerDate": "2026-09-14T20:27:13+00:00",
+      "tree": "02b62403d5e5c48020ed30435ebd78ff4f7d9f25"
+     },
+     "heads/forge/mind-universe-platform-01": {
+      "commit": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+      "committerDate": "2026-09-16T17:01:56+00:00",
+      "tree": "03ba4b9a279510124d3102fe17ac5d24eefce235"
+     },
+     "heads/incident/pre01-unobserved-execution": {
+      "commit": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+      "committerDate": "2026-09-21T17:22:27+00:00",
+      "tree": "3d5e8d5eecfe426aeba6c9a05b2533e56617fb72"
+     },
+     "heads/master": {
+      "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+      "committerDate": "2026-09-06T22:51:57+00:00",
+      "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+     },
+     "heads/mind-final-closure-01": {
+      "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+      "committerDate": "2026-09-22T22:22:41+00:00",
+      "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+     },
+     "heads/mind-master": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "committerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "heads/mind-next-01": {
+      "commit": "afeed0c34ba03eaaaa52ea67de27a3a0a4d48215",
+      "committerDate": "2026-09-20T06:21:39+00:00",
+      "tree": "58318b356dfd338acfb1252aab80cd2659f6e9b2"
+     },
+     "heads/mind-next-02": {
+      "commit": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+      "committerDate": "2026-09-21T12:44:38+00:00",
+      "tree": "e8cfaed4e3adfd5f436f6971eac498c645142960"
+     },
+     "heads/mind-pre-external-01": {
+      "commit": "c5ac9ba9b901e850bffac8789194130333b93e33",
+      "committerDate": "2026-09-21T18:09:41+00:00",
+      "tree": "5fe7616af00049b43b5f65c77fdbed9f1cf8d465"
+     },
+     "heads/mu-draft-01": {
+      "commit": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+      "committerDate": "2026-09-18T19:32:10+00:00",
+      "tree": "0dcd99e01bfdbdfc34dc63445f876c48d25144b3"
+     },
+     "heads/mu-final-01": {
+      "commit": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+      "committerDate": "2026-09-19T01:05:53+00:00",
+      "tree": "7878d9e9228fad9aa1d98384a3eeca06c7fa534c"
+     },
+     "heads/mu-model-01": {
+      "commit": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+      "committerDate": "2026-09-17T19:04:09+00:00",
+      "tree": "f38803e43aac74c52306e5db8bf706e2dae35e72"
+     },
+     "heads/mu-realfilm-01": {
+      "commit": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+      "committerDate": "2026-09-19T02:56:46+00:00",
+      "tree": "feadca45a7669fef8b70ab39f2c0e65936e8c6c0"
+     },
+     "heads/mu-realfilm-02": {
+      "commit": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+      "committerDate": "2026-09-19T10:17:33+00:00",
+      "tree": "25ecd54f58e5ee181f685db78aeb4ada407e9636"
+     },
+     "heads/mu-realfilm-repair-01": {
+      "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+      "committerDate": "2026-09-19T08:23:47+00:00",
+      "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+     },
+     "heads/mu-realfilm-repair-02": {
+      "commit": "80094c291ed3f6ee4acab22650037d6061dd6e06",
+      "committerDate": "2026-09-19T16:06:07+00:00",
+      "tree": "cfcea7d24477d2862a0759c4a1069c489fa24392"
+     },
+     "heads/mu-realfilm-repair-03": {
+      "commit": "9a2768a4ba63542b7fc6e9b355c75c4282c01ea3",
+      "committerDate": "2026-09-19T20:40:57+00:00",
+      "tree": "2d802f5a77b991eb07955e6c05d9ccc983b0f6ec"
+     },
+     "heads/mu-workstation-01": {
+      "commit": "0f3fbbd4c512a81478261056966a5c75a5637803",
+      "committerDate": "2026-09-17T03:09:05+00:00",
+      "tree": "2adaa2415efb3b9edc72a08c57f9dc2020a88ad9"
+     },
+     "incident/pre01-foreign-e866b1b": {
+      "commit": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+      "committerDate": "2026-09-21T17:22:27+00:00",
+      "tree": "3d5e8d5eecfe426aeba6c9a05b2533e56617fb72"
+     },
+     "incident/pre01-live-writer-c5ac9ba": {
+      "commit": "c5ac9ba9b901e850bffac8789194130333b93e33",
+      "committerDate": "2026-09-21T18:09:41+00:00",
+      "tree": "5fe7616af00049b43b5f65c77fdbed9f1cf8d465"
+     },
+     "remotes/origin/HEAD": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "committerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "remotes/origin/forge/mind-rehearsal-02": {
+      "commit": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+      "committerDate": "2026-09-16T21:20:07+00:00",
+      "tree": "d26a3f83b0171b6a97b736bf34c6c20c7105b335"
+     },
+     "remotes/origin/forge/mind-universe-01": {
+      "commit": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+      "committerDate": "2026-09-14T15:53:21+00:00",
+      "tree": "0dc93ee1898209c2df5a826876ebe9a23ea0b00f"
+     },
+     "remotes/origin/forge/mind-universe-mega-final-01": {
+      "commit": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+      "committerDate": "2026-09-14T20:27:13+00:00",
+      "tree": "02b62403d5e5c48020ed30435ebd78ff4f7d9f25"
+     },
+     "remotes/origin/forge/mind-universe-platform-01": {
+      "commit": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+      "committerDate": "2026-09-16T17:01:56+00:00",
+      "tree": "03ba4b9a279510124d3102fe17ac5d24eefce235"
+     },
+     "remotes/origin/master": {
+      "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+      "committerDate": "2026-09-06T22:51:57+00:00",
+      "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+     },
+     "remotes/origin/mind-master": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "committerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "remotes/origin/mu-draft-01": {
+      "commit": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+      "committerDate": "2026-09-18T19:32:10+00:00",
+      "tree": "0dcd99e01bfdbdfc34dc63445f876c48d25144b3"
+     },
+     "remotes/origin/mu-final-01": {
+      "commit": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+      "committerDate": "2026-09-19T01:05:53+00:00",
+      "tree": "7878d9e9228fad9aa1d98384a3eeca06c7fa534c"
+     },
+     "remotes/origin/mu-model-01": {
+      "commit": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+      "committerDate": "2026-09-17T19:04:09+00:00",
+      "tree": "f38803e43aac74c52306e5db8bf706e2dae35e72"
+     },
+     "remotes/origin/mu-realfilm-01": {
+      "commit": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+      "committerDate": "2026-09-19T02:56:46+00:00",
+      "tree": "feadca45a7669fef8b70ab39f2c0e65936e8c6c0"
+     },
+     "remotes/origin/mu-realfilm-02": {
+      "commit": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+      "committerDate": "2026-09-19T10:17:33+00:00",
+      "tree": "25ecd54f58e5ee181f685db78aeb4ada407e9636"
+     },
+     "remotes/origin/mu-realfilm-repair-01": {
+      "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+      "committerDate": "2026-09-19T08:23:47+00:00",
+      "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+     },
+     "remotes/origin/mu-workstation-01": {
+      "commit": "0f3fbbd4c512a81478261056966a5c75a5637803",
+      "committerDate": "2026-09-17T03:09:05+00:00",
+      "tree": "2adaa2415efb3b9edc72a08c57f9dc2020a88ad9"
+     }
+    },
+    "bundleHead": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "refs/heads/forge/mind-rehearsal-02": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+     "refs/heads/forge/mind-universe-01": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+     "refs/heads/forge/mind-universe-mega-final-01": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+     "refs/heads/forge/mind-universe-platform-01": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+     "refs/heads/incident/pre01-unobserved-execution": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+     "refs/heads/master": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+     "refs/heads/mind-final-closure-01": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "refs/heads/mind-master": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+     "refs/heads/mind-next-01": "afeed0c34ba03eaaaa52ea67de27a3a0a4d48215",
+     "refs/heads/mind-next-02": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+     "refs/heads/mind-pre-external-01": "c5ac9ba9b901e850bffac8789194130333b93e33",
+     "refs/heads/mu-draft-01": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+     "refs/heads/mu-final-01": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+     "refs/heads/mu-model-01": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+     "refs/heads/mu-realfilm-01": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+     "refs/heads/mu-realfilm-02": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+     "refs/heads/mu-realfilm-repair-01": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+     "refs/heads/mu-realfilm-repair-02": "80094c291ed3f6ee4acab22650037d6061dd6e06",
+     "refs/heads/mu-realfilm-repair-03": "9a2768a4ba63542b7fc6e9b355c75c4282c01ea3",
+     "refs/heads/mu-workstation-01": "0f3fbbd4c512a81478261056966a5c75a5637803",
+     "refs/incident/pre01-foreign-e866b1b": "e866b1b2d5b50c09e9588d141497ec4fa8d0fd44",
+     "refs/incident/pre01-live-writer-c5ac9ba": "c5ac9ba9b901e850bffac8789194130333b93e33",
+     "refs/remotes/origin/HEAD": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+     "refs/remotes/origin/forge/mind-rehearsal-02": "7c2c6038851dc1b93c4f0ec7917342e227e122be",
+     "refs/remotes/origin/forge/mind-universe-01": "9eb1d47a6934773359a85e4a609a40512f4d18bc",
+     "refs/remotes/origin/forge/mind-universe-mega-final-01": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+     "refs/remotes/origin/forge/mind-universe-platform-01": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+     "refs/remotes/origin/master": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+     "refs/remotes/origin/mind-master": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+     "refs/remotes/origin/mu-draft-01": "72a8eb7b57a9b96f34075243476a3016a4b41da1",
+     "refs/remotes/origin/mu-final-01": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+     "refs/remotes/origin/mu-model-01": "0c24a56eaf0f94d3bb52cd321b72db3611472b4c",
+     "refs/remotes/origin/mu-realfilm-01": "b7967e7a7a25aa12b315510bf3c50a90f424228e",
+     "refs/remotes/origin/mu-realfilm-02": "de3bf6b1344b0d000299f3c019ac966f962a3829",
+     "refs/remotes/origin/mu-realfilm-repair-01": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+     "refs/remotes/origin/mu-workstation-01": "0f3fbbd4c512a81478261056966a5c75a5637803",
+     "refs/tags/captain-mind-capability-02e": "a4c97f485bf3ba5c3c887248108f8d9f8fde49d3",
+     "refs/tags/captain-mind-cognitive-research-04b": "c39b78d070f7d0e36df892919447941737526cf1",
+     "refs/tags/captain-mind-commander-vault-02h": "0df91867ec6c49d7b1c3664423c4706371fd769c",
+     "refs/tags/captain-mind-deep-mind-04a": "4febc945e5abfbe817aca529b207f67990641e89",
+     "refs/tags/captain-mind-discovery-02d": "8cb91332b9ea5dc5ba868493e9d26b6dc8aea4ee",
+     "refs/tags/captain-mind-executive-02b": "6a8207c7befb54d7cc124cd9b0dd99e4439f26df",
+     "refs/tags/captain-mind-executive-integration-02f": "47c3c2644eb93d2e7d9384683bf5af303cd08abb",
+     "refs/tags/captain-mind-operational-runtime-02g": "ffeacf16819bb4575c08fe7eaeb550dbd6d862c0",
+     "refs/tags/captain-mind-real-world-powers-03b": "03e59fbfb2e725f0f74129c290069b668241ab53",
+     "refs/tags/captain-mind-sprint-01": "a889b8111740adde92dcd15f96cf879ba9672180",
+     "refs/tags/captain-mind-strategic-02c": "ad3135110ca0b214524e6d0f7df1d3ffb5283cbf",
+     "refs/tags/captain-mind-universal-adapters-03a": "755150bfe853762fdc57e1f347305b090c9bd630",
+     "refs/tags/captain-mind-vault-surfaces-02fv": "7419b781f03bf31eb59fd8dbae94291572fc0f40",
+     "refs/tags/mind-connection-surface-candidate": "038a6bc12171ef50115841f2dd7be647a852ddb4",
+     "refs/tags/mind-connection-surface-evidence": "50e27182b7209f4fc8f06697917c081fb20d8555",
+     "refs/tags/mind-d54de94-review-candidate": "0e57025d29074275cce428da6e4258575fe2c358",
+     "refs/tags/mind-final-closure-candidate": "332f0962bc76d10d326d64d00d3e3a53e4cd62fd",
+     "refs/tags/mind-final-closure-evidence": "416881c655ef632853ba6eb8819193d3402b549b",
+     "refs/tags/mind-finaldraft-candidate": "70f2e9e25743f817863b4148a49ee36df5f563cf",
+     "refs/tags/mind-finaldraft-evidence": "6b1375e05d5fe857dc2ff9afbbd352c5f61d0d6b",
+     "refs/tags/mind-housekeeping-candidate": "00f65ee93573692014231a749872f0a63966a25d",
+     "refs/tags/mind-housekeeping-evidence": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+     "refs/tags/mind-internal-complete-01-candidate": "ee358c81917d3d08bf5b261ef5ba2ff02ccae728",
+     "refs/tags/mind-internal-complete-01-evidence": "7aa584787e9af1acdb37e8f2e760021e72001c45",
+     "refs/tags/mind-master-handoff": "f3fb57e8aaa319221d022440df6e03d74816a773",
+     "refs/tags/mind-next-02-candidate": "2d109ea8ac660d0de4a50207bd9b93cf0cfe34eb",
+     "refs/tags/mind-realfilm-repair-01-candidate": "c7fb71458c0d4eaeb6c980ca8f3e5df62b7cb721",
+     "refs/tags/mind-rehearsal-02-candidate": "e21bfa1bf8c548ef741dae182a0e583ac334f9ae",
+     "refs/tags/mind-rehearsal-02-evidence": "a2dc5236b9071a3c5ea7953b2a67099307467848",
+     "refs/tags/mind-rehearsal-02b-candidate": "bb9d17a0efccf63f6c79e08537a6ebc4b99fa6cd",
+     "refs/tags/mind-rehearsal-02b-evidence": "b294dc9bfcd055d64e5fb3011f64d95f2b1bb5c8",
+     "refs/tags/mind-rehearsal-02d32-candidate": "57acaaa577e1a8b9b22a249e5495204567f81a18",
+     "refs/tags/mind-rehearsal-02d32-evidence": "9f9f44579f78714de991e684733a5c98e9143979",
+     "refs/tags/mind-rehearsal-02i-candidate": "fd8a5550cc6ba1cd813f4b09df4f6069341733fc",
+     "refs/tags/mind-rehearsal-02i-evidence": "73121f4d7e3b20fb240d18b4934c1b1d3d3f7657",
+     "refs/tags/mind-universe-l1-l2-candidate": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+     "refs/tags/mind-universe-l1-l2-cli-candidate": "83bef430b8c9d73dbadf0d06c3ab86ba3b1bbaad",
+     "refs/tags/mind-universe-l1-l2-delta-candidate": "29bd8da962a46fb5d0bfd381dcd637697f5910bc",
+     "refs/tags/mind-universe-l1-l2-draft-candidate": "affe1e4ca3e051ec9a12543c63cd36788f60b010",
+     "refs/tags/mind-universe-l1-l2-evidence": "eea25510ab98116bf0911a2a1e5238bb5200e2ae",
+     "refs/tags/mind-universe-l1-l2-evr-candidate": "6eb7436228fc89c680b2bb75c36db20177ba3f57",
+     "refs/tags/mind-universe-l1-l2-ing2-candidate": "8de982b616eaa32582eabcf18c6fb26d9b914028",
+     "refs/tags/mind-universe-m0": "efcd8b4d68436deac400d113d88179adc8faeafb",
+     "refs/tags/mind-universe-m0-candidate": "7ceb1162058012ee963b40dc9168f916fbcae645",
+     "refs/tags/mind-universe-platform-01-candidate": "ba52b259d4cd6fbcf5cb4404be5cfabfbb463a75",
+     "refs/tags/mind-universe-platform-01-evidence": "ec58fac2c2fdf1c0f0a0a918e1dfaf4233e10ddc",
+     "refs/tags/mind-universe-platform-01-gatescripts-candidate": "6c735bd5391ea84fb489a13b78506d78ae0814bb",
+     "refs/tags/mind-universe-platform-01-gatescripts-evidence": "fa508f4f860f120693b0ee3ad236d0a23aa29a93",
+     "refs/tags/mind-universe-platform-01-rehearsal-candidate": "c30e69efd2879ffeaed89251f03411be3f4efd8a",
+     "refs/tags/mind-universe-platform-01-rehearsal-evidence": "a887d9956524f104f0aa5bac0fff2594ad879307",
+     "refs/tags/mind-universe-u1-m3-candidate": "1b3a969f81da059f4a76da5e96150f2518db1e2c",
+     "refs/tags/mind-universe-u1-m3-evidence": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+     "refs/tags/mu-adversarial-01-candidate": "d476c229801f995ebadc7e59a6814555f7b08673",
+     "refs/tags/mu-adversarial-01-evidence": "1302b2cc3674dfa8e5e9727db5184d005d52f838",
+     "refs/tags/mu-ask-01-candidate": "2195316c8dd57716124a3e2148e3d80f93579541",
+     "refs/tags/mu-ask-01-evidence": "b17fd9c22f29daeef15fea379b0fcf0d680dddb8",
+     "refs/tags/mu-connect-01-candidate": "91d9a6c7d4c7db70bcf9f9bfd423d97a24f525f5",
+     "refs/tags/mu-connect-01-evidence": "74ae2eaf6914869100e91f13cef0b133ea768d05",
+     "refs/tags/mu-draft-01-candidate": "4612e677f5985b0b0a6726013783537c6f9958f1",
+     "refs/tags/mu-draft-01-evidence": "88c34563b35fe959e0fb11af68efebdefea4e8c8",
+     "refs/tags/mu-draft-02-candidate": "fff119bcdd3bb286aa6889dceb95e8f2beb10f11",
+     "refs/tags/mu-draft-02-evidence": "4f03f8c87298298379eb8dbf0aace4cfdf9904c6",
+     "refs/tags/mu-draft-03-candidate": "3e5c3fe7f853ecbd96663dea6ad08dab33570539",
+     "refs/tags/mu-draft-03-evidence": "f662eb53a3c8f04a0936610eee87fe2b5781a727",
+     "refs/tags/mu-draft-04-candidate": "17031f0930fe7717bbb270777422af1f8551dd84",
+     "refs/tags/mu-draft-04-evidence": "e261475eb51d6e86c595ad8571efcffd1c9c8d85",
+     "refs/tags/mu-harden-02-candidate": "f657189283fcd84efd5ddc74a9e8f55aa7e7d6fa",
+     "refs/tags/mu-harden-02-evidence": "311df5783707056ec4ecb843958df42c67060678",
+     "refs/tags/mu-hardening-01-candidate": "8098c1ec9c8d87392906b475d26ca283bce44153",
+     "refs/tags/mu-hardening-01-evidence": "036bb68f18c69c3b202f6496e812129ba4e37f7d",
+     "refs/tags/mu-mega-final-01-builder-candidate": "0358d5896db382a5b7cd56266de3591f33f79549",
+     "refs/tags/mu-mega-final-01-evidence": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+     "refs/tags/mu-meta-01-candidate": "8703f8a140c6e7f17f76db54208ab384e49bc1ea",
+     "refs/tags/mu-meta-01-evidence": "027ae44ad0446b0955ffe19e2ae571f2b04b2c29",
+     "refs/tags/mu-meta-02-candidate": "e80104aea00ffbe34d4fadd9cfc144b17204b34d",
+     "refs/tags/mu-meta-02-evidence": "c3af7b231d9d54f3e06574ad879dfe7a60c958df",
+     "refs/tags/mu-model-01-candidate": "0c3afbbff4d7f26260516bd5dd50b44580dfc685",
+     "refs/tags/mu-model-01-evidence": "c49b5c435fb4f09f87bf0782bbcbc5d960ac907a",
+     "refs/tags/mu-model-02-candidate": "64fe750582e89b00c0a88c2d1560bbd9dc750f48",
+     "refs/tags/mu-model-02-evidence": "0503370889113d0bb46078a1197735d61adb26bc",
+     "refs/tags/mu-model-03-candidate": "61aa914dd7ceae9f18f8a1ea86f9e5920d9cf176",
+     "refs/tags/mu-model-03-evidence": "0455db7f58d6c9e611aa667de04d7a14c2384eda",
+     "refs/tags/mu-production-01-candidate": "2fbc5ede361eb520539fd73c58331438d7fb9ae6",
+     "refs/tags/mu-production-01-evidence": "e3071938cc90deec452e79252a2ecad1b6b45852",
+     "refs/tags/mu-production-02-candidate": "e93ef26a114b3ae388cd8a3a34bad6bb50149cc5",
+     "refs/tags/mu-production-02-evidence": "98ba80b77da2906ae9269ad91f85c30d8437f28f",
+     "refs/tags/mu-production-03-candidate": "ccc334c7e92e938c7483c923c5df1f40ce3a2079",
+     "refs/tags/mu-production-03-evidence": "8118546fd4a585dbbca85f6d13cc9111626c093a",
+     "refs/tags/mu-scale-01-candidate": "7a0f34a80adf3005327990ec73553ff20d399b79",
+     "refs/tags/mu-scale-01-evidence": "79f5c17fddebb80b2e6fd9e0da3d865ceca74a31",
+     "refs/tags/mu-workstation-01-candidate": "a54d2746bbe95ef2fd57925011241abdda8b5558",
+     "refs/tags/mu-workstation-01-evidence": "8433c1435a226f36d1d854cddc5decadca786801",
+     "refs/tags/mu-workstation-02-candidate": "fc2e73dce41e44330921147218601b22980bf262",
+     "refs/tags/mu-workstation-02-evidence": "75622c969398a93a69964d61616f68d8cf0ebfd9",
+     "refs/tags/mu-workstation-03-candidate": "2378340a878d94bda94af9d418e694715e9d0bb9",
+     "refs/tags/mu-workstation-03-evidence": "238a31f818aa74d270c6dcda6138d611012dd1fe",
+     "refs/tags/mu-workstation-04-candidate": "436d745b0584afa8702d3df3e59470f4392a1b64",
+     "refs/tags/mu-workstation-04-evidence": "43a8ee67d29a8aedfc5fdc223b419da92ef49a15",
+     "refs/tags/mu-workstation-05-candidate": "198be246afc43657e829ed799d02c80360ebe289",
+     "refs/tags/mu-workstation-05-evidence": "925a2f8ed3afc1cc6bdbc998601c3d7aa41e088c",
+     "refs/tags/mu-workstation-06-candidate": "5bcf5cc998f3c3c7b134c91526ed346c3c64348f",
+     "refs/tags/mu-workstation-06-evidence": "49c30eea72d5c095cb237fa9087e468278ebbfd7",
+     "refs/tags/mu-workstation-07-candidate": "ab69e437d2874a440d034fff7cae4ead0f5b9436",
+     "refs/tags/mu-workstation-07-evidence": "42ff9c1866626fcf20f51f5e9cc14a9c4b3a714e",
+     "refs/tags/mu-workstation-08-candidate": "d0e75e9ec58e55e01d81b340fb5f96b76727a93d",
+     "refs/tags/mu-workstation-08-evidence": "09da930b77e86836e9e12555401b9b8ffdcbad59",
+     "refs/tags/mu-workstation-09-candidate": "23d92807291b5724597afe491074bdcf22caa7e4",
+     "refs/tags/mu-workstation-09-evidence": "1290df4e16737900d2936285c866a913812e57e8",
+     "refs/tags/mu-workstation-10-candidate": "3f0c918e7a3a06151618f27b3f0a7166708308c7",
+     "refs/tags/mu-workstation-10-evidence": "9b951bacc3ce2593834fee6165c340179528fd1c",
+     "refs/tags/mu-workstation-11-candidate": "21d4ba1e138d0476e8a876ce6844cb4c3c857258",
+     "refs/tags/mu-workstation-11-evidence": "91b08ad4d6c9dea411675210661938907096b7dc"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 148,
+    "sha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+    "size": 2587665,
+    "tags": {
+     "captain-mind-capability-02e": {
+      "commit": "1ce246d19c350f6bde5c908857288da505afeb42",
+      "objectType": "tag",
+      "subject": "CM-02E FROZEN: Capability Evolution Engine. 401/401 x3, digest 7c1a5fe30abb4eaca96321690e2d7040026fe589cfffce950da846259e4dca83, 131/131 mutants, D1-D27 cumulative 0 open, ten-year lab SYNTHETIC, nort",
+      "tagObject": "a4c97f485bf3ba5c3c887248108f8d9f8fde49d3",
+      "taggerDate": "2026-09-06T04:32:16+00:00",
+      "tree": "6e627e38d7aa25b3bb6d4827796d65c89650e128"
+     },
+     "captain-mind-cognitive-research-04b": {
+      "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+      "objectType": "tag",
+      "subject": "CM-04B FROZEN: Cognitive Research Lab. 707/707 x3, digest 9027d02fd3a6307fb05bfd59a252b74f5869c5e9d5a4e0e7f17a859557682d56, 288/288 mutants, D1-D45 0 open. SELF-IMPROVEMENT!=SELF-AUTHORIZATION; gaming",
+      "tagObject": "c39b78d070f7d0e36df892919447941737526cf1",
+      "taggerDate": "2026-09-06T22:52:21+00:00",
+      "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+     },
+     "captain-mind-commander-vault-02h": {
+      "commit": "db288d6cc5019568e61187681dd6fac5a0d02276",
+      "objectType": "tag",
+      "subject": "CM-02H FROZEN: The Commander Vault. 550/550 x3, digest c46516817e677aa7a5bd8cff3444bb2c787dfb0990379afbb28553f27a8ab472, 224/224 mutants, D1-D36 0 open. \u00a7000-\u00a7069 founder / \u00a7070-\u00a7175 Captain-authored,",
+      "tagObject": "0df91867ec6c49d7b1c3664423c4706371fd769c",
+      "taggerDate": "2026-09-06T14:50:39+00:00",
+      "tree": "ec588e9585884c0ee879ddabe13834ad05213025"
+     },
+     "captain-mind-deep-mind-04a": {
+      "commit": "dda8b7946d537dc1aacc9380b681c95d1916b0d3",
+      "objectType": "tag",
+      "subject": "CM-04A FROZEN: Captain Deep Mind & Cognitive Citadel. 674/674 x3, digest 433ce575842a80ef9209fef069ecc716d44d7c02bda0a43ca942c26ac3b48195, 278/278 mutants, D1-D44 0 open. Cognitive architecture PROVEN",
+      "tagObject": "4febc945e5abfbe817aca529b207f67990641e89",
+      "taggerDate": "2026-09-06T20:39:05+00:00",
+      "tree": "f31613bad5e26fc554b75c75e06b62c077ffb5d4"
+     },
+     "captain-mind-discovery-02d": {
+      "commit": "b356005289b786bfed2589d864f93cfd621707ae",
+      "objectType": "tag",
+      "subject": "CM-02D accepted: Captain Discovery Engine. SOURCE d35fccd, CHECKPOINT b356005. Battery 341/341 x3 exact-candidate; mutation 98/98 (sliced runs, all verdicts recorded); defects D20-D22 fixed, cumulativ",
+      "tagObject": "8cb91332b9ea5dc5ba868493e9d26b6dc8aea4ee",
+      "taggerDate": "2026-09-06T03:56:30+00:00",
+      "tree": "1767d89c511ffb8c8dfd5695373d80a6b6259ae0"
+     },
+     "captain-mind-executive-02b": {
+      "commit": "faa45cf050d01f85fea988981baace3c032e364b",
+      "objectType": "tag",
+      "subject": "CM-02B accepted: Captain Executive Operating Intelligence. SOURCE 1148adb, CHECKPOINT faa45cf. Battery 256/256 x3 exact-candidate; mutation 63/63; defects D1-D16 fixed, 0 open. Sprint-01 tag 6ecc4c0 u",
+      "tagObject": "6a8207c7befb54d7cc124cd9b0dd99e4439f26df",
+      "taggerDate": "2026-09-06T01:34:52+00:00",
+      "tree": "7a85dd116d38dbeeda5b7539a77546e01a3923d9"
+     },
+     "captain-mind-executive-integration-02f": {
+      "commit": "e002d8fd48edd7b9d4393536483f554be2d7472f",
+      "objectType": "tag",
+      "subject": "CM-02F FROZEN: Executive Integration & Founder Command Surface. 448/448 x3, digest f49c09e9420c03979950663ec77da12da471dfb1ba6ca03a9814852e70cf1d43, 166/166 mutants, D1-D32 cumulative 0 open, five-yea",
+      "tagObject": "47c3c2644eb93d2e7d9384683bf5af303cd08abb",
+      "taggerDate": "2026-09-06T05:55:56+00:00",
+      "tree": "a2a387625eb6928c1057dd648e0c7b06a0a211d8"
+     },
+     "captain-mind-operational-runtime-02g": {
+      "commit": "5e171f188d63587a7de2cccacc9035fffb2db266",
+      "objectType": "tag",
+      "subject": "CM-02G FROZEN: Captain Operational Runtime. 516/516 x3, digest b4acdd4053e38f72562d4237a5c969ab2e24000a3ca150f9cc79a97e3bd63be6, 208/208 mutants, D1-D35 0 open. \u00a7133+ founder-authorized reconstruction",
+      "tagObject": "ffeacf16819bb4575c08fe7eaeb550dbd6d862c0",
+      "taggerDate": "2026-09-06T13:52:33+00:00",
+      "tree": "1304d87a5d0448a5baf37a1c76996c5315164e46"
+     },
+     "captain-mind-real-world-powers-03b": {
+      "commit": "5df5527255a11cf49afd350d953d98f551769b32",
+      "objectType": "tag",
+      "subject": "CM-03B FROZEN: Real-World Powers I. 625/625 x3, digest 243be55feb9597eb0ee1b2ca0eb744db931294e5f21d88c7b77c73acac17747d, 262/262 mutants, D1-D40 0 open. Real providers NOT CONNECTED (egress disabled);",
+      "tagObject": "03e59fbfb2e725f0f74129c290069b668241ab53",
+      "taggerDate": "2026-09-06T18:02:32+00:00",
+      "tree": "7fca022cdee05f2e4239d685088f3c0e9b1857a1"
+     },
+     "captain-mind-sprint-01": {
+      "commit": "6ecc4c0be78a4c229d5701c82a91d2234030b817",
+      "objectType": "tag",
+      "subject": "Captain Mind Sprint 01 \u2014 Mind Kernel + Memory Core + Creator Intelligence + Executive Brain + Model Brain + Skill Engine + Self-Evaluation, full-sprint Teflon. 214/214 x3 exact-candidate. 45/45 mutant",
+      "tagObject": "a889b8111740adde92dcd15f96cf879ba9672180",
+      "taggerDate": "2026-09-05T23:56:38+00:00",
+      "tree": "54fe4768c95860793d825c9c0cc398adf717e0fc"
+     },
+     "captain-mind-strategic-02c": {
+      "commit": "6334913c304aed4ccdce840272083314712ed907",
+      "objectType": "tag",
+      "subject": "CM-02C accepted: Strategic Research & Executive Loop. SOURCE 97b7804, CHECKPOINT 6334913. Battery 300/300 x3 exact-candidate; mutation 80/80; defects D1-D19 fixed, 0 open. Prior tags untouched.",
+      "tagObject": "ad3135110ca0b214524e6d0f7df1d3ffb5283cbf",
+      "taggerDate": "2026-09-06T02:30:36+00:00",
+      "tree": "b7b5172d8b51d0692ddc3334bfef7ed7ef729c44"
+     },
+     "captain-mind-universal-adapters-03a": {
+      "commit": "842422c41e14363b1fe4536ed849e5e1b4b21f92",
+      "objectType": "tag",
+      "subject": "CM-03A FROZEN: Universal Adapter Governance (CUAS). 591/591 x3, digest deaf9240cbe741059dc7e47ba506a18056471f4d983adac7fe97eeafd1aa2496, 244/244 mutants, D1-D38 0 open. \u00a7000-\u00a7066 founder / \u00a7067-\u00a7140 C",
+      "tagObject": "755150bfe853762fdc57e1f347305b090c9bd630",
+      "taggerDate": "2026-09-06T16:43:56+00:00",
+      "tree": "7b778b3bd999e6edd1af11505e3e4279cc255f14"
+     },
+     "captain-mind-vault-surfaces-02fv": {
+      "commit": "c04619498d300e177a5797944218bbdf7d7e0a61",
+      "objectType": "tag",
+      "subject": "CM-02FV FROZEN: Vault read surfaces. 463/463 x3, digest 5222d6889ff43a55ea6fda118ecc779798e96fa9533820c8984fa12c1ba5f46d, 176/176 mutants, D1-D32 0 open. CM-02G held awaiting retransmission.",
+      "tagObject": "7419b781f03bf31eb59fd8dbae94291572fc0f40",
+      "taggerDate": "2026-09-06T12:05:05+00:00",
+      "tree": "53549665a1bd16e9db9fa366dbca6938aac1a699"
+     },
+     "mind-connection-surface-candidate": {
+      "commit": "038a6bc12171ef50115841f2dd7be647a852ddb4",
+      "objectType": "commit",
+      "tree": "b0e70c51f43fa50f7a633501272ec94cf66e5a55"
+     },
+     "mind-connection-surface-evidence": {
+      "commit": "50e27182b7209f4fc8f06697917c081fb20d8555",
+      "objectType": "commit",
+      "tree": "4f0c93d15180bffc914dbe1d052a21d7244e5f99"
+     },
+     "mind-d54de94-review-candidate": {
+      "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+      "objectType": "tag",
+      "subject": "MIND \u2014 FROZEN REVIEW CANDIDATE",
+      "tagObject": "0e57025d29074275cce428da6e4258575fe2c358",
+      "taggerDate": "2026-09-22T22:38:28+00:00",
+      "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+     },
+     "mind-final-closure-candidate": {
+      "commit": "332f0962bc76d10d326d64d00d3e3a53e4cd62fd",
+      "objectType": "commit",
+      "tree": "58a5adadefabb296062bc9178f3ef81cf7f20489"
+     },
+     "mind-final-closure-evidence": {
+      "commit": "416881c655ef632853ba6eb8819193d3402b549b",
+      "objectType": "commit",
+      "tree": "f6ff19297a2492fbd0d97752e55827e103ed64c7"
+     },
+     "mind-finaldraft-candidate": {
+      "commit": "70f2e9e25743f817863b4148a49ee36df5f563cf",
+      "objectType": "commit",
+      "tree": "da917b47a6760dbc1da97b39cc9c4844de2fe5e4"
+     },
+     "mind-finaldraft-evidence": {
+      "commit": "6b1375e05d5fe857dc2ff9afbbd352c5f61d0d6b",
+      "objectType": "commit",
+      "tree": "0fef4746c526af40a82df0daace15a2173c63b96"
+     },
+     "mind-housekeeping-candidate": {
+      "commit": "00f65ee93573692014231a749872f0a63966a25d",
+      "objectType": "commit",
+      "tree": "36168aec7d61592d21cbecb2d0f3e638f0d07dc8"
+     },
+     "mind-housekeeping-evidence": {
+      "commit": "62938f9b02b4902013a6921d2b1709ea0cb21b6b",
+      "objectType": "commit",
+      "tree": "03ba4b9a279510124d3102fe17ac5d24eefce235"
+     },
+     "mind-internal-complete-01-candidate": {
+      "commit": "2c1acbc0fab6ceec4c081864147f6441fd7ae40f",
+      "objectType": "tag",
+      "subject": "MIND internal completion candidate \u2014 MU-FINAL-01.",
+      "tagObject": "ee358c81917d3d08bf5b261ef5ba2ff02ccae728",
+      "taggerDate": "2026-09-19T01:05:40+00:00",
+      "tree": "d8a027b026719da11d04c108d63a1157a69bc845"
+     },
+     "mind-internal-complete-01-evidence": {
+      "commit": "b70835181282aa7f415b2335aae3f84b1c5292f5",
+      "objectType": "tag",
+      "subject": "Evidence commit for candidate 2c1acbc (MU-FINAL-01)",
+      "tagObject": "7aa584787e9af1acdb37e8f2e760021e72001c45",
+      "taggerDate": "2026-09-19T01:05:53+00:00",
+      "tree": "7878d9e9228fad9aa1d98384a3eeca06c7fa534c"
+     },
+     "mind-master-handoff": {
+      "commit": "f46f71aa0697e30eb954bcdb6e084c33979286f1",
+      "objectType": "tag",
+      "subject": "MIND master handoff \u2014 canonical bundle point for transfer to the Vault / Captain Commander room",
+      "tagObject": "f3fb57e8aaa319221d022440df6e03d74816a773",
+      "taggerDate": "2026-09-21T20:15:26+00:00",
+      "tree": "559816335bc43bd7e69bd830912e5555e5bc82b3"
+     },
+     "mind-next-02-candidate": {
+      "commit": "1f20f82d9a10174e9eebf3c3c3038e964f062ce6",
+      "objectType": "tag",
+      "subject": "MIND-NEXT-02 candidate \u2014 frozen under its directive's \u00a7024.",
+      "tagObject": "2d109ea8ac660d0de4a50207bd9b93cf0cfe34eb",
+      "taggerDate": "2026-09-21T12:47:36+00:00",
+      "tree": "e8cfaed4e3adfd5f436f6971eac498c645142960"
+     },
+     "mind-realfilm-repair-01-candidate": {
+      "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+      "objectType": "tag",
+      "subject": "MIND repair candidate \u2014 MU-REALFILM-REPAIR-01.",
+      "tagObject": "c7fb71458c0d4eaeb6c980ca8f3e5df62b7cb721",
+      "taggerDate": "2026-09-21T20:14:38+00:00",
+      "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+     },
+     "mind-rehearsal-02-candidate": {
+      "commit": "e21bfa1bf8c548ef741dae182a0e583ac334f9ae",
+      "objectType": "commit",
+      "tree": "c5a8a2578ceda6e298b89110423496d4deab308e"
+     },
+     "mind-rehearsal-02-evidence": {
+      "commit": "a2dc5236b9071a3c5ea7953b2a67099307467848",
+      "objectType": "commit",
+      "tree": "056f32ba40e963ce3239eb9e7f6fbf4f31196e75"
+     },
+     "mind-rehearsal-02b-candidate": {
+      "commit": "bb9d17a0efccf63f6c79e08537a6ebc4b99fa6cd",
+      "objectType": "commit",
+      "tree": "f6449233a80c2976ef3bd72ecd3066ee82412667"
+     },
+     "mind-rehearsal-02b-evidence": {
+      "commit": "b294dc9bfcd055d64e5fb3011f64d95f2b1bb5c8",
+      "objectType": "commit",
+      "tree": "a3b3b39b7e33bf3c35735f54b0df668dbb330ba1"
+     },
+     "mind-rehearsal-02d32-candidate": {
+      "commit": "57acaaa577e1a8b9b22a249e5495204567f81a18",
+      "objectType": "commit",
+      "tree": "961b9dd4546f06c717eed398c2c3fb19b007cf8a"
+     },
+     "mind-rehearsal-02d32-evidence": {
+      "commit": "9f9f44579f78714de991e684733a5c98e9143979",
+      "objectType": "commit",
+      "tree": "c20ffbe8b8cafb1751796bc1d64afeb33db449c0"
+     },
+     "mind-rehearsal-02i-candidate": {
+      "commit": "fd8a5550cc6ba1cd813f4b09df4f6069341733fc",
+      "objectType": "commit",
+      "tree": "c55448e6aca8b9fdd436f3b46f77a7edc07f733a"
+     },
+     "mind-rehearsal-02i-evidence": {
+      "commit": "73121f4d7e3b20fb240d18b4934c1b1d3d3f7657",
+      "objectType": "commit",
+      "tree": "f84a3fd0b10dbd13255053cfe05eb7fbd5fd294a"
+     },
+     "mind-universe-l1-l2-candidate": {
+      "commit": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+      "objectType": "commit",
+      "tree": "191cc349e221b0062188f41707ef696259f9149b"
+     },
+     "mind-universe-l1-l2-cli-candidate": {
+      "commit": "83bef430b8c9d73dbadf0d06c3ab86ba3b1bbaad",
+      "objectType": "commit",
+      "tree": "4f0f4fb5f9cc8f8415b1a0099972b3e9add6cdf2"
+     },
+     "mind-universe-l1-l2-delta-candidate": {
+      "commit": "29bd8da962a46fb5d0bfd381dcd637697f5910bc",
+      "objectType": "commit",
+      "tree": "c153ff49339523f7a352329d21d27fb3498052aa"
+     },
+     "mind-universe-l1-l2-draft-candidate": {
+      "commit": "affe1e4ca3e051ec9a12543c63cd36788f60b010",
+      "objectType": "commit",
+      "tree": "3aa439d9e72ca040322ac2f8b5eed7d0a572dd8f"
+     },
+     "mind-universe-l1-l2-evidence": {
+      "commit": "eea25510ab98116bf0911a2a1e5238bb5200e2ae",
+      "objectType": "commit",
+      "tree": "867d91f67d44834b099d4307680456c62bc7219f"
+     },
+     "mind-universe-l1-l2-evr-candidate": {
+      "commit": "6eb7436228fc89c680b2bb75c36db20177ba3f57",
+      "objectType": "commit",
+      "tree": "171f16153c795fc88f27cb34e94960fe5daddf05"
+     },
+     "mind-universe-l1-l2-ing2-candidate": {
+      "commit": "8de982b616eaa32582eabcf18c6fb26d9b914028",
+      "objectType": "commit",
+      "tree": "4bc8bf37c2287abcc96e2e3c9ea119538c517f63"
+     },
+     "mind-universe-m0": {
+      "commit": "efcd8b4d68436deac400d113d88179adc8faeafb",
+      "objectType": "commit",
+      "tree": "72acea3f48eb7f261bb0eafa16b0af7ad6c40782"
+     },
+     "mind-universe-m0-candidate": {
+      "commit": "7ceb1162058012ee963b40dc9168f916fbcae645",
+      "objectType": "commit",
+      "tree": "9166693454732fa7ce935ed9550fd7d28add52e1"
+     },
+     "mind-universe-platform-01-candidate": {
+      "commit": "ba52b259d4cd6fbcf5cb4404be5cfabfbb463a75",
+      "objectType": "commit",
+      "tree": "ce81326509387d98076949fafc78999e48ee1c40"
+     },
+     "mind-universe-platform-01-evidence": {
+      "commit": "ec58fac2c2fdf1c0f0a0a918e1dfaf4233e10ddc",
+      "objectType": "commit",
+      "tree": "a7d0781a35eaa549951651d93fdfc5ad4ce47e48"
+     },
+     "mind-universe-platform-01-gatescripts-candidate": {
+      "commit": "6c735bd5391ea84fb489a13b78506d78ae0814bb",
+      "objectType": "commit",
+      "tree": "873958001f65a7f5bbfb83558ce1ad4dd9da115f"
+     },
+     "mind-universe-platform-01-gatescripts-evidence": {
+      "commit": "fa508f4f860f120693b0ee3ad236d0a23aa29a93",
+      "objectType": "commit",
+      "tree": "7eb3612fa4bb3dd99ce5eafba4dd8a16f125266f"
+     },
+     "mind-universe-platform-01-rehearsal-candidate": {
+      "commit": "c30e69efd2879ffeaed89251f03411be3f4efd8a",
+      "objectType": "commit",
+      "tree": "6e0a065bbf0651a8658e2fba4c2dfb55b8da9960"
+     },
+     "mind-universe-platform-01-rehearsal-evidence": {
+      "commit": "a887d9956524f104f0aa5bac0fff2594ad879307",
+      "objectType": "commit",
+      "tree": "68d2d9531976ffae6084217f1c6508e9a598e538"
+     },
+     "mind-universe-u1-m3-candidate": {
+      "commit": "1b3a969f81da059f4a76da5e96150f2518db1e2c",
+      "objectType": "commit",
+      "tree": "550b43fd6ffae501f4de5c8fdcc9f32951ddfb9a"
+     },
+     "mind-universe-u1-m3-evidence": {
+      "commit": "4b9fe8f9119374735927c6d5f3abc995ee43b2a4",
+      "objectType": "commit",
+      "tree": "191cc349e221b0062188f41707ef696259f9149b"
+     },
+     "mu-adversarial-01-candidate": {
+      "commit": "d476c229801f995ebadc7e59a6814555f7b08673",
+      "objectType": "commit",
+      "tree": "f185690bcf44b0ebf4ec470d47f3605fc358da0e"
+     },
+     "mu-adversarial-01-evidence": {
+      "commit": "1302b2cc3674dfa8e5e9727db5184d005d52f838",
+      "objectType": "commit",
+      "tree": "f888dffc9cff55d3b96dd22eb6810efcc3f25236"
+     },
+     "mu-ask-01-candidate": {
+      "commit": "2195316c8dd57716124a3e2148e3d80f93579541",
+      "objectType": "commit",
+      "tree": "c3a17148b92e976dfb46812b0479837d926bd50f"
+     },
+     "mu-ask-01-evidence": {
+      "commit": "b17fd9c22f29daeef15fea379b0fcf0d680dddb8",
+      "objectType": "commit",
+      "tree": "75d62990c3bee3c386949d946a739a740287e317"
+     },
+     "mu-connect-01-candidate": {
+      "commit": "91d9a6c7d4c7db70bcf9f9bfd423d97a24f525f5",
+      "objectType": "commit",
+      "tree": "74d7ed929bb9bb1b658afa4794e8709c70da34df"
+     },
+     "mu-connect-01-evidence": {
+      "commit": "74ae2eaf6914869100e91f13cef0b133ea768d05",
+      "objectType": "commit",
+      "tree": "9a37d6d666b08a3ad446827660621a8dcc228c77"
+     },
+     "mu-draft-01-candidate": {
+      "commit": "4612e677f5985b0b0a6726013783537c6f9958f1",
+      "objectType": "commit",
+      "tree": "ff59cef0de5607ce7904a95bb077f9896d35d3de"
+     },
+     "mu-draft-01-evidence": {
+      "commit": "88c34563b35fe959e0fb11af68efebdefea4e8c8",
+      "objectType": "commit",
+      "tree": "6bacf77561a0ced0689aade5c915db8a967e9eab"
+     },
+     "mu-draft-02-candidate": {
+      "commit": "fff119bcdd3bb286aa6889dceb95e8f2beb10f11",
+      "objectType": "commit",
+      "tree": "7917b0929ffea75b2e7b608261f3852d4a32b87c"
+     },
+     "mu-draft-02-evidence": {
+      "commit": "4f03f8c87298298379eb8dbf0aace4cfdf9904c6",
+      "objectType": "commit",
+      "tree": "b612ceb31d9e62b6eacf94ba4157adde5f540a3f"
+     },
+     "mu-draft-03-candidate": {
+      "commit": "3e5c3fe7f853ecbd96663dea6ad08dab33570539",
+      "objectType": "commit",
+      "tree": "65981e7382c4c9dbcfb27261ec7799a7c39c329d"
+     },
+     "mu-draft-03-evidence": {
+      "commit": "f662eb53a3c8f04a0936610eee87fe2b5781a727",
+      "objectType": "commit",
+      "tree": "b885d7b98d4d01a28eeb9266b7f4544bc7bb3990"
+     },
+     "mu-draft-04-candidate": {
+      "commit": "17031f0930fe7717bbb270777422af1f8551dd84",
+      "objectType": "commit",
+      "tree": "fc82f999399b82d26831710f0edea68d2421782e"
+     },
+     "mu-draft-04-evidence": {
+      "commit": "e261475eb51d6e86c595ad8571efcffd1c9c8d85",
+      "objectType": "commit",
+      "tree": "eccc2f375061615aefd1922972cb8cd1849ade91"
+     },
+     "mu-harden-02-candidate": {
+      "commit": "f657189283fcd84efd5ddc74a9e8f55aa7e7d6fa",
+      "objectType": "commit",
+      "tree": "fb62c6740795c1c12427e61b49c7d3506f2882ac"
+     },
+     "mu-harden-02-evidence": {
+      "commit": "311df5783707056ec4ecb843958df42c67060678",
+      "objectType": "commit",
+      "tree": "b065f8b66ac8b9f6887c1446171dfd885229dbfd"
+     },
+     "mu-hardening-01-candidate": {
+      "commit": "8098c1ec9c8d87392906b475d26ca283bce44153",
+      "objectType": "commit",
+      "tree": "6e2a20aeb1507d362fd4ba98dc7f7d78dfd1cf97"
+     },
+     "mu-hardening-01-evidence": {
+      "commit": "036bb68f18c69c3b202f6496e812129ba4e37f7d",
+      "objectType": "commit",
+      "tree": "79e8c89893e54631eeb1e5e0fb03043bd336c2a1"
+     },
+     "mu-mega-final-01-builder-candidate": {
+      "commit": "0358d5896db382a5b7cd56266de3591f33f79549",
+      "objectType": "commit",
+      "tree": "194fa15d499185669a2ddfa00bcba64c2386c702"
+     },
+     "mu-mega-final-01-evidence": {
+      "commit": "0a4f30281de47d99649cc1b5b9ae44f4055dcd75",
+      "objectType": "commit",
+      "tree": "02b62403d5e5c48020ed30435ebd78ff4f7d9f25"
+     },
+     "mu-meta-01-candidate": {
+      "commit": "8703f8a140c6e7f17f76db54208ab384e49bc1ea",
+      "objectType": "commit",
+      "tree": "3fbbecfa490c39fe6dd652915d509554c57d92b7"
+     },
+     "mu-meta-01-evidence": {
+      "commit": "027ae44ad0446b0955ffe19e2ae571f2b04b2c29",
+      "objectType": "commit",
+      "tree": "1f3dd17a57f22321a967bccee97bdb2f278b5dbb"
+     },
+     "mu-meta-02-candidate": {
+      "commit": "e80104aea00ffbe34d4fadd9cfc144b17204b34d",
+      "objectType": "commit",
+      "tree": "0a594eaef544c69b6f6607b555a3bd1c34af7e7e"
+     },
+     "mu-meta-02-evidence": {
+      "commit": "c3af7b231d9d54f3e06574ad879dfe7a60c958df",
+      "objectType": "commit",
+      "tree": "0c2645e242dcbc9cc38ec097f7e4b740206a6717"
+     },
+     "mu-model-01-candidate": {
+      "commit": "0c3afbbff4d7f26260516bd5dd50b44580dfc685",
+      "objectType": "commit",
+      "tree": "78270f3428c11d129c6afe1d91f72073a55a33e2"
+     },
+     "mu-model-01-evidence": {
+      "commit": "c49b5c435fb4f09f87bf0782bbcbc5d960ac907a",
+      "objectType": "commit",
+      "tree": "51976355a7cc5aa3b88d03a8a4669157d7fab9ea"
+     },
+     "mu-model-02-candidate": {
+      "commit": "64fe750582e89b00c0a88c2d1560bbd9dc750f48",
+      "objectType": "commit",
+      "tree": "6a3e37803bfd862788fd8acb3c1d2af8861c0d83"
+     },
+     "mu-model-02-evidence": {
+      "commit": "0503370889113d0bb46078a1197735d61adb26bc",
+      "objectType": "commit",
+      "tree": "fc8cda9c233ce3243b3419d509c5d00688e8886a"
+     },
+     "mu-model-03-candidate": {
+      "commit": "61aa914dd7ceae9f18f8a1ea86f9e5920d9cf176",
+      "objectType": "commit",
+      "tree": "2641801e5ca400e8a76167f9903240d60f60d73a"
+     },
+     "mu-model-03-evidence": {
+      "commit": "0455db7f58d6c9e611aa667de04d7a14c2384eda",
+      "objectType": "commit",
+      "tree": "8f122d48a9dbf4c911b69c21330524a2392ead80"
+     },
+     "mu-production-01-candidate": {
+      "commit": "2fbc5ede361eb520539fd73c58331438d7fb9ae6",
+      "objectType": "commit",
+      "tree": "3c2b06830622700663f2ce5ab3c634340a4dfc04"
+     },
+     "mu-production-01-evidence": {
+      "commit": "e3071938cc90deec452e79252a2ecad1b6b45852",
+      "objectType": "commit",
+      "tree": "4c5b293ea5d2231a675c1541b36fcfaf194c370b"
+     },
+     "mu-production-02-candidate": {
+      "commit": "e93ef26a114b3ae388cd8a3a34bad6bb50149cc5",
+      "objectType": "commit",
+      "tree": "4af3c36c208d410686c56d502fc2f562b1d89284"
+     },
+     "mu-production-02-evidence": {
+      "commit": "98ba80b77da2906ae9269ad91f85c30d8437f28f",
+      "objectType": "commit",
+      "tree": "461453edb5194a7f3e3a0782263fbe7b7a4a091c"
+     },
+     "mu-production-03-candidate": {
+      "commit": "ccc334c7e92e938c7483c923c5df1f40ce3a2079",
+      "objectType": "commit",
+      "tree": "d74ace5dbf316572672ec9801304439e57c6cd22"
+     },
+     "mu-production-03-evidence": {
+      "commit": "8118546fd4a585dbbca85f6d13cc9111626c093a",
+      "objectType": "commit",
+      "tree": "fca363e15651cc5ed13fc761985e1dfa7f116a73"
+     },
+     "mu-scale-01-candidate": {
+      "commit": "7a0f34a80adf3005327990ec73553ff20d399b79",
+      "objectType": "commit",
+      "tree": "7832b68df7c5ded5844aa7a77fc2b06985d504a7"
+     },
+     "mu-scale-01-evidence": {
+      "commit": "79f5c17fddebb80b2e6fd9e0da3d865ceca74a31",
+      "objectType": "commit",
+      "tree": "33df154b6639b8790bc65d15bb37f7cc5a264314"
+     },
+     "mu-workstation-01-candidate": {
+      "commit": "a54d2746bbe95ef2fd57925011241abdda8b5558",
+      "objectType": "commit",
+      "tree": "7319fed610c62cb0f9fa4833a07eae1f262bc729"
+     },
+     "mu-workstation-01-evidence": {
+      "commit": "8433c1435a226f36d1d854cddc5decadca786801",
+      "objectType": "commit",
+      "tree": "a87c36d3cb94558c7d1f6c8ebdbbd651ffec730a"
+     },
+     "mu-workstation-02-candidate": {
+      "commit": "fc2e73dce41e44330921147218601b22980bf262",
+      "objectType": "commit",
+      "tree": "c7c51c44a33c66268230cf70c466168d6b4d6b25"
+     },
+     "mu-workstation-02-evidence": {
+      "commit": "75622c969398a93a69964d61616f68d8cf0ebfd9",
+      "objectType": "commit",
+      "tree": "8a97f53b405ac01406bcf19219aa919ee044d407"
+     },
+     "mu-workstation-03-candidate": {
+      "commit": "2378340a878d94bda94af9d418e694715e9d0bb9",
+      "objectType": "commit",
+      "tree": "08d2d37127a052acb3beef1c700a2d6631e84a68"
+     },
+     "mu-workstation-03-evidence": {
+      "commit": "238a31f818aa74d270c6dcda6138d611012dd1fe",
+      "objectType": "commit",
+      "tree": "3b32df28fbdee4e61d0ffd349ff0714bb53e0bdf"
+     },
+     "mu-workstation-04-candidate": {
+      "commit": "436d745b0584afa8702d3df3e59470f4392a1b64",
+      "objectType": "commit",
+      "tree": "8437986e115b9d5fb1be8f86651d0f47933b8a54"
+     },
+     "mu-workstation-04-evidence": {
+      "commit": "43a8ee67d29a8aedfc5fdc223b419da92ef49a15",
+      "objectType": "commit",
+      "tree": "85d7c0fc635e840bf8d797cbfb39eb42a708a1fb"
+     },
+     "mu-workstation-05-candidate": {
+      "commit": "198be246afc43657e829ed799d02c80360ebe289",
+      "objectType": "commit",
+      "tree": "133a8ae64c4d069afa4313798d7dd89ce2b97c6e"
+     },
+     "mu-workstation-05-evidence": {
+      "commit": "925a2f8ed3afc1cc6bdbc998601c3d7aa41e088c",
+      "objectType": "commit",
+      "tree": "13715b2fbf930c294db4048a43b8309accb081da"
+     },
+     "mu-workstation-06-candidate": {
+      "commit": "5bcf5cc998f3c3c7b134c91526ed346c3c64348f",
+      "objectType": "commit",
+      "tree": "7d8e66f2f6891a29b5cd422054aa0682135c6cf9"
+     },
+     "mu-workstation-06-evidence": {
+      "commit": "49c30eea72d5c095cb237fa9087e468278ebbfd7",
+      "objectType": "commit",
+      "tree": "68fad7ed24353999c75aff0246afa48dcd29bd0d"
+     },
+     "mu-workstation-07-candidate": {
+      "commit": "ab69e437d2874a440d034fff7cae4ead0f5b9436",
+      "objectType": "commit",
+      "tree": "b556f18aec767ff53f34307229d80e917cba2e2f"
+     },
+     "mu-workstation-07-evidence": {
+      "commit": "42ff9c1866626fcf20f51f5e9cc14a9c4b3a714e",
+      "objectType": "commit",
+      "tree": "bdbe717aa3f011061c8e2023b2c7e31dac710208"
+     },
+     "mu-workstation-08-candidate": {
+      "commit": "d0e75e9ec58e55e01d81b340fb5f96b76727a93d",
+      "objectType": "commit",
+      "tree": "bf7228e0b2231c90a2dff85e9636bad4d4d900f0"
+     },
+     "mu-workstation-08-evidence": {
+      "commit": "09da930b77e86836e9e12555401b9b8ffdcbad59",
+      "objectType": "commit",
+      "tree": "2658f417cbfe86197888a2d7e3c72ccad1760b1d"
+     },
+     "mu-workstation-09-candidate": {
+      "commit": "23d92807291b5724597afe491074bdcf22caa7e4",
+      "objectType": "commit",
+      "tree": "b7bec43d8efd51f15e4edd6d5a7bb57a0ae81800"
+     },
+     "mu-workstation-09-evidence": {
+      "commit": "1290df4e16737900d2936285c866a913812e57e8",
+      "objectType": "commit",
+      "tree": "fe344518ad41e4497719dba6a900b9c5b7bcb7ab"
+     },
+     "mu-workstation-10-candidate": {
+      "commit": "3f0c918e7a3a06151618f27b3f0a7166708308c7",
+      "objectType": "commit",
+      "tree": "497ef21db021e6a1b880b4461d6bafe4ef258951"
+     },
+     "mu-workstation-10-evidence": {
+      "commit": "9b951bacc3ce2593834fee6165c340179528fd1c",
+      "objectType": "commit",
+      "tree": "fa14b09a6271f89c407a2e4530ba1ba6eb970e91"
+     },
+     "mu-workstation-11-candidate": {
+      "commit": "21d4ba1e138d0476e8a876ce6844cb4c3c857258",
+      "objectType": "commit",
+      "tree": "445e0f566b4dfb1f291ff6cb1e06abf833c90925"
+     },
+     "mu-workstation-11-evidence": {
+      "commit": "91b08ad4d6c9dea411675210661938907096b7dc",
+      "objectType": "commit",
+      "tree": "bd7b84e57dc7651d60cd88e2a1aca46b3dfa1dc3"
+     }
+    }
+   }
+  },
+  "sha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802",
+  "sidecars": [
+   {
+    "claimed": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+    "ok": true,
+    "present": true,
+    "sidecar": "MIND-INDEPENDENT-REVIEW-d54de94_bundle.sha256",
+    "target": "MIND-INDEPENDENT-REVIEW-d54de94.bundle"
+   },
+   {
+    "claimed": "4e3812e5ab152a4a471ebaf3d609d1a30cb40caa00c04b2afb91d99eb374c2d2",
+    "ok": true,
+    "present": true,
+    "sidecar": "MIND-FINAL-CLOSURE-d54de94_bundle.sha256",
+    "target": "MIND-FINAL-CLOSURE-d54de94.bundle"
+   }
+  ],
+  "size": 5142457,
+  "unsafeMembers": []
+ },
+ "notes": [
+  "no identity claim to check against: identity is OBSERVED, not confirmed"
+ ],
+ "problems": [],
+ "sha256": "fb946884690fe0a13d87b7aa0d180acd1d6623de3661497ee15aa9bd92625802",
+ "stagesPassed": [
+  "RECEIVED",
+  "HASH_VERIFIED",
+  "STRUCTURE_VERIFIED",
+  "IDENTITY_OBSERVED",
+  "CLASSIFIED",
+  "REGISTERED"
+ ],
+ "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
+}

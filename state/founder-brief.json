@@ -334,7 +334,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "UMBRELLA (original builder line): umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN."
+    "text": "UMBRELLA (original builder line): umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery NOT_RUN."
    }
   ]
  },
@@ -345,7 +345,7 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "91e0b440efb6f48fd9da333596085f096ca1da1600bcb6636b50c9b5c1749685",
+  "evidenceDigest": "4bb1c2033c2282b85143b9f296e25acb840dfdb525e2a5d854470a26ccef6d0e",
   "kind": "OFFLINE_SNAPSHOT",
   "latestEvent": "2026-09-25T02:05:28+00:00",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."

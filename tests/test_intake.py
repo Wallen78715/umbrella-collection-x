@@ -102,6 +102,19 @@ class IntakeTests(unittest.TestCase):
         self.assertTrue(confirm_duplicate(r, sha(inner)))
         self.assertFalse(confirm_duplicate(r, "e" * 64))
 
+    def test_external_anchor_files_match_by_content_not_name(self):
+        from empire.intake import read_anchor_file, match_anchors
+        pkg = self.pkg()
+        af = os.path.join(self.d, "a.sha256")
+        with open(af, "w") as f:
+            f.write("%s  SomeOtherName.zip\n%s  ghost.zip\nnot a checksum line\n" % (sha(pkg), "c" * 64))
+        rec = read_anchor_file(af)
+        self.assertEqual(len(rec["claims"]), 2)
+        out, unmatched = match_anchors([rec], {"upload.zip": sha(pkg)})
+        self.assertEqual(out[0]["matchedUploads"], ["upload.zip"])
+        self.assertFalse(out[0]["nameMatches"])
+        self.assertEqual([u["name"] for u in unmatched], ["ghost.zip"])
+
     def test_mirror_restores_every_ref(self):
         r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)
         b = r["inspection"]["nested"]["x.bundle"]

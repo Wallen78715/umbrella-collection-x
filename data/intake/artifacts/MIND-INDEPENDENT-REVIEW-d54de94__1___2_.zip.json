@@ -5,6 +5,20 @@
   "role": "MIND_REVIEWED_SPECIMEN",
   "why": "The frozen specimen Review 01 attacked. Superseded as CURRENT candidate by V3.1 candidate-2 (which descends from it), but preserved as the reviewed baseline. The inner MIND-FINAL-CLOSURE bundle is the same commit without the tag: HISTORICAL."
  },
+ "externalAnchors": [
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip.sha256",
+   "claimedName": "MIND-INDEPENDENT-REVIEW-d54de94.zip"
+  },
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip__1_.sha256",
+   "claimedName": "MIND-INDEPENDENT-REVIEW-d54de94.zip"
+  },
+  {
+   "anchorFile": "MIND-INDEPENDENT-REVIEW-d54de94_zip__2_.sha256",
+   "claimedName": "MIND-INDEPENDENT-REVIEW-d54de94.zip"
+  }
+ ],
  "hashState": "VERIFIED_AGAINST_ANCHOR",
  "identityConfirmed": [
   {

@@ -45,7 +45,7 @@ pre.mermaid{background:var(--card);border:1px solid var(--rule);border-radius:10
 footer{margin-top:56px;color:var(--muted);font-size:14px}
 @media (max-width:720px){.q{grid-template-columns:1fr;gap:8px}.q h2{position:static}}
 </style></head><body><div class="wrap">
-<div class="notice">Offline snapshot. Latest recorded event 2026-09-25. This page shows what Track 1 verified; it cannot tell you what is live right now. Evidence digest <code>91e0b440efb6f48f</code>.</div>
+<div class="notice">Offline snapshot. Latest recorded event 2026-09-25. This page shows what Track 1 verified; it cannot tell you what is live right now. Evidence digest <code>4bb1c2033c2282b8</code>.</div>
 <header><h1>Where the Empire stands</h1><p>11 systems on the roster, 3 with a verified artifact. No two systems are connected yet. Every line below says how it is known.</p></header>
 <section class="needs" aria-labelledby="needs"><h2 id="needs">Needs you</h2><p>Only decisions that need human authority. Track 1 keeps building on the safe choice shown until you answer.</p><div class="decisions">
 <article class="decision"><div class="cat">Repository integrity problem</div><h3>Confirm the checksum of the MIND V3.1 candidate-2 bundle you sent (sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e). It also carries Captain Mind.</h3><p class="meanwhile">Until then: V3.1 is registered as MIXED and held out of onboarding; the reviewed d54de94 specimen is the onboardable MIND.</p></article>
@@ -64,7 +64,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <li><span class="chip">Observed</span><span>Hollywood Zero: no artifact supplied yet.</span></li>
 <li><span class="chip">Observed</span><span>Lion Empire / HQ: no artifact supplied yet.</span></li>
 <li><span class="chip">Observed</span><span>Lion Paws: no artifact supplied yet.</span></li>
-<li><span class="chip">Observed</span><span>UMBRELLA (original builder line): umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN.</span></li>
+<li><span class="chip">Observed</span><span>UMBRELLA (original builder line): umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery NOT_RUN.</span></li>
 </ul>
 </div></div>
 <div class="q"><h2>What changed?</h2><div><ul>
@@ -154,10 +154,10 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <tr class="missing"><td><b>Hollywood Zero</b><br><span style="color:var(--muted)">CREATE cinematic intelligence; owns canon</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
 <tr class="missing"><td><b>Lion Empire / HQ</b><br><span style="color:var(--muted)">GIVE the Founder command (operating cockpit)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
 <tr class="missing"><td><b>Lion Paws</b><br><span style="color:var(--muted)">Shared physical interface (future device)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
-<tr class=""><td><b>UMBRELLA (original builder line)</b><br><span style="color:var(--muted)">Federation kernel (Track 2)</span></td><td>umbrella-universal-01</td><td><code>cadab704cfca</code><br><code>a9be317213eb</code></td><td>confirmed identity, sidecar verified hash, battery not run</td><td>Builder-tested only; not independently reviewed (RESTORE.txt)</td></tr>
+<tr class=""><td><b>UMBRELLA (original builder line)</b><br><span style="color:var(--muted)">Federation kernel (Track 2)</span></td><td>umbrella-universal-01</td><td><code>cadab704cfca</code><br><code>a9be317213eb</code></td><td>confirmed identity, sidecar and external verified hash, battery not run</td><td>Builder-tested only; not independently reviewed (RESTORE.txt)</td></tr>
 </tbody></table></div></section>
 <section class="block"><h2>Incidents</h2><p>Each one names the evidence and the check that will catch it again.</p>
-<div class="inc LOW"><b>INC-001</b> 4 of 7 uploads are byte-identical re-wrappings of another upload <span style="color:var(--muted)">(duplicate upload, low)</span></div>
+<div class="inc LOW"><b>INC-001</b> 7 of 10 uploads are byte-identical re-wrappings of another upload <span style="color:var(--muted)">(duplicate upload, low)</span></div>
 <div class="inc MEDIUM"><b>INC-002</b> bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2, CAPTAIN_MIND captain-mind@3018537 <span style="color:var(--muted)">(unanchored artifact, medium)</span></div>
 <div class="inc MEDIUM"><b>INC-003</b> MIND and CAPTAIN_MIND share one recovery artifact (bundle 6f1a07532165…): CAPTAIN_MIND cannot be restored without the other&#x27;s bundle, so its recovery package is not independent (directive §083) <span style="color:var(--muted)">(sovereignty dependency, medium)</span></div>
 <div class="inc HIGH"><b>INC-004</b> Track-2 UMBRELLA pins MIND at mind-realfilm-repair-01-candidate (47f41a4, platform API 1.3.0); the current MIND candidate is mind-v31-closure-candidate-2 (f988e74, API 1.4.0) <span style="color:var(--muted)">(stale candidate, high)</span></div>

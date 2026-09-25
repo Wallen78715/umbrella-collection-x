@@ -1,6 +1,9 @@
 [
  {
   "evidence": [
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/MIND-INDEPENDENT-REVIEW-d54de94__2___1_.zip.json",
+   "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__1_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__2_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__3_.zip.json",
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__4_.zip.json",
@@ -12,7 +15,7 @@
   "regression": "tests/test_intake.py::test_duplicate_claim_is_hash_checked",
   "severity": "LOW",
   "status": "OPEN",
-  "summary": "4 of 7 uploads are byte-identical re-wrappings of another upload",
+  "summary": "7 of 10 uploads are byte-identical re-wrappings of another upload",
   "systems": []
  },
  {
