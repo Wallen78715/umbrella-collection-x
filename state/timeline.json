@@ -376,5 +376,11 @@
   "event": "PASSPORT_PROBE",
   "system": "LION_BEAT",
   "what": "LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
+ },
+ {
+  "at": "2026-09-25T22:52:42Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "MIND",
+  "what": "whiteboxx-pre-external-01: NOT_GREEN (67 tests)"
  }
 ]

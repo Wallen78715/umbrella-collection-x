@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND capabilities 5/5: EXERCISED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 188 ran, 187 passed, 0 never started"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — LION_BEAT: LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — MIND: whiteboxx-pre-external-01: NOT_GREEN (67 tests)"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -156,6 +156,11 @@
     "source": "incidents",
     "state": "OBSERVED",
     "text": "INTEGRITY_EVENT-3: an unreviewed builder command (the announced Lion Beat battery step, evidently started in a turn whose output never reached the Founder) was found RUNNING under the writer lock: it had edited data/seed/systems.json, empire/lock.py (SourceGuard may_write), empire/reproduce.py (JSON-verdict parser) and created scripts/reproduce_system.py, and was executing Lion Beat's node tools/gate.js. It was stopped before writing any evidence (the node gate survived its parent in its own process group, H19, and was killed by group id). Nothing was committed. The changes are reviewed, their product claims verified against Lion Beat's own files, and tested before anything is kept; the start-of-turn check detected it. (INC-015)"
+   },
+   {
+    "source": "incidents",
+    "state": "OBSERVED",
+    "text": "WHITEBOXX pre-external-01 (469293d8/ac3f1c1a) is not reproducible green from its own bundle on a clean machine: 65 of its 67 CURRENTLY APPLICABLE batteries pass, but tests/test_ops_instruments.py and tests/test_ops_manifest.py do sys.path.insert(0, \"/tmp\") and 'import dispose', a module expected OUTSIDE the candidate at /tmp/dispose.py (the real module is in the tree at ops/dispose.py). In a fresh restore both fail with ModuleNotFoundError, and WHITEBOXX's own census then verifies 30/32 PROVEN rows (those two rows RED). WHITEBOXX's own gate report still says coverage 1.0 / may be called FULL: the FULL law counts batteries that RAN, not batteries that passed. The handoff's 'verified inside a fresh materialization' held only on a machine carrying that stray file. Diagnostic (labelled, not evidence): with the in-tree ops/ importable, both batteries pass. Suggested fix: sys.path.insert(0, os.path.join(ROOT, \"ops\")) instead of \"/tmp\". Track 1 created no file in /tmp and changed nothing in WHITEBOXX's tree. (INC-017)"
    }
   ],
   "WHAT IS STILL FAKE / SIMULATED?": [
@@ -334,7 +339,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "WHITEBOXX: newest product-01 at 469293d — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
+    "text": "WHITEBOXX: newest product-01 at 469293d — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_GREEN. Not admitted to the Empire."
    },
    {
     "source": "registry",
@@ -386,9 +391,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "a382ed2a23406e92b727f6b180bb1bac1ac241ccf9f2029a3d8b58e1d50431be",
+  "evidenceDigest": "7765aa7f126080f24d5053a0eafdc2a527aa53b8b12cb7c4befb64cd9d5344f6",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T22:31:47Z",
+  "latestEvent": "2026-09-25T22:52:42Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

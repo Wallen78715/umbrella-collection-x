@@ -53,7 +53,7 @@
   "source": "Track-1 intake",
   "system": "WHITEBOXX",
   "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17",
-  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN"
+  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_GREEN"
  },
  {
   "admittedCandidate": null,

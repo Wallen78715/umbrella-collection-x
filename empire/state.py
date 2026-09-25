@@ -90,7 +90,7 @@ def build_state(root=None):
         "timeline": tl, "rulings": inp["rulings"]["rulings"], "decisions": inp["decisions"]["decisions"],
         "track2Intake": track2_lane(inp, systems), "lab": inp["lab"], "cost": cost_states(inp, systems),
         "capabilityProbes": {p["system"]: p for p in sorted(inp.get("capabilityProbes", []), key=lambda p: p["at"])}, "assets": asset_summary(inp),
-        "intake": inp["index"], "reproductions": {k: {x: v.get(x) for x in ("result", "ran", "commit", "tree", "seconds",
+        "intake": inp["index"], "reproductions": {k: {x: v.get(x) for x in ("result", "ran", "commit", "tree", "seconds", "gateDetail", "verdict",
                                                                               "sourceUnchanged", "environment")}
                                                    for k, v in inp["repro"].items()},
     }

@@ -758,9 +758,9 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "repositoryId": "whiteboxx",
-    "reproduced": "NOT_RUN",
+    "reproduced": "NOT_GREEN",
     "systemId": "WHITEBOXX",
-    "testsRan": null,
+    "testsRan": 67,
     "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17",
     "version": "product-01"
    }

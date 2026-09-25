@@ -100,5 +100,57 @@
    "OK"
   ],
   "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"
+ },
+ "whiteboxx-pre-external-01": {
+  "at": "2026-09-25T22:52:42Z",
+  "batteries": 67,
+  "bundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+  "command": "python3 /tmp/w/empire/empire/drivers/whiteboxx_gate.py",
+  "commandSource": "WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip 00_INDEX.json 'HOW TO RECONSTRUCT' (census, claim register, manifest reconciliation); ops/manifest.py applicable_set + gate_report (the FULL law); product/census.py verify(); the handoff reports 67 applicable batteries executed, 128 historical excluded",
+  "commit": "469293d8642844288186b33772b48ec6c1871119",
+  "environment": {
+   "git": "git version 2.43.0",
+   "node": "v22.22.2",
+   "platform": "Linux-6.18.44-fc-v42-x86_64-with-glibc2.39",
+   "python": "3.12.3"
+  },
+  "exitStatus": 1,
+  "failed": true,
+  "gateDetail": {
+   "census": {
+    "findings": [
+     {
+      "battery": "ops_instruments",
+      "problem": "named battery is RED",
+      "row": "\u00a7019 assurance-instrument self-test"
+     },
+     {
+      "battery": "ops_manifest",
+      "problem": "named battery is RED",
+      "row": "gate coverage / manifest reconciliation"
+     }
+    ],
+    "ok": false,
+    "provenRows": 32,
+    "provenVerified": 30
+   },
+   "coverage": 1.0,
+   "failed": [
+    "test_ops_instruments.py",
+    "test_ops_manifest.py"
+   ],
+   "mayBeCalledFull": true,
+   "unit": "batteries (scripts), not individual tests"
+  },
+  "ok": false,
+  "ran": 67,
+  "ref": "product-01",
+  "result": "NOT_GREEN",
+  "seconds": 39.6,
+  "sourceUnchanged": true,
+  "system": "WHITEBOXX",
+  "tail": [],
+  "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17",
+  "verdict": "GATE_RED"
  }
 }

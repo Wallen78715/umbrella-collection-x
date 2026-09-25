@@ -850,6 +850,12 @@
     "incident": "INC-008",
     "key": "MISSING_BUNDLE:UMBRELLA_TRACK2,WHITEBOXX",
     "summary": "Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-017",
+    "key": "OWNING_SYSTEM_FINDING:WHITEBOXX",
+    "summary": "WHITEBOXX pre-external-01 (469293d8/ac3f1c1a) is not reproducible green from its own bundle on a clean machine: 65 of its 67 CURRENTLY APPLICABLE batteries pass, but tests/test_ops_instruments.py and tests/test_ops_manifest.py do sys.path.insert(0, \"/tmp\") and 'import dispose', a module expected OUTSIDE the candidate at /tmp/dispose.py (the real module is in the tree at ops/dispose.py). In a fresh restore both fail with ModuleNotFoundError, and WHITEBOXX's own census then verifies 30/32 PROVEN rows (those two rows RED). WHITEBOXX's own gate report still says coverage 1.0 / may be called FULL: the FULL law counts batteries that RAN, not batteries that passed. The handoff's 'verified inside a fresh materialization' held only on a machine carrying that stray file. Diagnostic (labelled, not evidence): with the in-tree ops/ importable, both batteries pass. Suggested fix: sys.path.insert(0, os.path.join(ROOT, \"ops\")) instead of \"/tmp\". Track 1 created no file in /tmp and changed nothing in WHITEBOXX's tree."
    }
   ],
   "exportSurface": {
@@ -866,7 +872,7 @@
   "nature": "ADVICE to the Founder, not an admission decision",
   "observed": [
    {
-    "battery": "NOT_RUN",
+    "battery": "NOT_GREEN (67 tests)",
     "candidate": "product-01",
     "checksum": "SIDECAR_VERIFIED",
     "identity": "CONFIRMED",

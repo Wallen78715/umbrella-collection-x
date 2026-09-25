@@ -36,8 +36,10 @@ def parse_json_verdict(output, ok_verdict):
             except ValueError:
                 continue
             ran = int(d.get("tests_pass") or 0) + int(d.get("tests_fail") or 0)
+            detail = {k: d[k] for k in ("failed", "census", "coverage", "mayBeCalledFull", "unit") if k in d}
             return {"ran": ran, "ok": d.get("verdict") == ok_verdict and not d.get("tests_fail"),
-                    "failed": bool(d.get("tests_fail")), "verdict": d.get("verdict"), "batteries": d.get("batteries")}
+                    "failed": bool(d.get("tests_fail")), "verdict": d.get("verdict"), "batteries": d.get("batteries"),
+                    "gateDetail": detail}                     # the gate's own account of WHY, kept with the evidence
     return {"ran": 0, "ok": False, "failed": False, "verdict": None}
 
 

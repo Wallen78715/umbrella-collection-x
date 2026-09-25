@@ -145,10 +145,19 @@ class DerivationTests(unittest.TestCase):
         for r in S["rulings"]:
             self.assertTrue(r["wording"] and r["status"] in ("CURRENT", "SUPERSEDED"))
 
-    def test_reproductions_were_green_on_unmoved_source(self):
+    def test_reproductions_ran_on_unmoved_source_and_only_green_ones_admit(self):
         for k, r in S["reproductions"].items():
-            self.assertEqual((r["result"], r["sourceUnchanged"]), ("GREEN", True), k)
-            self.assertGreater(r["ran"], 0)
+            self.assertTrue(r["sourceUnchanged"], k)
+            self.assertGreater(r["ran"], 0, k)
+        for sid, s in S["systems"].items():
+            for c in s["candidates"]:
+                if c["identityKey"] == s.get("admitted"):
+                    self.assertEqual(c["reproduced"], "GREEN", sid)                   # admission needs a green battery
+                if c["reproduced"] == "NOT_GREEN":
+                    self.assertNotEqual(c["identityKey"], s.get("admitted"), sid)     # a red battery never admits
+        w = S["reproductions"]["whiteboxx-pre-external-01"]
+        self.assertEqual((w["result"], w["gateDetail"]["failed"]),
+                         ("NOT_GREEN", ["test_ops_instruments.py", "test_ops_manifest.py"]))    # the /tmp/dispose finding
 
 
 if __name__ == "__main__":

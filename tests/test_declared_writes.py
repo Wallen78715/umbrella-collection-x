@@ -60,6 +60,9 @@ class DeclaredWriteTests(unittest.TestCase):
         red = parse_json_verdict('{"verdict": "GATE_RED", "tests_pass": 655, "tests_fail": 0}', "GATE_GREEN")
         self.assertFalse(red["ok"])
         self.assertEqual(parse_json_verdict("no verdict here", "GATE_GREEN")["ran"], 0)
+        why = parse_json_verdict('{"verdict": "GATE_RED", "tests_pass": 65, "tests_fail": 2, "failed": ["test_x.py"], '
+                                 '"census": {"ok": false}}', "GATE_GREEN")
+        self.assertEqual(why["gateDetail"], {"failed": ["test_x.py"], "census": {"ok": False}})
 
     def test_reproduction_with_a_declared_write_and_a_json_gate(self):
         ids = {"commit": sh(self.r, "git", "rev-parse", "HEAD"), "tree": sh(self.r, "git", "rev-parse", "HEAD^{tree}")}
