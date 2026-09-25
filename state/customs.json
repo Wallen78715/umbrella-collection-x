@@ -721,6 +721,10 @@
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED",
     "passport": "VERIFIED at 2026-09-25T12:57:05Z, 10/10 laws held"
+   },
+   {
+    "candidate": "mind-d54de94-review-candidate",
+    "capabilityProbe": "EXERCISED 7/7 at 2026-09-25T17:31:54Z; unknown format refused: True; declared limitations observed: 2/2"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",

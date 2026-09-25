@@ -41,6 +41,7 @@ OWNERS = {
     "empire/reproduce.py": ["tests.test_lock"],
     "empire/mind_live.py": ["tests.test_mind_live"],
     "empire/captain_live.py": ["tests.test_captain_live"],
+    "empire/capability_probe.py": ["tests.test_capability_probe"],
     "empire/cockpit.py": ["tests.test_state", "tests.test_cockpit_units"],
     "empire/journeys.py": ["tests.test_journeys", "tests.test_synthesis", "tests.test_cost", "tests.test_state"],
     "empire/fabric.py": ["tests.test_census", "tests.test_census_units", "tests.test_fabric_units", "tests.test_journeys",
@@ -125,6 +126,7 @@ def main():
     ap.add_argument("module")
     ap.add_argument("--budget", type=float, default=270)
     ap.add_argument("--results", default="/tmp/sweep-results.json")
+    ap.add_argument("--embedded", default=None, help="mutate the Python code held in this module-level string constant")
     a = ap.parse_args()
     start = time.time()
     results = json.load(open(a.results)) if os.path.exists(a.results) else {}
@@ -136,22 +138,49 @@ def main():
     for k in stale:                   # results are only valid for the exact source they were computed against
         del results[k]
     tree = ast.parse(src)
-    todo = [s for s in sites(tree) if site_key(a.module, s) not in results]
+    label = a.module + ("#" + a.embedded if a.embedded else "")
+    if a.embedded:
+        # code that runs in a child process lives in a string: parse THAT string, mutate inside it, and put it back
+        holder = next(n for n in tree.body if isinstance(n, ast.Assign) and any(getattr(t, "id", None) == a.embedded
+                                                                                  for t in n.targets))
+        inner_src = holder.value.value
+        tree = ast.parse(inner_src)
+
+    def render(inner_tree):
+        if not a.embedded:
+            return ast.unparse(inner_tree)
+        outer = ast.parse(src)
+        h = next(n for n in outer.body if isinstance(n, ast.Assign) and any(getattr(t, "id", None) == a.embedded
+                                                                               for t in n.targets))
+        h.value = ast.Constant(ast.unparse(inner_tree) + "\n")
+        return ast.unparse(outer)
+    stale = [k for k, v in results.items() if k.startswith(label + ":") and v.get("srcSha") != src_sha]
+    for k in stale:
+        del results[k]
+    todo = [s for s in sites(tree) if site_key(label, s) not in results]
     work = tempfile.mkdtemp(prefix="sweep-")
     try:
         for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit", "founder-kit"):
             shutil.copytree(os.path.join(ROOT, name), os.path.join(work, name), ignore=shutil.ignore_patterns("__pycache__"))
         target = os.path.join(work, a.module)
+        if a.embedded and todo:
+            with open(target, "w", encoding="utf-8") as f:
+                f.write(render(ast.parse(inner_src)))
+            b = subprocess.run([sys.executable, "-m", "unittest"] + OWNERS[a.module], cwd=work, capture_output=True,
+                               text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"), timeout=240)
+            if b.returncode != 0:
+                print("BASELINE NOT GREEN after rewriting %s unmutated: nothing is counted" % label)
+                return 2
         for s in todo:
             if time.time() - start > a.budget:
                 break
-            key = site_key(a.module, s)
+            key = site_key(label, s)
             m = Mutator(s)
-            mutated = m.visit(ast.parse(src))
+            mutated = m.visit(ast.parse(inner_src if a.embedded else src))
             if not m.done:
                 results[key] = {"outcome": "NOT_APPLIED", "op": s[4], "srcSha": src_sha}
                 continue
-            code = ast.unparse(mutated)
+            code = render(mutated)
             try:
                 compile(code, a.module, "exec")
             except SyntaxError:
@@ -169,12 +198,12 @@ def main():
         shutil.rmtree(work, ignore_errors=True)
         with open(a.results, "w") as f:
             json.dump(results, f, indent=1, sort_keys=True)
-    mine = {k: v for k, v in results.items() if k.startswith(a.module + ":")}
+    mine = {k: v for k, v in results.items() if k.startswith(label + ":")}
     left = len(sites(tree)) - len(mine)
     counts = {}
     for v in mine.values():
         counts[v["outcome"]] = counts.get(v["outcome"], 0) + 1
-    print("%s: %d sites, %s, %d left" % (a.module, len(sites(tree)), counts, left))
+    print("%s: %d sites, %s, %d left" % (label, len(sites(tree)), counts, left))
     for k, v in sorted(mine.items()):
         if v["outcome"] == "SURVIVED":
             print("  SURVIVED %s %s | %s" % (k.split(":", 1)[1], v["op"], v.get("line", "")))

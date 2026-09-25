@@ -2,6 +2,31 @@
  "_about": "UMBRELLA-X EMPIRE LAB (directive 043-053, 090, 094). Maturity uses X0..X7. Every experiment carries a truth card; 'evidence' names the tests or records that back the maturity claimed, and tests/test_lab.py checks those tests exist.",
  "experiments": [
   {
+   "id": "EXP-CUS-02",
+   "family": "TRUSTED INTELLIGENCE",
+   "title": "Capability probe: watch what an admitted system DOES, and check its declared limitations are real",
+   "systems": [
+    "MIND"
+   ],
+   "maturity": "X4_TESTED",
+   "layer": "FRONTIER",
+   "evidence": [
+    "tests/test_capability_probe.py::test_honest_mind_is_exercised",
+    "tests/test_capability_probe.py::test_a_vanished_declared_limitation_is_a_discrepancy_not_a_failure",
+    "tests/test_capability_probe.py::test_capability_probes_never_change_admission",
+    "data/capabilities/mind.json"
+   ],
+   "truthCard": {
+    "works": "MIND (admitted d54de94) ingested a synthetic screenplay and answered all 7 operations with truth labels; refused a PDF; 2/2 declared limitations observed exactly as documented",
+    "simulated": "the screenplay (synthetic, non-canon)",
+    "missing": "real production screenplays; a quality judgement (not attempted)",
+    "tested": "broken, unlabelled, lax-format and limitation-changed stub MINDs; separation from admission",
+    "failed": "nothing yet",
+    "mayEnable": "customs that can say not only 'this system is who it says' but 'this system does what it says, and fails where it says'",
+    "mustNotClaim": "that MIND's analysis is good, or that it has seen any Lion Brand Studios screenplay"
+   }
+  },
+  {
    "id": "EXP-SU-01",
    "family": "EMBODIED UNIVERSE",
    "title": "Lion Land discovery unlocks a Lion Beat mission through a signed claim",
@@ -324,6 +349,21 @@
    "value": "Rulings F4 and LAW-1/2 are enforced by the gates, not only by the intake report.",
    "risk": "a pending successor is invisible to callers until its checksum arrives (intended)",
    "cheapestNext": "Supply the V3.1 checksum file: the successor is admitted by the same rule, with no code change."
+  },
+  {
+   "id": "SER-006",
+   "systems": [
+    "MIND"
+   ],
+   "capabilities": [
+    "mind.ingest",
+    "mind.report"
+   ],
+   "observed": "MIND's documented weaknesses are real and reproducible: a generic role later named stays a separate character, and a sound effect never becomes one. A system whose limitations can be verified is more trustworthy than one that claims none.",
+   "evidence": "data/capabilities/mind.json",
+   "value": "Declared limitations become testable claims; a limitation that silently disappears is reported as a discrepancy.",
+   "risk": "synthetic input is not production input",
+   "cheapestNext": "When Hollywood Zero arrives, run the same probe on a real, approved screenplay through MIND's HZ output validators."
   }
  ],
  "failures": [

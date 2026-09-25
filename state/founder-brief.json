@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — *: 10 uploads, 4 checksum files, 7 duplicates collapsed by content"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — MIND: MIND capabilities 7/7: EXERCISED"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -308,6 +308,11 @@
     "source": "data/probes",
     "state": "OBSERVED",
     "text": "MIND mind-d54de94-review-candidate answered a live read-only probe on 2026-09-25: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
+   },
+   {
+    "source": "data/capabilities",
+    "state": "OBSERVED",
+    "text": "MIND did its job on a synthetic screenplay: 7/7 operations answered with truth labels, an unknown format was refused, and 2 of 2 of its declared limitations showed exactly as documented. Synthetic input; quality not judged."
    }
   ],
   "WHERE ARE WE?": [
@@ -378,7 +383,7 @@
  "snapshot": {
   "evidenceDigest": "1d10884183169e6e65099a0cd93d7bedbe3ff62da6ebafaf4b6be08f8777072d",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T16:15:16Z",
+  "latestEvent": "2026-09-25T17:31:54Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

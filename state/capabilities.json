@@ -7,7 +7,9 @@
   "description": "writes MIND's own story clock",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "operator/Founder-authorised request",
@@ -28,7 +30,9 @@
   "description": "health self-check (non-mutating)",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "MIND project",
@@ -49,8 +53,17 @@
   "description": "writes MIND's own project store",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
+  "exercised": {
+   "at": "2026-09-25T17:31:54Z",
+   "ops": [
+    "ingest"
+   ],
+   "state": "EXERCISED"
+  },
   "freshness": "never published; re-derive from the current source version",
   "input": ".fdx, .fountain, .txt + shot-list CSV",
   "maturity": "BUILDER_TESTED",
@@ -70,7 +83,9 @@
   "description": "mutates the MIND process (not a store)",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "operator/Founder-authorised request",
@@ -91,7 +106,9 @@
   "description": "writes MIND's source register",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "operator/Founder-authorised request",
@@ -112,8 +129,22 @@
   "description": "reads a derived report",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
+  "exercised": {
+   "at": "2026-09-25T17:31:54Z",
+   "ops": [
+    "report.clock",
+    "report.continuity",
+    "report.epistemic-audit",
+    "report.evidence-audit",
+    "report.scenes",
+    "report.scorecard"
+   ],
+   "state": "EXERCISED"
+  },
   "freshness": "never published; re-derive from the current source version",
   "input": "MIND project",
   "maturity": "BUILDER_TESTED",
@@ -133,7 +164,9 @@
   "description": "resolves one MIND evidence id to its source",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "MIND project",
@@ -154,7 +187,9 @@
   "description": "writes MIND's knowledge store",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "operator/Founder-authorised request",
@@ -175,7 +210,9 @@
   "description": "serialises state",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "MIND project",
@@ -196,7 +233,9 @@
   "description": "checks a bridge request's shape and authority (connects nothing)",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "MIND project",
@@ -217,7 +256,9 @@
   "description": "checks a bridge response's shape and authority (connects nothing)",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "MIND project",
@@ -238,7 +279,9 @@
   "description": "checks a Hollywood Zero output's shape (HZ is not connected)",
   "evidence": [
    "MIND passport @ mind-v31-closure-candidate-2",
-   "own battery reproduced by Track-1 intake: GREEN, 1753 tests"
+   "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: ingest answered with truth labels (capability probe; quality not judged)",
+   "exercised by Track 1 at 2026-09-25T17:31:54Z on a synthetic, non-canon screenplay: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard answered with truth labels (capability probe; quality not judged)"
   ],
   "freshness": "never published; re-derive from the current source version",
   "input": "MIND project",

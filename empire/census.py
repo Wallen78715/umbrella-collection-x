@@ -48,6 +48,9 @@ def load_inputs(root=None):
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
             "feedOrder": rd("data", "seed", "feed-order.json"),
+            "capabilityProbes": [pr for n in sorted(os.listdir(os.path.join(base, "data", "capabilities")))
+                                 if n.endswith(".json") for pr in rd("data", "capabilities", n)["probes"]]
+            if os.path.isdir(os.path.join(base, "data", "capabilities")) else [],
             "intakeRun": rd("data", "intake", "RUN.json")
             if os.path.exists(os.path.join(base, "data", "intake", "RUN.json")) else None,
             "track2Suite": rd("data", "intake", "track2-suite.json")
@@ -275,6 +278,15 @@ def build_capabilities(inp, systems):
                              privacy="PROJECT_CONTENT", freshness=fresh, degraded=unplug, evidence=ev, maturity="BUILDER_TESTED"))
         else:
             caps.append(_cap("mind." + op, "MIND", "unclassified platform operation", "UNKNOWN", evidence=ev))
+    cp = exercised_by(inp, "MIND")
+    if cp:
+        for c in caps:
+            op = c["capabilityId"][len("mind."):]
+            ran = [k for k in cp["ops"] if k == op or k.startswith(op + ".")]
+            if ran and all(cp["ops"][k].get("ok") and cp["ops"][k].get("truth") for k in ran):
+                c["exercised"] = {"state": "EXERCISED", "at": cp["at"], "ops": ran}
+                c["evidence"].append("exercised by Track 1 at %s on a synthetic, non-canon screenplay: %s answered with truth "
+                                     "labels (capability probe; quality not judged)" % (cp["at"], ", ".join(ran)))
     caps.append(_cap("mind.hz_exchange", "MIND", "exchange cinematic analyses with Hollywood Zero (%s)"
                      % ", ".join(p.get("public_callable_surfaces", {}).get("hz_output_kinds", [])), "BLOCKED_EXTERNAL",
                      deps=["HOLLYWOOD_ZERO"], evidence=["passport external_state.hollywood_zero = %s"
@@ -311,6 +323,12 @@ def build_capabilities(inp, systems):
     ids = [c["capabilityId"] for c in caps]
     assert len(ids) == len(set(ids)), "duplicate capability ids"
     return caps
+
+
+def exercised_by(inp, system):
+    """Latest EXERCISED capability probe of a system's ADMITTED candidate (capability probes never affect admission)."""
+    ok = [p for p in inp.get("capabilityProbes", []) if p.get("system") == system and p.get("state") == "EXERCISED"]
+    return sorted(ok, key=lambda p: p["at"])[-1] if ok else None
 
 
 def _captain_self_census(inp, repro):

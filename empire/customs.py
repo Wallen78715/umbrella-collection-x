@@ -44,6 +44,15 @@ def report(state, sid):
                  if c.get("lastProbe") else "NOT_PROBED"} for c in cands]
     disc = [{"incident": i["id"], "key": i["key"], "summary": i["summary"], "answeredBy": i.get("answeredBy")}
             for i in state["incidents"] if sid in i["systems"] and i["kind"] not in ("DUPLICATE_UPLOAD",)]
+    cp = (state.get("capabilityProbes") or {}).get(sid)
+    if cp:
+        observed.append({"candidate": cp.get("candidateId"), "capabilityProbe": "%s %s at %s; unknown format refused: %s; "
+                         "declared limitations observed: %d/%d" % (cp["state"], cp.get("exercised"), cp["at"],
+                                                                 bool(cp.get("refusesUnknownFormat")),
+                                                                 sum(bool(v) for v in (cp.get("limitations") or {}).values()),
+                                                                 len(cp.get("limitations") or {}))})
+        disc += [{"incident": "capability-probe", "key": "CAPABILITY_DISCREPANCY:%s" % sid, "summary": d, "answeredBy": None}
+                 for d in cp.get("discrepancies", [])]
     if not cands:
         rec, why = "AWAITING_ARTIFACT", "no artifact supplied; the gate exports nothing"
     elif not s.get("empireParticipant", True):

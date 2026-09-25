@@ -245,6 +245,9 @@ def timeline(inp):
     for p in inp.get("probes", []):
         ev.append({"at": p["at"], "event": "PASSPORT_PROBE", "system": p["system"],
                    "what": "%s at %s: %s" % (p["system"], p["pin"]["ref"][:34], p["state"])})
+    for p in inp.get("capabilityProbes", []):
+        ev.append({"at": p["at"], "event": "CAPABILITY_PROBE", "system": p["system"],
+                   "what": "%s capabilities %s: %s" % (p["system"], p.get("exercised"), p["state"])})
     for k, r in inp["repro"].items():
         if r.get("at"):                                   # undated evidence is never given an invented date
             ev.append({"at": r["at"], "event": "BATTERY_REPRODUCED", "system": "CAPTAIN_MIND" if k.startswith("captain") else "MIND",
