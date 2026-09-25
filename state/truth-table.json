@@ -121,7 +121,7 @@
   "source": "Track-1 intake",
   "system": "LION_LAND",
   "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2",
-  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN"
+  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN"
  },
  {
   "admittedCandidate": null,

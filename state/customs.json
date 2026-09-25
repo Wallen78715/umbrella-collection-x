@@ -543,16 +543,16 @@
   "nature": "ADVICE to the Founder, not an admission decision",
   "observed": [
    {
-    "battery": "NOT_RUN",
+    "battery": "GREEN (673 tests)",
     "candidate": "lionland-superbuild-w7-v11.5.0-learning-provenance",
     "checksum": "SIDECAR_VERIFIED",
     "identity": "CONFIRMED",
     "passport": "NOT_PROBED"
    }
   ],
-  "recommendation": "HOLD_BATTERY_NOT_GREEN",
+  "recommendation": "HOLD_AWAITING_PASSPORT_PROBE",
   "system": "LION_LAND",
-  "why": "own battery not reproduced green"
+  "why": "no passport probe has run yet"
  },
  "LION_PAWS": {
   "capabilityStates": {

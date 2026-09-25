@@ -428,9 +428,9 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "repositoryId": "lion-land",
-    "reproduced": "NOT_RUN",
+    "reproduced": "GREEN",
     "systemId": "LION_LAND",
-    "testsRan": null,
+    "testsRan": 673,
     "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2",
     "version": "lionland-superbuild-w7-v11.5.0-learning-provenance"
    }
@@ -459,7 +459,7 @@
    "PRODUCT": "NOT_ASSESSED",
    "SAFETY": "NOT_ASSESSED",
    "SECURITY": "NOT_ASSESSED",
-   "TECHNOLOGY": "NOT_ASSESSED"
+   "TECHNOLOGY": "BUILDER_TESTED"
   },
   "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {

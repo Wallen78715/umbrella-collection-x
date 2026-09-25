@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 188 ran, 187 passed, 0 never started"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — MIND: lion-beat-candidate-18: GREEN (655 tests)"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — MIND: lion-land-169a581: GREEN (673 tests)"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -354,7 +354,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "Lion Land: newest lionland-superbuild-w7-v11.5.0-learning-provenance at 169a581 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
+    "text": "Lion Land: newest lionland-superbuild-w7-v11.5.0-learning-provenance at 169a581 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN. Not admitted to the Empire."
    },
    {
     "source": "registry",
@@ -386,9 +386,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "13f2c0a0e91812a8894e537e72a7ae03351c5175f7aa19b19966c792a746bd72",
+  "evidenceDigest": "19a7c4847f1b96e7f1df98b2f967b98c1276e685f6817c1fa9c4cb4f0dfe78f2",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T23:17:59Z",
+  "latestEvent": "2026-09-25T23:22:15Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

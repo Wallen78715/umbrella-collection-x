@@ -53,6 +53,33 @@
   "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236",
   "verdict": "GATE_GREEN"
  },
+ "lion-land-169a581": {
+  "at": "2026-09-25T23:22:15Z",
+  "batteries": 119,
+  "bundleSha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+  "command": "bash handoff/verify.sh",
+  "commandSource": "Lion Land RESTORE.md step 2 'bash handoff/verify.sh' (expected: all tests pass, GATE_GREEN, census derived); verify.sh runs node tools/gate.js, which runs every battery, refuses unwired ones, requires a clean tree, prints its JSON verdict and exits 0 only on GATE_GREEN; the consolidation room reports 'restore 169a581: 28/28 GATE_GREEN'",
+  "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+  "environment": {
+   "git": "git version 2.43.0",
+   "node": "v22.22.2",
+   "platform": "Linux-6.18.44-fc-v42-x86_64-with-glibc2.39",
+   "python": "3.12.3"
+  },
+  "exitStatus": 0,
+  "failed": false,
+  "gateDetail": {},
+  "ok": true,
+  "ran": 673,
+  "ref": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+  "result": "GREEN",
+  "seconds": 18.1,
+  "sourceUnchanged": true,
+  "system": "LION_LAND",
+  "tail": [],
+  "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2",
+  "verdict": "GATE_GREEN"
+ },
  "mind-d54de94-review-candidate": {
   "at": "2026-09-25T20:01:12Z",
   "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",

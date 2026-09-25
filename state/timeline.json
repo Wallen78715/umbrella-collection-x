@@ -382,5 +382,11 @@
   "event": "INTAKE_RUN",
   "system": "*",
   "what": "52 uploads, 5 checksum files, 11 duplicates collapsed by content"
+ },
+ {
+  "at": "2026-09-25T23:22:15Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "MIND",
+  "what": "lion-land-169a581: GREEN (673 tests)"
  }
 ]
