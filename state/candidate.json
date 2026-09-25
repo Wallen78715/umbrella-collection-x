@@ -123,7 +123,6 @@
   "1.2 Master Archive checksum file",
   "4.1 checksum files for every package lacking one",
   "2.1 latest MIND",
-  "2.4 latest Lion Land",
   "2.5 latest Hollywood Zero / Mega-X",
   "2.6 latest Lion Empire / HQ",
   "2.7 Captain Mind / CM-05x (real bundle)",
@@ -141,7 +140,9 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
+   "HEALTHKIDZ": "NOT_ADMITTED",
    "LION_BEAT": "NOT_ADMITTED",
+   "LION_LAND": "NOT_ADMITTED",
    "MIND": "HELD",
    "UMBRELLA_TRACK2": "NOT_ADMITTED",
    "WHITEBOXX": "NOT_ADMITTED"
@@ -152,7 +153,7 @@
   "No standing connection between any systems: every Edge Gate is contract-only; probes are dated moments.",
   "The Captain relay is a SIMULATED / FEDERATION HARNESS; the real Captain Mind has no relay surface.",
   "MIND portfolio synthesis: contract enforced, route BLOCKED_CAPABILITY_ABSENT (FR-T1-011).",
-  "6 systems have no artifact: CYBERKIDZ, HEALTHKIDZ, HOLLYWOOD_ZERO, LION_EMPIRE_HQ, LION_LAND, LION_PAWS.",
+  "4 systems have no artifact: CYBERKIDZ, HOLLYWOOD_ZERO, LION_EMPIRE_HQ, LION_PAWS.",
   "Checksum pending: mind-v31-closure-candidate-2 (FR-T1-014).",
   "Captain Mind can only be restored from MIND's bundle (§083).",
   "Track 2: VERIFIED_IN_PART / NOT_YET_ADOPTABLE; its official gate cannot run without WHITEBOXX.",
@@ -162,10 +163,8 @@
  ],
  "missingSystems": [
   "CYBERKIDZ",
-  "HEALTHKIDZ",
   "HOLLYWOOD_ZERO",
   "LION_EMPIRE_HQ",
-  "LION_LAND",
   "LION_PAWS"
  ],
  "onboardedSystems": [
@@ -187,7 +186,7 @@
   "HEALTHKIDZ": {
    "admitted": null,
    "pendingSuccessor": null,
-   "recovery": "ARTIFACT_MISSING"
+   "recovery": "RESTORABLE_FROM_BUNDLE"
   },
   "HOLLYWOOD_ZERO": {
    "admitted": null,
@@ -207,7 +206,7 @@
   "LION_LAND": {
    "admitted": null,
    "pendingSuccessor": null,
-   "recovery": "ARTIFACT_MISSING"
+   "recovery": "RESTORABLE_FROM_BUNDLE"
   },
   "LION_PAWS": {
    "admitted": null,

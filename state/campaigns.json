@@ -227,7 +227,21 @@
    "outcome": "NOT_ADMITTED",
    "reproduced": null,
    "sharesRecoveryArtifactWith": [],
+   "system": "HEALTHKIDZ"
+  },
+  {
+   "note": "not admitted (Track-2 lane or not yet admissible)",
+   "outcome": "NOT_ADMITTED",
+   "reproduced": null,
+   "sharesRecoveryArtifactWith": [],
    "system": "LION_BEAT"
+  },
+  {
+   "note": "not admitted (Track-2 lane or not yet admissible)",
+   "outcome": "NOT_ADMITTED",
+   "reproduced": null,
+   "sharesRecoveryArtifactWith": [],
+   "system": "LION_LAND"
   },
   {
    "note": "not admitted (Track-2 lane or not yet admissible)",
@@ -243,7 +257,9 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
+   "HEALTHKIDZ": "NOT_ADMITTED",
    "LION_BEAT": "NOT_ADMITTED",
+   "LION_LAND": "NOT_ADMITTED",
    "MIND": "HELD",
    "UMBRELLA_TRACK2": "NOT_ADMITTED",
    "WHITEBOXX": "NOT_ADMITTED"

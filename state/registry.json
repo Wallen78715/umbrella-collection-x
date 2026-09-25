@@ -147,14 +147,31 @@
  "HEALTHKIDZ": {
   "admitted": null,
   "admittedCandidate": null,
-  "candidates": [],
+  "candidates": [
+   {
+    "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+    "artifactSha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+    "candidateId": "healthkidz-master-beauty-final-candidate-v5.6.0",
+    "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+    "hashAnchor": "RECORDED_HASH_VERIFIED",
+    "identityKey": "31f5b90898ab0b1badfbdcac",
+    "identityState": "CONFIRMED",
+    "label": "current",
+    "repositoryId": "healthkidz",
+    "reproduced": "NOT_RUN",
+    "systemId": "HEALTHKIDZ",
+    "testsRan": null,
+    "tree": "af75072b196179c38cfbf6c063870acc817e12f0",
+    "version": "healthkidz-master-beauty-final-candidate-v5.6.0"
+   }
+  ],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
   "empireParticipant": true,
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for HealthKidz has been supplied to Track 1"
+  "externalBlockers": [],
+  "lineageOrder": [
+   "healthkidz-master-beauty-final-candidate-v5.6.0"
   ],
-  "lineageOrder": [],
   "name": "HealthKidz",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -174,7 +191,7 @@
    "SECURITY": "NOT_ASSESSED",
    "TECHNOLOGY": "NOT_ASSESSED"
   },
-  "recovery": "ARTIFACT_MISSING",
+  "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {
    "blockers": [
     "ARTIFACT_MISSING: no artefact for this project was supplied to this session"
@@ -400,14 +417,31 @@
  "LION_LAND": {
   "admitted": null,
   "admittedCandidate": null,
-  "candidates": [],
+  "candidates": [
+   {
+    "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+    "artifactSha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+    "candidateId": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+    "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+    "hashAnchor": "SIDECAR_VERIFIED",
+    "identityKey": "d9362ae69b11bd0e74213052",
+    "identityState": "CONFIRMED",
+    "label": "current",
+    "repositoryId": "lion-land",
+    "reproduced": "NOT_RUN",
+    "systemId": "LION_LAND",
+    "testsRan": null,
+    "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2",
+    "version": "lionland-superbuild-w7-v11.5.0-learning-provenance"
+   }
+  ],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
   "empireParticipant": true,
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for Lion Land has been supplied to Track 1"
+  "externalBlockers": [],
+  "lineageOrder": [
+   "lionland-superbuild-w7-v11.5.0-learning-provenance"
   ],
-  "lineageOrder": [],
   "name": "Lion Land",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -427,7 +461,7 @@
    "SECURITY": "NOT_ASSESSED",
    "TECHNOLOGY": "NOT_ASSESSED"
   },
-  "recovery": "ARTIFACT_MISSING",
+  "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {
    "blockers": [
     "ARTIFACT_MISSING: no artefact for this project was supplied to this session"

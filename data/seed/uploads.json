@@ -110,6 +110,43 @@
     "system": "WHITEBOXX",
     "why": "WHITEBOXX pre-external-01 handoff; its bundle hash equals Track 2's pin 81fb7ffe and carries its own sidecar"
    }
+  },
+  "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965": {
+   "anchors": {
+    "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62"
+   },
+   "anchorSource": "HealthKidz's own handoff-manifest.txt records the transfer bundle's hash (b00caa35...) (FR-T1-038: its own recorded hash)",
+   "expectations": [
+    {
+     "tag": "healthkidz-master-beauty-final-candidate-v5.6.0",
+     "objectType": "tag",
+     "tagObject": "5f9e076971c4a2db75539ea78ef4daa652ced928",
+     "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+     "tree": "af75072b196179c38cfbf6c063870acc817e12f0",
+     "source": "HealthKidz handoff-manifest.txt: FROZEN_TAG / FROZEN_TAG_OBJECT / FROZEN_PRODUCT_COMMIT / FROZEN_PRODUCT_TREE (the transfer seal 983dca2 is 'NOT a new product candidate')"
+    }
+   ],
+   "classification": {
+    "class": "VERIFIED",
+    "system": "HEALTHKIDZ",
+    "why": "HealthKidz v5.6.0 transfer seal R1; the product candidate is the frozen tag its own manifest names"
+   }
+  },
+  "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f": {
+   "anchors": {},
+   "expectations": [
+    {
+     "tag": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+     "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+     "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2",
+     "source": "consolidation-room registers (REPORTED): 00-INDEX.json 'restore 169a581: 28/28 GATE_GREEN', MASTER-PORTFOLIO-REGISTER.md 'baseline 169a581', census v2 '152 tags / 67 branches'; no document inside the Lion Land package names its candidate; the tag is the one at 169a581 inside git"
+    }
+   ],
+   "classification": {
+    "class": "VERIFIED",
+    "system": "LION_LAND",
+    "why": "Lion Land canonical recovery package; baseline 169a581 per the registers; bundle hash in its own MANIFEST.sha256"
+   }
   }
  }
 }

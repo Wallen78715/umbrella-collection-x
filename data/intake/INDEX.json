@@ -471,19 +471,20 @@
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/04-HEALTHKIDZ/HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1-983dca2.tar.gz": {
   "blockers": [],
-  "class": null,
+  "class": "VERIFIED",
   "externalAnchors": [],
-  "problems": [
-   "no classification supplied"
-  ],
+  "problems": [],
   "sha256": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965",
   "stagesPassed": [
    "RECEIVED",
-   "HASH_RECORDED",
+   "HASH_VERIFIED",
    "STRUCTURE_VERIFIED",
-   "IDENTITY_OBSERVED"
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED",
+   "ELIGIBLE_FOR_ONBOARDING"
   ],
-  "stoppedAt": "CLASSIFIED"
+  "stoppedAt": null
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/04-HEALTHKIDZ/historical/HEALTHKIDZ-BUNDLE.tar.gz": {
   "blockers": [],
@@ -504,19 +505,20 @@
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/05-LION-LAND/LIONLAND-COMPLETE-169a581.tar.gz": {
   "blockers": [],
-  "class": null,
+  "class": "VERIFIED",
   "externalAnchors": [],
-  "problems": [
-   "no classification supplied"
-  ],
+  "problems": [],
   "sha256": "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f",
   "stagesPassed": [
    "RECEIVED",
    "HASH_VERIFIED",
    "STRUCTURE_VERIFIED",
-   "IDENTITY_OBSERVED"
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED",
+   "ELIGIBLE_FOR_ONBOARDING"
   ],
-  "stoppedAt": "CLASSIFIED"
+  "stoppedAt": null
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/06-LION-BEAT/historical/lionbeat-FINAL-candidate-1.bundle": {
   "blockers": [],

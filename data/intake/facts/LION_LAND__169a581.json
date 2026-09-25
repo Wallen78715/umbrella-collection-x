@@ -1,0 +1,10 @@
+{
+ "found": "by the bundle's bytes (sha256), ref resolved inside git",
+ "provenance": {
+  "bundleSha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+  "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+  "ref": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+  "system": "LION_LAND",
+  "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+ }
+}

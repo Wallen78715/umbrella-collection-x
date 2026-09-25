@@ -1,0 +1,10 @@
+{
+ "found": "by the bundle's bytes (sha256), ref resolved inside git",
+ "provenance": {
+  "bundleSha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+  "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+  "ref": "healthkidz-master-beauty-final-candidate-v5.6.0",
+  "system": "HEALTHKIDZ",
+  "tree": "af75072b196179c38cfbf6c063870acc817e12f0"
+ }
+}

@@ -1031,7 +1031,7 @@
   {
    "from": "HEALTHKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.anchor",
@@ -1040,7 +1040,7 @@
   {
    "from": "HEALTHKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.ingest",
@@ -1049,7 +1049,7 @@
   {
    "from": "HEALTHKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_ingestor",
@@ -1058,7 +1058,7 @@
   {
    "from": "HEALTHKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_source",
@@ -1067,7 +1067,7 @@
   {
    "from": "HEALTHKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.reveal_secret",
@@ -1121,7 +1121,7 @@
   {
    "from": "LION_LAND",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.anchor",
@@ -1130,7 +1130,7 @@
   {
    "from": "LION_LAND",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.ingest",
@@ -1139,7 +1139,7 @@
   {
    "from": "LION_LAND",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_ingestor",
@@ -1148,7 +1148,7 @@
   {
    "from": "LION_LAND",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_source",
@@ -1157,7 +1157,7 @@
   {
    "from": "LION_LAND",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.reveal_secret",
@@ -1389,7 +1389,7 @@
   {
    "id": "HEALTHKIDZ",
    "kind": "SYSTEM",
-   "state": "ARTIFACT_MISSING"
+   "state": "PRESENT"
   },
   {
    "id": "LION_BEAT",
@@ -1399,7 +1399,7 @@
   {
    "id": "LION_LAND",
    "kind": "SYSTEM",
-   "state": "ARTIFACT_MISSING"
+   "state": "PRESENT"
   },
   {
    "id": "HOLLYWOOD_ZERO",

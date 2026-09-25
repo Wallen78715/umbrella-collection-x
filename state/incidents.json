@@ -117,17 +117,15 @@
    "registry recovery = ARTIFACT_MISSING"
   ],
   "id": "INC-007",
-  "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
+  "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
   "kind": "MISSING_ARTIFACT",
   "needsFounder": false,
   "regression": "tests/test_census.py::test_missing_systems_export_nothing",
   "severity": "MEDIUM",
   "status": "OPEN",
-  "summary": "6 Empire systems have no artifact in Track 1",
+  "summary": "4 Empire systems have no artifact in Track 1",
   "systems": [
    "CYBERKIDZ",
-   "HEALTHKIDZ",
-   "LION_LAND",
    "HOLLYWOOD_ZERO",
    "LION_EMPIRE_HQ",
    "LION_PAWS"

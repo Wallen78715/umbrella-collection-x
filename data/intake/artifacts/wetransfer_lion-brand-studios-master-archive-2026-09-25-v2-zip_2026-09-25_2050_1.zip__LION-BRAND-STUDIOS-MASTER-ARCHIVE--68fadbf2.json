@@ -1,7 +1,19 @@
 {
  "artifact": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965.gz",
- "hashState": "CONTAINER_ANCHORED",
- "identityConfirmed": [],
+ "classification": {
+  "class": "VERIFIED",
+  "system": "HEALTHKIDZ",
+  "why": "HealthKidz v5.6.0 transfer seal R1; the product candidate is the frozen tag its own manifest names"
+ },
+ "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "identityConfirmed": [
+  {
+   "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+   "ref": "healthkidz-master-beauty-final-candidate-v5.6.0",
+   "source": "HealthKidz handoff-manifest.txt: FROZEN_TAG / FROZEN_TAG_OBJECT / FROZEN_PRODUCT_COMMIT / FROZEN_PRODUCT_TREE (the transfer seal 983dca2 is 'NOT a new product candidate')",
+   "tree": "af75072b196179c38cfbf6c063870acc817e12f0"
+  }
+ ],
  "inheritedAnchor": true,
  "inspection": {
   "documents": [
@@ -233,7 +245,7 @@
   "kind": "TAR",
   "nested": {
    "HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1/healthkidz-lionland-v5.6.0-transfer-983dca2.bundle": {
-    "anchorBasis": "CONTAINER",
+    "anchorBasis": "OWN_HASH",
     "branches": {
      "heads/healthkidz-master-completion": {
       "commit": "6c9fd3a032de02376b57b2ae3b6d1a9108ee1a29",
@@ -512,22 +524,19 @@
   "unsafeMembers": []
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
- "notes": [
-  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['b00caa35a478ee10']",
-  "no identity claim to check against: identity is OBSERVED, not confirmed",
-  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
- ],
- "problems": [
-  "no classification supplied"
- ],
+ "notes": [],
+ "problems": [],
  "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/04-HEALTHKIDZ/HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1-983dca2.tar.gz",
  "sha256": "28470ff3f92c95a6a69bd989fa2e82ff9491ea89969e7910d3c30f74fad72965",
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_RECORDED",
+  "HASH_VERIFIED",
   "STRUCTURE_VERIFIED",
-  "IDENTITY_OBSERVED"
+  "IDENTITY_VERIFIED",
+  "CLASSIFIED",
+  "REGISTERED",
+  "ELIGIBLE_FOR_ONBOARDING"
  ],
- "stoppedAt": "CLASSIFIED"
+ "stoppedAt": null
 }

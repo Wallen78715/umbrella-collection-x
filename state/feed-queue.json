@@ -60,13 +60,13 @@
   "title": "latest MIND"
  },
  {
-  "detail": "not supplied",
+  "detail": "candidate present, not admissible yet",
   "group": "2 Newest product packages",
   "id": "2.4",
   "satisfiedBy": {
    "system": "LION_LAND"
   },
-  "status": "MISSING",
+  "status": "PRESENT_NOT_ADMITTED",
   "title": "latest Lion Land"
  },
  {
@@ -121,7 +121,7 @@
   "title": "asset estate"
  },
  {
-  "detail": "present: none",
+  "detail": "present: ['HEALTHKIDZ']",
   "group": "2 Newest product packages",
   "id": "2.10",
   "satisfiedBy": {

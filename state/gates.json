@@ -60,7 +60,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
-  "notAdmitted": [],
+  "notAdmitted": [
+   "31f5b90898ab0b1badfbdcac"
+  ],
   "passport": "NO_VERIFIED_PASSPORT_PROBE",
   "pendingSuccessor": null,
   "privacy": {
@@ -70,7 +72,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing)",
+  "status": "NOT_ADMITTED",
   "systemId": "HEALTHKIDZ",
   "truthCeiling": "OBSERVED"
  },
@@ -146,7 +148,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
-  "notAdmitted": [],
+  "notAdmitted": [
+   "d9362ae69b11bd0e74213052"
+  ],
   "passport": "NO_VERIFIED_PASSPORT_PROBE",
   "pendingSuccessor": null,
   "privacy": {
@@ -156,7 +160,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing)",
+  "status": "NOT_ADMITTED",
   "systemId": "LION_LAND",
   "truthCeiling": "OBSERVED"
  },

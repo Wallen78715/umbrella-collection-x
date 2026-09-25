@@ -1,7 +1,19 @@
 {
  "artifact": "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f.gz",
+ "classification": {
+  "class": "VERIFIED",
+  "system": "LION_LAND",
+  "why": "Lion Land canonical recovery package; baseline 169a581 per the registers; bundle hash in its own MANIFEST.sha256"
+ },
  "hashState": "VERIFIED_AGAINST_ANCHOR",
- "identityConfirmed": [],
+ "identityConfirmed": [
+  {
+   "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+   "ref": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+   "source": "consolidation-room registers (REPORTED): 00-INDEX.json 'restore 169a581: 28/28 GATE_GREEN', MASTER-PORTFOLIO-REGISTER.md 'baseline 169a581', census v2 '152 tags / 67 branches'; no document inside the Lion Land package names its candidate; the tag is the one at 169a581 inside git",
+   "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+  }
+ ],
  "inheritedAnchor": true,
  "inspection": {
   "documents": [
@@ -3044,13 +3056,8 @@
   "unsafeMembers": []
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
- "notes": [
-  "no identity claim to check against: identity is OBSERVED, not confirmed",
-  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
- ],
- "problems": [
-  "no classification supplied"
- ],
+ "notes": [],
+ "problems": [],
  "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/05-LION-LAND/LIONLAND-COMPLETE-169a581.tar.gz",
  "sha256": "4674caa107745f120ea830c20b82eb4290bf91ac4adcaaef1e7b82a100a0643f",
  "soleContentOfWrapper": false,
@@ -3058,7 +3065,10 @@
   "RECEIVED",
   "HASH_VERIFIED",
   "STRUCTURE_VERIFIED",
-  "IDENTITY_OBSERVED"
+  "IDENTITY_VERIFIED",
+  "CLASSIFIED",
+  "REGISTERED",
+  "ELIGIBLE_FOR_ONBOARDING"
  ],
- "stoppedAt": "CLASSIFIED"
+ "stoppedAt": null
 }

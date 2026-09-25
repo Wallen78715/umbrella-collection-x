@@ -122,8 +122,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
-    "summary": "6 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "4 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -189,30 +189,31 @@
     "state": "REPORTED"
    }
   ],
-  "discrepancies": [
-   {
-    "answeredBy": null,
-    "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
-    "summary": "6 Empire systems have no artifact in Track 1"
-   }
-  ],
+  "discrepancies": [],
   "exportSurface": {
    "exported": [],
    "passport": "NO_VERIFIED_PASSPORT_PROBE",
-   "status": "EXPORTS_NOTHING (artifact missing)"
+   "status": "NOT_ADMITTED"
   },
   "identity": {
    "admitted": null,
-   "newest": null,
+   "newest": "healthkidz-master-beauty-final-candidate-v5.6.0",
    "pendingSuccessor": null
   },
   "name": "HealthKidz",
   "nature": "ADVICE to the Founder, not an admission decision",
-  "observed": [],
-  "recommendation": "AWAITING_ARTIFACT",
+  "observed": [
+   {
+    "battery": "NOT_RUN",
+    "candidate": "healthkidz-master-beauty-final-candidate-v5.6.0",
+    "checksum": "RECORDED_HASH_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "NOT_PROBED"
+   }
+  ],
+  "recommendation": "HOLD_BATTERY_NOT_GREEN",
   "system": "HEALTHKIDZ",
-  "why": "no artifact supplied; the gate exports nothing"
+  "why": "own battery not reproduced green"
  },
  "HOLLYWOOD_ZERO": {
   "capabilityStates": {
@@ -274,8 +275,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
-    "summary": "6 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "4 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -460,8 +461,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
-    "summary": "6 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "4 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -527,30 +528,31 @@
     "state": "REPORTED"
    }
   ],
-  "discrepancies": [
-   {
-    "answeredBy": null,
-    "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
-    "summary": "6 Empire systems have no artifact in Track 1"
-   }
-  ],
+  "discrepancies": [],
   "exportSurface": {
    "exported": [],
    "passport": "NO_VERIFIED_PASSPORT_PROBE",
-   "status": "EXPORTS_NOTHING (artifact missing)"
+   "status": "NOT_ADMITTED"
   },
   "identity": {
    "admitted": null,
-   "newest": null,
+   "newest": "lionland-superbuild-w7-v11.5.0-learning-provenance",
    "pendingSuccessor": null
   },
   "name": "Lion Land",
   "nature": "ADVICE to the Founder, not an admission decision",
-  "observed": [],
-  "recommendation": "AWAITING_ARTIFACT",
+  "observed": [
+   {
+    "battery": "NOT_RUN",
+    "candidate": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+    "checksum": "SIDECAR_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "NOT_PROBED"
+   }
+  ],
+  "recommendation": "HOLD_BATTERY_NOT_GREEN",
   "system": "LION_LAND",
-  "why": "no artifact supplied; the gate exports nothing"
+  "why": "own battery not reproduced green"
  },
  "LION_PAWS": {
   "capabilityStates": {
@@ -612,8 +614,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_LAND,LION_PAWS",
-    "summary": "6 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "4 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {

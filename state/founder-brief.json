@@ -68,11 +68,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — MIND: lion-beat-candidate-18: GREEN (655 tests)"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — MIND: whiteboxx-pre-external-01: NOT_GREEN (67 tests)"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -130,7 +130,7 @@
    {
     "source": "incidents",
     "state": "OBSERVED",
-    "text": "6 Empire systems have no artifact in Track 1 (INC-007)"
+    "text": "4 Empire systems have no artifact in Track 1 (INC-007)"
    },
    {
     "source": "incidents",
@@ -211,11 +211,6 @@
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "2.4 latest Lion Land: not supplied"
-   },
-   {
-    "source": "missing queue",
-    "state": "OBSERVED",
     "text": "2.5 latest Hollywood Zero / Mega-X: not supplied"
    },
    {
@@ -241,7 +236,7 @@
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "2.10 newest CyberKidz / HealthKidz superseding the archive: present: none"
+    "text": "2.10 newest CyberKidz / HealthKidz superseding the archive: present: ['HEALTHKIDZ']"
    },
    {
     "source": "missing queue",
@@ -347,9 +342,9 @@
     "text": "CyberKidz: no artifact supplied yet."
    },
    {
-    "source": "registry",
+    "source": "intake",
     "state": "OBSERVED",
-    "text": "HealthKidz: no artifact supplied yet."
+    "text": "HealthKidz: newest healthkidz-master-beauty-final-candidate-v5.6.0 at bfa1e74 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
    },
    {
     "source": "intake",
@@ -357,9 +352,9 @@
     "text": "Lion Beat: newest lion-beat-candidate-18 at f8fb9f9 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery GREEN. Not admitted to the Empire."
    },
    {
-    "source": "registry",
+    "source": "intake",
     "state": "OBSERVED",
-    "text": "Lion Land: no artifact supplied yet."
+    "text": "Lion Land: newest lionland-superbuild-w7-v11.5.0-learning-provenance at 169a581 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
    },
    {
     "source": "registry",
@@ -391,9 +386,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "7765aa7f126080f24d5053a0eafdc2a527aa53b8b12cb7c4befb64cd9d5344f6",
+  "evidenceDigest": "13f2c0a0e91812a8894e537e72a7ae03351c5175f7aa19b19966c792a746bd72",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T22:52:42Z",
+  "latestEvent": "2026-09-25T23:17:59Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }
