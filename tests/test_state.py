@@ -79,18 +79,25 @@ class DerivationTests(unittest.TestCase):
                         self.assertIsNone(pat.search(f.read()), os.path.join(dp, fn))
 
     def test_state_derivation_leaves_no_file_open(self):
+        # ResourceWarning is ignored by default (M39 first SURVIVED because of that): enable it, record it, and also
+        # catch the unraisable path for objects freed during garbage collection.
         import gc
         import sys as _sys
+        import warnings
         from empire.census import load_inputs
         seen, old = [], _sys.unraisablehook
         _sys.unraisablehook = lambda u: seen.append(u.exc_value)
         try:
-            load_inputs()
-            build_state()
-            gc.collect()
+            with warnings.catch_warnings(record=True) as caught:
+                warnings.simplefilter("always", ResourceWarning)
+                load_inputs()
+                build_state()
+                gc.collect()
         finally:
             _sys.unraisablehook = old
-        self.assertEqual([str(x) for x in seen if isinstance(x, ResourceWarning)], [])
+        leaks = [str(w.message) for w in caught if issubclass(w.category, ResourceWarning)]
+        leaks += [str(x) for x in seen if isinstance(x, ResourceWarning)]
+        self.assertEqual(leaks, [])
 
     def test_rulings_are_exact_wording_with_ids(self):
         ids = [r["id"] for r in S["rulings"]]

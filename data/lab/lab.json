@@ -276,7 +276,7 @@
   {
    "id": "FAIL-003",
    "thought": "Running the suite with '-W error::ResourceWarning' would make unclosed files fail the battery.",
-   "happened": "Track 1's own census leaked file handles (json.load(open(...)), the same defect reported against MIND as an owning-system finding). With the leak re-introduced deliberately, the '-W error' battery still reported GREEN: warnings raised during garbage collection are 'unraisable' and only printed.",
+   "happened": "Track 1's own census leaked file handles (json.load(open(...)), the same defect reported against MIND as an owning-system finding). With the leak re-introduced deliberately, the '-W error' battery still reported GREEN: warnings raised during garbage collection are 'unraisable' and only printed. The first owning test for the fix could not fail either: it never enabled ResourceWarning, which Python ignores by default; mutant M39 SURVIVED and exposed it.",
    "why": "A warning filter cannot fail a run for an exception the interpreter swallows.",
    "retry": "Done: scripts/run_tests.py hooks sys.unraisablehook and fails on any ResourceWarning; tests/test_state.py::test_state_derivation_leaves_no_file_open owns it; mutant M39 re-introduces the leak and is killed.",
    "evidenceToRetry": "n/a (repaired)"
