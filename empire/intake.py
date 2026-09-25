@@ -23,7 +23,8 @@ MAX_DEPTH = 6                      # archive -> product zip -> handoff zip -> so
 MAX_MEMBERS = 50000                 # archive-bomb limits: refused, never silently truncated
 MAX_MEMBER_BYTES = 4 << 30
 MAX_ARCHIVE_BYTES = 32 << 30
-MAX_RATIO = 250                     # declared uncompressed / compressed, for members over 64 MiB
+MAX_RATIO = 250                     # declared uncompressed / compressed, for members over RATIO_MIN_BYTES
+RATIO_MIN_BYTES = 64 << 20
 DOC_EXT = (".md", ".txt", ".pdf", ".docx", ".doc", ".rtf", ".html", ".htm", ".json", ".csv", ".xlsx", ".pptx", ".yaml",
            ".yml", ".toml")
 MEDIA_EXT = (".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".mp4", ".mov", ".wav", ".mp3", ".fbx", ".glb", ".gltf",
@@ -166,7 +167,7 @@ def inspect_zip(path, workdir, depth=0):
             if unsafe_member(info.filename):
                 rec["unsafeMembers"].append(info.filename)
                 continue
-            if info.file_size > MAX_MEMBER_BYTES or (info.file_size > (64 << 20) and info.compress_size and
+            if info.file_size > MAX_MEMBER_BYTES or (info.file_size > RATIO_MIN_BYTES and info.compress_size and
                                                      info.file_size / info.compress_size > MAX_RATIO):
                 rec["structureError"] = "member %s exceeds size/ratio limits: refused" % info.filename
                 return rec

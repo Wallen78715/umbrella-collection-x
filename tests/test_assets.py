@@ -60,6 +60,39 @@ class AssetTests(unittest.TestCase):
         v2 = check_translation(src, "Captain Commander og My Lion danser gjennom Den Siste Stranden i Lion Beat.", "nb", approved)
         self.assertEqual(v2, [])
 
+    def test_approval_may_cite_a_current_ruling_but_not_a_superseded_one(self):
+        rulings = [{"id": "FR-ART", "status": "CURRENT"}, {"id": "FR-OLD", "status": "SUPERSEDED"}]
+        ok = {IMG["sha256"]: {"class": "REFERENCE", "decisionId": "FR-ART", "source": "s"}}
+        self.assertEqual(classify_asset(IMG, ok, {}, rulings)["class"], "REFERENCE")
+        old = {IMG["sha256"]: {"class": "REFERENCE", "decisionId": "FR-OLD", "source": "s"}}
+        self.assertEqual(classify_asset(IMG, old, {}, rulings)["class"], "UNKNOWN_PROVENANCE")
+
+    def test_a_later_invalid_record_does_not_unseat_an_approval(self):
+        recs = [{"kind": "voice", "sha256": "e" * 64, "source": "s", "decisionId": "D-ART-1"},
+                {"kind": "voice", "sha256": "f" * 64, "source": "", "decisionId": "D-ART-1"}]
+        self.assertEqual(captain_registry(recs, DEC, [])["voice"]["state"], "APPROVED")
+
+    def test_canon_captain_needs_persona_and_model(self):
+        one = captain_registry([{"kind": "persona", "sha256": "c" * 64, "source": "s", "decisionId": "D-ART-1"}], DEC, [])
+        self.assertIsNone(captain_canon(one, 1))
+
+    def test_undocumented_rights_say_what_is_missing(self):
+        rec = {"owner": "o", "license": "l", "territories": ["NO"], "platforms": ["iOS"], "start": "2026-01-01",
+               "end": "2027-01-01", "restrictions": [], "source": ""}
+        self.assertIn("source", rights_state(rec, {"territory": "NO"})["why"])
+
+    def test_summary_counts_media_including_nested_archives(self):
+        from empire.assets import summary
+        inp = {"decisions": {"decisions": {}}, "rulings": {"rulings": []},
+               "artifacts": {"a": {"inspection": {"entries": [{"name": "doc.md", "kind": "DOCUMENT", "sha256": "1" * 64},
+                                                              {"name": "x.png", "kind": "MEDIA", "sha256": "2" * 64}],
+                                                  "nested": {"in.zip": {"entries": [{"name": "y.png", "kind": "MEDIA",
+                                                                                     "sha256": "3" * 64}]}}}}}}
+        s = summary(inp)
+        self.assertEqual(s["mediaFound"], 2)
+        self.assertEqual(s["byClass"]["UNKNOWN_PROVENANCE"], 2)
+        self.assertEqual(sum(s["byClass"].values()), 2)
+
     def test_estate_summary_today(self):
         a = build_state()["assets"]
         self.assertEqual(a["byClass"]["CANONICAL"], 0)

@@ -54,6 +54,27 @@ class LiveAdapterTests(unittest.TestCase):
         self.assertTrue(all(r["laws"].values()))
         self.assertIn("not a live connection", r["meaning"])
 
+    def test_probe_time_is_the_one_given_or_now(self):
+        b, pin = self.stub("t1")
+        self.assertEqual(probe(b, pin, self.d, now="T")["at"], "T")
+        self.assertRegex(probe(b, pin, self.d)["at"], r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
+
+    def test_output_followed_by_a_failing_exit_is_an_error(self):
+        b, pin = self.stub("exit1")
+        import subprocess as sp
+        root = os.path.join(self.d, "exit1")
+        with open(os.path.join(root, "mind_universe", "__init__.py"), "w") as f:
+            # prints its result (flushed), then exits 1: output alone must never outweigh a failing exit
+            f.write("import atexit, os, sys\natexit.register(lambda: (sys.stdout.flush(), os._exit(1)))\n")
+        sp.run(["git", "commit", "-qam", "exit1"], cwd=root, env=dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t",
+               GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@t"), check=True)
+        sp.run(["git", "tag", "-f", "pin"], cwd=root, check=True, capture_output=True)
+        b2 = make_bundle(root, os.path.join(self.d, "exit1b.bundle"))
+        ids = {"commit": sp.run(["git", "rev-parse", "HEAD"], cwd=root, capture_output=True, text=True).stdout.strip(),
+               "tree": sp.run(["git", "rev-parse", "HEAD^{tree}"], cwd=root, capture_output=True, text=True).stdout.strip()}
+        r = probe(b2, {"ref": "pin", "commit": ids["commit"], "tree": ids["tree"]}, self.d)
+        self.assertEqual(r["state"], "ERROR")
+
     def test_lying_validators_are_caught(self):
         b, pin = self.stub("liar", lie=True)
         r = probe(b, pin, self.d)

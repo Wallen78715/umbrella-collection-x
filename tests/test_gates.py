@@ -123,6 +123,29 @@ class GateTests(unittest.TestCase):
             c["lastProbe"] = {"state": "CONTRACT_VIOLATION", "at": "t"}
         self.assertEqual(build_gate(sysrec, S["capabilities"])["exported"], {})
 
+    def test_delivery_needs_acceptance_and_a_connected_gate(self):
+        g = copy.deepcopy(MIND)
+        g["connectionState"] = "CONNECTED"                       # hypothetical: no gate is connected today
+        self.assertTrue(evaluate(g, req(), REG)["deliverable"])
+        self.assertFalse(evaluate(g, req(capability="mind.general_reasoning"), REG)["deliverable"])
+        self.assertFalse(evaluate(MIND, req(), REG)["deliverable"])
+
+    def test_gate_lists_every_candidate_that_may_not_act(self):
+        self.assertIn(key("MIND", "current"), MIND["notAdmitted"])
+        self.assertNotIn(key("MIND"), MIND["notAdmitted"])
+
+    def test_truth_ceilings_per_role(self):
+        from empire.edgegate import build_gate
+        self.assertEqual(G["MIND"]["truthCeiling"], "MODEL_OUTPUT")
+        self.assertEqual(G["CAPTAIN_MIND"]["truthCeiling"], "MODEL_OUTPUT")
+        self.assertEqual(G["WHITEBOXX"]["truthCeiling"], "VERIFIED_EVIDENCE")
+        self.assertEqual(G["LION_BEAT"]["truthCeiling"], "OBSERVED")
+
+    def test_gate_status_distinguishes_missing_unadmitted_and_awaiting(self):
+        self.assertEqual(G["UMBRELLA_TRACK2"]["status"], "NOT_ADMITTED")
+        self.assertEqual(G["LION_BEAT"]["status"], "EXPORTS_NOTHING (artifact missing)")
+        self.assertEqual(G["MIND"]["status"], "CONTRACT_ONLY")
+
     def test_unexported_capability_refused(self):
         self.assertIn("CAPABILITY_NOT_EXPORTED", evaluate(MIND, req(capability="mind.general_reasoning"), REG)["reasons"])
 

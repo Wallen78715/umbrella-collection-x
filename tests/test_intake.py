@@ -4,7 +4,7 @@ import tempfile
 import unittest
 
 from empire.intake import run_intake, confirm_duplicate, inspect_zip, unsafe_member, collapse_duplicates
-from tests.helpers import make_repo, make_bundle, make_zip, sha
+from tests.helpers import make_repo, make_bundle, make_zip, sha, sh
 
 
 class IntakeTests(unittest.TestCase):
@@ -177,6 +177,64 @@ class IntakeTests(unittest.TestCase):
         with open(p, "w", encoding="utf-16") as f:                                 # PowerShell 5: UTF-16 with BOM
             f.write("\r\nAlgorithm       Hash      Path\r\n---------       ----      ----\r\nSHA256          %s       C:\\x.bundle\r\n" % h.upper())
         self.assertEqual([c["sha256"] for c in read_anchor_file(p)["claims"]], [h])
+
+    def test_bundle_description_is_complete(self):
+        r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)
+        b = r["inspection"]["nested"]["x.bundle"]
+        self.assertIn("refs/tags/cand-1", b["heads"])
+        t = b["tags"]["cand-1"]
+        self.assertTrue(t["tagObject"] and t["taggerDate"])
+        sh(os.path.join(self.d, "r"), "git", "tag", "light")                        # a lightweight tag has no tag object
+        light = make_bundle(os.path.join(self.d, "r"), os.path.join(self.d, "l.bundle"))
+        lt = run_intake(light, self.d)["inspection"]["tags"]["light"]
+        self.assertEqual(lt["objectType"], "commit")
+        self.assertNotIn("tagObject", lt)
+
+    def test_member_size_and_ratio_limits_refuse(self):
+        import empire.intake as I
+        old = (I.MAX_MEMBER_BYTES, I.RATIO_MIN_BYTES)
+        try:
+            I.MAX_MEMBER_BYTES = 10
+            self.assertIn("size/ratio", run_intake(self.pkg(), self.d, classification=self.cls, register=True)["problems"][0])
+            I.MAX_MEMBER_BYTES, I.RATIO_MIN_BYTES = old[0], 100
+            import zipfile
+            z = os.path.join(self.d, "ratio.zip")
+            with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+                zf.writestr("zeros.bin", b"\0" * 200000)                              # compresses far beyond MAX_RATIO
+            self.assertIn("size/ratio", run_intake(z, self.d, classification=self.cls, register=True)["problems"][0])
+            with zipfile.ZipFile(os.path.join(self.d, "ok.zip"), "w", zipfile.ZIP_DEFLATED) as zf:
+                zf.writestr("random.bin", os.urandom(200000))                          # incompressible: fine
+            self.assertNotEqual(run_intake(os.path.join(self.d, "ok.zip"), self.d, classification=self.cls,
+                                           register=True)["stoppedAt"], "STRUCTURE_VERIFIED")
+        finally:
+            I.MAX_MEMBER_BYTES, I.RATIO_MIN_BYTES = old
+
+    def test_identity_claims_by_branch(self):
+        ok = [{"branch": "main", "commit": self.ids["commit"], "source": "t"}]
+        self.assertIsNone(run_intake(self.pkg(), self.d, expectations=ok, classification=self.cls, register=True)["stoppedAt"])
+        bad = [{"branch": "main", "commit": "f" * 40, "source": "t"}]
+        r = run_intake(self.pkg(), self.d, expectations=bad, classification=self.cls, register=True)
+        self.assertEqual(r["stoppedAt"], "IDENTITY_VERIFIED")
+        self.assertTrue(r["problems"][0].startswith("main: commit"))
+        missing = [{"branch": "nope", "commit": self.ids["commit"]}]
+        self.assertIn("claimed ref nope not present",
+                      run_intake(self.pkg(), self.d, expectations=missing, classification=self.cls, register=True)["problems"])
+
+    def test_stage_labels_and_notes_say_how_much_was_checked(self):
+        r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)
+        self.assertIn("HASH_VERIFIED", r["stagesPassed"])
+        self.assertIn("IDENTITY_VERIFIED", r["stagesPassed"])
+        z = make_zip(os.path.join(self.d, "u2.zip"), {"x.bundle": self.bundle})
+        u = run_intake(z, self.d, classification=self.cls, register=True)
+        self.assertIn("HASH_RECORDED", u["stagesPassed"])
+        self.assertIn("IDENTITY_OBSERVED", u["stagesPassed"])
+        self.assertTrue(any("identity is OBSERVED, not confirmed" in n for n in u["notes"]))
+
+    def test_top_level_problems_are_located_at_the_root(self):
+        p = os.path.join(self.d, "junk.zip")
+        with open(p, "wb") as f:
+            f.write(b"PK\x03\x04" + b"\0" * 40)
+        self.assertTrue(run_intake(p, self.d, classification=self.cls, register=True)["problems"][0].startswith("/: "))
 
     def test_mirror_restores_every_ref(self):
         r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)

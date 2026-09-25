@@ -35,6 +35,15 @@ class ResumeTests(unittest.TestCase):
         out = choose([(sha(self.b1), self.b1), (sha(b2), b2)], self.d)
         self.assertEqual(out["newest"], sha(b2))
 
+    def test_different_bundles_with_the_same_tip_are_listed_as_copies(self):
+        only_branch = os.path.join(self.d, "branch-only.bundle")
+        sh(self.r, "git", "bundle", "create", "-q", only_branch, "track1-empire-01")
+        self.assertNotEqual(sha(only_branch), sha(self.b1))                        # different bytes, same tip
+        out = choose([(sha(self.b1), self.b1), (sha(only_branch), only_branch)], self.d)
+        self.assertEqual(out["stale"], [])
+        self.assertEqual(len(out["sameTipCopies"]), 1)
+        self.assertNotIn(out["newest"], out["sameTipCopies"])
+
     def test_fork_is_refused(self):
         sh(self.r, "git", "checkout", "-q", "-b", "side")
         sh(self.r, "git", "commit", "-q", "--allow-empty", "-m", "side")

@@ -42,7 +42,7 @@ def load_inputs(root=None):
     for n in sorted(os.listdir(adir)):
         if n.endswith(".json"):
             r = rd("data", "intake", "artifacts", n)
-            artifacts[r.get("recordName") or r.get("artifact") or n[:-5]] = r
+            artifacts[record_key(r, n)] = r
     return {"seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
             "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
@@ -56,6 +56,11 @@ def load_inputs(root=None):
             "probes": [pr for n in sorted(os.listdir(os.path.join(base, "data", "probes")))
                        if n.endswith(".json") for pr in rd("data", "probes", n)["probes"]]
             if os.path.isdir(os.path.join(base, "data", "probes")) else []}
+
+
+def record_key(record, filename):
+    """The record's own name (members of an estate have names their flattened file name cannot carry, R3)."""
+    return record.get("recordName") or record.get("artifact") or filename[:-5]
 
 
 def _tag_lines(msg):
@@ -81,10 +86,10 @@ def _bundle_hash_state(inp, bundle_sha):
     return {"artifact": None, "anchor": "NOT_IN_INTAKE"}
 
 
-def _walk(rec, prefix=""):
-    yield prefix or "/", rec
-    for name, sub in (rec.get("nested") or {}).items():
-        yield from _walk(sub, prefix + "/" + name)
+def _walk(rec):
+    yield None, rec
+    for sub in (rec.get("nested") or {}).values():
+        yield from _walk(sub)
 
 
 def _candidate(inp, system, label, fact_id=None, repro_id=None):

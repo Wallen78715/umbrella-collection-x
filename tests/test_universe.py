@@ -67,6 +67,13 @@ class ProgressionTests(unittest.TestCase):
             claim(world="NARNIA")
         self.assertEqual(TRILOGY_WORLDS, ("TO_YORK", "THE_LAST_BEACH", "FROM_EARTH_TO_SPACE"))
 
+    def test_well_shaped_claims_with_wrong_field_types_are_malformed(self):
+        for field, value in (("nonce", ["n"]), ("claimVersion", True), ("issuedAt", None), ("mac", {"x": 1}),
+                             ("subject", 1.5)):
+            c = claim()
+            c[field] = value
+            self.refused("MALFORMED_CLAIM", verifier().verify, c)
+
     def test_disconnect_reconnect_leaves_no_residue(self):
         v = verifier()
         v.verify(claim(nonce="a"))

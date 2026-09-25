@@ -1,0 +1,73 @@
+{
+ "_about": "Systematic AST mutation sweep (FR-T1-033, scripts/sweep.py): every comparison, boolean operator and `not` in the security-critical modules flipped one at a time against the owning tests. Survivors were closed with tests or recorded as equivalent with the reason.",
+ "id": "SWEEP-1",
+ "date": "2026-09-25",
+ "modules": {
+  "empire/assets.py": {
+   "KILLED": 47
+  },
+  "empire/census.py": {
+   "KILLED": 67
+  },
+  "empire/edgegate.py": {
+   "KILLED": 62
+  },
+  "empire/guards.py": {
+   "KILLED": 16
+  },
+  "empire/intake.py": {
+   "KILLED": 100,
+   "SURVIVED": 4
+  },
+  "empire/lock.py": {
+   "KILLED": 16
+  },
+  "empire/package_spec.py": {
+   "KILLED": 40
+  },
+  "empire/probe_common.py": {
+   "KILLED": 10
+  },
+  "empire/resume.py": {
+   "KILLED": 19
+  },
+  "empire/synthesis.py": {
+   "KILLED": 29
+  },
+  "empire/truth.py": {
+   "KILLED": 4
+  },
+  "empire/universe.py": {
+   "KILLED": 33
+  }
+ },
+ "totalSites": 447,
+ "gapsClosed": {
+  "empire/edgegate.py": 4,
+  "empire/synthesis.py": 1,
+  "empire/package_spec.py": 3,
+  "empire/universe.py": 1,
+  "empire/resume.py": 3,
+  "empire/lock.py": 2,
+  "empire/assets.py": 8,
+  "empire/probe_common.py": 2,
+  "empire/intake.py": 10,
+  "empire/census.py": 33
+ },
+ "equivalentSurvivors": {
+  "empire/intake.py": {
+   "empire/intake.py:85:": "fsck after a successful bundle clone cannot fail: index-pack verifies every object on clone",
+   "empire/intake.py:313:": "the fsck branch of this condition is unreachable for the same reason",
+   "empire/intake.py:314:": "message text on the same unreachable branch",
+   "empire/intake.py:182:": "defence in depth: Python's zip reader already caps reads at the declared size, so this cannot trigger through the library's contract"
+  }
+ },
+ "notable": [
+  "a probe that printed a valid result and then exited with an error would have been VERIFIED (probe_common; closed)",
+  "the pending-checksum blocker could have named the wrong bundle (census; closed)",
+  "the sweep tool itself kept stale results after an edit (line-number keys); results are now tied to the source's sha256"
+ ],
+ "harnessDefectsFound": [
+  "results keyed by line number went stale after edits; fixed by source-hash keys"
+ ]
+}

@@ -7,9 +7,11 @@ Portfolio federation for Lion Brand Studios, built by the collection account und
 
 ```sh
 git clone umbrella-empire-track1.bundle empire && cd empire
-git checkout track1-empire-01-candidate-9
+git checkout track1-empire-01-candidate-10
 python3 scripts/battery.py --strict      # expect: Ran N tests / OK, DERIVED STATE MATCHES, TRACK-1 BATTERY: GREEN
-python3 scripts/mutation.py              # expect: MUTATION: 85/85 KILLED
+python3 scripts/mutation.py              # (run in slices of ids if a command is time-limited)
+python3 scripts/sweep.py empire/edgegate.py   # systematic sweep of one module; resumable
+# expect: MUTATION: 88/88 KILLED
 ```
 
 Re-running intake or the live MIND probe needs the original uploads:
@@ -25,7 +27,7 @@ Everything else is derived from the committed evidence in `data/`, so the reposi
 | `data/founder/` | Founder ruling register (exact wording) and decision register (empty: nothing authorised) |
 | `data/probes/` | Dated read-only live probes of MIND and Captain Mind (a probe is a moment, not a connection) |
 | `founder-kit/` | `prepare_upload.py` (checksums, verified splitting) and how to make checksum files without Python |
-| `data/rehearsal/` | SIMULATED Master Archive rehearsal and what it found (R1-R3) |
+| `data/rehearsal/` | SIMULATED Master Archive rehearsal (R1-R3), capacity, hardening (H1-H14) and the systematic mutation sweep |
 | `data/lab/` | UMBRELLA-X Lab: experiments with truth cards, serendipity, failures, opportunities |
 | `empire/` | intake, identity, lock, reproduce, census, edgegate, fabric (graph/incidents/timeline), journeys, universe, state, cockpit |
 | `docs/OWNERSHIP.md` | Reusable primitives and their owners (§054/§055), Track-1 analysis |

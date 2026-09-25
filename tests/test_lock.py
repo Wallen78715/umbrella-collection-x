@@ -50,6 +50,31 @@ class LockTests(unittest.TestCase):
         with self.assertRaises(LockHeld):
             WriterLock(self.d, "x").acquire()
 
+    def test_foreign_lock_is_none_without_a_live_holder(self):
+        from empire.lock import foreign_lock
+        self.assertIsNone(foreign_lock(self.d))                                  # no lock at all
+        p = subprocess.Popen(["true"])
+        p.wait()
+        with open(os.path.join(self.d, LOCK_NAME), "w") as f:
+            json.dump({"holder": "gone", "pid": p.pid, "host": socket.gethostname()}, f)
+        self.assertIsNone(foreign_lock(self.d))                                  # a stale lock is not a writer
+        a = WriterLock(self.d, "A")
+        os.remove(os.path.join(self.d, LOCK_NAME))
+        a.acquire()
+        try:
+            self.assertIsNone(foreign_lock(self.d))                              # our own lock is not foreign
+        finally:
+            a.release()
+
+    def test_lock_records_the_head_it_was_taken_at(self):
+        a = WriterLock(self.d, "A")
+        info = a.acquire()
+        try:
+            self.assertEqual(info["head"], sh(self.d, "git", "rev-parse", "HEAD"))
+            self.assertEqual(a.read()["head"], info["head"])
+        finally:
+            a.release()
+
     def test_release_only_by_holder(self):
         a = WriterLock(self.d, "A")
         a.acquire()

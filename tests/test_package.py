@@ -39,6 +39,14 @@ class PackageSpecTests(unittest.TestCase):
         self.refused(lambda m: m.update(spec="EMPIRE-PACKAGE/0"), "spec must be")
         self.refused(lambda m: m.update(exportedApis=[]), "exportedApis")
 
+    def test_one_sided_omissions_are_each_refused(self):
+        self.refused(lambda m: m["tests"].pop("evidence"), "command and an evidence pointer")
+        self.refused(lambda m: m["tests"].pop("command"), "command and an evidence pointer")
+        self.refused(lambda m: m.update(exportedApis=[{"surface": "empire/x.py"}]), "exportedApis")
+        self.refused(lambda m: m.update(exportedApis=[{"kind": "library"}]), "exportedApis")
+        self.refused(lambda m: m["recovery"].pop("verifiedBy"), "recovery needs")
+        self.refused(lambda m: m["recovery"].pop("method"), "recovery needs")
+
     def test_listed_survivors_and_a_distinct_reviewer_are_admissible(self):
         m = copy.deepcopy(GOOD)
         m["mutation"].update(result="80/81 KILLED", survivors=["M07"])

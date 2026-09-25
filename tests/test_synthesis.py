@@ -77,6 +77,12 @@ class SynthesisContractTests(unittest.TestCase):
         r["statements"][0]["sourceEcho"] = {sid: REQ["sources"][0]["text"] + " (and it is fine)"}
         self.assertViolation(r, "ALTERED_SOURCE")
 
+    def test_empty_or_missing_statements_are_refused(self):
+        for bad in ([], None, "text"):
+            r = honest()
+            r["statements"] = bad
+            self.assertViolation(r, "EMPTY")
+
     def test_must_be_advisory_from_mind_for_this_request(self):
         for k, v, code in (("label", "FINAL", "LABEL"), ("producer", "CAPTAIN_MIND", "PRODUCER"), ("requestId", "X", "REQUEST_ID")):
             r = honest()
