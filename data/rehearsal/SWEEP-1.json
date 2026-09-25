@@ -39,9 +39,15 @@
   },
   "empire/universe.py": {
    "KILLED": 33
+  },
+  "empire/journeys.py": {
+   "KILLED": 24
+  },
+  "empire/fabric.py": {
+   "KILLED": 71
   }
  },
- "totalSites": 447,
+ "totalSites": 542,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -52,7 +58,9 @@
   "empire/assets.py": 8,
   "empire/probe_common.py": 2,
   "empire/intake.py": 10,
-  "empire/census.py": 33
+  "empire/census.py": 33,
+  "empire/journeys.py": 2,
+  "empire/fabric.py": 7
  },
  "equivalentSurvivors": {
   "empire/intake.py": {
@@ -65,7 +73,8 @@
  "notable": [
   "a probe that printed a valid result and then exited with an error would have been VERIFIED (probe_common; closed)",
   "the pending-checksum blocker could have named the wrong bundle (census; closed)",
-  "the sweep tool itself kept stale results after an edit (line-number keys); results are now tied to the source's sha256"
+  "the sweep tool itself kept stale results after an edit (line-number keys); results are now tied to the source's sha256",
+  "Founder decisions were chosen by incident KIND: the Captain-relay incident would have been shown MIND's synthesis question, and the checksum question still claimed the V3.1 bundle carried Captain; questions are now built per incident from its own data"
  ],
  "harnessDefectsFound": [
   "results keyed by line number went stale after edits; fixed by source-hash keys"

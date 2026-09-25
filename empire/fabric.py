@@ -173,7 +173,7 @@ def feed_queue(inp, systems):
     classes = {}
     for n, art in inp["artifacts"].items():
         c = (art.get("classification") or {}).get("class")
-        if c and c != "DUPLICATE":
+        if c not in (None, "DUPLICATE"):               # a duplicate never satisfies a slot; its canonical copy does
             classes.setdefault(c, []).append(n)
     out = []
     for slot in load_seed(inp)["slots"]:

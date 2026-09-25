@@ -76,6 +76,28 @@ class DecisionTests(unittest.TestCase):
         self.assertIn("D-FR-T1-010", ids)
         self.assertTrue(any(x.startswith("D-INC") for x in ids))
 
+    def test_each_incident_gets_its_own_question(self):
+        s = copy.deepcopy(S)
+        for i in s["incidents"]:
+            i["needsFounder"] = i["key"] in ("PROSE_MACHINE_DISAGREEMENT:MIND", "PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND",
+                                             "STALE_METADATA:LION_BEAT", "UNANCHORED_ARTIFACT:MIND")
+        q = {d["id"]: d for d in founder_decisions(s)}
+        by_key = {i["key"]: q["D-" + i["id"]] for i in s["incidents"] if "D-" + i["id"] in q}
+        self.assertIn("screenplay", by_key["PROSE_MACHINE_DISAGREEMENT:MIND"]["question"])
+        self.assertIn("relay", by_key["PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND"]["question"])
+        self.assertEqual(by_key["STALE_METADATA:LION_BEAT"]["category"], "canon")
+        u = by_key["UNANCHORED_ARTIFACT:MIND"]
+        self.assertIn("6f1a07532165", u["question"])
+        self.assertNotIn("Captain", u["question"])                  # no stale claim about what the bundle carries
+        self.assertEqual(len({d["question"] for d in by_key.values()}), 4)
+
+    def test_an_unknown_incident_kind_is_asked_about_in_its_own_words(self):
+        s = copy.deepcopy(S)
+        s["incidents"] = [{"id": "INC-X", "key": "NEW_KIND:LION_LAND", "kind": "NEW_KIND", "systems": ["LION_LAND"],
+                           "summary": "Lion Land and Lion Beat disagree about world names", "needsFounder": True}]
+        d = founder_decisions(s)[0]
+        self.assertIn("Lion Land and Lion Beat disagree", d["question"])
+
     def test_only_human_authority_items(self):
         s = copy.deepcopy(S)
         for i in s["incidents"]:

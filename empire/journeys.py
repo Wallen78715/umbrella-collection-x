@@ -40,7 +40,6 @@ def _where(state):
 
 def founder_brief(state, available=None):
     """available: which live peers are reachable right now. Default: none (Track 1 has no live transport)."""
-    available = available or {}
     caps = state["capabilities"]
     works = {}
     for c in caps:
@@ -117,28 +116,42 @@ STOP_CATEGORIES = ("canon", "product meaning", "irreversible commitment", "high-
                    "major accepted limitation", "repository integrity problem", "contradictory Founder rulings")
 
 
+# Questions keyed by the incident's KEY (kind + systems), never by kind alone: two incidents of one kind can need two
+# different decisions (sweep finding: the Captain-relay incident would have been shown MIND's synthesis question).
+KEYED = {
+    "PROSE_MACHINE_DISAGREEMENT:MIND": ("product meaning",
+        "MIND is a screenplay reasoning engine, not a general brain. Should Empire synthesis (Founder brief, CEO "
+        "intelligence) come from a different system, or should MIND's scope be widened in a separate MIND programme?",
+        "Founder briefs are raw machine state, labelled 'no MIND synthesis'."),
+    "PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND": ("product meaning",
+        "Captain Mind has no surface to relay another system's result. Should the Captain programme add one, or should "
+        "the Empire keep its labelled relay harness?",
+        "The relay is Track 1's SIMULATED / FEDERATION HARNESS, never presented as Captain."),
+    "STALE_METADATA:LION_BEAT": ("canon", "Which Lion Beat candidate is the current ruled one? Please send its bundle.",
+                                 "Lion Beat's candidate is UNKNOWN; stale metadata is not adopted."),
+}
+
+
+def _decision_for(i):
+    if i["key"] in KEYED:
+        cat, q, meanwhile = KEYED[i["key"]]
+        return {"category": cat, "question": q, "meanwhile": meanwhile}
+    if i["kind"] == "UNANCHORED_ARTIFACT":
+        sha = i["summary"].split("sha256 ")[1].split(" ")[0] if "sha256 " in i["summary"] else "?"
+        return {"category": "repository integrity problem",
+                "question": "Send the checksum file for bundle %s… (carries %s)." % (sha[:16], ", ".join(i["systems"])),
+                "meanwhile": "held at CHECKSUM_PENDING_VERIFICATION; not admitted"}
+    return {"category": "product meaning", "question": "Decide how to resolve: %s" % i["summary"],
+            "meanwhile": "held as recorded in incident %s" % i["id"]}
+
+
 def founder_decisions(state):
     """Only what needs human authority (§035, §098). Each item names its stop category and what Track 1 does meanwhile."""
     out = []
     for i in state["incidents"]:
         if not i["needsFounder"]:
             continue
-        if i["kind"] == "UNANCHORED_ARTIFACT":
-            out.append({"id": "D-" + i["id"], "category": "repository integrity problem",
-                        "question": "Confirm the checksum of the MIND V3.1 candidate-2 bundle you sent (sha256 %s). "
-                                    "It also carries Captain Mind." % i["summary"].split("sha256 ")[1].split(" ")[0],
-                        "meanwhile": "V3.1 is registered as MIXED and held out of onboarding; the reviewed d54de94 "
-                                     "specimen is the onboardable MIND."})
-        elif i["kind"] == "PROSE_MACHINE_DISAGREEMENT":
-            out.append({"id": "D-" + i["id"], "category": "product meaning",
-                        "question": "MIND is a screenplay reasoning engine, not a general brain. Should Empire "
-                                    "synthesis (Founder brief, CEO intelligence) come from a different system, or should "
-                                    "MIND's scope be widened in a separate MIND programme?",
-                        "meanwhile": "Founder briefs are raw machine state, labelled 'no MIND synthesis'."})
-        elif i["kind"] == "STALE_METADATA":
-            out.append({"id": "D-" + i["id"], "category": "canon",
-                        "question": "Which Lion Beat candidate is the current ruled one? Please send its bundle.",
-                        "meanwhile": "Lion Beat's candidate is UNKNOWN; 'Candidate 4' is not adopted."})
+        out.append(dict(_decision_for(i), id="D-" + i["id"]))
     for r in state["rulings"]:
         # only an interpretation that explicitly asks for confirmation becomes a decision, with ITS OWN question
         if r.get("confirmationQuestion") and not r.get("resolvedBy"):

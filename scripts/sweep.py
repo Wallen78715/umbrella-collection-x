@@ -31,6 +31,10 @@ OWNERS = {
     "empire/probe_common.py": ["tests.test_mind_live", "tests.test_captain_live"],
     "empire/lock.py": ["tests.test_lock"],
     "empire/intake.py": ["tests.test_intake", "tests.test_fuzz", "tests.test_upload_kit", "tests.test_intake_script"],
+    "empire/journeys.py": ["tests.test_journeys", "tests.test_synthesis", "tests.test_cost", "tests.test_state"],
+    "empire/fabric.py": ["tests.test_census", "tests.test_census_units", "tests.test_fabric_units", "tests.test_journeys",
+                         "tests.test_state",
+                         "tests.test_campaigns", "tests.test_captain_live"],
     "empire/census.py": ["tests.test_census", "tests.test_census_units", "tests.test_gates", "tests.test_customs",
                          "tests.test_cost"],
 }
