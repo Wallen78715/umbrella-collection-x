@@ -99,9 +99,15 @@
   },
   "empire/cockpit.py#SEARCH_JS": {
    "KILLED": 25
+  },
+  "empire/child_env.py": {
+   "KILLED": 2
+  },
+  "empire/atomic.py": {
+   "KILLED": 1
   }
  },
- "totalSites": 824,
+ "totalSites": 827,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -126,7 +132,8 @@
   "empire/captain_live.py#PROBE": 2,
   "empire/track2.py#RUNNER": 1,
   "empire/capability_probe.py#CAPTAIN_CHILD": 3,
-  "empire/cockpit.py#SEARCH_JS": 1
+  "empire/cockpit.py#SEARCH_JS": 1,
+  "empire/atomic.py": 1
  },
  "equivalentSurvivors": {
   "empire/intake.py": {
@@ -150,7 +157,8 @@
   "the cockpit could render the 'external assets' search answer as an empty line (counts per system were not handled)",
   "embedded child scripts now swept; the Track-2 runner had never seen a subtest (one test, several records), and the Captain capability script had never met a Captain that hides the unconnected system its plan needs",
   "MIND's capability script was a %-template the sweep could not parse; it is now plain Python with its data prepended, and swept (6/6); the sweep tool's template branch became dead code and was removed",
-  "the cockpit's JavaScript search swept under node (FR-T1-035): 25/25 applicable mutants killed after closing an off-by-one gap (51 results must say 'first 50 shown'); 3 catalogued operators do not occur in the script"
+  "the cockpit's JavaScript search swept under node (FR-T1-035): 25/25 applicable mutants killed after closing an off-by-one gap (51 results must say 'first 50 shown'); 3 catalogued operators do not occur in the script",
+  "the atomic writer's temporary file had to be proven to live beside its target (a rename across directories is not atomic)"
  ],
  "harnessDefectsFound": [
   "results keyed by line number went stale after edits; fixed by source-hash keys",
@@ -165,5 +173,13 @@
   "empire/customs.py",
   "empire/journeys.py",
   "empire/fabric.py"
+ ],
+ "resweptAfterFR-T1-036": [
+  "empire/child_env.py",
+  "empire/atomic.py",
+  "empire/reproduce.py",
+  "empire/probe_common.py",
+  "empire/track2.py",
+  "empire/census.py"
  ]
 }

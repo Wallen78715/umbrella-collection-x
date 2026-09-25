@@ -49,6 +49,29 @@ class AtomicWriteTests(unittest.TestCase):
         self.assertEqual(os.listdir(self.d), ["evidence.json"])
         self.assertTrue(callable(real))
 
+    def test_the_temporary_file_lives_beside_its_target(self):
+        # a rename is only atomic within one directory (one filesystem): the temp file must be next to the target
+        seen = []
+        real_fsync = os.fsync
+
+        def spy(fd):
+            seen.extend(n for n in os.listdir(self.d) if n.endswith(".partial"))
+            return real_fsync(fd)
+        with mock.patch("empire.atomic.os.fsync", side_effect=spy):
+            write_json(self.p, {"v": 4})
+        self.assertEqual(len(seen), 1)
+        self.assertEqual(self.read(), {"v": 4})
+
+    def test_a_bare_file_name_is_written_in_the_current_directory(self):
+        cwd = os.getcwd()
+        os.chdir(self.d)
+        try:
+            write_json("bare.json", {"ok": True})
+            with open(os.path.join(self.d, "bare.json")) as f:
+                self.assertEqual(json.load(f), {"ok": True})
+        finally:
+            os.chdir(cwd)
+
     def test_stray_temporary_files_are_never_read_as_facts(self):
         from empire import census
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
