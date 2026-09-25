@@ -19,7 +19,7 @@ class CaptainMind:
         return {"identity": {"mind_version": "stub", "provenance": {"owner": "%(owner)s"}},
                 "layers": {"CAPTAIN_BODY": "%(body)s", "CAPTAIN_VOICE": "NOT CONNECTED", "CAPTAIN_VAULT": "NOT CONNECTED",
                            "CAPTAIN_MIND": "LOCAL REAL"},
-                "capabilities": {"planning": {"state": "LOCAL REAL", "evidence": "x", "note": ""},
+                "capabilities": {"planning": {"state": "LOCAL REAL", "evidence": "x", "note": "offline planner"},
                                  "external_network": {"state": "%(net)s", "evidence": None, "note": ""}},
                 "hollywood_zero": "NOT CONNECTED", "brain": {"reasoning": "%(brain)s"}, "audit_entries": 3}
 '''
@@ -45,6 +45,9 @@ class CaptainLiveTests(unittest.TestCase):
         r = probe(*self.stub("honest"), workdir=self.d)
         self.assertEqual(r["state"], "VERIFIED", r.get("why"))
         self.assertFalse(r["relaySurface"])
+        self.assertEqual(r["mindVersion"], "stub")                                    # carried into census and incidents
+        self.assertEqual(r["capabilities"]["planning"]["note"], "offline planner")    # Captain's own notes are kept
+        self.assertEqual(r["capabilities"]["external_network"]["note"], "")
 
     def test_fabricated_body_sensing_is_a_violation(self):
         r = probe(*self.stub("body", body="LOCAL REAL"), workdir=self.d)

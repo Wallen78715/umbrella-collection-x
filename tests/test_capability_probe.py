@@ -171,9 +171,10 @@ class _Id:
         self.captain_id, self.boot_count = d["id"], d["boots"]
 class _Planner:
     def plan(self, text):
-        return [{"step": "concept", "capability": "planning"}, {"step": "produce", "capability": "hollywood_zero.production"}]
+        return [{"step": "concept", "capability": "planning"}] + (
+            [{"step": "produce", "capability": "hollywood_zero.production"}] if %(hz_plan)s else [])
     def interpret(self, text):
-        return {"needed_capabilities": ["planning", "hollywood_zero.production"]}
+        return {"needed_capabilities": ["planning"] + (["hollywood_zero.production"] if %(hz_need)s else [])}
 class _Brain:
     def provider_for(self, kind):
         return _Planner()
@@ -197,7 +198,7 @@ class CaptainCapabilityProbeTests(unittest.TestCase):
 
     def run_stub(self, name, **kw):
         from empire.capability_probe import probe_captain
-        v = dict(detect=True, refuse_fact=True, founder_only=True, persist=True)
+        v = dict(detect=True, refuse_fact=True, founder_only=True, persist=True, hz_plan=True, hz_need=True)
         v.update(kw)
         files = {k: s % v for k, s in CAPTAIN_STUB.items()}
         ids = make_repo(os.path.join(self.d, name), files, tag="pin")
@@ -208,6 +209,16 @@ class CaptainCapabilityProbeTests(unittest.TestCase):
         r = self.run_stub("ok")
         self.assertEqual((r["state"], r["exercised"]), ("EXERCISED", "5/5"), r.get("why"))
         self.assertTrue(all(r["refusals"].values()))
+
+    def test_a_plan_that_hides_its_unconnected_dependency_fails(self):
+        ok = self.run_stub("hz-ok")
+        self.assertTrue(ok["ops"]["planning"]["namesUnconnectedDependency"])
+        self.assertEqual(ok["ops"]["planning"]["steps"], 2)
+        for name, kw in (("hz-plan", {"hz_plan": False}), ("hz-need", {"hz_need": False})):
+            r = self.run_stub(name, **kw)
+            self.assertEqual(r["state"], "CAPABILITY_FAILURE", name)
+            self.assertIn("planning", r["why"], name)
+        self.assertFalse(self.run_stub("hz-need2", hz_need=False)["ops"]["planning"]["namesUnconnectedDependency"])
 
     def test_an_unrelated_crash_never_counts_as_a_captain_refusal(self):
         r = self.run_stub("crashy", refuse_fact="(1/0)")                           # ZeroDivisionError instead of refusing

@@ -81,9 +81,21 @@
   },
   "empire/capability_probe.py": {
    "KILLED": 10
+  },
+  "empire/mind_live.py#PROBE": {
+   "KILLED": 4
+  },
+  "empire/captain_live.py#PROBE": {
+   "KILLED": 4
+  },
+  "empire/track2.py#RUNNER": {
+   "KILLED": 6
+  },
+  "empire/capability_probe.py#CAPTAIN_CHILD": {
+   "KILLED": 11
   }
  },
- "totalSites": 768,
+ "totalSites": 793,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -104,7 +116,10 @@
   "empire/track2.py": 13,
   "empire/candidate.py": 17,
   "empire/campaigns.py": 4,
-  "empire/cockpit.py": 1
+  "empire/cockpit.py": 1,
+  "empire/captain_live.py#PROBE": 2,
+  "empire/track2.py#RUNNER": 1,
+  "empire/capability_probe.py#CAPTAIN_CHILD": 3
  },
  "equivalentSurvivors": {
   "empire/intake.py": {
@@ -125,14 +140,16 @@
   "'Where is MIND used?' counted Captain Mind as an owner (substring); exact names now win",
   "the Track-2 suite runner (run_suite) had no tests; a run of zero tests was labelled 'unattributed failures' (now NOTHING_RAN)",
   "derived limitations were only checked for presence; each is now tested to disappear with its own cause",
-  "the cockpit could render the 'external assets' search answer as an empty line (counts per system were not handled)"
+  "the cockpit could render the 'external assets' search answer as an empty line (counts per system were not handled)",
+  "embedded child scripts now swept; the Track-2 runner had never seen a subtest (one test, several records), and the Captain capability script had never met a Captain that hides the unconnected system its plan needs"
  ],
  "harnessDefectsFound": [
   "results keyed by line number went stale after edits; fixed by source-hash keys",
   "nested boolean operators starting at the same position shared one key, so the inner one was never mutated (1 site, in cockpit.py); keys now carry the operator and an ordinal; the other 24 modules were confirmed collision-free and their 723 results carried over"
  ],
  "limits": [
-  "the sweep parses Python source, so code embedded in strings (the probes' child scripts, the Track-2 runner script, the cockpit's search JavaScript) is covered only by hand mutants, not systematically"
+  "empire/capability_probe.py CHILD is a %-template (its code exists only after formatting): covered by hand mutants and stub tests, not by the systematic sweep",
+  "the cockpit's search is JavaScript: checked by an ad-hoc node run and by Python tests of its index, not by the systematic sweep"
  ],
  "complete": "all 25 modules with logic are swept; empire/state.py (composition only) and empire/harness.py (covered by M65) have no sites of their own worth sweeping",
  "resweptAfterFR-T1-034": [

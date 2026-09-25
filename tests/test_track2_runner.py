@@ -14,6 +14,9 @@ REAL = "import unittest\nclass C(unittest.TestCase):\n    def test_broken(self):
 SETUP = ("import unittest\nclass D(unittest.TestCase):\n    @classmethod\n    def setUpClass(cls):\n"
          "        raise FileNotFoundError('/home/claude/frozen-systems/whiteboxx')\n"
          "    def test_a(self):\n        pass\n    def test_b(self):\n        pass\n")
+SUBS = ("import unittest\nclass S(unittest.TestCase):\n    def test_many(self):\n"
+        "        for i in range(4):\n            with self.subTest(i=i):\n"
+        "                if i >= 2:\n                    raise FileNotFoundError('/home/claude/frozen-systems/whiteboxx')\n")
 MOVE = "import unittest\nclass E(unittest.TestCase):\n    def test_writes(self):\n        open('leak.txt', 'w').close()\n"
 
 
@@ -59,6 +62,15 @@ class Track2RunnerTests(unittest.TestCase):
         a = r["accounting"]
         self.assertEqual((a["discovered"], a["testsRun"], a["neverStarted"], a["recordsByLevel"]), (3, 1, 2, {"SETUP": 1}))
         self.assertIn("2 tests never started", a["explanation"])
+
+    def test_subtests_one_test_several_records(self):
+        r = self.run2("sub", {"tests/test_a.py": PASS, "tests/test_s.py": SUBS})
+        a = r["accounting"]
+        self.assertEqual((a["testsRun"], a["passed"], a["testsNotPassing"]), (2, 1, 1))
+        self.assertEqual(a["recordsByLevel"], {"SUBTEST": 2})                       # two failing subtests, one test
+        self.assertEqual(list(a["testsWithMoreThanOneRecord"].values()), [2])
+        self.assertTrue(a["identityTestsRun"] and a["identityRecords"])
+        self.assertEqual(r["result"], "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES")
 
     def test_nothing_ran_is_its_own_verdict(self):
         self.assertEqual(self.run2("z", {})["result"], "NOTHING_RAN")
