@@ -93,9 +93,12 @@
   },
   "empire/capability_probe.py#CAPTAIN_CHILD": {
    "KILLED": 11
+  },
+  "empire/capability_probe.py#CHILD": {
+   "KILLED": 6
   }
  },
- "totalSites": 793,
+ "totalSites": 799,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -141,14 +144,14 @@
   "the Track-2 suite runner (run_suite) had no tests; a run of zero tests was labelled 'unattributed failures' (now NOTHING_RAN)",
   "derived limitations were only checked for presence; each is now tested to disappear with its own cause",
   "the cockpit could render the 'external assets' search answer as an empty line (counts per system were not handled)",
-  "embedded child scripts now swept; the Track-2 runner had never seen a subtest (one test, several records), and the Captain capability script had never met a Captain that hides the unconnected system its plan needs"
+  "embedded child scripts now swept; the Track-2 runner had never seen a subtest (one test, several records), and the Captain capability script had never met a Captain that hides the unconnected system its plan needs",
+  "MIND's capability script was a %-template the sweep could not parse; it is now plain Python with its data prepended, and swept (6/6); the sweep tool's template branch became dead code and was removed"
  ],
  "harnessDefectsFound": [
   "results keyed by line number went stale after edits; fixed by source-hash keys",
   "nested boolean operators starting at the same position shared one key, so the inner one was never mutated (1 site, in cockpit.py); keys now carry the operator and an ordinal; the other 24 modules were confirmed collision-free and their 723 results carried over"
  ],
  "limits": [
-  "empire/capability_probe.py CHILD is a %-template (its code exists only after formatting): covered by hand mutants and stub tests, not by the systematic sweep",
   "the cockpit's search is JavaScript: checked by an ad-hoc node run and by Python tests of its index, not by the systematic sweep"
  ],
  "complete": "all 25 modules with logic are swept; empire/state.py (composition only) and empire/harness.py (covered by M65) have no sites of their own worth sweeping",

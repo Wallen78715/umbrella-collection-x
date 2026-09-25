@@ -50,8 +50,6 @@ CHILD = r'''
 import json, os, sys, tempfile, shutil
 sys.path.insert(0, os.getcwd())
 from mind_universe import platform as P
-FIXTURE = %s
-REPORTS = %s
 out = {"ops": {}, "limitations": {}}
 root = tempfile.mkdtemp(prefix="empire-capability-root-")
 try:
@@ -61,14 +59,14 @@ try:
         out["ops"]["ingest"] = {"ok": True, "truth": r.get("truth"), "scenes": r.get("scenes"),
                                 "characters": sorted(r.get("characters_created") or [])}
     except Exception as e:
-        out["ops"]["ingest"] = {"ok": False, "error": "%%s: %%s" %% (type(e).__name__, str(e)[:160])}
+        out["ops"]["ingest"] = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:160])}
     for kind in REPORTS:
         try:
             rep = p.report(kind)
             out["ops"]["report." + kind] = {"ok": True, "truth": rep.get("truth") if isinstance(rep, dict) else None,
                                             "size": len(json.dumps(rep, default=str))}
         except Exception as e:
-            out["ops"]["report." + kind] = {"ok": False, "error": "%%s: %%s" %% (type(e).__name__, str(e)[:160])}
+            out["ops"]["report." + kind] = {"ok": False, "error": "%s: %s" % (type(e).__name__, str(e)[:160])}
     try:
         p.ingest(FIXTURE, "pdf", "x.pdf")
         out["refusesUnknownFormat"] = False
@@ -93,7 +91,8 @@ EXPECTED_REFUSALS = {"unknownFormat": "SourceFormatNotRegistered", "tamperedAudi
 
 
 def probe(bundle, pin, workdir=None, timeout=300, now=None):
-    code = CHILD % (json.dumps(FIXTURE), json.dumps(list(REPORTS)))
+    # the data is prepended as plain assignments, so CHILD itself is ordinary Python (and can be swept)
+    code = "FIXTURE = %s\nREPORTS = %s\n" % (json.dumps(FIXTURE), json.dumps(list(REPORTS))) + CHILD
     rec, out = run_pinned("MIND", bundle, pin, code, workdir, timeout, now)
     rec["kind"] = "CAPABILITY_PROBE"
     rec["fixture"] = "synthetic, non-canon Fountain screenplay (3 scenes) embedded in empire/capability_probe.py"

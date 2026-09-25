@@ -55,7 +55,7 @@
    },
    {
     "candidate": "captain-mind@3018537",
-    "capabilityProbe": "EXERCISED 5/5 at 2026-09-25T18:15:45Z; refusals held: 3/3"
+    "capabilityProbe": "EXERCISED 5/5 at 2026-09-25T18:37:22Z; refusals held: 3/3"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",
@@ -728,7 +728,7 @@
    },
    {
     "candidate": "mind-d54de94-review-candidate",
-    "capabilityProbe": "EXERCISED 7/7 at 2026-09-25T18:15:44Z; refusals held: 1/1; declared limitations observed: 2/2"
+    "capabilityProbe": "EXERCISED 7/7 at 2026-09-25T18:37:22Z; refusals held: 1/1; declared limitations observed: 2/2"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",

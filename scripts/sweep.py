@@ -144,11 +144,7 @@ def main():
         holder = next(n for n in tree.body if isinstance(n, ast.Assign) and any(getattr(t, "id", None) == a.embedded
                                                                                   for t in n.targets))
         inner_src = holder.value.value
-        try:
-            tree = ast.parse(inner_src)
-        except SyntaxError:        # a %-template: its code only exists after formatting (reviewed defect 2)
-            print("%s: TEMPLATE_NOT_PARSEABLE; covered by hand mutants and stub tests only" % label)
-            return 0
+        tree = ast.parse(inner_src)            # every embedded script is plain Python (no %-templates remain)
 
     def render(inner_tree):
         if not a.embedded:

@@ -330,15 +330,15 @@
   "what": "10 uploads, 4 checksum files, 7 duplicates collapsed by content"
  },
  {
-  "at": "2026-09-25T18:15:44Z",
-  "event": "CAPABILITY_PROBE",
-  "system": "MIND",
-  "what": "MIND capabilities 7/7: EXERCISED"
- },
- {
-  "at": "2026-09-25T18:15:45Z",
+  "at": "2026-09-25T18:37:22Z",
   "event": "CAPABILITY_PROBE",
   "system": "CAPTAIN_MIND",
   "what": "CAPTAIN_MIND capabilities 5/5: EXERCISED"
+ },
+ {
+  "at": "2026-09-25T18:37:22Z",
+  "event": "CAPABILITY_PROBE",
+  "system": "MIND",
+  "what": "MIND capabilities 7/7: EXERCISED"
  }
 ]

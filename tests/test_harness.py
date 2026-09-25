@@ -59,11 +59,6 @@ class EmbeddedSweepTests(unittest.TestCase):
                            cwd=ROOT, capture_output=True, text=True, timeout=200)
         return p.returncode, p.stdout
 
-    def test_templates_are_reported_not_crashed(self):
-        rc, out = self.run_sweep("empire/capability_probe.py", "--embedded", "CHILD")
-        self.assertEqual(rc, 0, out)
-        self.assertIn("TEMPLATE_NOT_PARSEABLE", out)
-
     def test_embedded_code_is_swept_inside_the_string(self):
         rc, out = self.run_sweep("empire/mind_live.py", "--embedded", "PROBE")
         self.assertEqual(rc, 0, out)
