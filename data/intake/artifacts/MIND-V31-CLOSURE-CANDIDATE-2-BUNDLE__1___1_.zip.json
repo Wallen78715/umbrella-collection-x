@@ -943,6 +943,7 @@
   "hash recorded but UNANCHORED (no independent checksum): ['6f1a075321658ad1']"
  ],
  "problems": [],
+ "recordName": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
  "sha256": "d93ca9b9d06ccbffb93f4beb745df87aae028693ef17ec3c229a49e367a25d59",
  "stagesPassed": [
   "RECEIVED",

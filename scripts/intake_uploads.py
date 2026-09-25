@@ -25,6 +25,13 @@ from empire.reproduce import reproduce  # noqa: E402
 OUT = os.path.join(ROOT, "data", "intake")
 
 
+def record_file(name):
+    """Evidence file for a record: flat (no directories from member paths) and unique."""
+    import hashlib
+    flat = "".join(c if c.isalnum() or c in "._-() []" else "_" for c in name)[:120]
+    return "%s-%s.json" % (flat, hashlib.sha256(name.encode()).hexdigest()[:8]) if flat != name else name + ".json"
+
+
 def dump(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
@@ -60,6 +67,45 @@ def prepare_uploads(uploads, workdir):
             consumed |= {by_sha[x] for x in r["partShas"]}
             extra.append(("%s [rebuilt from %d parts]" % (m["name"], r["parts"]), out))
     return [(n, p) for n, p in files if p not in consumed] + extra, results
+
+
+def explode_estates(records, seed, claims, workdir):
+    """FR-T1-029: an UNCLASSIFIED archive that directly contains other packages is a preservation/intake ESTATE, not a
+    live repository. Each package inside is taken in individually, found by content (seed by its own sha256), and
+    inherits the estate's anchoring: bytes fixed by the estate's checksum are fixed for everything inside."""
+    pre = collapse_duplicates(records)
+    for name in sorted(records):
+        rec = records[name]
+        if rec.get("classification") or pre.get(name, {}).get("class") == "DUPLICATE" or rec.get("memberOf"):
+            continue
+        kids = {m: r for m, r in (rec["inspection"].get("nested") or {}).items() if r.get("kind") in ("ZIP", "GIT_BUNDLE")}
+        if not kids:
+            continue
+        estate_anchored = claims.get(rec["sha256"]) == rec["sha256"]
+        side_ok = {sc["claimed"] for sc in rec["inspection"].get("sidecars", []) if sc["ok"]}
+        rec["classification"] = {"class": "ESTATE_ARCHIVE",
+                                 "why": "archive of %d packages, each taken in individually (FR-T1-029)" % len(kids)}
+        rec["stagesPassed"] = [x for x in rec["stagesPassed"] if x not in ("CLASSIFIED", "REGISTERED")] + ["CLASSIFIED", "REGISTERED"]
+        rec["problems"] = [p for p in rec["problems"] if p not in ("no classification supplied", "not registered")]
+        rec["stoppedAt"], rec["eligibilityBlockers"] = "ELIGIBLE_FOR_ONBOARDING", [
+            "estate archive: a preservation/intake estate, never a live repository (FR-T1-029)"]
+        rec["members"] = []
+        for m, r in sorted(kids.items()):
+            msha = r["sha256"]
+            s = seed.get(msha) or track1_self(r["_path"], workdir)
+            anchors = dict(claims, **((s or {}).get("anchors") or {}))
+            if estate_anchored or msha in side_ok:
+                anchors[msha] = msha
+            mrec = run_intake(r["_path"], workdir, anchors=anchors, expectations=(s or {}).get("expectations"),
+                              classification=(s or {}).get("classification"), register=s is not None)
+            if s is None:
+                mrec["notes"].append("no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)")
+            mrec["memberOf"], mrec["_raw"] = name, mrec["inspection"]
+            if mrec["inspection"].get("kind") == "GIT_BUNDLE":
+                mrec["inspection"]["_path"] = r["_path"]
+            mname = "%s::%s" % (name, m)
+            records[mname] = mrec
+            rec["members"].append(mname)
 
 
 def track1_self(path, workdir):
@@ -179,7 +225,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
     ap.add_argument("--reproduce", action="store_true", help="also run each MIND candidate's own battery and checks")
+    ap.add_argument("--out", default=None, help="write evidence here instead of data/intake (rehearsals)")
     a = ap.parse_args()
+    global OUT
+    if a.out:
+        OUT = a.out
     from empire.lock import hold_writer
     lock = hold_writer(ROOT, "intake_uploads")
     with open(os.path.join(ROOT, "data", "seed", "uploads.json"), encoding="utf-8") as f:
@@ -187,19 +237,24 @@ def main():
     workdir = tempfile.mkdtemp(prefix="track1-intake-")
     records, index = {}, {}
     try:
-        anchors_found = []
         uploads, reassembly = prepare_uploads(a.uploads, workdir)
+        # every standalone checksum file is read FIRST: its claims anchor bytes wherever they are found (by content)
+        anchors_found = [read_anchor_file(p) for n, p in uploads if n.endswith(".sha256")]
+        claims = {c["sha256"]: c["sha256"] for af in anchors_found for c in af["claims"]}
         for name, path in uploads:
             if name.endswith(".sha256"):
-                anchors_found.append(read_anchor_file(path))
                 continue
             s = seed.get(sha256_file(path)) or track1_self(path, workdir)
-            rec = run_intake(path, workdir, anchors=(s or {}).get("anchors"), expectations=(s or {}).get("expectations"),
+            rec = run_intake(path, workdir, anchors=dict(claims, **((s or {}).get("anchors") or {})),
+                             expectations=(s or {}).get("expectations"),
                              classification=(s or {}).get("classification"), register=s is not None)
             if s is None:
                 rec["notes"].append("no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)")
             rec["_raw"] = rec["inspection"]
+            if rec["inspection"].get("kind") == "GIT_BUNDLE":
+                rec["inspection"]["_path"] = path       # a BARE bundle upload is located like a nested one (rehearsal R1)
             records[name] = rec
+        explode_estates(records, seed, claims, workdir)
         # duplicates collapse by CONTENT, computed, never declared (FR-T1-020)
         for name, rel in collapse_duplicates(records).items():
             rec = records[name]
@@ -242,15 +297,18 @@ def main():
                 repro["captain-mind@3018537"] = out
             dump(os.path.join(OUT, "reproductions.json"), repro)
         facts = extract_facts(records, workdir)
-        with open(os.path.join(OUT, "reproductions.json"), encoding="utf-8") as f:
-            known = {r["commit"] for r in json.load(f).values() if r.get("commit")}
+        known = set()
+        if os.path.exists(os.path.join(OUT, "reproductions.json")):
+            with open(os.path.join(OUT, "reproductions.json"), encoding="utf-8") as f:
+                known = {r["commit"] for r in json.load(f).values() if r.get("commit")}
         known |= {f["provenance"]["commit"] for f in facts.values() if "commit" in (f.get("provenance") or {})}
         facts["LINEAGE"] = lineage(records, sorted(known), workdir)
         for fid, fact in facts.items():
             dump(os.path.join(OUT, "facts", fid.replace("@", "__") + ".json"), fact)
         for name, rec in records.items():
             rec.pop("_raw")
-            dump(os.path.join(OUT, "artifacts", name + ".json"), strip_paths(rec))
+            rec["recordName"] = name                    # the key; the FILE name is made flat and safe (rehearsal R3)
+            dump(os.path.join(OUT, "artifacts", record_file(name)), strip_paths(rec))
             index[name] = {"externalAnchors": rec.get("externalAnchors", []), "sha256": rec["sha256"], "stagesPassed": rec["stagesPassed"], "stoppedAt": rec["stoppedAt"],
                            "class": (rec.get("classification") or {}).get("class"), "problems": rec["problems"],
                            "blockers": rec.get("eligibilityBlockers", [])}

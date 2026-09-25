@@ -55,7 +55,7 @@ def report(state, sid):
             why += "; newer %s held (%s)" % (newest["candidateId"], newest["hashAnchor"])
     else:
         c = newest or cands[0]
-        if c["hashAnchor"] not in ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED"):
+        if c["hashAnchor"] not in ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIFIED"):
             rec, why = "HOLD_PENDING_CHECKSUM", "no checksum anchors the bytes"
         elif c["reproduced"] != "GREEN":
             rec, why = "HOLD_BATTERY_NOT_GREEN", "own battery not reproduced green"

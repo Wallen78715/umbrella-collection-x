@@ -378,7 +378,7 @@
  "snapshot": {
   "evidenceDigest": "1d10884183169e6e65099a0cd93d7bedbe3ff62da6ebafaf4b6be08f8777072d",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T14:55:44Z",
+  "latestEvent": "2026-09-25T15:01:02Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

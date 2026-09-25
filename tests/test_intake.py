@@ -115,6 +115,17 @@ class IntakeTests(unittest.TestCase):
         self.assertFalse(out[0]["nameMatches"])
         self.assertEqual([u["name"] for u in unmatched], ["ghost.zip"])
 
+    def test_anchoring_a_container_anchors_what_is_inside(self):
+        z = make_zip(os.path.join(self.d, "v31.zip"), {"x.bundle": self.bundle})          # no inner sidecar
+        self.assertEqual(run_intake(z, self.d, classification=self.cls, register=True)["hashState"], "RECORDED_UNANCHORED")
+        r = run_intake(z, self.d, anchors={sha(z): sha(z)}, expectations=self.exp, classification=self.cls, register=True)
+        self.assertEqual(r["hashState"], "VERIFIED_AGAINST_ANCHOR")                        # the zip's checksum file closes it
+        estate = make_zip(os.path.join(self.d, "estate.zip"), {"v31.zip": z, "v31.zip.sha256": ("%s  v31.zip\n" % sha(z)).encode()})
+        self.assertEqual(run_intake(estate, self.d, classification=self.cls, register=True)["hashState"], "VERIFIED_AGAINST_ANCHOR")
+        other = make_zip(os.path.join(self.d, "o.zip"), {"x.bundle": self.bundle, "pad.txt": b"1"})
+        self.assertEqual(run_intake(other, self.d, anchors={sha(z): sha(z)}, classification=self.cls,
+                                    register=True)["hashState"], "RECORDED_UNANCHORED")    # an anchor for OTHER bytes
+
     def test_renamed_bundle_is_still_anchored_by_its_bytes(self):
         renamed = os.path.join(self.d, "renamed (1).bundle")
         shutil.copy(self.bundle, renamed)
@@ -148,6 +159,24 @@ class IntakeTests(unittest.TestCase):
         r = run_intake(inner, self.d, expectations=self.exp, classification=self.cls, register=True)
         self.assertEqual(r["hashState"], "VERIFIED_AGAINST_ANCHOR")
         self.assertEqual(r["identityConfirmed"][0]["commit"], self.ids["commit"])
+
+    def test_checksum_files_from_macos_windows_and_powershell(self):
+        from empire.intake import read_anchor_file
+        h = sha(self.bundle)
+        spaced = " ".join(h[i:i + 2] for i in range(0, 64, 2))
+        for text in ("%s  x.bundle\n" % h,                                        # shasum -a 256 / sha256sum
+                     "%s *x.bundle\n" % h.upper(),                                # binary-mode marker, upper case
+                     "SHA256 hash of x.bundle:\n%s\nCertUtil: -hashfile command completed successfully.\n" % h.upper(),
+                     "SHA256 hash of x.bundle:\n%s\nCertUtil: -hashfile command completed successfully.\n" % spaced,
+                     "\nAlgorithm       Hash      Path\n---------       ----      ----\nSHA256          %s       C:\\x.bundle\n" % h.upper(),
+                     "%s\n" % h.upper()):
+            p = os.path.join(self.d, "h.sha256")
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(text)
+            self.assertEqual([c["sha256"] for c in read_anchor_file(p)["claims"]], [h], text)
+        with open(p, "w", encoding="utf-16") as f:                                 # PowerShell 5: UTF-16 with BOM
+            f.write("\r\nAlgorithm       Hash      Path\r\n---------       ----      ----\r\nSHA256          %s       C:\\x.bundle\r\n" % h.upper())
+        self.assertEqual([c["sha256"] for c in read_anchor_file(p)["claims"]], [h])
 
     def test_mirror_restores_every_ref(self):
         r = run_intake(self.pkg(), self.d, expectations=self.exp, classification=self.cls, register=True)

@@ -1,0 +1,62 @@
+{
+ "_about": "SIMULATED rehearsal of Master Archive intake (FR-T1-031). The practice archive was built by Track 1 from the REAL uploaded packages plus a labelled rehearsal note and a fake image; its V3.1 checksum file was computed by Track 1 for the rehearsal and is NOT the Founder's checksum (F4 stays pending). Nothing here is Empire evidence.",
+ "id": "REHEARSAL-1",
+ "date": "2026-09-25",
+ "uploads": "4 parts + parts manifest + whole-archive .sha256 (founder-kit), a loose copy of the MIND review package, Track 1's own bundle under another name, and a simulated V3.1 zip checksum",
+ "findingsBeforeFixes": [
+  {
+   "id": "R1",
+   "finding": "a BARE .bundle upload crashed intake (no scratch path for top-level bundles) - the way Track 1 had asked the Founder to upload its own bundle",
+   "fix": "top-level bundles located like nested ones",
+   "guard": "tests/test_intake_script.py::test_bare_bundle_upload_is_taken_in_and_recognised_as_track1, M78"
+  },
+  {
+   "id": "R2",
+   "finding": "the rebuilt estate stopped as UNCLASSIFIED and none of its packages were taken in; and a checksum of a package's outer zip did not anchor the bundle inside, so the planned V3.1 checksum file might not have closed F4",
+   "fix": "ESTATE_ARCHIVE: each package inside is taken in individually by content; anchoring is inherited from containers",
+   "guard": "test_estate_members_are_taken_in_individually_and_inherit_its_anchor, test_anchoring_a_container_anchors_what_is_inside, M75-M77"
+  },
+  {
+   "id": "R3",
+   "finding": "member evidence files were written into subfolders (member paths contain '/'), which the census never reads: estate members would have vanished from the Empire state",
+   "fix": "flat, unique evidence file names; census keys records by recordName",
+   "guard": "M79"
+  }
+ ],
+ "resultAfterFixes": {
+  "MASTER-REHEARSAL-2026-09-25.zip [rebuilt from 4 parts]": {
+   "class": "ESTATE_ARCHIVE",
+   "held": "ELIGIBLE_FOR_ONBOARDING"
+  },
+  "MASTER-REHEARSAL-2026-09-25.zip [rebuilt from 4 parts]::01_MIND/MIND-INDEPENDENT-REVIEW-d54de94.zip": {
+   "class": "VERIFIED",
+   "held": null
+  },
+  "MASTER-REHEARSAL-2026-09-25.zip [rebuilt from 4 parts]::01_MIND/MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE.zip": {
+   "class": "MIXED",
+   "held": null
+  },
+  "MASTER-REHEARSAL-2026-09-25.zip [rebuilt from 4 parts]::02_UMBRELLA/UMBRELLA-BUNDLE (1).zip": {
+   "class": "TRACK2_REFERENCE",
+   "held": "ELIGIBLE_FOR_ONBOARDING"
+  },
+  "MASTER-REHEARSAL-2026-09-25.zip [rebuilt from 4 parts]::02_UMBRELLA/UMBRELLA-BUNDLE.zip": {
+   "class": "DUPLICATE",
+   "held": "ELIGIBLE_FOR_ONBOARDING"
+  },
+  "MIND-INDEPENDENT-REVIEW-d54de94__1___1_.zip": {
+   "class": "DUPLICATE",
+   "held": "ELIGIBLE_FOR_ONBOARDING"
+  },
+  "umbrella-empire-track1 (1).bundle": {
+   "class": "TRACK1_SELF",
+   "held": "ELIGIBLE_FOR_ONBOARDING"
+  }
+ },
+ "alsoChecked": [
+  "the image named captain_final_CANON.png stayed UNKNOWN_PROVENANCE",
+  "the rehearsal note was indexed as a DOCUMENT, not governance",
+  "every checksum file matched bytes (none unmatched)",
+  "resume_check picked Track 1's newest bundle"
+ ]
+}

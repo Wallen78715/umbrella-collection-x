@@ -40,7 +40,9 @@ def load_inputs(root=None):
     artifacts = {}
     adir = os.path.join(base, "data", "intake", "artifacts")
     for n in sorted(os.listdir(adir)):
-        artifacts[n[:-5]] = rd("data", "intake", "artifacts", n)
+        if n.endswith(".json"):
+            r = rd("data", "intake", "artifacts", n)
+            artifacts[r.get("recordName") or r.get("artifact") or n[:-5]] = r
     return {"seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
             "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
@@ -74,7 +76,8 @@ def _bundle_hash_state(inp, bundle_sha):
                                if s["claimed"] == bundle_sha)
                 ext = bool(inp["index"].get(name, {}).get("externalAnchors"))
                 return {"artifact": name, "anchor": ("SIDECAR_AND_EXTERNAL_VERIFIED" if anchored and ext else
-                                                     "SIDECAR_VERIFIED" if anchored else "CHECKSUM_PENDING_VERIFICATION")}
+                                                     "SIDECAR_VERIFIED" if anchored else
+                                                     "EXTERNAL_VERIFIED" if ext else "CHECKSUM_PENDING_VERIFICATION")}
     return {"artifact": None, "anchor": "NOT_IN_INTAKE"}
 
 
@@ -145,7 +148,7 @@ def build_registry(inp):
     return systems
 
 
-ANCHORED = ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED")
+ANCHORED = ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIFIED")
 
 
 def admissible(c):

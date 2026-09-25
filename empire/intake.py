@@ -240,16 +240,19 @@ def _hash_stage(rec, anchors):
             elif not sc["ok"]:
                 problems.append("CHECKSUM MISMATCH: %s (claimed %s)" % (sc["target"], sc["claimed"][:16]))
     good_claims = {sc["claimed"] for _, p in walk_payloads(rec) for sc in p.get("sidecars", []) if sc["ok"]}
-    for loc, r in walk_payloads(rec):
-        if r.get("kind") != "GIT_BUNDLE":
-            continue
-        anchored = r["sha256"] in good_claims                  # anchored by BYTES: a verified claim of exactly this hash
-        exp = anchors.get(r["sha256"])
-        if exp is not None and exp != r["sha256"]:
-            problems.append("CHECKSUM MISMATCH: bundle %s expected %s" % (r["sha256"][:16], exp[:16]))
-        anchored = anchored or exp == r["sha256"]
-        if not anchored:
-            unanchored.append(r["sha256"][:16])
+    for sha_, exp in anchors.items():
+        if exp != sha_ and sha_ in {r.get("sha256") for _, r in walk_payloads(rec)}:
+            problems.append("CHECKSUM MISMATCH: %s expected %s" % (sha_[:16], exp[:16]))
+
+    def visit(node, inherited):
+        # bytes anchored at a container fix every byte inside it: anchoring is inherited downward (rehearsal R2)
+        here = inherited or node.get("sha256") in good_claims or anchors.get(node.get("sha256")) == node.get("sha256")
+        if node.get("kind") == "GIT_BUNDLE" and not here:
+            unanchored.append(node["sha256"][:16])
+        for sub in (node.get("nested") or {}).values():
+            visit(sub, here)
+
+    visit(rec, False)
     return problems, unanchored
 
 
@@ -364,11 +367,25 @@ def confirm_duplicate(rec, original_sha256):
 def read_anchor_file(path):
     """A standalone checksum file: '<sha256>  <name>' per line. Returns its own hash and every well-formed claim."""
     claims = []
-    with open(path, encoding="utf-8", errors="replace") as f:
-        for ln in f:
-            m = SIDECAR.match(ln.strip())
+    with open(path, "rb") as f:
+        raw = f.read(1 << 20)
+    # Windows PowerShell 5 '>' writes UTF-16 with a byte-order mark; everything else is UTF-8 (with or without BOM)
+    text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig", errors="replace")
+    if True:
+        for ln in text.splitlines():
+            line = ln.strip()
+            m = SIDECAR.match(line.lower()) if re.match(r"^[0-9A-Fa-f]{64}\s", line) else None
             if m:
-                claims.append({"sha256": m.group(1), "name": os.path.basename(m.group(2))})
+                claims.append({"sha256": m.group(1), "name": os.path.basename(line[64:].strip().lstrip("*"))})
+                continue
+            ps = re.match(r"^SHA256\s+([0-9A-Fa-f]{64})(\s|$)", line)          # PowerShell Get-FileHash table row
+            if ps:
+                claims.append({"sha256": ps.group(1).lower(), "name": None})
+                continue
+            bare = line.replace(" ", "")
+            # Windows certutil / PowerShell: a bare hash line (any case, maybe spaced); matching is by CONTENT, not name
+            if re.fullmatch(r"[0-9A-Fa-f]{64}", bare) and (len(line) == 64 or re.fullmatch(r"(?:[0-9A-Fa-f]{2} ){31}[0-9A-Fa-f]{2}", line)):
+                claims.append({"sha256": bare.lower(), "name": None})
     return {"file": os.path.basename(path), "sha256": sha256_file(path), "claims": claims}
 
 
