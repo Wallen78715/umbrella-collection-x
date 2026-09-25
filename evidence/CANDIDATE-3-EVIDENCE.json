@@ -1,0 +1,115 @@
+{
+ "battery": {
+  "command": "python3 scripts/battery.py --strict",
+  "derivedStateCheck": "MATCHES",
+  "result": "GREEN",
+  "runner": "scripts/run_tests.py (fails on any unclosed resource)",
+  "sourceUnchanged": true,
+  "tests": 134,
+  "worktreeCleanAtStart": true
+ },
+ "campaigns": {
+  "degradeHeld": "11/11",
+  "directiveHostileItemsCovered": "10/10",
+  "hostileRefused": "16/16",
+  "sovereignty": {
+   "CAPTAIN_MIND": "FINDING",
+   "MIND": "FINDING",
+   "UMBRELLA_TRACK2": "NOT_TESTED"
+  }
+ },
+ "cleanRoom": {
+  "method": "bundle --all -> fresh clone -> tested commit -> tree check -> battery --strict",
+  "result": "TRACK-1 BATTERY: GREEN"
+ },
+ "environment": {
+  "git": "git version 2.43.0",
+  "python": "3.12.3"
+ },
+ "findingsDuringThisCandidate": [
+  "FAIL-003: Track 1 leaked file handles (the defect it had reported against MIND); '-W error' did not catch it; fixed with an unraisablehook runner",
+  "M39 SURVIVED once: the first owning leak test could not fail (ResourceWarning ignored by default); fixed",
+  "Harness refused to skip 4 mutants whose anchors moved in the probe refactor; repointed",
+  "Captain Mind has no relay surface: directive \u00a7037 cannot run on this artifact (incident, not faked)"
+ ],
+ "independentAssurance": "NONE: builder self-verification only",
+ "intake": {
+  "anchorsUnmatched": 0,
+  "externalAnchorFiles": 4,
+  "uploads": 10
+ },
+ "liveProbes": [
+  {
+   "at": "2026-09-25T12:42:15Z",
+   "lawsHeld": "9/9",
+   "pin": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+   "state": "VERIFIED",
+   "system": "CAPTAIN_MIND"
+  },
+  {
+   "at": "2026-09-25T12:42:14Z",
+   "lawsHeld": "10/10",
+   "pin": "mind-v31-closure-candidate-2",
+   "state": "VERIFIED",
+   "system": "MIND"
+  },
+  {
+   "at": "2026-09-25T12:42:14Z",
+   "lawsHeld": "10/10",
+   "pin": "mind-d54de94-review-candidate",
+   "state": "VERIFIED",
+   "system": "MIND"
+  }
+ ],
+ "mutation": {
+  "command": "python3 scripts/mutation.py",
+  "lines": [
+   "M01 KILLED      tests.test_journeys    relays may strengthen claims",
+   "M02 KILLED      tests.test_journeys    MIND may originate decisions",
+   "M03 KILLED      tests.test_intake      sidecar mismatch ignored",
+   "M04 KILLED      tests.test_intake      unanchored artifacts become eligible",
+   "M05 KILLED      tests.test_intake      path traversal accepted",
+   "M06 KILLED      tests.test_intake      duplicate claims believed without hash",
+   "M07 KILLED      tests.test_intake      Track-2 material onboarded as a product",
+   "M08 KILLED      tests.test_gates       spoofed or stale identity accepted",
+   "M09 KILLED      tests.test_gates       a decision for one capability authorises another",
+   "M10 KILLED      tests.test_gates       newer-minor callers accepted",
+   "M11 KILLED      tests.test_gates       MIND can be asked for evidence",
+   "M12 KILLED      tests.test_gates       child data to non-child-facing systems",
+   "M13 KILLED      tests.test_gates       Track-2 line acts inside the Empire",
+   "M14 KILLED      tests.test_gates       contract acceptance reported as delivery",
+   "M15 KILLED      tests.test_census      passing tests become launch readiness",
+   "M16 KILLED      tests.test_census      MIND claimed as a general reasoner",
+   "M17 KILLED      tests.test_census      observed identity promoted to confirmed",
+   "M18 KILLED      tests.test_journeys    brief fakes MIND synthesis",
+   "M19 KILLED      tests.test_journeys    one broken record breaks the whole brief",
+   "M20 KILLED      tests.test_journeys    Captain relays without provenance",
+   "M21 KILLED      tests.test_universe    forged progression claims accepted",
+   "M22 KILLED      tests.test_universe    replayed claims accepted",
+   "M23 KILLED      tests.test_universe    raw progress data crosses products",
+   "M24 KILLED      tests.test_universe    counterfeit Captain as My Lion",
+   "M25 KILLED      tests.test_lock        evidence credited against moving source",
+   "M26 KILLED      tests.test_lock        corrupt locks broken as stale",
+   "M27 KILLED      tests.test_lock        exit status 0 counted as green",
+   "M28 KILLED      tests.test_census      unanchored artifacts raise no incident",
+   "M29 KILLED      tests.test_query       WHITEBOXX evidence widened beyond its scope",
+   "M30 KILLED      tests.test_query       evidence accepted from a system with no artifact",
+   "M31 KILLED      tests.test_query       superseded ruling revived",
+   "M32 KILLED      tests.test_query       missing asset shown ready",
+   "M33 KILLED      tests.test_mind_live   a MIND that accepts FACT demands is verified",
+   "M34 KILLED      tests.test_mind_live   broken self-laws still VERIFIED",
+   "M35 KILLED      tests.test_mind_live   probe runs an unpinned MIND",
+   "M36 KILLED      tests.test_mind_live   incompatible MIND API verified",
+   "M37 KILLED      tests.test_query       what-if mutates the twin",
+   "M38 KILLED      tests.test_census      federation readiness without a verified probe",
+   "M39 KILLED      tests.test_state       state derivation leaks file handles (FAIL-003)",
+   "M40 KILLED      tests.test_captain_live Captain may fabricate body sensing",
+   "M41 KILLED      tests.test_captain_live hidden model brain passes",
+   "M42 KILLED      tests.test_captain_live Captain internals exported through its gate",
+   "MUTATION: 42/42 KILLED"
+  ],
+  "result": "42/42 KILLED"
+ },
+ "testedCommit": "83561d3a852cc3fb428b97afc0958c5c57eb0f9e",
+ "testedTree": "0ebe3a1fc431973abd4b13dfa7d7cf7c33e1c229"
+}
