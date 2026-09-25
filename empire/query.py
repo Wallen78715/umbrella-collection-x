@@ -7,6 +7,8 @@ import os
 
 from .edgegate import build_gate
 from .fabric import build_graph
+from .journeys import founder_decisions
+from .synthesis import route
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -20,7 +22,8 @@ def where_used(state, term):
     """'Where is Captain used?' — systems whose role or capabilities mention the term, and systems that may request a
     capability owned by a system whose name matches it."""
     t = term.lower()
-    owners = {sid for sid, s in state["systems"].items() if t in s["name"].lower() or t in sid.lower()}
+    exact = {sid for sid, s in state["systems"].items() if t in (s["name"].lower(), sid.lower())}
+    owners = exact or {sid for sid, s in state["systems"].items() if t in s["name"].lower() or t in sid.lower()}
     mentions = sorted({c["owner"] for c in state["capabilities"] if t in c["description"].lower()} - owners)
     requesters = sorted({e["from"] for e in state["graph"]["edges"]
                          if e["type"] == "MAY_REQUEST" and _owner_of(e["to"], state) in owners})
@@ -33,9 +36,8 @@ def depends_on(state, system):
     reqs = sorted({e["from"] for e in state["graph"]["edges"]
                    if e["type"] == "MAY_REQUEST" and _owner_of(e["to"], state) == system})
     requires = sorted({e["from"] for e in state["graph"]["edges"] if e["type"] == "REQUIRES" and e["to"] == system})
-    pins = sorted(sid for sid, s in state["systems"].items() if s.get("pinnedByTrack2") and sid == system)
     return {"question": "Which systems depend on %s?" % system, "byContract": reqs, "capabilitiesRequiring": requires,
-            "pinnedByTrack2": bool(pins), "state": "OBSERVED"}
+            "pinnedByTrack2": bool((state["systems"].get(system) or {}).get("pinnedByTrack2")), "state": "OBSERVED"}
 
 
 def needs_external(state):
@@ -112,7 +114,7 @@ def impact(state, change):
             return {"change": change, "state": "UNKNOWN", "answer": "no such ruling"}
         systems = sorted(state["systems"]) if "*" in r["systems"] else r["systems"]
         return {"change": change, "state": "OBSERVED", "systems": systems,
-                "decisionsAffected": [d["id"] for d in state.get("founderDecisions", []) if r["id"] in d["id"]],
+                "decisionsAffected": [d["id"] for d in founder_decisions(state) if d["id"] == "D-" + r["id"]],
                 "files": _repo_mentions(r["id"]), "section": r["section"]}
     return {"change": change, "state": "UNKNOWN", "answer": "unknown change kind"}
 
@@ -136,7 +138,7 @@ def whatif_disconnect(state, system):
             "gainedContractEdges": sorted("%s -> %s" % e for e in after - before),
             "labExperimentsAffected": sorted(x["id"] for x in state["lab"]["experiments"] if system in x["systems"]),
             "otherSystemsRecordsUnchanged": others_unchanged,
-            "mindSynthesis": "unchanged: NOT_AVAILABLE either way" if system == "MIND" else "n/a"}
+            "mindSynthesis": route(sim, {})["state"]}                  # the route's real state, never a stored phrase
 
 
 def whatif_upgrade(state, system, new_api):

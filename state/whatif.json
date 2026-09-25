@@ -19,7 +19,7 @@
     "CAPTAIN_MIND -> mind.validate_hz_output",
     "MIND -> captain_mind.status"
    ],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "CAPTAIN_MIND is disconnected"
   },
@@ -30,7 +30,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "CYBERKIDZ is disconnected"
   },
@@ -41,7 +41,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "HEALTHKIDZ is disconnected"
   },
@@ -52,7 +52,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "HOLLYWOOD_ZERO is disconnected"
   },
@@ -65,7 +65,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "LION_BEAT is disconnected"
   },
@@ -77,7 +77,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "LION_EMPIRE_HQ is disconnected"
   },
@@ -89,7 +89,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "LION_LAND is disconnected"
   },
@@ -100,7 +100,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "LION_PAWS is disconnected"
   },
@@ -124,7 +124,7 @@
     "CAPTAIN_MIND -> mind.validate_hz_output",
     "MIND -> captain_mind.status"
    ],
-   "mindSynthesis": "unchanged: NOT_AVAILABLE either way",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "MIND is disconnected"
   },
@@ -135,7 +135,7 @@
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "UMBRELLA_TRACK2 is disconnected"
   },
@@ -144,7 +144,7 @@
    "labExperimentsAffected": [],
    "label": "SIMULATION",
    "lostContractEdges": [],
-   "mindSynthesis": "n/a",
+   "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "WHITEBOXX is disconnected"
   }

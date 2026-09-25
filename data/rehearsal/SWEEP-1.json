@@ -45,9 +45,21 @@
   },
   "empire/fabric.py": {
    "KILLED": 71
+  },
+  "empire/customs.py": {
+   "KILLED": 20
+  },
+  "empire/cost.py": {
+   "KILLED": 16
+  },
+  "empire/identity.py": {
+   "KILLED": 12
+  },
+  "empire/query.py": {
+   "KILLED": 47
   }
  },
- "totalSites": 542,
+ "totalSites": 637,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -60,7 +72,11 @@
   "empire/intake.py": 10,
   "empire/census.py": 33,
   "empire/journeys.py": 2,
-  "empire/fabric.py": 7
+  "empire/fabric.py": 7,
+  "empire/customs.py": 13,
+  "empire/cost.py": 6,
+  "empire/identity.py": 4,
+  "empire/query.py": 18
  },
  "equivalentSurvivors": {
   "empire/intake.py": {
@@ -74,7 +90,11 @@
   "a probe that printed a valid result and then exited with an error would have been VERIFIED (probe_common; closed)",
   "the pending-checksum blocker could have named the wrong bundle (census; closed)",
   "the sweep tool itself kept stale results after an edit (line-number keys); results are now tied to the source's sha256",
-  "Founder decisions were chosen by incident KIND: the Captain-relay incident would have been shown MIND's synthesis question, and the checksum question still claimed the V3.1 bundle carried Captain; questions are now built per incident from its own data"
+  "Founder decisions were chosen by incident KIND: the Captain-relay incident would have been shown MIND's synthesis question, and the checksum question still claimed the V3.1 bundle carried Captain; questions are now built per incident from its own data",
+  "identity.py (the \u00a7008 rule) had no direct tests at all",
+  "ruling impact read a state field that does not exist, so 'decisions affected' was always empty",
+  "the what-if answer still carried a pre-F1 phrase for MIND synthesis instead of the route's real state",
+  "'Where is MIND used?' counted Captain Mind as an owner (substring); exact names now win"
  ],
  "harnessDefectsFound": [
   "results keyed by line number went stale after edits; fixed by source-hash keys"

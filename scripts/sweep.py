@@ -33,7 +33,7 @@ OWNERS = {
     "empire/intake.py": ["tests.test_intake", "tests.test_fuzz", "tests.test_upload_kit", "tests.test_intake_script"],
     "empire/customs.py": ["tests.test_customs", "tests.test_report_units"],
     "empire/cost.py": ["tests.test_cost", "tests.test_report_units"],
-    "empire/query.py": ["tests.test_query", "tests.test_campaigns"],
+    "empire/query.py": ["tests.test_query", "tests.test_query_units", "tests.test_campaigns"],
     "empire/campaigns.py": ["tests.test_campaigns"],
     "empire/track2.py": ["tests.test_track2"],
     "empire/candidate.py": ["tests.test_package"],
