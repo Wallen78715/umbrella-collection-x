@@ -66,9 +66,9 @@
    "truthCard": {
     "works": "relay wording by epistemic state; strengthening and provenance-less relay refused",
     "simulated": "the MIND result (no live MIND call)",
-    "missing": "a live transport to MIND and to Captain Mind",
+    "missing": "a Captain relay surface (Captain Mind programme); a live transport between Captain and MIND",
     "tested": "every upward state change is refused",
-    "failed": "nothing yet",
+    "failed": "The real Captain Mind (probed, VERIFIED) has no surface to relay another system's result: the relay tested here is Track 1's Empire-side stand-in, not Captain.",
     "mayEnable": "a child- or Founder-facing Captain that never overstates what MIND knows",
     "mustNotClaim": "that Captain is connected to MIND"
    }
@@ -76,9 +76,10 @@
   {
    "id": "EXP-TI-02",
    "family": "TRUSTED INTELLIGENCE",
-   "title": "Live self-law verification: the Empire checks what MIND says about itself against what MIND does",
+   "title": "Live self-law verification: the Empire checks what MIND and Captain say about themselves against what they do",
    "systems": [
-    "MIND"
+    "MIND",
+    "CAPTAIN_MIND"
    ],
    "maturity": "X4_TESTED",
    "layer": "FRONTIER",
@@ -86,10 +87,12 @@
     "tests/test_mind_live.py::test_honest_mind_is_verified",
     "tests/test_mind_live.py::test_lying_validators_are_caught",
     "tests/test_mind_live.py::test_probe_that_changes_mind_tree_is_error",
-    "data/probes/mind.json"
+    "data/probes/mind.json",
+    "tests/test_captain_live.py::test_fabricated_body_sensing_is_a_violation",
+    "data/probes/captain_mind.json"
    ],
    "truthCard": {
-    "works": "restore at a pinned commit+tree, read-only probe in a disposable runtime root, 10 self-described laws checked; both MIND candidates VERIFIED",
+    "works": "shared pinned-restore probe primitive; MIND (2 candidates, 10 laws) and Captain Mind (9 laws, 17 self-reported capabilities) VERIFIED at probe",
     "simulated": "nothing for MIND; the hostile peers in tests are stubs",
     "missing": "a standing connection; any other system to probe",
     "tested": "honest, lying, law-breaking, incompatible, crashing and tree-writing peers; identity mismatch; no bundle",
@@ -237,6 +240,20 @@
    "value": "A generic 'passport probe' pattern: any sovereign system that ships a passport and a non-mutating doctor can be onboarded as VERIFIED-at-probe without a live link.",
    "risk": "a probe is a moment; treating it as a connection would break CONNECTED != AUTHORIZED",
    "cheapestNext": "Ask each product team to ship a passport + doctor(); reuse empire/mind_live.py as the template when WHITEBOXX or Hollywood Zero arrives."
+  },
+  {
+   "id": "SER-004",
+   "systems": [
+    "CAPTAIN_MIND"
+   ],
+   "capabilities": [
+    "captain_mind.status"
+   ],
+   "observed": "Captain Mind already keeps an honest per-capability truth ledger (LOCAL REAL / NOT CONNECTED / NOT BUILT / BLOCKED EXTERNAL, each with evidence). The Empire can take Captain's census from Captain itself, and Captain's layer report doubles as a no-fabricated-sensing check (body, voice, vault all NOT CONNECTED).",
+   "evidence": "data/probes/captain_mind.json",
+   "value": "Captain's census is machine-sourced; §015's 'cannot fabricate sensing' is now a checked law, not a sentence.",
+   "risk": "Captain reports; the Empire only checks consistency. It cannot verify that LOCAL REAL capabilities are good, only that the battery passes.",
+   "cheapestNext": "Give Captain a relay surface (Captain programme) that takes a result plus its epistemic state and provenance; Track 1 can then run §037 for real with the existing relay laws as the contract."
   }
  ],
  "failures": [
@@ -254,6 +271,14 @@
    "happened": "MindPlatform wraps results as {'valid', 'violations'}; bool(dict) is always True, so the three 'refused' checks were vacuous and a MIND that accepted every request would have been VERIFIED.",
    "why": "Assumed the façade returned the inner list instead of reading it.",
    "retry": "Done: the probe now reads 'valid' explicitly; a lying stub proves it (tests/test_mind_live.py::test_lying_validators_are_caught) and mutant M33 is killed.",
+   "evidenceToRetry": "n/a (repaired)"
+  },
+  {
+   "id": "FAIL-003",
+   "thought": "Running the suite with '-W error::ResourceWarning' would make unclosed files fail the battery.",
+   "happened": "Track 1's own census leaked file handles (json.load(open(...)), the same defect reported against MIND as an owning-system finding). With the leak re-introduced deliberately, the '-W error' battery still reported GREEN: warnings raised during garbage collection are 'unraisable' and only printed.",
+   "why": "A warning filter cannot fail a run for an exception the interpreter swallows.",
+   "retry": "Done: scripts/run_tests.py hooks sys.unraisablehook and fails on any ResourceWarning; tests/test_state.py::test_state_derivation_leaves_no_file_open owns it; mutant M39 re-introduces the leak and is killed.",
    "evidenceToRetry": "n/a (repaired)"
   }
  ],

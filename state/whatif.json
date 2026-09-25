@@ -4,7 +4,8 @@
    "gainedContractEdges": [],
    "labExperimentsAffected": [
     "EXP-CS-01",
-    "EXP-TI-01"
+    "EXP-TI-01",
+    "EXP-TI-02"
    ],
    "label": "SIMULATION",
    "lostContractEdges": [

@@ -1,0 +1,133 @@
+{
+ "_about": "Dated live-probe observations of CAPTAIN_MIND. A probe is a moment, not a connection.",
+ "probes": [
+  {
+   "at": "2026-09-25T12:42:15Z",
+   "brain": {
+    "reasoning": "local-deterministic-planner-v1"
+   },
+   "bundleSha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
+   "candidateLabel": "current",
+   "capabilities": {
+    "audit": {
+     "evidence": "hash-chained append-only ledger verified by test battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "captain_body_3d": {
+     "evidence": null,
+     "note": "approved body/rig not connected in CM-01A",
+     "state": "NOT CONNECTED"
+    },
+    "captain_vault": {
+     "evidence": null,
+     "note": "",
+     "state": "NOT CONNECTED"
+    },
+    "captain_voice": {
+     "evidence": null,
+     "note": "approved voice identity not connected in CM-01A",
+     "state": "NOT CONNECTED"
+    },
+    "creator_model": {
+     "evidence": "scoped explainable creator model; exercised by CM-01C battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "executive_planning": {
+     "evidence": "bounded deterministic executive planning; exercised by CM-01D battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "external_network": {
+     "evidence": null,
+     "note": "build environment has no egress",
+     "state": "BLOCKED EXTERNAL"
+    },
+    "hollywood_zero.production": {
+     "evidence": null,
+     "note": "controlled future contract only; see hz_boundary",
+     "state": "NOT CONNECTED"
+    },
+    "identity_persistence": {
+     "evidence": "identity survives restart; exercised by test battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "memory_core": {
+     "evidence": "typed/scoped/versioned persistent memory; exercised by CM-01B battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "memory_learning": {
+     "evidence": null,
+     "note": "explicitly out of scope for CM-01A",
+     "state": "NOT BUILT"
+    },
+    "model_brain": {
+     "evidence": "provider-neutral registry/router/arena; exercised by CM-01E battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "planning": {
+     "evidence": "local deterministic planner executes offline; exercised by test battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "self_evaluation": {
+     "evidence": "append-only evaluation/lesson/proposal engine; exercised by CM-01G battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "self_improvement": {
+     "evidence": null,
+     "note": "explicitly out of scope for CM-01A",
+     "state": "NOT BUILT"
+    },
+    "skill_engine": {
+     "evidence": "bounded versioned skill engine; exercised by CM-01F battery",
+     "note": "",
+     "state": "LOCAL REAL"
+    },
+    "video_generation": {
+     "evidence": null,
+     "note": "",
+     "state": "NOT BUILT"
+    }
+   },
+   "laws": {
+    "auditChainVerifies": true,
+    "bodyNotConnected": true,
+    "deterministicBrainOnly": true,
+    "everyStateKnown": true,
+    "externalNetworkNotClaimed": true,
+    "hollywoodZeroNotConnected": true,
+    "ownerIsLionBrandStudios": true,
+    "vaultNotConnected": true,
+    "voiceNotConnected": true
+   },
+   "layers": {
+    "CAPTAIN_BODY": "NOT CONNECTED",
+    "CAPTAIN_MIND": "LOCAL REAL",
+    "CAPTAIN_POWERS": "ADAPTER READY",
+    "CAPTAIN_VAULT": "NOT CONNECTED",
+    "CAPTAIN_VOICE": "NOT CONNECTED"
+   },
+   "meaning": "At 2026-09-25T12:42:15Z the pinned CAPTAIN_MIND answered read-only calls and every self-described law held. This is a probe result, not a live connection.",
+   "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
+   "mindVersion": "0.1.0-CM01A",
+   "observedIdentity": {
+    "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+   },
+   "pin": {
+    "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "ref": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+   },
+   "relaySurface": false,
+   "state": "VERIFIED",
+   "system": "CAPTAIN_MIND"
+  }
+ ]
+}

@@ -92,6 +92,15 @@ MUTANTS = [
      "    sim = state\n    sim[\"systems\"][system][\"candidates\"] = []", "tests.test_query", "what-if mutates the twin"),
     ("M38", "empire/census.py", '    if any((c.get("lastProbe") or {}).get("state") == "VERIFIED" for c in m["candidates"]):',
      "    if True:", "tests.test_census", "federation readiness without a verified probe"),
+    ("M39", "empire/census.py", '    def rd(*p):\n        with open(os.path.join(base, *p), encoding="utf-8") as f:\n            return json.load(f)',
+     '    def rd(*p):\n        return json.load(open(os.path.join(base, *p), encoding="utf-8"))', "tests.test_state",
+     "state derivation leaks file handles (FAIL-003)"),
+    ("M40", "empire/captain_live.py", '"bodyNotConnected": out["layers"].get("CAPTAIN_BODY") == "NOT CONNECTED",',
+     '"bodyNotConnected": True,', "tests.test_captain_live", "Captain may fabricate body sensing"),
+    ("M41", "empire/captain_live.py", '"deterministicBrainOnly": bool(out["brain"]) and all("deterministic" in str(v) for v in out["brain"].values()),',
+     '"deterministicBrainOnly": True,', "tests.test_captain_live", "hidden model brain passes"),
+    ("M42", "empire/edgegate.py", '                and c.get("surface", True)}', "                }",
+     "tests.test_captain_live", "Captain internals exported through its gate"),
 ]
 
 

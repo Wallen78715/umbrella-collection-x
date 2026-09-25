@@ -54,6 +54,11 @@
   "system": "LION_PAWS"
  },
  {
+  "needed": "the Commander Vault artifact (directive §061); probed Captain Mind reports captain_vault NOT CONNECTED",
+  "scaffold": "Captain probe law vaultNotConnected guards against a fabricated vault",
+  "system": "COMMANDER_VAULT"
+ },
+ {
   "needed": "MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)",
   "scaffold": "TRACK2_INTAKE lane records the gap",
   "system": "UMBRELLA_TRACK2 dependencies"

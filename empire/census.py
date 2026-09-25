@@ -30,7 +30,9 @@ def load_json(*parts):
 
 def load_inputs(root=None):
     base = root or ROOT
-    rd = lambda *p: json.load(open(os.path.join(base, *p), encoding="utf-8"))  # noqa: E731
+    def rd(*p):
+        with open(os.path.join(base, *p), encoding="utf-8") as f:
+            return json.load(f)
     facts = {}
     fdir = os.path.join(base, "data", "intake", "facts")
     for n in sorted(os.listdir(fdir)):
@@ -44,8 +46,9 @@ def load_inputs(root=None):
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
             "observations": rd("data", "seed", "observations.json")["observations"],
-            "probes": rd("data", "probes", "mind.json")["probes"]
-            if os.path.exists(os.path.join(base, "data", "probes", "mind.json")) else []}
+            "probes": [pr for n in sorted(os.listdir(os.path.join(base, "data", "probes")))
+                       if n.endswith(".json") for pr in rd("data", "probes", n)["probes"]]
+            if os.path.isdir(os.path.join(base, "data", "probes")) else []}
 
 
 def _tag_lines(msg):
@@ -127,7 +130,22 @@ def build_registry(inp):
         systems[sid] = entry
     _enrich_mind(inp, systems)
     _enrich_track2(inp, systems)
+    _attach_probes(inp, systems)
     return systems
+
+
+def _attach_probes(inp, systems):
+    """Every candidate gets its latest dated probe. A VERIFIED probe moves FEDERATION to PARTIAL, never further."""
+    for sid, s in systems.items():
+        for c in s["candidates"]:
+            pr = [p for p in inp.get("probes", []) if p.get("system") == sid
+                  and p.get("pin", {}).get("commit") == c["commit"] and p.get("pin", {}).get("tree") == c["tree"]]
+            if pr:
+                last = sorted(pr, key=lambda p: p["at"])[-1]
+                c["lastProbe"] = {"state": last["state"], "at": last["at"], "laws": last.get("laws"),
+                                  "note": "a dated read-only probe, not a standing connection"}
+        if any((c.get("lastProbe") or {}).get("state") == "VERIFIED" for c in s["candidates"]):
+            s["readiness"]["FEDERATION"] = "PARTIAL"
 
 
 def _enrich_mind(inp, systems):
@@ -149,15 +167,6 @@ def _enrich_mind(inp, systems):
         if c["hashAnchor"] == "UNANCHORED":
             m["externalBlockers"].append("Bundle sha256 %s… has no independent checksum: Founder must anchor it" % c["artifactSha256"][:12])
     systems["MIND"]["readiness"]["INDEPENDENT_ASSURANCE"] = "PARTIAL"   # Review 01 happened on d54de94; none on V3.1
-    for c in m["candidates"]:
-        pr = [p for p in inp.get("probes", []) if p.get("pin", {}).get("commit") == c["commit"]
-              and p.get("pin", {}).get("tree") == c["tree"]]
-        if pr:
-            last = sorted(pr, key=lambda p: p["at"])[-1]
-            c["lastProbe"] = {"state": last["state"], "at": last["at"], "laws": last.get("laws"),
-                              "note": "a dated read-only probe, not a standing connection"}
-    if any((c.get("lastProbe") or {}).get("state") == "VERIFIED" for c in m["candidates"]):
-        m["readiness"]["FEDERATION"] = "PARTIAL"
 
 
 def _enrich_track2(inp, systems):
@@ -190,7 +199,8 @@ def _cap(cid, owner, description, state, **kw):
          "truthState": kw.get("truth", "UNKNOWN"), "authorityCeiling": kw.get("ceiling", "NONE"),
          "privacyScope": kw.get("privacy", "UNKNOWN"), "dependencies": kw.get("deps", []),
          "freshness": kw.get("freshness", "UNKNOWN"), "degraded": kw.get("degraded", "UNKNOWN"),
-         "evidence": kw.get("evidence", []), "maturity": kw.get("maturity", "UNKNOWN"), "writes": kw.get("writes")}
+         "evidence": kw.get("evidence", []), "maturity": kw.get("maturity", "UNKNOWN"), "writes": kw.get("writes"),
+         "surface": kw.get("surface", True)}
     return c
 
 
@@ -232,6 +242,7 @@ def build_capabilities(inp, systems):
                          ceiling="COMMUNICATION_ONLY", privacy="CONVERSATION",
                          evidence=["Track-2 manifest (REPORTED)", "own battery at 3018537 reproduced by Track 1: %s, %s tests"
                                    % (cr.get("result"), cr.get("ran"))], maturity="BUILDER_TESTED"))
+    caps.extend(_captain_self_census(inp, cr))
     wm = inp["facts"].get("UMBRELLA@universal-01", {}).get("manifests", {}).get("WHITEBOXX_MANIFEST", {})
     for cid, spec in (wm.get("capabilities") or {}).items():
         caps.append(_cap(cid, "WHITEBOXX", "%s — %s" % (spec.get("surface"), spec.get("limits", "")), "ARTIFACT_MISSING",
@@ -244,6 +255,30 @@ def build_capabilities(inp, systems):
     ids = [c["capabilityId"] for c in caps]
     assert len(ids) == len(set(ids)), "duplicate capability ids"
     return caps
+
+
+def _captain_self_census(inp, repro):
+    """Captain's internal capabilities, from Captain's OWN status() under a VERIFIED probe. Internal: never exported
+    through Captain's Edge Gate (surface=False). Without a VERIFIED probe nothing is added: no census from prose."""
+    from .captain_live import STATE_MAP
+    pr = sorted((p for p in inp.get("probes", []) if p.get("system") == "CAPTAIN_MIND" and p.get("state") == "VERIFIED"),
+                key=lambda p: p["at"])
+    if not pr:
+        return []
+    green = repro.get("result") == "GREEN"
+    out = []
+    for name, v in sorted(pr[-1].get("capabilities", {}).items()):
+        state = STATE_MAP.get(v["state"], "UNKNOWN")
+        if state == "IMPLEMENTED" and not green:
+            state = "REPORTED"
+        out.append(_cap("captain_mind.self." + name, "CAPTAIN_MIND", "Captain reports %s: %s%s"
+                        % (name, v["state"], (" (" + v["note"] + ")") if v.get("note") else ""), state,
+                        truth="MODEL_OUTPUT" if state == "IMPLEMENTED" else "REPORTED", ceiling="COMMUNICATION_ONLY",
+                        privacy="CONVERSATION", surface=False, maturity="BUILDER_TESTED" if state == "IMPLEMENTED" else "UNKNOWN",
+                        evidence=["Captain status() self-report under a VERIFIED probe at %s" % pr[-1]["at"],
+                                  "Captain's own evidence note: %s" % (v.get("evidence") or "none"),
+                                  "own battery at 3018537 reproduced by Track 1: %s, %s tests" % (repro.get("result"), repro.get("ran"))]))
+    return out
 
 
 def truth_table(inp, systems):

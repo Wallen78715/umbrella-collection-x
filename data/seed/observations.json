@@ -1,7 +1,17 @@
-{"_about": "Builder observations made while verifying artifacts that are not yet produced by a Track-1 detector. Each names its evidence; each is for the OWNING system's adjudication (Track 1 never repairs a sovereign system).",
+{
+ "_about": "Builder observations made while verifying artifacts that are not yet produced by a Track-1 detector. Each names its evidence; each is for the OWNING system's adjudication (Track 1 never repairs a sovereign system).",
  "observations": [
-  {"kind": "OWNING_SYSTEM_FINDING", "systems": ["MIND"], "severity": "LOW",
-   "summary": "MIND battery hygiene guard (scripts/battery.sh) matches only open(...).read/write chains; tests/test_mind_next_02_corrupt_store.py:95 uses json.load(open(path)) and json.dump(d, open(path, 'w')), which the guard does not catch (ResourceWarning: unclosed file during the d54de94 battery)",
-   "evidence": ["battery stderr at mind-d54de94-review-candidate, observed 2026-09-25 in this build session"],
-   "regression": "belongs to MIND Review 02, not to Track 1"}
- ]}
+  {
+   "kind": "OWNING_SYSTEM_FINDING",
+   "systems": [
+    "MIND"
+   ],
+   "severity": "LOW",
+   "summary": "MIND battery hygiene guard (scripts/battery.sh) matches only open(...).read/write chains; tests/test_mind_next_02_corrupt_store.py:95 uses json.load(open(path)) and json.dump(d, open(path, 'w')), which the guard does not catch (ResourceWarning: unclosed file during the d54de94 battery). Suggestion from Track 1's own experience (FAIL-003): a text pattern and even '-W error::ResourceWarning' miss this class; hooking sys.unraisablehook in the test runner catches it.",
+   "evidence": [
+    "battery stderr at mind-d54de94-review-candidate, observed 2026-09-25 in this build session"
+   ],
+   "regression": "belongs to MIND Review 02, not to Track 1"
+  }
+ ]
+}

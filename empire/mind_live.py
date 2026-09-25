@@ -14,16 +14,9 @@ VERIFIED means: identity matched, API compatible, and every contract law MIND cl
 A probe is a moment, not a connection: the result records WHEN, and nothing downstream may call it live.
 """
 import json
-import os
-import shutil
-import subprocess
-import sys
-import tempfile
-import time
 
 from .edgegate import compatible
-from .intake import git, IntakeError
-from .lock import SourceGuard, SourceMoved
+from .probe_common import run_pinned, judge
 
 EMPIRE_API = "1.4.0"
 PROBE = r'''
@@ -70,57 +63,14 @@ EXPECTED_LAWS = {
 
 def probe(bundle, pin, workdir=None, timeout=300, now=None):
     """pin = {'ref','commit','tree'}. Returns a probe record; never raises for a bad peer (that is data)."""
-    rec = {"system": "MIND", "pin": dict(pin), "at": now if now is not None else time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-           "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls"}
-    if not bundle or not os.path.isfile(bundle):
-        rec.update(state="NOT_CONFIGURED", why="no MIND bundle configured for this run")
+    rec, out = run_pinned("MIND", bundle, pin, PROBE, workdir, timeout, now)
+    if out is None:
         return rec
-    wd = tempfile.mkdtemp(prefix="mind-live-", dir=workdir)
-    tree_root = os.path.join(wd, "mind")
-    try:
-        try:
-            git("clone", "-q", bundle, tree_root)
-            git("-c", "advice.detachedHead=false", "checkout", "-q", "--detach", pin["ref"], cwd=tree_root)
-        except IntakeError as e:
-            rec.update(state="UNAVAILABLE", why="bundle could not be restored at the pin: %s" % str(e)[:200])
-            return rec
-        got = {"commit": git("rev-parse", "HEAD", cwd=tree_root), "tree": git("rev-parse", "HEAD^{tree}", cwd=tree_root)}
-        rec["observedIdentity"] = got
-        if got != {"commit": pin["commit"], "tree": pin["tree"]}:
-            rec.update(state="REFUSED_IDENTITY_MISMATCH", why="restored %s/%s, pinned %s/%s"
-                       % (got["commit"][:12], got["tree"][:12], pin["commit"][:12], pin["tree"][:12]))
-            return rec
-        env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
-        try:
-            with SourceGuard(tree_root):
-                p = subprocess.run([sys.executable, "-I", "-B", "-c", PROBE], cwd=tree_root, capture_output=True,
-                                   text=True, timeout=timeout, env=env)
-        except SourceMoved as e:
-            rec.update(state="ERROR", why="the probe changed MIND's source tree: %s" % str(e)[:200])
-            return rec
-        except subprocess.TimeoutExpired:
-            rec.update(state="UNAVAILABLE", why="probe timed out after %ss" % timeout)
-            return rec
-        line = next((ln for ln in p.stdout.splitlines() if ln.startswith("EMPIRE_PROBE_JSON=")), None)
-        if p.returncode != 0 or line is None:
-            rec.update(state="ERROR", why="probe failed: %s" % (p.stderr.strip().splitlines() or ["no output"])[-1][:300])
-            return rec
-        out = json.loads(line.split("=", 1)[1])
-        rec["api"], rec["doctor"], rec["bridge"] = out["api"], out["doctor"], out["bridge"]
-        rec["state"] = "CONNECTED"
-        if not compatible(EMPIRE_API, out["api"]):
-            rec.update(state="INCOMPATIBLE", why="Empire speaks %s, MIND platform is %s" % (EMPIRE_API, out["api"]))
-            return rec
-        laws = {k: bool(f(out["doctor"])) for k, f in EXPECTED_LAWS.items()}
-        laws.update({"bridge." + k: v for k, v in out["bridge"].items()})
-        rec["laws"] = laws
-        broken = sorted(k for k, v in laws.items() if not v)
-        if broken:
-            rec.update(state="CONTRACT_VIOLATION", why="MIND did not behave as its passport says: %s" % broken)
-            return rec
-        rec["state"] = "VERIFIED"
-        rec["meaning"] = ("At %s the pinned MIND answered read-only calls and every self-described law held. "
-                          "This is a probe result, not a live connection." % rec["at"])
+    rec["api"], rec["doctor"], rec["bridge"] = out["api"], out["doctor"], out["bridge"]
+    rec["state"] = "CONNECTED"
+    if not compatible(EMPIRE_API, out["api"]):
+        rec.update(state="INCOMPATIBLE", why="Empire speaks %s, MIND platform is %s" % (EMPIRE_API, out["api"]))
         return rec
-    finally:
-        shutil.rmtree(wd, ignore_errors=True)
+    laws = {k: bool(f(out["doctor"])) for k, f in EXPECTED_LAWS.items()}
+    laws.update({"bridge." + k: v for k, v in out["bridge"].items()})
+    return judge(rec, laws)

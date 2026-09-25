@@ -78,6 +78,20 @@ class DerivationTests(unittest.TestCase):
                     with open(os.path.join(dp, fn), encoding="utf-8", errors="replace") as f:
                         self.assertIsNone(pat.search(f.read()), os.path.join(dp, fn))
 
+    def test_state_derivation_leaves_no_file_open(self):
+        import gc
+        import sys as _sys
+        from empire.census import load_inputs
+        seen, old = [], _sys.unraisablehook
+        _sys.unraisablehook = lambda u: seen.append(u.exc_value)
+        try:
+            load_inputs()
+            build_state()
+            gc.collect()
+        finally:
+            _sys.unraisablehook = old
+        self.assertEqual([str(x) for x in seen if isinstance(x, ResourceWarning)], [])
+
     def test_rulings_are_exact_wording_with_ids(self):
         ids = [r["id"] for r in S["rulings"]]
         self.assertEqual(len(ids), len(set(ids)))

@@ -11,6 +11,22 @@
     "identityKey": "b9530362b0f369e7606e4f68",
     "identityState": "OBSERVED",
     "label": "current",
+    "lastProbe": {
+     "at": "2026-09-25T12:42:15Z",
+     "laws": {
+      "auditChainVerifies": true,
+      "bodyNotConnected": true,
+      "deterministicBrainOnly": true,
+      "everyStateKnown": true,
+      "externalNetworkNotClaimed": true,
+      "hollywoodZeroNotConnected": true,
+      "ownerIsLionBrandStudios": true,
+      "vaultNotConnected": true,
+      "voiceNotConnected": true
+     },
+     "note": "a dated read-only probe, not a standing connection",
+     "state": "VERIFIED"
+    },
     "repositoryId": "mind",
     "reproduced": "GREEN",
     "systemId": "CAPTAIN_MIND",
@@ -29,7 +45,7 @@
    "COMMERCIAL": "NOT_ASSESSED",
    "CONTENT": "NOT_ASSESSED",
    "EXTERNAL_PARTNERS": "NOT_ASSESSED",
-   "FEDERATION": "NONE",
+   "FEDERATION": "PARTIAL",
    "HARDWARE": "NOT_ASSESSED",
    "INDEPENDENT_ASSURANCE": "NONE",
    "LEGAL_IP": "NOT_ASSESSED",
@@ -423,7 +439,7 @@
     "identityState": "OBSERVED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T12:34:56Z",
+     "at": "2026-09-25T12:42:14Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -456,7 +472,7 @@
     "identityState": "CONFIRMED",
     "label": "reviewed",
     "lastProbe": {
-     "at": "2026-09-25T12:34:56Z",
+     "at": "2026-09-25T12:42:14Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,

@@ -29,7 +29,8 @@ def build_gate(system, capabilities):
     cur = next((c for c in system["candidates"] if c["label"] == "current"), None)
     exported = {c["capabilityId"]: {"kind": "WRITE" if c.get("writes") else "READ", "state": c["state"],
                                     "truthState": c["truthState"], "ceiling": c["authorityCeiling"]}
-                for c in capabilities if c["owner"] == system["systemId"] and c["state"] in ("IMPLEMENTED", "VERIFIED")}
+                for c in capabilities if c["owner"] == system["systemId"] and c["state"] in ("IMPLEMENTED", "VERIFIED")
+                and c.get("surface", True)}
     api = None
     if system["systemId"] == "MIND":
         api = "1.4.0"

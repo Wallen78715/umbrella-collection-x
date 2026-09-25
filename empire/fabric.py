@@ -131,6 +131,15 @@ def detect_incidents(inp, systems, capabilities):
         add("MISSING_BUNDLE", ["UMBRELLA_TRACK2", "WHITEBOXX"], "Track-2 UMBRELLA gate cannot be reproduced: it needs "
             "MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied",
             ["UMBRELLA-HANDOFF.md pins", "materialize.py refuses substitutes"], "tests/test_state.py::test_track2_lane_blocks_without_pins")
+    cap_probe = next((p for p in sorted(inp.get("probes", []), key=lambda p: p["at"], reverse=True)
+                      if p.get("system") == "CAPTAIN_MIND" and p.get("state") == "VERIFIED"), None)
+    if cap_probe is not None and cap_probe.get("relaySurface") is False:
+        add("PROSE_MACHINE_DISAGREEMENT", ["CAPTAIN_MIND", "MIND"],
+            "The directive's Captain-asks-MIND journey (§037) needs Captain to relay another system's result; the "
+            "probed Captain Mind (%s) has no relay surface. The journey runs only with Track 1's Empire-side relay "
+            "standing in for Captain." % cap_probe.get("mindVersion"),
+            ["data/probes/captain_mind.json relaySurface=false", "directive §015, §037"],
+            "tests/test_captain_live.py::test_no_relay_surface_is_recorded", severity="MEDIUM")
     for ob in inp.get("observations", []):
         add(ob["kind"], ob["systems"], ob["summary"], ob["evidence"], ob.get("regression", "for the owning system"),
             severity=ob.get("severity", "LOW"))
@@ -144,6 +153,9 @@ def missing_queue(systems):
             q.append({"system": sid, "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
                       "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
                       "pinnedElsewhere": s.get("pinnedByTrack2")})
+    q.append({"system": "COMMANDER_VAULT", "needed": "the Commander Vault artifact (directive §061); probed Captain Mind "
+              "reports captain_vault NOT CONNECTED", "scaffold": "Captain probe law vaultNotConnected guards against a "
+              "fabricated vault"})
     q.append({"system": "UMBRELLA_TRACK2 dependencies", "needed": "MIND-MASTER.bundle sha256 f54f6cbc…, "
               "WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)", "scaffold": "TRACK2_INTAKE lane records the gap"})
     q.append({"system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25", "needed": "the master archive named in directive §004",

@@ -136,6 +136,11 @@
     "source": "incidents",
     "state": "OBSERVED",
     "text": "Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied (INC-008)"
+   },
+   {
+    "source": "incidents",
+    "state": "OBSERVED",
+    "text": "The directive's Captain-asks-MIND journey (§037) needs Captain to relay another system's result; the probed Captain Mind (0.1.0-CM01A) has no relay surface. The journey runs only with Track 1's Empire-side relay standing in for Captain. (INC-009)"
    }
   ],
   "WHAT IS STILL FAKE / SIMULATED?": [
@@ -206,6 +211,11 @@
    {
     "source": "missing queue",
     "state": "OBSERVED",
+    "text": "COMMANDER_VAULT: the Commander Vault artifact (directive §061); probed Captain Mind reports captain_vault NOT CONNECTED"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
     "text": "UMBRELLA_TRACK2 dependencies: MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)"
    },
    {
@@ -247,12 +257,17 @@
    {
     "source": "census",
     "state": "OBSERVED",
-    "text": "Captain Commander / Captain Mind: 1 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured."
+    "text": "Captain Commander / Captain Mind: 10 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured."
    },
    {
     "source": "census",
     "state": "OBSERVED",
     "text": "MIND: 12 capabilities implemented and builder-tested (its own battery reproduced green by Track 1). Nothing is independently assured."
+   },
+   {
+    "source": "data/probes",
+    "state": "OBSERVED",
+    "text": "Captain Commander / Captain Mind captain-mind@3018537 answered a live read-only probe on 2026-09-25: identity, platform API and 9 of its own laws held. A probe is a moment, not a standing connection."
    },
    {
     "source": "data/probes",

@@ -34,11 +34,13 @@
    "HOLLYWOOD_ZERO",
    "LION_EMPIRE_HQ",
    "LION_PAWS",
+   "COMMANDER_VAULT",
    "UMBRELLA_TRACK2 dependencies",
    "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25"
   ],
   "state": "OBSERVED",
   "systems": {
+   "CAPTAIN_MIND": 5,
    "CYBERKIDZ": 8,
    "HEALTHKIDZ": 6,
    "HOLLYWOOD_ZERO": 8,

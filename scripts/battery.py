@@ -20,7 +20,8 @@ def main():
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     try:
         with SourceGuard(ROOT, require_clean=strict) as g:
-            t = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-t", "."], cwd=ROOT,
+            # unclosed files fail the run (scripts/run_tests.py hooks unraisable ResourceWarnings; FAIL-003)
+            t = subprocess.run([sys.executable, "scripts/run_tests.py"], cwd=ROOT,
                                capture_output=True, text=True, env=env)
             d = subprocess.run([sys.executable, "scripts/build_state.py", "--check"], cwd=ROOT, capture_output=True,
                                text=True, env=env)

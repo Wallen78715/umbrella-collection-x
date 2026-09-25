@@ -146,6 +146,116 @@
    "type": "OWNS"
   },
   {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.audit",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.captain_body_3d",
+   "type": "OWNS"
+  },
+  {
+   "from": "captain_mind.self.captain_body_3d",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.captain_vault",
+   "type": "OWNS"
+  },
+  {
+   "from": "captain_mind.self.captain_vault",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.captain_voice",
+   "type": "OWNS"
+  },
+  {
+   "from": "captain_mind.self.captain_voice",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.creator_model",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.executive_planning",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.external_network",
+   "type": "OWNS"
+  },
+  {
+   "from": "captain_mind.self.external_network",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.hollywood_zero.production",
+   "type": "OWNS"
+  },
+  {
+   "from": "captain_mind.self.hollywood_zero.production",
+   "to": "EXTERNAL",
+   "type": "EXTERNAL_REQUIRED"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.identity_persistence",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.memory_core",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.memory_learning",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.model_brain",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.planning",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.self_evaluation",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.self_improvement",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.skill_engine",
+   "type": "OWNS"
+  },
+  {
+   "from": "CAPTAIN_MIND",
+   "to": "captain_mind.self.video_generation",
+   "type": "OWNS"
+  },
+  {
    "from": "WHITEBOXX",
    "to": "whiteboxx.claim_verdict",
    "type": "OWNS"
@@ -1380,6 +1490,91 @@
    "id": "captain_mind.status",
    "kind": "CAPABILITY",
    "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.audit",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.captain_body_3d",
+   "kind": "CAPABILITY",
+   "state": "BLOCKED_EXTERNAL"
+  },
+  {
+   "id": "captain_mind.self.captain_vault",
+   "kind": "CAPABILITY",
+   "state": "BLOCKED_EXTERNAL"
+  },
+  {
+   "id": "captain_mind.self.captain_voice",
+   "kind": "CAPABILITY",
+   "state": "BLOCKED_EXTERNAL"
+  },
+  {
+   "id": "captain_mind.self.creator_model",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.executive_planning",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.external_network",
+   "kind": "CAPABILITY",
+   "state": "BLOCKED_EXTERNAL"
+  },
+  {
+   "id": "captain_mind.self.hollywood_zero.production",
+   "kind": "CAPABILITY",
+   "state": "BLOCKED_EXTERNAL"
+  },
+  {
+   "id": "captain_mind.self.identity_persistence",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.memory_core",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.memory_learning",
+   "kind": "CAPABILITY",
+   "state": "NOT_IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.model_brain",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.planning",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.self_evaluation",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.self_improvement",
+   "kind": "CAPABILITY",
+   "state": "NOT_IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.skill_engine",
+   "kind": "CAPABILITY",
+   "state": "IMPLEMENTED"
+  },
+  {
+   "id": "captain_mind.self.video_generation",
+   "kind": "CAPABILITY",
+   "state": "NOT_IMPLEMENTED"
   },
   {
    "id": "whiteboxx.claim_verdict",
