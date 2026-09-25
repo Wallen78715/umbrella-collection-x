@@ -22,15 +22,18 @@ def _answer_text(a):
     if "byContract" in a:
         return "By contract: %s. Also pinned by the Track-2 line: %s." % (", ".join(a["byContract"]) or "none",
                                                                          "yes" if a["pinnedByTrack2"] else "no")
-    if "systems" in a and isinstance(a["systems"], list):
-        return ", ".join(a["systems"]) + (". " + a["note"] if a.get("note") else ".")
-    return a.get("answer", "")
+    systems = a.get("systems")
+    if isinstance(systems, dict):                  # counts per system (e.g. what still needs external assets)
+        return ", ".join("%s (%d)" % kv for kv in sorted(systems.items())) + "."
+    if isinstance(systems, list):
+        return ", ".join(systems) + (". " + a["note"] if a.get("note") else ".")
+    return a.get("answer") or "No answer from machine state."
 
 STATE_LABEL = {"OBSERVED": "Observed", "UNKNOWN": "Unknown", "REPORTED": "Reported", "MODEL_OUTPUT": "Model output"}
 
 
 def _sentence(q):
-    q = q.lower().replace("i ", "I ").replace("can't", "can't")
+    q = q.lower().replace("i ", "I ")
     return q[0].upper() + q[1:]
 
 

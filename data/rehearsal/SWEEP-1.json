@@ -75,9 +75,12 @@
   },
   "empire/campaigns.py": {
    "KILLED": 14
+  },
+  "empire/cockpit.py": {
+   "KILLED": 19
   }
  },
- "totalSites": 723,
+ "totalSites": 742,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -97,7 +100,8 @@
   "empire/query.py": 18,
   "empire/track2.py": 13,
   "empire/candidate.py": 17,
-  "empire/campaigns.py": 4
+  "empire/campaigns.py": 4,
+  "empire/cockpit.py": 1
  },
  "equivalentSurvivors": {
   "empire/intake.py": {
@@ -117,12 +121,15 @@
   "the what-if answer still carried a pre-F1 phrase for MIND synthesis instead of the route's real state",
   "'Where is MIND used?' counted Captain Mind as an owner (substring); exact names now win",
   "the Track-2 suite runner (run_suite) had no tests; a run of zero tests was labelled 'unattributed failures' (now NOTHING_RAN)",
-  "derived limitations were only checked for presence; each is now tested to disappear with its own cause"
+  "derived limitations were only checked for presence; each is now tested to disappear with its own cause",
+  "the cockpit could render the 'external assets' search answer as an empty line (counts per system were not handled)"
  ],
  "harnessDefectsFound": [
-  "results keyed by line number went stale after edits; fixed by source-hash keys"
+  "results keyed by line number went stale after edits; fixed by source-hash keys",
+  "nested boolean operators starting at the same position shared one key, so the inner one was never mutated (1 site, in cockpit.py); keys now carry the operator and an ordinal; the other 24 modules were confirmed collision-free and their 723 results carried over"
  ],
  "limits": [
   "the sweep parses Python source, so code embedded in strings (the probes' child scripts, the Track-2 runner script, the cockpit's search JavaScript) is covered only by hand mutants, not systematically"
- ]
+ ],
+ "complete": "all 25 modules with logic are swept; empire/state.py (composition only) and empire/harness.py (covered by M65) have no sites of their own worth sweeping"
 }

@@ -41,7 +41,7 @@ OWNERS = {
     "empire/reproduce.py": ["tests.test_lock"],
     "empire/mind_live.py": ["tests.test_mind_live"],
     "empire/captain_live.py": ["tests.test_captain_live"],
-    "empire/cockpit.py": ["tests.test_state"],
+    "empire/cockpit.py": ["tests.test_state", "tests.test_cockpit_units"],
     "empire/journeys.py": ["tests.test_journeys", "tests.test_synthesis", "tests.test_cost", "tests.test_state"],
     "empire/fabric.py": ["tests.test_census", "tests.test_census_units", "tests.test_fabric_units", "tests.test_journeys",
                          "tests.test_state",
@@ -53,44 +53,68 @@ FLIP = {ast.Eq: ast.NotEq, ast.NotEq: ast.Eq, ast.Lt: ast.GtE, ast.GtE: ast.Lt, 
         ast.In: ast.NotIn, ast.NotIn: ast.In, ast.Is: ast.IsNot, ast.IsNot: ast.Is}
 
 
-def sites(tree):
-    out = []
-    for node in ast.walk(tree):
+class _Sites(ast.NodeVisitor):
+    """Post-order, like the Mutator: nested operators that start at the same position get distinct ordinals
+    (sweep defect found on cockpit.py: an `and` inside an `or` at one position was never mutated)."""
+    def __init__(self):
+        self.out, self.seen = [], {}
+
+    def _add(self, kind, node, i, op):
+        base = (kind, node.lineno, node.col_offset, i, op)
+        n = self.seen.get(base, 0)
+        self.seen[base] = n + 1
+        self.out.append(base + (n,))
+
+    def generic_visit(self, node):
+        super().generic_visit(node)
         if isinstance(node, ast.Compare):
             for i, op in enumerate(node.ops):
                 if type(op) in FLIP:
-                    out.append(("CMP", node.lineno, node.col_offset, i, type(op).__name__))
+                    self._add("CMP", node, i, type(op).__name__)
         elif isinstance(node, ast.BoolOp):
-            out.append(("BOOL", node.lineno, node.col_offset, 0, type(node.op).__name__))
+            self._add("BOOL", node, 0, type(node.op).__name__)
         elif isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.Not):
-            out.append(("NOT", node.lineno, node.col_offset, 0, "Not"))
-    return sorted(set(out), key=lambda s: (s[1], s[2], s[0], s[3]))
+            self._add("NOT", node, 0, "Not")
+
+
+def sites(tree):
+    v = _Sites()
+    v.visit(tree)
+    return sorted(v.out, key=lambda s: (s[1], s[2], s[0], s[3], s[4], s[5]))
+
+
+def site_key(module, s):
+    return "%s:%d:%d:%s:%d:%s:%d" % (module, s[1], s[2], s[0], s[3], s[4], s[5])
 
 
 class Mutator(ast.NodeTransformer):
     def __init__(self, site):
-        self.site, self.done = site, False
+        self.site, self.done, self.count = site, False, 0
 
-    def _hit(self, node):
-        return (node.lineno, node.col_offset) == (self.site[1], self.site[2])
+    def _hit(self, node, op):
+        if (node.lineno, node.col_offset, op) != (self.site[1], self.site[2], self.site[4]):
+            return False
+        n, self.count = self.count, self.count + 1
+        return n == self.site[5]
 
     def visit_Compare(self, node):
         self.generic_visit(node)
-        if self.site[0] == "CMP" and self._hit(node) and not self.done:
+        if (self.site[0] == "CMP" and not self.done and len(node.ops) > self.site[3]
+                and self._hit(node, type(node.ops[self.site[3]]).__name__)):
             node.ops[self.site[3]] = FLIP[type(node.ops[self.site[3]])]()
             self.done = True
         return node
 
     def visit_BoolOp(self, node):
         self.generic_visit(node)
-        if self.site[0] == "BOOL" and self._hit(node) and not self.done:
+        if self.site[0] == "BOOL" and not self.done and self._hit(node, type(node.op).__name__):
             node.op = ast.Or() if isinstance(node.op, ast.And) else ast.And()
             self.done = True
         return node
 
     def visit_UnaryOp(self, node):
         self.generic_visit(node)
-        if self.site[0] == "NOT" and self._hit(node) and not self.done:
+        if self.site[0] == "NOT" and not self.done and isinstance(node.op, ast.Not) and self._hit(node, "Not"):
             self.done = True
             return node.operand
         return node
@@ -112,7 +136,7 @@ def main():
     for k in stale:                   # results are only valid for the exact source they were computed against
         del results[k]
     tree = ast.parse(src)
-    todo = [s for s in sites(tree) if "%s:%d:%d:%s:%d" % (a.module, s[1], s[2], s[0], s[3]) not in results]
+    todo = [s for s in sites(tree) if site_key(a.module, s) not in results]
     work = tempfile.mkdtemp(prefix="sweep-")
     try:
         for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit", "founder-kit"):
@@ -121,7 +145,7 @@ def main():
         for s in todo:
             if time.time() - start > a.budget:
                 break
-            key = "%s:%d:%d:%s:%d" % (a.module, s[1], s[2], s[0], s[3])
+            key = site_key(a.module, s)
             m = Mutator(s)
             mutated = m.visit(ast.parse(src))
             if not m.done:
