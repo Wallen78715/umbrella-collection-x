@@ -54,7 +54,8 @@ def main():
         if not bundle:
             print("REFUSED: the candidate bundle %s is not in the uploads" % pv["bundleSha256"][:16])
             return 2
-        rec = reproduce(bundle, pv["ref"], pv["commit"], pv["tree"], spec["command"], wd,
+        command = spec["command"].replace("{EMPIRE}", ROOT)       # a Track-1 driver, when the product has no single gate
+        rec = reproduce(bundle, pv["ref"], pv["commit"], pv["tree"], command, wd,
                         may_write=tuple(spec.get("mayWrite") or ()), parser=tuple(spec["parser"]) if spec.get("parser") else None)
         rec.update(bundleSha256=pv["bundleSha256"], commandSource=spec["source"], system=a.system,
                    environment={"python": platform.python_version(), "git": git("--version"), "platform": platform.platform(),

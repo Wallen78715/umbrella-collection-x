@@ -52,6 +52,19 @@
      "ref": "product-01",
      "bundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286"
     }
+   },
+   "reproductions": {
+    "current": "whiteboxx-pre-external-01"
+   },
+   "battery": {
+    "command": "python3 {EMPIRE}/empire/drivers/whiteboxx_gate.py",
+    "parser": [
+     "json-verdict",
+     "GATE_GREEN"
+    ],
+    "mayWrite": [],
+    "driver": "Track 1's composition of WHITEBOXX's own functions (no single gate script at 469293d8)",
+    "source": "WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip 00_INDEX.json 'HOW TO RECONSTRUCT' (census, claim register, manifest reconciliation); ops/manifest.py applicable_set + gate_report (the FULL law); product/census.py verify(); the handoff reports 67 applicable batteries executed, 128 historical excluded"
    }
   },
   {
