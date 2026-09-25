@@ -431,6 +431,18 @@
    "source": "Founder message in the build conversation, 2026-09-25",
    "wording": "Do something else anything i authorize anything",
    "trackOneInterpretation": "Broad authorisation for builder-chosen work, bounded by the directive and the standing rulings: Track-1 scope, reversible, no writes into Track 2 or any product, nothing fabricated, canon untouched. Chosen: behavioural capability probes (customs stage 'observable capabilities'), starting with MIND on a synthetic, non-canon screenplay."
+  },
+  {
+   "id": "FR-T1-035",
+   "section": "JS-SWEEP",
+   "scope": "hardening",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "date": "2026-09-25",
+   "source": "Founder reply in the build conversation, 2026-09-25, to the offer to extend the mutation sweep to the cockpit's JavaScript search",
+   "wording": "Yes extend"
   }
  ]
 }

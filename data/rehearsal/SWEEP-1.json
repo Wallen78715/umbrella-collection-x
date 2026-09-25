@@ -96,9 +96,12 @@
   },
   "empire/capability_probe.py#CHILD": {
    "KILLED": 6
+  },
+  "empire/cockpit.py#SEARCH_JS": {
+   "KILLED": 25
   }
  },
- "totalSites": 799,
+ "totalSites": 824,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -122,7 +125,8 @@
   "empire/cockpit.py": 1,
   "empire/captain_live.py#PROBE": 2,
   "empire/track2.py#RUNNER": 1,
-  "empire/capability_probe.py#CAPTAIN_CHILD": 3
+  "empire/capability_probe.py#CAPTAIN_CHILD": 3,
+  "empire/cockpit.py#SEARCH_JS": 1
  },
  "equivalentSurvivors": {
   "empire/intake.py": {
@@ -145,14 +149,15 @@
   "derived limitations were only checked for presence; each is now tested to disappear with its own cause",
   "the cockpit could render the 'external assets' search answer as an empty line (counts per system were not handled)",
   "embedded child scripts now swept; the Track-2 runner had never seen a subtest (one test, several records), and the Captain capability script had never met a Captain that hides the unconnected system its plan needs",
-  "MIND's capability script was a %-template the sweep could not parse; it is now plain Python with its data prepended, and swept (6/6); the sweep tool's template branch became dead code and was removed"
+  "MIND's capability script was a %-template the sweep could not parse; it is now plain Python with its data prepended, and swept (6/6); the sweep tool's template branch became dead code and was removed",
+  "the cockpit's JavaScript search swept under node (FR-T1-035): 25/25 applicable mutants killed after closing an off-by-one gap (51 results must say 'first 50 shown'); 3 catalogued operators do not occur in the script"
  ],
  "harnessDefectsFound": [
   "results keyed by line number went stale after edits; fixed by source-hash keys",
   "nested boolean operators starting at the same position shared one key, so the inner one was never mutated (1 site, in cockpit.py); keys now carry the operator and an ordinal; the other 24 modules were confirmed collision-free and their 723 results carried over"
  ],
  "limits": [
-  "the cockpit's search is JavaScript: checked by an ad-hoc node run and by Python tests of its index, not by the systematic sweep"
+  "the JavaScript sweep (scripts/sweep_js.py) and tests/test_search_js.py need node; where node is absent those tests are skipped, not passed"
  ],
  "complete": "all 25 modules with logic are swept; empire/state.py (composition only) and empire/harness.py (covered by M65) have no sites of their own worth sweeping",
  "resweptAfterFR-T1-034": [
