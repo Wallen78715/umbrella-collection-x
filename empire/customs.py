@@ -68,7 +68,10 @@ def report(state, sid):
         elif c["reproduced"] != "GREEN":
             rec, why = "HOLD_BATTERY_NOT_GREEN", "own battery not reproduced green"
         else:
-            rec, why = (("HOLD_PASSPORT_FAILED", "passport probe ran and was not VERIFIED") if c.get("lastProbe")
+            rec, why = (("HOLD_PASSPORT_FAILED", "passport probe ran and was not VERIFIED: %s"
+                         % ("laws not held %s" % sorted(k for k, v in (c["lastProbe"].get("laws") or {}).items() if not v)
+                            if any(not v for v in (c["lastProbe"].get("laws") or {}).values())
+                            else c["lastProbe"].get("state"))) if c.get("lastProbe")
                         else ("HOLD_AWAITING_PASSPORT_PROBE", "no passport probe has run yet"))   # missing is not failed
     return {"system": sid, "name": s["name"], "identity": {"newest": newest["candidateId"] if newest else None,
                                                           "admitted": s.get("admittedCandidate"),

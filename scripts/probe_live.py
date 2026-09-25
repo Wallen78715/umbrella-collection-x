@@ -18,9 +18,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from empire.census import load_inputs, build_registry  # noqa: E402
 from empire.intake import sha256_file, open_zip_or_none  # noqa: E402
-from empire import mind_live, captain_live  # noqa: E402
+from empire import mind_live, captain_live, lionbeat_live  # noqa: E402
 
-ADAPTERS = {"MIND": mind_live.probe, "CAPTAIN_MIND": captain_live.probe}
+ADAPTERS = {"MIND": mind_live.probe, "CAPTAIN_MIND": captain_live.probe, "LION_BEAT": lionbeat_live.probe}
+
+
+def find_bundle_any_depth(uploads, want_sha, wd):
+    """One zip level first (fast), then at any depth by bytes (Lion Beat C18 lives inside the Master Archive)."""
+    b = extract_bundle(uploads, want_sha, wd)
+    if b:
+        return b
+    from empire.intake import inspect_any, sha256_file
+    target = os.path.join(wd, want_sha + ".bundle")
+    for name in sorted(os.listdir(uploads)):
+        p = os.path.join(uploads, name)
+        if os.path.isfile(p) and not name.endswith(".sha256"):
+            inspect_any(p, wd, 0)
+            if os.path.exists(target) and sha256_file(target) == want_sha:
+                return target
+    return None
 
 
 def extract_bundle(uploads, want_sha, workdir):
@@ -55,7 +71,7 @@ def main():
             results = []
             for c in systems[sid]["candidates"]:
                 ref = c["commit"] if c["candidateId"].startswith("captain-mind@") else c["candidateId"]
-                b = extract_bundle(a.uploads, c["artifactSha256"], wd) if os.path.isdir(a.uploads) else None
+                b = find_bundle_any_depth(a.uploads, c["artifactSha256"], wd) if os.path.isdir(a.uploads) else None
                 r = fn(b, {"ref": ref, "commit": c["commit"], "tree": c["tree"]})
                 r.update(candidateLabel=c["label"], bundleSha256=c["artifactSha256"])
                 results.append(r)

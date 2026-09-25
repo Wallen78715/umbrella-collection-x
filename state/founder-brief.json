@@ -63,26 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: MIND capabilities 7/7: EXERCISED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND capabilities 5/5: EXERCISED"
    },
    {
@@ -99,6 +79,26 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — MIND: lion-beat-candidate-18: GREEN (655 tests)"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — LION_BEAT: LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -388,7 +388,7 @@
  "snapshot": {
   "evidenceDigest": "a382ed2a23406e92b727f6b180bb1bac1ac241ccf9f2029a3d8b58e1d50431be",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T22:18:20Z",
+  "latestEvent": "2026-09-25T22:31:47Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

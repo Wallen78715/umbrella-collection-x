@@ -35,7 +35,7 @@
    "exported": [
     "captain_mind.status"
    ],
-   "passport": "VERIFIED_AT_PROBE 2026-09-25T20:04:12Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-25T22:31:00Z",
    "status": "CONTRACT_ONLY"
   },
   "identity": {
@@ -51,7 +51,7 @@
     "candidate": "captain-mind@3018537",
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED_BY_PIN",
-    "passport": "VERIFIED at 2026-09-25T20:04:12Z, 9/9 laws held"
+    "passport": "VERIFIED at 2026-09-25T22:31:00Z, 9/9 laws held"
    },
    {
     "candidate": "captain-mind@3018537",
@@ -367,6 +367,12 @@
     "incident": "INC-006",
     "key": "STALE_METADATA:LION_BEAT",
     "summary": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'. Ruling FR-T1-012 names Candidate 18 as the intake target and Candidate 4 as superseded; no Candidate 18 package has been supplied, so Lion Beat stays ARTIFACT_MISSING and its gate stays shut"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-016",
+    "key": "OWNING_SYSTEM_FINDING:LION_BEAT",
+    "summary": "Lion Beat Candidate 18 reports a capability state outside its own published vocabulary: describe().capabilities.cap_captain_runtime_asset = 'AWAITING_ASSET' (src/product.js:25), while the exported CAP_STATES are OFF, CONFIGURED, PROBED, READY, ACTIVE, DEGRADED, BLOCKED, UNAVAILABLE. The meaning is honest (the Captain runtime asset is absent), but any consumer that trusts CAP_STATES meets a state it does not know. Either add AWAITING_ASSET to CAP_STATES or report a declared state (UNAVAILABLE fits). Track 1's passport probe holds Lion Beat on this one law (statesInVocabulary); the other five laws held (identity, solo when the peer is absent, sensing blocked, Captain not faked, no personal data at first boot). Track 1 does not repair sovereign systems."
    }
   ],
   "exportSurface": {
@@ -387,12 +393,12 @@
     "candidate": "lion-beat-candidate-18",
     "checksum": "RECORDED_HASH_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "NOT_PROBED"
+    "passport": "CONTRACT_VIOLATION at 2026-09-25T22:31:47Z, 5/6 laws held"
    }
   ],
-  "recommendation": "HOLD_AWAITING_PASSPORT_PROBE",
+  "recommendation": "HOLD_PASSPORT_FAILED",
   "system": "LION_BEAT",
-  "why": "no passport probe has run yet"
+  "why": "passport probe ran and was not VERIFIED: laws not held ['statesInVocabulary']"
  },
  "LION_EMPIRE_HQ": {
   "capabilityStates": {
@@ -703,7 +709,7 @@
     "mind.validate_bridge_response",
     "mind.validate_hz_output"
    ],
-   "passport": "VERIFIED_AT_PROBE 2026-09-25T20:04:11Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-25T22:31:00Z",
    "status": "CONTRACT_ONLY"
   },
   "identity": {
@@ -719,14 +725,14 @@
     "candidate": "mind-v31-closure-candidate-2",
     "checksum": "CHECKSUM_PENDING_VERIFICATION",
     "identity": "OBSERVED",
-    "passport": "VERIFIED at 2026-09-25T20:04:10Z, 10/10 laws held"
+    "passport": "VERIFIED at 2026-09-25T22:30:59Z, 10/10 laws held"
    },
    {
     "battery": "GREEN (1612 tests)",
     "candidate": "mind-d54de94-review-candidate",
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "VERIFIED at 2026-09-25T20:04:11Z, 10/10 laws held"
+    "passport": "VERIFIED at 2026-09-25T22:31:00Z, 10/10 laws held"
    },
    {
     "candidate": "mind-d54de94-review-candidate",

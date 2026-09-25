@@ -23,7 +23,8 @@ class CustomsTests(unittest.TestCase):
         self.assertEqual(rec["UMBRELLA_TRACK2"], "TRACK2_LANE")
         self.assertEqual(rec["LION_PAWS"], "AWAITING_ARTIFACT")
         # registered from the Master Archive (identity confirmed, own hash anchored); WHITEBOXX's battery not yet reproduced
-        self.assertEqual(rec["LION_BEAT"], "HOLD_AWAITING_PASSPORT_PROBE")   # own gate reproduced GREEN 655/655
+        self.assertEqual(rec["LION_BEAT"], "HOLD_PASSPORT_FAILED")           # gate GREEN 655/655; probe: one law failed
+        self.assertIn("statesInVocabulary", R["LION_BEAT"]["why"])          # the hold names exactly what to fix
         self.assertEqual(rec["WHITEBOXX"], "HOLD_BATTERY_NOT_GREEN")
 
     def test_claims_are_separated_from_observations(self):

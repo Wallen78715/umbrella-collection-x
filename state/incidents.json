@@ -272,5 +272,22 @@
   "systems": [
    "TRACK1"
   ]
+ },
+ {
+  "evidence": [
+   "data/probes/lion_beat.json (dated probe at f8fb9f9c/da2a1447)",
+   "src/product.js:25 at lion-beat-candidate-18"
+  ],
+  "id": "INC-016",
+  "key": "OWNING_SYSTEM_FINDING:LION_BEAT",
+  "kind": "OWNING_SYSTEM_FINDING",
+  "needsFounder": false,
+  "regression": "for the owning system",
+  "severity": "LOW",
+  "status": "OPEN",
+  "summary": "Lion Beat Candidate 18 reports a capability state outside its own published vocabulary: describe().capabilities.cap_captain_runtime_asset = 'AWAITING_ASSET' (src/product.js:25), while the exported CAP_STATES are OFF, CONFIGURED, PROBED, READY, ACTIVE, DEGRADED, BLOCKED, UNAVAILABLE. The meaning is honest (the Captain runtime asset is absent), but any consumer that trusts CAP_STATES meets a state it does not know. Either add AWAITING_ASSET to CAP_STATES or report a declared state (UNAVAILABLE fits). Track 1's passport probe holds Lion Beat on this one law (statesInVocabulary); the other five laws held (identity, solo when the peer is absent, sensing blocked, Captain not faked, no personal data at first boot). Track 1 does not repair sovereign systems.",
+  "systems": [
+   "LION_BEAT"
+  ]
  }
 ]

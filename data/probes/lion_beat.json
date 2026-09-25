@@ -1,0 +1,82 @@
+{
+ "_about": "Dated live-probe observations of LION_BEAT. A probe is a moment, not a connection.",
+ "probes": [
+  {
+   "at": "2026-09-25T22:31:47Z",
+   "blocked": [
+    [
+     "cap_camera",
+     "BLOCKED"
+    ],
+    [
+     "cap_pose_estimation",
+     "BLOCKED"
+    ],
+    [
+     "cap_body_tracking",
+     "BLOCKED"
+    ],
+    [
+     "cap_biometrics",
+     "BLOCKED"
+    ],
+    [
+     "cap_ar",
+     "BLOCKED"
+    ],
+    [
+     "cap_vr",
+     "BLOCKED"
+    ]
+   ],
+   "bundleSha256": "653ed6350c5c391c9377c278425749c4389339495e233f6ff50eb837244ce724",
+   "candidateLabel": "current",
+   "capabilities": {
+    "cap_ar": "BLOCKED",
+    "cap_biometrics": "BLOCKED",
+    "cap_body_tracking": "BLOCKED",
+    "cap_camera": "BLOCKED",
+    "cap_captain_runtime_asset": "AWAITING_ASSET",
+    "cap_music_provider": "OFF",
+    "cap_peer_lion_land": "UNAVAILABLE",
+    "cap_pose_estimation": "BLOCKED",
+    "cap_voice_tts": "OFF",
+    "cap_vr": "BLOCKED",
+    "lb_audio_playback": "READY",
+    "lb_choreography": "READY",
+    "lb_dance_session": "READY",
+    "lb_music_rights": "READY",
+    "lb_parent_controls": "READY",
+    "lb_progression": "READY",
+    "lb_tap_timing": "READY"
+   },
+   "captainAsset": "AWAITING_APPROVED_CAPTAIN_COMMANDER_PRODUCTION_ASSET",
+   "kind": "PASSPORT_PROBE",
+   "laws": {
+    "captainNotFaked": true,
+    "freshHasNoPersonalData": true,
+    "identity": true,
+    "sensingBlocked": true,
+    "soloWhenPeerAbsent": true,
+    "statesInVocabulary": false
+   },
+   "meaning": "laws not held: ['statesInVocabulary']",
+   "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
+   "mode": "SOLO",
+   "observedIdentity": {
+    "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+    "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236"
+   },
+   "pin": {
+    "commit": "f8fb9f9c361bcee8f1887e198159830bc73328c8",
+    "ref": "lion-beat-candidate-18",
+    "tree": "da2a1447ef7f1ed5a85e61c912a3639a6a5ec236"
+   },
+   "product": "LION_BEAT",
+   "state": "CONTRACT_VIOLATION",
+   "surface": "src/product.js public API (the same calls Lion Beat's own gate makes)",
+   "system": "LION_BEAT",
+   "why": "laws not held: ['statesInVocabulary']"
+  }
+ ]
+}

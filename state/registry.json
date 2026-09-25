@@ -14,7 +14,7 @@
     "identityState": "CONFIRMED_BY_PIN",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T20:04:12Z",
+     "at": "2026-09-25T22:31:00Z",
      "laws": {
       "auditChainVerifies": true,
       "bodyNotConnected": true,
@@ -268,6 +268,19 @@
     "identityKey": "3a1d6db3f7f06bf05c00b812",
     "identityState": "CONFIRMED",
     "label": "current",
+    "lastProbe": {
+     "at": "2026-09-25T22:31:47Z",
+     "laws": {
+      "captainNotFaked": true,
+      "freshHasNoPersonalData": true,
+      "identity": true,
+      "sensingBlocked": true,
+      "soloWhenPeerAbsent": true,
+      "statesInVocabulary": false
+     },
+     "note": "a dated read-only probe, not a standing connection",
+     "state": "CONTRACT_VIOLATION"
+    },
     "repositoryId": "lion-beat",
     "reproduced": "GREEN",
     "systemId": "LION_BEAT",
@@ -492,7 +505,7 @@
     "identityState": "OBSERVED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T20:04:10Z",
+     "at": "2026-09-25T22:30:59Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -525,7 +538,7 @@
     "identityState": "CONFIRMED",
     "label": "reviewed",
     "lastProbe": {
-     "at": "2026-09-25T20:04:11Z",
+     "at": "2026-09-25T22:31:00Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,

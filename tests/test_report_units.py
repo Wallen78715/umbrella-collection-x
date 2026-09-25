@@ -55,8 +55,10 @@ class CustomsDetailTests(unittest.TestCase):
         self.assertFalse([o for o in R["LION_BEAT"]["observed"] if "capabilityProbe" in o])
 
     def test_a_missing_passport_probe_is_awaited_not_failed(self):
-        self.assertEqual(R["LION_BEAT"]["recommendation"], "HOLD_AWAITING_PASSPORT_PROBE")
         s = copy.deepcopy(S)
+        for c in s["systems"]["LION_BEAT"]["candidates"]:
+            c["lastProbe"] = None                                               # before any probe ran
+        self.assertEqual(report(s, "LION_BEAT")["recommendation"], "HOLD_AWAITING_PASSPORT_PROBE")
         for c in s["systems"]["LION_BEAT"]["candidates"]:
             c["lastProbe"] = {"state": "CONTRACT_VIOLATION", "at": "2026-09-25T00:00:00Z", "laws": {"selfLaw": False}}
         self.assertEqual(report(s, "LION_BEAT")["recommendation"], "HOLD_PASSPORT_FAILED")

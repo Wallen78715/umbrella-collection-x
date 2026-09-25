@@ -249,6 +249,10 @@ MUTANTS = [
      "tests.test_declared_writes", "declaring one writable file lets every OTHER write through"),
     ("M110", "empire/reproduce.py", '"ok": d.get("verdict") == ok_verdict and not d.get("tests_fail"),',
      '"ok": d.get("verdict") == ok_verdict,', "tests.test_declared_writes", "a gate with failing tests counts as green"),
+    ("M111", "empire/lionbeat_live.py", '"statesInVocabulary": bool(states) and all(v in states for v in caps.values()),',
+     '"statesInVocabulary": True,', "tests.test_lionbeat_live", "Lion Beat's undeclared capability states pass unnoticed"),
+    ("M112", "empire/lionbeat_live.py", '"sensingBlocked": bool(api.get("blocked")) and all(s == "BLOCKED" for _, s in api["blocked"]),',
+     '"sensingBlocked": True,', "tests.test_lionbeat_live", "a children's game with its camera or biometrics enabled passes"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]
