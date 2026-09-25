@@ -188,6 +188,18 @@
      "ref": "lionland-superbuild-w7-v11.5.0-learning-provenance",
      "bundleSha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca"
     }
+   },
+   "reproductions": {
+    "current": "lion-land-169a581"
+   },
+   "battery": {
+    "command": "bash handoff/verify.sh",
+    "parser": [
+     "json-verdict",
+     "GATE_GREEN"
+    ],
+    "mayWrite": [],
+    "source": "Lion Land RESTORE.md step 2 'bash handoff/verify.sh' (expected: all tests pass, GATE_GREEN, census derived); verify.sh runs node tools/gate.js, which runs every battery, refuses unwired ones, requires a clean tree, prints its JSON verdict and exits 0 only on GATE_GREEN; the consolidation room reports 'restore 169a581: 28/28 GATE_GREEN'"
    }
   },
   {

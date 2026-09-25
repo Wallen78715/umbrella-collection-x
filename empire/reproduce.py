@@ -28,6 +28,22 @@ def parse_unittest(output):
 def parse_json_verdict(output, ok_verdict):
     """A gate that prints its own verdict as a JSON line (Lion Beat: {"verdict", "tests_pass", "tests_fail", ...})."""
     import json as _json
+    lines = output.splitlines()
+    # a gate may print its verdict pretty-printed over several lines (Lion Land): try each '{' ... '}' block, last first
+    for i in reversed([k for k, ln in enumerate(lines) if ln.strip() == "{"]):
+        for j in range(i + 1, len(lines)):
+            if lines[j].strip() == "}":
+                try:
+                    d = _json.loads("\n".join(lines[i:j + 1]))
+                except ValueError:
+                    break
+                if isinstance(d, dict) and "verdict" in d:
+                    output = _json.dumps(d)                       # re-enter the one-line path below
+                break
+        else:
+            continue
+        if output.startswith("{"):
+            break
     for line in reversed(output.splitlines()):
         line = line.strip()
         if line.startswith("{") and '"verdict"' in line:

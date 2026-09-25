@@ -60,6 +60,10 @@ class DeclaredWriteTests(unittest.TestCase):
         red = parse_json_verdict('{"verdict": "GATE_RED", "tests_pass": 655, "tests_fail": 0}', "GATE_GREEN")
         self.assertFalse(red["ok"])
         self.assertEqual(parse_json_verdict("no verdict here", "GATE_GREEN")["ran"], 0)
+        pretty = parse_json_verdict('noise\n{\n  "tests_pass": 28,\n  "tests_fail": 0,\n  "verdict": "GATE_GREEN"\n}\n', "GATE_GREEN")
+        self.assertEqual((pretty["ran"], pretty["ok"]), (28, True))                       # Lion Land prints it this way
+        red = parse_json_verdict('{\n  "tests_pass": 27,\n  "tests_fail": 1,\n  "verdict": "GATE_RED"\n}', "GATE_GREEN")
+        self.assertEqual((red["ran"], red["ok"]), (28, False))
         why = parse_json_verdict('{"verdict": "GATE_RED", "tests_pass": 65, "tests_fail": 2, "failed": ["test_x.py"], '
                                  '"census": {"ok": false}}', "GATE_GREEN")
         self.assertEqual(why["gateDetail"], {"failed": ["test_x.py"], "census": {"ok": False}})
