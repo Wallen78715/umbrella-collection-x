@@ -7,11 +7,11 @@ Portfolio federation for Lion Brand Studios, built by the collection account und
 
 ```sh
 git clone umbrella-empire-track1.bundle empire && cd empire
-git checkout track1-empire-01-candidate-12
+git checkout track1-empire-01-candidate-13
 python3 scripts/battery.py --strict      # expect: Ran N tests / OK, DERIVED STATE MATCHES, TRACK-1 BATTERY: GREEN
 python3 scripts/mutation.py              # (run in slices of ids if a command is time-limited)
 python3 scripts/sweep.py empire/edgegate.py   # systematic sweep of one module; resumable
-# expect: MUTATION: 91/91 KILLED
+# expect: MUTATION: 92/92 KILLED
 ```
 
 Re-running intake or the live MIND probe needs the original uploads:
