@@ -211,9 +211,9 @@
     "passport": "NOT_PROBED"
    }
   ],
-  "recommendation": "HOLD_BATTERY_NOT_GREEN",
+  "recommendation": "HOLD_AWAITING_BATTERY",
   "system": "HEALTHKIDZ",
-  "why": "own battery not reproduced green"
+  "why": "own battery not yet reproduced by Track 1"
  },
  "HOLLYWOOD_ZERO": {
   "capabilityStates": {
@@ -883,6 +883,6 @@
   ],
   "recommendation": "HOLD_BATTERY_NOT_GREEN",
   "system": "WHITEBOXX",
-  "why": "own battery not reproduced green"
+  "why": "own battery reproduced and not green (NOT_GREEN)"
  }
 }

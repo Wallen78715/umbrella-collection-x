@@ -11,7 +11,7 @@ from collections import Counter
 from .census import admissible, ANCHORED
 
 RECOMMENDATIONS = ("ADMITTED_CONTRACT_ONLY", "HOLD_PENDING_CHECKSUM", "HOLD_PASSPORT_FAILED", "HOLD_AWAITING_PASSPORT_PROBE",
-                   "HOLD_BATTERY_NOT_GREEN", "TRACK2_LANE", "AWAITING_ARTIFACT")
+                   "HOLD_BATTERY_NOT_GREEN", "HOLD_AWAITING_BATTERY", "TRACK2_LANE", "AWAITING_ARTIFACT")
 
 
 def _claims(state, sid, s):
@@ -65,8 +65,10 @@ def report(state, sid):
         c = newest or cands[0]
         if c["hashAnchor"] not in ANCHORED:                    # census's list: one source of truth for anchoring
             rec, why = "HOLD_PENDING_CHECKSUM", "no checksum anchors the bytes"
+        elif c["reproduced"] == "NOT_RUN":
+            rec, why = "HOLD_AWAITING_BATTERY", "own battery not yet reproduced by Track 1"      # not run is not failed
         elif c["reproduced"] != "GREEN":
-            rec, why = "HOLD_BATTERY_NOT_GREEN", "own battery not reproduced green"
+            rec, why = "HOLD_BATTERY_NOT_GREEN", "own battery reproduced and not green (%s)" % c["reproduced"]
         else:
             rec, why = (("HOLD_PASSPORT_FAILED", "passport probe ran and was not VERIFIED: %s"
                          % ("laws not held %s" % sorted(k for k, v in (c["lastProbe"].get("laws") or {}).items() if not v)

@@ -25,7 +25,9 @@ class CustomsTests(unittest.TestCase):
         # registered from the Master Archive (identity confirmed, own hash anchored); WHITEBOXX's battery not yet reproduced
         self.assertEqual(rec["LION_BEAT"], "HOLD_PASSPORT_FAILED")           # gate GREEN 655/655; probe: one law failed
         self.assertIn("statesInVocabulary", R["LION_BEAT"]["why"])          # the hold names exactly what to fix
-        self.assertEqual(rec["WHITEBOXX"], "HOLD_BATTERY_NOT_GREEN")
+        self.assertEqual(rec["WHITEBOXX"], "HOLD_BATTERY_NOT_GREEN")          # ran: 65/67 (the /tmp/dispose finding)
+        self.assertEqual(rec["HEALTHKIDZ"], "HOLD_AWAITING_BATTERY")          # registered, battery not yet run
+        self.assertEqual(rec["LION_LAND"], "HOLD_AWAITING_PASSPORT_PROBE")    # gate reproduced GREEN, 673 tests
 
     def test_claims_are_separated_from_observations(self):
         lp = R["LION_PAWS"]
