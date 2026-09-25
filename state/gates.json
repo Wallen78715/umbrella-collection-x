@@ -19,7 +19,7 @@
    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
   },
   "notAdmitted": [],
-  "passport": "VERIFIED_AT_PROBE 2026-09-25T22:31:00Z",
+  "passport": "VERIFIED_AT_PROBE 2026-09-25T23:29:45Z",
   "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": false,
@@ -147,11 +147,14 @@
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
-  "identity": null,
-  "notAdmitted": [
-   "d9362ae69b11bd0e74213052"
-  ],
-  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "identity": {
+   "candidateId": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+   "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+   "identityKey": "d9362ae69b11bd0e74213052",
+   "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+  },
+  "notAdmitted": [],
+  "passport": "VERIFIED_AT_PROBE 2026-09-25T23:30:32Z",
   "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
@@ -273,7 +276,7 @@
   "notAdmitted": [
    "e0fbc1e682986d2e56b03d4d"
   ],
-  "passport": "VERIFIED_AT_PROBE 2026-09-25T22:31:00Z",
+  "passport": "VERIFIED_AT_PROBE 2026-09-25T23:29:45Z",
   "pendingSuccessor": "mind-v31-closure-candidate-2",
   "privacy": {
    "acceptsChildData": false,

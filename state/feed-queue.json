@@ -60,13 +60,13 @@
   "title": "latest MIND"
  },
  {
-  "detail": "candidate present, not admissible yet",
+  "detail": "admitted lionland-superbuild-w7-v11.5.0-learning-provenance",
   "group": "2 Newest product packages",
   "id": "2.4",
   "satisfiedBy": {
    "system": "LION_LAND"
   },
-  "status": "PRESENT_NOT_ADMITTED",
+  "status": "PRESENT_ADMITTED",
   "title": "latest Lion Land"
  },
  {

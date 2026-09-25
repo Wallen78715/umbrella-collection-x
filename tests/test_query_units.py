@@ -22,7 +22,8 @@ class SearchDetailTests(unittest.TestCase):
 
     def test_may_request_lists_only_requesters_of_the_owners_capabilities(self):
         self.assertEqual(where_used(S, "mind")["owners"], ["MIND"])                          # exact name wins over "Captain Mind"
-        self.assertEqual(where_used(S, "mind")["mayRequestByContract"], ["CAPTAIN_MIND"])
+        self.assertEqual(where_used(S, "mind")["mayRequestByContract"], sorted(sid for sid, s in S["systems"].items() if s.get("admitted") and sid != "MIND"))
+        self.assertIn("LION_LAND", where_used(S, "mind")["mayRequestByContract"])      # admitted from the Master Archive
         self.assertEqual(where_used(S, "lion beat")["mayRequestByContract"], [])
 
     def test_dependencies_by_requirement_and_by_pin(self):

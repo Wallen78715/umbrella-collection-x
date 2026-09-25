@@ -108,7 +108,7 @@
   "verificationState": "CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery GREEN"
  },
  {
-  "admittedCandidate": null,
+  "admittedCandidate": "lionland-superbuild-w7-v11.5.0-learning-provenance",
   "bundle": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
   "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
   "currentCandidate": "lionland-superbuild-w7-v11.5.0-learning-provenance",

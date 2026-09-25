@@ -18,7 +18,7 @@ class SearchTests(unittest.TestCase):
 
     def test_which_depend_on_mind(self):
         a = ask(S, "Which products depend on MIND?")
-        self.assertEqual(a["byContract"], ["CAPTAIN_MIND"])
+        self.assertEqual(a["byContract"], sorted(sid for sid, s in S["systems"].items() if s.get("admitted") and sid != "MIND"))   # every other ADMITTED system, by contract
         self.assertTrue(a["pinnedByTrack2"])
 
     def test_external_assets_and_assurance(self):
@@ -36,7 +36,7 @@ class ImpactTests(unittest.TestCase):
     def test_mind_candidate_change_impact(self):
         i = impact(S, {"kind": "CANDIDATE_CHANGED", "system": "MIND"})
         self.assertIn("mind.report", i["capabilities"])
-        self.assertEqual(i["requestersToRepin"], ["CAPTAIN_MIND"])
+        self.assertEqual(i["requestersToRepin"], sorted(sid for sid, s in S["systems"].items() if s.get("admitted") and sid != "MIND"))
         self.assertEqual(i["externalPins"], ["UMBRELLA_TRACK2"])
         self.assertIn("EXP-CW-01", i["labExperiments"])
         self.assertIn("empire/census.py", i["files"])

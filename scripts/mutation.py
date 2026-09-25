@@ -253,6 +253,10 @@ MUTANTS = [
      '"statesInVocabulary": True,', "tests.test_lionbeat_live", "Lion Beat's undeclared capability states pass unnoticed"),
     ("M112", "empire/lionbeat_live.py", '"sensingBlocked": bool(api.get("blocked")) and all(s == "BLOCKED" for _, s in api["blocked"]),',
      '"sensingBlocked": True,', "tests.test_lionbeat_live", "a children's game with its camera or biometrics enabled passes"),
+    ("M113", "empire/lionland_live.py", '"bridgesNotFaked": bool(bridges) and all(v == "BLOCKED_EXTERNAL" for v in bridges.values()),',
+     '"bridgesNotFaked": True,', "tests.test_lionland_live", "a world claiming live bridges to other Lion products passes"),
+    ("M114", "empire/lionland_live.py", '"secretsNeverRevealed": all(set(s) <= {"name", "present"} for s in secrets),',
+     '"secretsNeverRevealed": True,', "tests.test_lionland_live", "diagnostics revealing a secret's value pass"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

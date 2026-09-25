@@ -1,7 +1,7 @@
 {
  "capabilityGraph": {
   "capabilities": 92,
-  "edges": 231,
+  "edges": 239,
   "nodes": 104
  },
  "endgameChecklist": [
@@ -142,7 +142,7 @@
    "CAPTAIN_MIND": "FINDING",
    "HEALTHKIDZ": "NOT_ADMITTED",
    "LION_BEAT": "NOT_ADMITTED",
-   "LION_LAND": "NOT_ADMITTED",
+   "LION_LAND": "HELD",
    "MIND": "HELD",
    "UMBRELLA_TRACK2": "NOT_ADMITTED",
    "WHITEBOXX": "NOT_ADMITTED"
@@ -169,6 +169,7 @@
  ],
  "onboardedSystems": [
   "CAPTAIN_MIND",
+  "LION_LAND",
   "MIND"
  ],
  "recovery": "git clone <bundle>; checkout the candidate tag; python3 scripts/battery.py --strict; scripts/resume_check.py chooses the newest Track-1 bundle among uploads",
@@ -204,7 +205,7 @@
    "recovery": "ARTIFACT_MISSING"
   },
   "LION_LAND": {
-   "admitted": null,
+   "admitted": "lionland-superbuild-w7-v11.5.0-learning-provenance",
    "pendingSuccessor": null,
    "recovery": "RESTORABLE_FROM_BUNDLE"
   },
@@ -264,6 +265,46 @@
   {
    "deliverable": false,
    "from": "CAPTAIN_MIND",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "captain_mind.status"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
    "to": "mind.validate_hz_output"
   },
   {

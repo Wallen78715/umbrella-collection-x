@@ -1,6 +1,7 @@
 [
  {
   "mayRequestByContract": [
+   "LION_LAND",
    "MIND"
   ],
   "mentionedBy": [
@@ -16,7 +17,8 @@
  },
  {
   "byContract": [
-   "CAPTAIN_MIND"
+   "CAPTAIN_MIND",
+   "LION_LAND"
   ],
   "capabilitiesRequiring": [],
   "pinnedByTrack2": true,

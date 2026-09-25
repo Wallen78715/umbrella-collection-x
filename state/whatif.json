@@ -18,6 +18,7 @@
     "CAPTAIN_MIND -> mind.validate_bridge_request",
     "CAPTAIN_MIND -> mind.validate_bridge_response",
     "CAPTAIN_MIND -> mind.validate_hz_output",
+    "LION_LAND -> captain_mind.status",
     "MIND -> captain_mind.status"
    ],
    "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
@@ -89,7 +90,16 @@
     "EXP-SU-02"
    ],
    "label": "SIMULATION",
-   "lostContractEdges": [],
+   "lostContractEdges": [
+    "LION_LAND -> captain_mind.status",
+    "LION_LAND -> mind.doctor",
+    "LION_LAND -> mind.report",
+    "LION_LAND -> mind.resolve_evidence",
+    "LION_LAND -> mind.to_json",
+    "LION_LAND -> mind.validate_bridge_request",
+    "LION_LAND -> mind.validate_bridge_response",
+    "LION_LAND -> mind.validate_hz_output"
+   ],
    "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "LION_LAND is disconnected"
@@ -124,6 +134,13 @@
     "CAPTAIN_MIND -> mind.validate_bridge_request",
     "CAPTAIN_MIND -> mind.validate_bridge_response",
     "CAPTAIN_MIND -> mind.validate_hz_output",
+    "LION_LAND -> mind.doctor",
+    "LION_LAND -> mind.report",
+    "LION_LAND -> mind.resolve_evidence",
+    "LION_LAND -> mind.to_json",
+    "LION_LAND -> mind.validate_bridge_request",
+    "LION_LAND -> mind.validate_bridge_response",
+    "LION_LAND -> mind.validate_hz_output",
     "MIND -> captain_mind.status"
    ],
    "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",

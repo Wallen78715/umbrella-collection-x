@@ -14,7 +14,7 @@
     "identityState": "CONFIRMED_BY_PIN",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T22:31:00Z",
+     "at": "2026-09-25T23:29:45Z",
      "laws": {
       "auditChainVerifies": true,
       "bodyNotConnected": true,
@@ -286,7 +286,7 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T22:31:47Z",
+     "at": "2026-09-25T23:30:30Z",
      "laws": {
       "captainNotFaked": true,
       "freshHasNoPersonalData": true,
@@ -415,8 +415,8 @@
   "trustDomain": "FOUNDER"
  },
  "LION_LAND": {
-  "admitted": null,
-  "admittedCandidate": null,
+  "admitted": "d9362ae69b11bd0e74213052",
+  "admittedCandidate": "lionland-superbuild-w7-v11.5.0-learning-provenance",
   "candidates": [
    {
     "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
@@ -427,6 +427,21 @@
     "identityKey": "d9362ae69b11bd0e74213052",
     "identityState": "CONFIRMED",
     "label": "current",
+    "lastProbe": {
+     "at": "2026-09-25T23:30:32Z",
+     "laws": {
+      "adaptersHonest": true,
+      "bridgesNotFaked": true,
+      "childSensingNeverActive": true,
+      "freshStoreEmpty": true,
+      "identity": true,
+      "noExternalDependencies": true,
+      "readinessConsistent": true,
+      "secretsNeverRevealed": true
+     },
+     "note": "a dated read-only probe, not a standing connection",
+     "state": "VERIFIED"
+    },
     "repositoryId": "lion-land",
     "reproduced": "GREEN",
     "systemId": "LION_LAND",
@@ -449,7 +464,7 @@
    "COMMERCIAL": "NOT_ASSESSED",
    "CONTENT": "NOT_ASSESSED",
    "EXTERNAL_PARTNERS": "NOT_ASSESSED",
-   "FEDERATION": "NONE",
+   "FEDERATION": "PARTIAL",
    "HARDWARE": "NOT_ASSESSED",
    "INDEPENDENT_ASSURANCE": "NONE",
    "LEGAL_IP": "NOT_ASSESSED",
@@ -539,7 +554,7 @@
     "identityState": "OBSERVED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T22:30:59Z",
+     "at": "2026-09-25T23:29:44Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -572,7 +587,7 @@
     "identityState": "CONFIRMED",
     "label": "reviewed",
     "lastProbe": {
-     "at": "2026-09-25T22:31:00Z",
+     "at": "2026-09-25T23:29:45Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,

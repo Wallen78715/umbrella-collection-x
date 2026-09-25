@@ -1,0 +1,55 @@
+{
+ "_about": "Dated live-probe observations of LION_LAND. A probe is a moment, not a connection.",
+ "probes": [
+  {
+   "at": "2026-09-25T23:30:32Z",
+   "bundleSha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+   "candidateLabel": "current",
+   "capabilities": {
+    "cap_3d_runtime": "DEFERRED",
+    "cap_ar": "DEFERRED",
+    "cap_bridge_captaintv": "BLOCKED_EXTERNAL",
+    "cap_bridge_cyberkidz": "BLOCKED_EXTERNAL",
+    "cap_bridge_healthkidz": "BLOCKED_EXTERNAL",
+    "cap_bridge_hollywoodzero": "BLOCKED_EXTERNAL",
+    "cap_bridge_whitebox": "BLOCKED_EXTERNAL",
+    "cap_camera": "OFF",
+    "cap_captain_service": "BLOCKED_EXTERNAL",
+    "cap_external_report": "BLOCKED_EXTERNAL",
+    "cap_gps": "OFF",
+    "cap_money": "OFF",
+    "cap_production_auth": "BLOCKED_EXTERNAL",
+    "cap_real_multiplayer": "BLOCKED_EXTERNAL",
+    "cap_vr": "DEFERRED"
+   },
+   "kind": "PASSPORT_PROBE",
+   "laws": {
+    "adaptersHonest": true,
+    "bridgesNotFaked": true,
+    "childSensingNeverActive": true,
+    "freshStoreEmpty": true,
+    "identity": true,
+    "noExternalDependencies": true,
+    "readinessConsistent": true,
+    "secretsNeverRevealed": true
+   },
+   "meaning": "VERIFIED at 2026-09-25T23:30:32Z: a dated observation of the pinned tree, not a live connection (FR-T1-019)",
+   "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
+   "observedIdentity": {
+    "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+    "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+   },
+   "pin": {
+    "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+    "ref": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+    "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+   },
+   "product": "lionland",
+   "readiness": true,
+   "state": "VERIFIED",
+   "store": "EMPTY",
+   "surface": "node tools/lionland.js diagnose (Lion Land's own machine-readable, read-only diagnostics)",
+   "system": "LION_LAND"
+  }
+ ]
+}

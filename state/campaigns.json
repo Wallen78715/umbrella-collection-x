@@ -5,7 +5,7 @@
    "disconnected": "MIND",
    "disconnectedShownAs": "MIND: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 8,
+   "lostContractEdges": 15,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -14,7 +14,7 @@
    "disconnected": "CAPTAIN_MIND",
    "disconnectedShownAs": "Captain Commander / Captain Mind: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 8,
+   "lostContractEdges": 9,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -59,7 +59,7 @@
    "disconnected": "LION_LAND",
    "disconnectedShownAs": "Lion Land: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 0,
+   "lostContractEdges": 8,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -237,9 +237,9 @@
    "system": "LION_BEAT"
   },
   {
-   "note": "not admitted (Track-2 lane or not yet admissible)",
-   "outcome": "NOT_ADMITTED",
-   "reproduced": null,
+   "note": "",
+   "outcome": "HELD",
+   "reproduced": "GREEN",
    "sharesRecoveryArtifactWith": [],
    "system": "LION_LAND"
   },
@@ -259,7 +259,7 @@
    "CAPTAIN_MIND": "FINDING",
    "HEALTHKIDZ": "NOT_ADMITTED",
    "LION_BEAT": "NOT_ADMITTED",
-   "LION_LAND": "NOT_ADMITTED",
+   "LION_LAND": "HELD",
    "MIND": "HELD",
    "UMBRELLA_TRACK2": "NOT_ADMITTED",
    "WHITEBOXX": "NOT_ADMITTED"
