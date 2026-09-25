@@ -16,8 +16,8 @@ RECOMMENDATIONS = ("ADMITTED_CONTRACT_ONLY", "HOLD_PENDING_CHECKSUM", "HOLD_PASS
 
 def _claims(state, sid, s):
     out = [{"claim": s["role"], "source": "Founder directive " + s["roleSource"], "state": "FOUNDER_STATED"}]
-    if sid == "MIND" and s.get("machineIdentity"):
-        out.append({"claim": s["machineIdentity"], "source": "MIND passport identity.brain", "state": "SELF_REPORTED"})
+    if s.get("machineIdentity"):          # any system whose own passport describes it (today: MIND)
+        out.append({"claim": s["machineIdentity"], "source": "%s passport identity" % sid, "state": "SELF_REPORTED"})
     for c in state["capabilities"]:
         if c["owner"] == sid and c["state"] == "ARTIFACT_MISSING":
             out.append({"claim": c["description"], "source": c["evidence"][0] if c["evidence"] else "unknown",
