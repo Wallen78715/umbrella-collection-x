@@ -211,16 +211,16 @@
   "nature": "ADVICE to the Founder, not an admission decision",
   "observed": [
    {
-    "battery": "NOT_RUN",
+    "battery": "REPRODUCED_AT_OTHER_COMMIT (1 tests)",
     "candidate": "healthkidz-master-beauty-final-candidate-v5.6.0",
     "checksum": "RECORDED_HASH_VERIFIED",
     "identity": "CONFIRMED",
     "passport": "NOT_PROBED"
    }
   ],
-  "recommendation": "HOLD_AWAITING_BATTERY",
+  "recommendation": "HOLD_REPRODUCED_AT_OTHER_COMMIT",
   "system": "HEALTHKIDZ",
-  "why": "own battery not yet reproduced by Track 1"
+  "why": "its own verification ran (see the reproduction record) but at another commit, a declared route; a run elsewhere never counts for this candidate (H23) without a Founder ruling"
  },
  "HOLLYWOOD_ZERO": {
   "capabilityStates": {

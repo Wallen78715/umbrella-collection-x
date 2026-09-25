@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: whiteboxx-pre-external-01: NOT_GREEN (67 tests)"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-25 — LION_LAND: LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-25 — MIND: healthkidz-recovery-983dca2: GREEN (1 tests)"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -354,7 +354,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "HealthKidz: newest healthkidz-master-beauty-final-candidate-v5.6.0 at bfa1e74 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
+    "text": "HealthKidz: newest healthkidz-master-beauty-final-candidate-v5.6.0 at bfa1e74 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery REPRODUCED_AT_OTHER_COMMIT. Not admitted to the Empire."
    },
    {
     "source": "intake",
@@ -396,9 +396,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "19a7c4847f1b96e7f1df98b2f967b98c1276e685f6817c1fa9c4cb4f0dfe78f2",
+  "evidenceDigest": "297ba67f38f23453ad7849533953b3012c08c640b4a362541b7d9c31f29b4914",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T23:30:32Z",
+  "latestEvent": "2026-09-25T23:41:37Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

@@ -24,6 +24,46 @@
   ],
   "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
  },
+ "healthkidz-recovery-983dca2": {
+  "at": "2026-09-25T23:41:37Z",
+  "bundleSha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+  "command": "sh healthkidz/recovery/verify.sh 983dca2",
+  "commandSource": "the package's verify.sh (hash recorded in handoff-manifest.txt) reads EXPECTED_HEAD=983dca2 and runs healthkidz/recovery/verify.sh: frozen identity, product bytes, canonical artifacts, secret sweep, UI harness, prohibited-path gate; prints 'RECOVERY VERIFY OK' only when every step passed",
+  "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+  "environment": {
+   "git": "git version 2.43.0",
+   "node": "v22.22.2",
+   "platform": "Linux-6.18.44-fc-v42-x86_64-with-glibc2.39",
+   "python": "3.12.3"
+  },
+  "exitStatus": 0,
+  "failed": false,
+  "lastLines": [
+   "== ui: 9/9 (run recovery)",
+   "PATH GATE static: 345 tracked files, 98 executable, 15 classified allowlist entries, 0 active prohibited references",
+   "PATH GATE runtime: 0 prohibited-location accesses recorded during recovery execution",
+   "RECOVERY VERIFY OK \u2014 frozen identity, product bytes, canonical artifacts, secret sweep, re-implemented UI harness, prohibited-path gate (static + runtime)"
+  ],
+  "ok": true,
+  "ran": 1,
+  "ref": "healthkidz-transfer-seal-repair",
+  "result": "GREEN",
+  "route": {
+   "candidateCommit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+   "candidateTree": "af75072b196179c38cfbf6c063870acc817e12f0",
+   "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+   "ref": "healthkidz-transfer-seal-repair",
+   "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a",
+   "why": "HealthKidz's own portable route (START-HERE.md steps 2-3): the frozen tag's gate is bound to /home/claude; the transfer head's product files are byte-identical to the frozen tag (checked by Track 1: all four recorded product-file hashes match at both commits)"
+  },
+  "seconds": 4.4,
+  "sourceUnchanged": true,
+  "system": "HEALTHKIDZ",
+  "tail": [],
+  "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a",
+  "unit": "verifier runs",
+  "verdict": "RECOVERY VERIFY OK"
+ },
  "lion-beat-candidate-18": {
   "at": "2026-09-25T22:18:20Z",
   "batteries": 124,

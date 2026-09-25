@@ -26,7 +26,7 @@ class CustomsTests(unittest.TestCase):
         self.assertEqual(rec["LION_BEAT"], "HOLD_PASSPORT_FAILED")           # gate GREEN 655/655; probe: one law failed
         self.assertIn("statesInVocabulary", R["LION_BEAT"]["why"])          # the hold names exactly what to fix
         self.assertEqual(rec["WHITEBOXX"], "HOLD_BATTERY_NOT_GREEN")          # ran: 65/67 (the /tmp/dispose finding)
-        self.assertEqual(rec["HEALTHKIDZ"], "HOLD_AWAITING_BATTERY")          # registered, battery not yet run
+        self.assertEqual(rec["HEALTHKIDZ"], "HOLD_REPRODUCED_AT_OTHER_COMMIT")   # green via its transfer route, not at bfa1e74
         self.assertEqual(rec["LION_LAND"], "ADMITTED_CONTRACT_ONLY")          # gate GREEN 673 tests; passport 8/8 laws
 
     def test_claims_are_separated_from_observations(self):

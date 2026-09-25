@@ -11,7 +11,8 @@ from collections import Counter
 from .census import admissible, ANCHORED
 
 RECOMMENDATIONS = ("ADMITTED_CONTRACT_ONLY", "HOLD_PENDING_CHECKSUM", "HOLD_PASSPORT_FAILED", "HOLD_AWAITING_PASSPORT_PROBE",
-                   "HOLD_BATTERY_NOT_GREEN", "HOLD_AWAITING_BATTERY", "TRACK2_LANE", "AWAITING_ARTIFACT")
+                   "HOLD_BATTERY_NOT_GREEN", "HOLD_AWAITING_BATTERY", "HOLD_REPRODUCED_AT_OTHER_COMMIT", "TRACK2_LANE",
+                   "AWAITING_ARTIFACT")
 
 
 def _claims(state, sid, s):
@@ -65,6 +66,9 @@ def report(state, sid):
         c = newest or cands[0]
         if c["hashAnchor"] not in ANCHORED:                    # census's list: one source of truth for anchoring
             rec, why = "HOLD_PENDING_CHECKSUM", "no checksum anchors the bytes"
+        elif c["reproduced"] == "REPRODUCED_AT_OTHER_COMMIT":
+            rec, why = ("HOLD_REPRODUCED_AT_OTHER_COMMIT", "its own verification ran (see the reproduction record) but at another "
+                        "commit, a declared route; a run elsewhere never counts for this candidate (H23) without a Founder ruling")
         elif c["reproduced"] == "NOT_RUN":
             rec, why = "HOLD_AWAITING_BATTERY", "own battery not yet reproduced by Track 1"      # not run is not failed
         elif c["reproduced"] != "GREEN":

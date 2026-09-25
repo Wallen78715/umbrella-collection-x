@@ -158,9 +158,9 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "repositoryId": "healthkidz",
-    "reproduced": "NOT_RUN",
+    "reproduced": "REPRODUCED_AT_OTHER_COMMIT",
     "systemId": "HEALTHKIDZ",
-    "testsRan": null,
+    "testsRan": 1,
     "tree": "af75072b196179c38cfbf6c063870acc817e12f0",
     "version": "healthkidz-master-beauty-final-candidate-v5.6.0"
    }

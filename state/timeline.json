@@ -394,5 +394,11 @@
   "event": "PASSPORT_PROBE",
   "system": "LION_LAND",
   "what": "LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED"
+ },
+ {
+  "at": "2026-09-25T23:41:37Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "MIND",
+  "what": "healthkidz-recovery-983dca2: GREEN (1 tests)"
  }
 ]
