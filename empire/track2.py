@@ -23,14 +23,18 @@ CAUSES = ("WHITEBOXX_ABSENT_DIRECT", "WHITEBOXX_ABSENT_WORKER_IMPORT", "WHITEBOX
           "MIND_MASTER_BUNDLE_ABSENT", "UNATTRIBUTED")
 
 
-def attribute(block):
-    """Cause of one unittest failure/error block. Evidence types, strongest first."""
+def attribute(block, present=()):
+    """Cause of one unittest failure/error block. Evidence types, strongest (most specific) first. A dependency that
+    WAS supplied (`present`: its environment variable names) can never be blamed as absent: that failure is real."""
     low = block.lower()
-    if "frozen-systems/whiteboxx" in low or "whiteboxx" in low or "wbx" in low:
+    if "f54f6cbc" in low and "does not match" in low:
+        return "MIND_MASTER_SUBSTITUTE_REFUSED"             # Track 2 correctly refuses anything but its pinned bundle
+    wbx_present = "UMBRELLA_WBX_ROOT" in present
+    if not wbx_present and ("frozen-systems/whiteboxx" in low or "whiteboxx" in low or "wbx" in low):
         return "WHITEBOXX_ABSENT_DIRECT"                   # the traceback itself names WHITEBOXX
-    if "worker exited" in low:
+    if not wbx_present and "worker exited" in low:
         return "WHITEBOXX_ABSENT_WORKER_IMPORT"            # edge/whiteboxx workers import WHITEBOXX's `backbone`
-    if "keyerror: 'challenge'" in low:
+    if not wbx_present and "keyerror: 'challenge'" in low:
         return "WHITEBOXX_ABSENT_SESSION_AUTHORITY"        # Founder sessions need WHITEBOXX; no challenge is issued
     if "mind-master" in low or "f54f6cbc" in low:
         return "MIND_MASTER_BUNDLE_ABSENT"
@@ -147,7 +151,9 @@ def run_suite(track2_bundle, ref, expect, deps, workdir=None, timeout=1800):
         import json as _json
         o = _json.loads(line[len("EMPIRE_T2_JSON="):])
         acc = account(o)
-        attribution = {"%s:%s" % (r["level"], r["id"]): attribute(r["text"]) for r in o["records"]}
+        attribution = {"%s:%s" % (r["level"], r["id"]): attribute(r["text"], present=tuple(deps)) for r in o["records"]}
+        # the last lines of each record, so any attribution can be judged from the evidence itself
+        rec["recordExcerpts"] = {"%s:%s" % (r["level"], r["id"]): r["text"][-600:] for r in o["records"][:100]}
         causes = {}
         for c in attribution.values():
             causes[c] = causes.get(c, 0) + 1

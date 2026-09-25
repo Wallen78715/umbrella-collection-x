@@ -1,95 +1,33 @@
 {
- "absent": {
-  "UMBRELLA_WBX_ROOT": "WHITEBOXX pre-external-01 (pin 469293d, bundle 81fb7ffe\u2026) not supplied"
- },
+ "absent": {},
  "accounting": {
   "discovered": 188,
   "expectedFailure": 0,
-  "explanation": "58 records = 56 test-level + 0 subtest-level + 2 setup-level; setup-level records are not tests and are not counted in testsRun; 56 tests never started because their class/module setup failed",
+  "explanation": "1 records = 1 test-level + 0 subtest-level + 0 setup-level; setup-level records are not tests and are not counted in testsRun; 0 tests never started because their class/module setup failed",
   "identityRecords": true,
   "identityTestsRun": true,
-  "neverStarted": 56,
-  "passed": 76,
-  "records": 58,
+  "neverStarted": 0,
+  "passed": 187,
+  "records": 1,
   "recordsByLevel": {
-   "SETUP": 2,
-   "TEST": 56
+   "TEST": 1
   },
   "skipped": 0,
-  "testsNotPassing": 56,
-  "testsRun": 132,
+  "testsNotPassing": 1,
+  "testsRun": 188,
   "testsWithMoreThanOneRecord": {},
   "unexpectedSuccess": 0,
   "unittestSummary": {
-   "errors": 31,
-   "failures": 27
+   "errors": 1,
+   "failures": 0
   }
  },
- "at": "2026-09-25T20:04:14Z",
+ "at": "2026-09-25T21:43:07Z",
  "attribution": {
-  "SETUP:setUpClass (test_mesh.Octopus)": "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
-  "SETUP:setUpModule (test_umbrella)": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_captain.Captain.test_c03_experiment_02_captain_decides_what_captain_can_do": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_captain.Captain.test_c05_x03_captain_explains_and_keeps_advice_below_verified": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_degraded.Matrix.test_dm01_whiteboxx_down_mind_reasons_unverified": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_degraded.Matrix.test_dm03_degraded_mode_never_bypasses_an_available_or_killed_whiteboxx": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_degraded.Matrix.test_dm04_mind_down_verification_still_serves_and_nothing_is_synthesised": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_degraded.Matrix.test_dm05_hq_absent_brains_operable_and_each_system_runs_without_umbrella": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_federation.Federation_.test_f04_reason_verify_explain_decision_packet": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_federation.Federation_.test_f05_a_communicator_cannot_launder_invent_hide_decide_or_impersonate": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_federation.Federation_.test_f06_degraded_without_communicator_or_mind": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_federation.Federation_.test_f07_disagreement_is_preserved_not_resolved": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_federation.Federation_.test_f08_only_a_signed_founder_decision_decides": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_federation.Federation_.test_f09_stalls_time_out_to_partial_results_never_to_success": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_journeys.Journeys.test_j01_whiteboxx_tells_valid_corrupted_and_stale_apart": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_journeys.Journeys.test_j02_a_communicator_cannot_hide_a_failed_record": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_journeys.Journeys.test_j03_the_answer_changes_when_verification_fails": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_mesh.Containment.test_m02_write_requires_founder_and_evidence_order_is_true": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m03_forged_and_replayed_founder_confirmation_at_the_edge": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m04_payload_swapped_after_founder_confirmation": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m06_node_lying_about_its_identity": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m07_replay_and_usage_count": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m08_expired_capability": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m09_revoking_one_route_leaves_other_arms_intact": "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
-  "TEST:test_mesh.Containment.test_m10_isolation_is_contained_in_both_directions": "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
-  "TEST:test_mesh.Containment.test_m11_stale_downgraded_and_expired_policy_fail_closed": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m11b_expired_policy_is_not_installed": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m15_no_impersonation_of_real_products_or_mind": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m17_evidence_survives_restart_holds_no_secrets_and_refuses_tampering": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m18_malformed_destination_response_is_refused": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m19_unavailable_destination_and_node_removal": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Containment.test_m22_revoking_the_mind_route_refuses_the_mind_arm": "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
-  "TEST:test_mesh.Degraded.test_d01_network_split": "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
-  "TEST:test_mesh.Degraded.test_d02_revocation_race_and_reconciliation": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Degraded.test_d03_only_low_risk_reads_may_opt_in": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Degraded.test_d04_observatory_reports_measured_mesh_states": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Degraded.test_d05_evidence_survives_a_core_crash": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Degraded.test_d06_write_blocked_the_moment_the_core_process_dies": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.ProcessBoundary.test_p01_core_is_its_own_process_with_its_own_lifecycle": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.ProcessBoundary.test_p03_edge_and_product_deaths_are_contained": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.ProcessBoundary.test_p05_building_a_twin_never_corrupts_the_core": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Resilience.test_e02_restarted_edge_is_refused_until_founder_rebind": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Resilience.test_e03_discovered_node_is_not_trusted": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Resilience.test_f01_observatory_reconstructs_and_explains_from_evidence": "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
-  "TEST:test_mesh.Resilience.test_f02_observatory_writes_nothing_and_holds_no_authority": "WHITEBOXX_ABSENT_WORKER_IMPORT",
-  "TEST:test_mesh.Resilience.test_g01_cockpit_export_is_exactly_the_evidence": "WHITEBOXX_ABSENT_SESSION_AUTHORITY",
-  "TEST:test_portfolio.Portfolio.test_p06_the_seeded_portfolio_is_honest": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_safety.Safety.test_s01_kill_switch_tightens_fast_and_loosens_only_by_decision": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_safety.Safety.test_s02_tampered_evidence_opens_an_incident": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_safety.Safety.test_s03_a_drifted_frozen_system_opens_an_incident": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s01_mind_reasons_whiteboxx_adjudicates_founder_decides": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s02_tampered_or_foreign_claims_are_refused": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s03_stale_claims_are_expired_never_current": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s04_a_claim_cannot_choose_its_own_provenance": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s05_content_and_authority_never_cross_into_whiteboxx": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s06_mind_cannot_mint_authority_through_verification": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s07_a_claim_without_a_time_is_unknown_not_clean": "WHITEBOXX_ABSENT_DIRECT",
-  "TEST:test_synergy.Synergy.test_s08_whiteboxx_gone_means_no_answer_and_no_verdict": "WHITEBOXX_ABSENT_DIRECT"
+  "TEST:test_portfolio.Portfolio.test_p06_the_seeded_portfolio_is_honest": "MIND_MASTER_SUBSTITUTE_REFUSED"
  },
  "causes": {
-  "WHITEBOXX_ABSENT_DIRECT": 28,
-  "WHITEBOXX_ABSENT_SESSION_AUTHORITY": 7,
-  "WHITEBOXX_ABSENT_WORKER_IMPORT": 23
+  "MIND_MASTER_SUBSTITUTE_REFUSED": 1
  },
  "dependencies": {
   "UMBRELLA_CAPTAIN_ROOT": {
@@ -105,21 +43,30 @@
    "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
    "fromBundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
    "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+  },
+  "UMBRELLA_WBX_ROOT": {
+   "commit": "469293d8642844288186b33772b48ec6c1871119",
+   "fromBundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+   "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
   }
  },
  "expect": {
   "commit": "cadab704cfca20e859eae868d47119f38de72895",
   "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8"
  },
- "final": "FAILED (failures=27, errors=31)",
+ "final": "FAILED (failures=0, errors=1)",
  "identity": {
   "commit": "cadab704cfca20e859eae868d47119f38de72895",
   "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8"
  },
  "nature": "verification evidence about Track 2, not a reproduction of Track 2's gate and not adoption",
- "passed": 76,
- "ran": 132,
+ "passed": 187,
+ "ran": 188,
+ "recordExcerpts": {
+  "TEST:test_portfolio.Portfolio.test_p06_the_seeded_portfolio_is_honest": " = intake_git_bundle(mind_bundle, M.MIND_MANIFEST[\"candidateIdentity\"][\"commit\"],\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/vt2-5sejvtnz/t2-erttv3rd/track2/umbrella/portfolio/registry.py\", line 85, in intake_git_bundle\n    raise RegistryViolation(\"bundle sha256 %s does not match the expected %s\" % (sha, expected_sha256))\numbrella.portfolio.registry.RegistryViolation: bundle sha256 94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a does not match the expected f54f6cbc06aeccb3f6907697e276d6a4e7dbadc94d01c90994aa8447c50ec181\n"
+ },
  "ref": "umbrella-universal-01",
  "result": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES",
- "sourceUnchanged": true
+ "sourceUnchanged": true,
+ "whiteboxxSource": "the Master Archive (08-WHITEBOXX/.../WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip, 02_SOURCE/whiteboxx-pre-external-01.bundle), found by its bytes = Track 2's pin"
 }

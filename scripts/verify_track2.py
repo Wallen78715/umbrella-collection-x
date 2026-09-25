@@ -38,6 +38,20 @@ def extract(uploads, want_sha, wd):
     return None
 
 
+def deep_find(uploads, want_sha, wd):
+    """Find a bundle by its BYTES at ANY depth (the WHITEBOXX pin lives four levels down in the Master Archive):
+    intake's inspector stores every nested package in `wd` under its content hash."""
+    from empire.intake import inspect_any
+    target = os.path.join(wd, want_sha + ".bundle")
+    for name in sorted(os.listdir(uploads)):
+        p = os.path.join(uploads, name)
+        if os.path.isfile(p) and not name.endswith(".sha256"):
+            inspect_any(p, wd, 0)
+            if os.path.exists(target) and sha256_file(target) == want_sha:
+                return target
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
@@ -56,15 +70,22 @@ def main():
         if not (t2b and mb):
             print("Track-2 or anchored MIND bundle not present in uploads: nothing run")
             return 1
+        wbx_pin = man["WHITEBOXX_MANIFEST"]["candidateIdentity"]
+        wb = deep_find(a.uploads, wbx_pin["bundleSha256"], wd)          # by bytes: Track 2's own pinned hash
         deps = {"UMBRELLA_MIND_ROOT": dict(mind_pin, bundle=mb, sha256=anchored[0]),
                 "UMBRELLA_CAPTAIN_ROOT": dict(cap_pin, bundle=mb, sha256=anchored[0]),
                 "UMBRELLA_MIND_BUNDLE": {"path": mb, "label": "SUBSTITUTE: anchored MIND review bundle carrying the "
                                          "pinned commits; Track 2's own materialize.py would refuse it (pin f54f6cbc…)"}}
+        if wb:
+            deps["UMBRELLA_WBX_ROOT"] = {"commit": wbx_pin["commit"], "tree": wbx_pin["tree"], "bundle": wb,
+                                         "sha256": wbx_pin["bundleSha256"]}
         rec = run_suite(t2b, "umbrella-universal-01", {"commit": t2["provenance"]["commit"], "tree": t2["provenance"]["tree"]},
                         deps, wd)
-        rec["absent"] = {"UMBRELLA_WBX_ROOT": "WHITEBOXX pre-external-01 (pin 469293d, bundle 81fb7ffe…) not supplied"}
+        rec["absent"] = {} if wb else {"UMBRELLA_WBX_ROOT": "WHITEBOXX pre-external-01 (pin 469293d, bundle 81fb7ffe…) not supplied"}
+        if wb:
+            rec["whiteboxxSource"] = ("the Master Archive (08-WHITEBOXX/.../WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip, "
+                                      "02_SOURCE/whiteboxx-pre-external-01.bundle), found by its bytes = Track 2's pin")
         rec["nature"] = "verification evidence about Track 2, not a reproduction of Track 2's gate and not adoption"
-        rec.pop("perTest", None)
         from empire.atomic import write_json
         write_json(os.path.join(ROOT, "data", "intake", "track2-suite.json"), rec)          # atomic (H16)
         print(rec["result"], "ran=%s passed=%s" % (rec.get("ran"), rec.get("passed")), rec.get("final"), rec.get("causes"))

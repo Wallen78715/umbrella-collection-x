@@ -38,8 +38,10 @@ class Track2AttributionTests(unittest.TestCase):
         self.assertTrue(t["checks"]["tests"].startswith("PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES"))
         a = t["suite"]["accounting"]
         self.assertEqual((a["discovered"], a["neverStarted"], a["testsRun"], a["passed"], a["testsNotPassing"], a["records"]),
-                         (188, 56, 132, 76, 56, 58))                                   # FR-T1-023 reconciliation
-        self.assertEqual(a["recordsByLevel"], {"SETUP": 2, "TEST": 56})
+                         (188, 0, 188, 187, 1, 1))  # real WHITEBOXX from the Master Archive (was: 56 never started, 76 passed)                                   # FR-T1-023 reconciliation
+        self.assertEqual(a["recordsByLevel"], {"TEST": 1})
+        self.assertEqual(t["suite"]["causes"], {"MIND_MASTER_SUBSTITUTE_REFUSED": 1})     # Track 2 refuses stand-ins
+        self.assertEqual(t["suite"]["dependencies"]["UMBRELLA_WBX_ROOT"]["commit"], "469293d8642844288186b33772b48ec6c1871119")
         self.assertTrue(a["identityTestsRun"] and a["identityRecords"])
         self.assertNotIn("UNATTRIBUTED", t["suite"]["causes"])
         self.assertIn("SUBSTITUTE", t["suite"]["dependencies"]["UMBRELLA_MIND_BUNDLE"]["substitute"])
@@ -49,6 +51,25 @@ class Track2AttributionTests(unittest.TestCase):
     def test_track2_findings_are_recorded_for_their_owner(self):
         f = [i for i in S["incidents"] if i["kind"] == "OWNING_SYSTEM_FINDING" and "UMBRELLA_TRACK2" in i["systems"]]
         self.assertEqual(len(f), 2)
+
+
+class AttributionPrecisionTests(unittest.TestCase):
+    """Found with the real WHITEBOXX supplied (Master Archive): a refused MIND-MASTER substitute was labelled
+    'WHITEBOXX absent' because the traceback merely mentioned WHITEBOXX."""
+
+    def test_a_refused_mind_master_substitute_is_named_for_what_it_is(self):
+        from empire.track2 import attribute
+        block = ("File umbrella/portfolio/registry.py ... whiteboxx manifest loaded ...\nRegistryViolation: bundle sha256 "
+                 "94c8ab6f does not match the expected f54f6cbc06aeccb3")
+        self.assertEqual(attribute(block), "MIND_MASTER_SUBSTITUTE_REFUSED")
+
+    def test_a_present_dependency_is_never_blamed_as_absent(self):
+        from empire.track2 import attribute
+        block = "FileNotFoundError: /home/claude/frozen-systems/whiteboxx/backbone"
+        self.assertEqual(attribute(block), "WHITEBOXX_ABSENT_DIRECT")
+        self.assertEqual(attribute(block, present=("UMBRELLA_WBX_ROOT",)), "UNATTRIBUTED")
+        self.assertEqual(attribute("worker exited 1", present=("UMBRELLA_WBX_ROOT",)), "UNATTRIBUTED")
+        self.assertEqual(attribute("KeyError: 'challenge'", present=("UMBRELLA_WBX_ROOT",)), "UNATTRIBUTED")
 
 
 if __name__ == "__main__":

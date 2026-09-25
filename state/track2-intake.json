@@ -7,7 +7,7 @@
   "limitations": "builder-tested only, not independently reviewed",
   "migrationNotes": "ABSENT (no TRACK-2 -> EMPIRE package has been sent)",
   "packageSha256": "VERIFIED",
-  "tests": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 188 discovered, 56 never started (setup needs WHITEBOXX), 132 ran: 76 passed, 56 not passing; 58 records = 56 test-level + 0 subtest-level + 2 setup-level; setup-level records are not tests and are not counted in testsRun; 56 tests never started because their class/module setup failed. Causes {'WHITEBOXX_ABSENT_DIRECT': 28, 'WHITEBOXX_ABSENT_SESSION_AUTHORITY': 7, 'WHITEBOXX_ABSENT_WORKER_IMPORT': 23}. Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate.",
+  "tests": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 188 discovered, 0 never started (setup needs WHITEBOXX), 188 ran: 187 passed, 1 not passing; 1 records = 1 test-level + 0 subtest-level + 0 setup-level; setup-level records are not tests and are not counted in testsRun; 0 tests never started because their class/module setup failed. Causes {'MIND_MASTER_SUBSTITUTE_REFUSED': 1}. Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate.",
   "tree": "OBSERVED (RESTORE.txt claims no tree)"
  },
  "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
@@ -65,36 +65,31 @@
  "package": "UMBRELLA-BUNDLE.zip",
  "packageSha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
  "suite": {
-  "absent": {
-   "UMBRELLA_WBX_ROOT": "WHITEBOXX pre-external-01 (pin 469293d, bundle 81fb7ffe…) not supplied"
-  },
+  "absent": {},
   "accounting": {
    "discovered": 188,
    "expectedFailure": 0,
-   "explanation": "58 records = 56 test-level + 0 subtest-level + 2 setup-level; setup-level records are not tests and are not counted in testsRun; 56 tests never started because their class/module setup failed",
+   "explanation": "1 records = 1 test-level + 0 subtest-level + 0 setup-level; setup-level records are not tests and are not counted in testsRun; 0 tests never started because their class/module setup failed",
    "identityRecords": true,
    "identityTestsRun": true,
-   "neverStarted": 56,
-   "passed": 76,
-   "records": 58,
+   "neverStarted": 0,
+   "passed": 187,
+   "records": 1,
    "recordsByLevel": {
-    "SETUP": 2,
-    "TEST": 56
+    "TEST": 1
    },
    "skipped": 0,
-   "testsNotPassing": 56,
-   "testsRun": 132,
+   "testsNotPassing": 1,
+   "testsRun": 188,
    "testsWithMoreThanOneRecord": {},
    "unexpectedSuccess": 0,
    "unittestSummary": {
-    "errors": 31,
-    "failures": 27
+    "errors": 1,
+    "failures": 0
    }
   },
   "causes": {
-   "WHITEBOXX_ABSENT_DIRECT": 28,
-   "WHITEBOXX_ABSENT_SESSION_AUTHORITY": 7,
-   "WHITEBOXX_ABSENT_WORKER_IMPORT": 23
+   "MIND_MASTER_SUBSTITUTE_REFUSED": 1
   },
   "dependencies": {
    "UMBRELLA_CAPTAIN_ROOT": {
@@ -110,12 +105,17 @@
     "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
     "fromBundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
     "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+   },
+   "UMBRELLA_WBX_ROOT": {
+    "commit": "469293d8642844288186b33772b48ec6c1871119",
+    "fromBundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
+    "tree": "ac3f1c1a5b92e09a9c0314352c2a934961766d17"
    }
   },
-  "final": "FAILED (failures=27, errors=31)",
+  "final": "FAILED (failures=0, errors=1)",
   "nature": "verification evidence about Track 2, not a reproduction of Track 2's gate and not adoption",
-  "passed": 76,
-  "ran": 132,
+  "passed": 187,
+  "ran": 188,
   "result": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES"
  },
  "verdict": "VERIFIED_IN_PART / NOT_YET_ADOPTABLE",
