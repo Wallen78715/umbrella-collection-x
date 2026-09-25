@@ -46,6 +46,8 @@ def load_inputs(root=None):
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
             "feedOrder": rd("data", "seed", "feed-order.json"),
+            "track2Suite": rd("data", "intake", "track2-suite.json")
+            if os.path.exists(os.path.join(base, "data", "intake", "track2-suite.json")) else None,
             "observations": rd("data", "seed", "observations.json")["observations"],
             "probes": [pr for n in sorted(os.listdir(os.path.join(base, "data", "probes")))
                        if n.endswith(".json") for pr in rd("data", "probes", n)["probes"]]

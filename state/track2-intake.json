@@ -7,7 +7,7 @@
   "limitations": "builder-tested only, not independently reviewed",
   "migrationNotes": "ABSENT (no TRACK-2 -> EMPIRE package has been sent)",
   "packageSha256": "VERIFIED",
-  "tests": "NOT_RUN: the Track-2 gate needs MIND-MASTER.bundle and the WHITEBOXX bundle (not supplied)",
+  "tests": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 75 of 132 ran tests passed; failure records by cause {'WHITEBOXX_ABSENT_DIRECT': 28, 'WHITEBOXX_ABSENT_SESSION_AUTHORITY': 7, 'WHITEBOXX_ABSENT_WORKER_IMPORT': 23}; module(s) needing WHITEBOXX did not run. Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate.",
   "tree": "OBSERVED (RESTORE.txt claims no tree)"
  },
  "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
@@ -64,6 +64,37 @@
  ],
  "package": "UMBRELLA-BUNDLE__1_.zip",
  "packageSha256": "a8b2b50d9d83627e613648d834cdb359db79c48cc7d9683e528f2ce8be71038b",
+ "suite": {
+  "absent": {
+   "UMBRELLA_WBX_ROOT": "WHITEBOXX pre-external-01 (pin 469293d, bundle 81fb7ffe…) not supplied"
+  },
+  "causes": {
+   "WHITEBOXX_ABSENT_DIRECT": 28,
+   "WHITEBOXX_ABSENT_SESSION_AUTHORITY": 7,
+   "WHITEBOXX_ABSENT_WORKER_IMPORT": 23
+  },
+  "dependencies": {
+   "UMBRELLA_CAPTAIN_ROOT": {
+    "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+    "fromBundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+   },
+   "UMBRELLA_MIND_BUNDLE": {
+    "path": "b-MIND-INDEPENDENT-REVIEW-d54de94.bundle",
+    "substitute": "SUBSTITUTE: anchored MIND review bundle carrying the pinned commits; Track 2's own materialize.py would refuse it (pin f54f6cbc…)"
+   },
+   "UMBRELLA_MIND_ROOT": {
+    "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
+    "fromBundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+    "tree": "3f6158e212a92d7d952a1628354ab629a7da6c9c"
+   }
+  },
+  "final": "FAILED (failures=27, errors=31)",
+  "nature": "verification evidence about Track 2, not a reproduction of Track 2's gate and not adoption",
+  "passed": 75,
+  "ran": 132,
+  "result": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES"
+ },
  "verdict": "NOT_ADOPTABLE_YET",
  "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here."
 }

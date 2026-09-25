@@ -183,5 +183,39 @@
   "systems": [
    "MIND"
   ]
+ },
+ {
+  "evidence": [
+   "data/intake/track2-suite.json: 23 failures of that shape",
+   "direct worker start: ModuleNotFoundError: No module named 'backbone'"
+  ],
+  "id": "INC-011",
+  "key": "OWNING_SYSTEM_FINDING:UMBRELLA_TRACK2",
+  "kind": "OWNING_SYSTEM_FINDING",
+  "needsFounder": false,
+  "regression": "belongs to Track 2 (observability), not to Track 1",
+  "severity": "LOW",
+  "status": "OPEN",
+  "summary": "Track 2's worker launcher starts workers with stderr=subprocess.DEVNULL (umbrella/rpc.py), so a worker that cannot start (e.g. the edge worker importing WHITEBOXX's backbone) surfaces only as 'the worker exited', with the cause discarded",
+  "systems": [
+   "UMBRELLA_TRACK2"
+  ]
+ },
+ {
+  "evidence": [
+   "tests/harness.py, tests/test_intake.py, tests/test_portfolio.py at umbrella-universal-01",
+   "first Track-1 run: 2 IndexError failures before the path was supplied"
+  ],
+  "id": "INC-012",
+  "key": "OWNING_SYSTEM_FINDING:UMBRELLA_TRACK2",
+  "kind": "OWNING_SYSTEM_FINDING",
+  "needsFounder": false,
+  "regression": "belongs to Track 2 (portability), not to Track 1",
+  "severity": "LOW",
+  "status": "OPEN",
+  "summary": "Track 2's tests default to builder-machine paths (/home/claude/frozen-systems/*, /mnt/user-data/uploads/MIND-MASTER.bundle); when absent, some fail as IndexError from an empty sha256sum output instead of a named refusal",
+  "systems": [
+   "UMBRELLA_TRACK2"
+  ]
  }
 ]

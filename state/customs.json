@@ -753,6 +753,18 @@
     "incident": "INC-008",
     "key": "MISSING_BUNDLE:UMBRELLA_TRACK2,WHITEBOXX",
     "summary": "Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-011",
+    "key": "OWNING_SYSTEM_FINDING:UMBRELLA_TRACK2",
+    "summary": "Track 2's worker launcher starts workers with stderr=subprocess.DEVNULL (umbrella/rpc.py), so a worker that cannot start (e.g. the edge worker importing WHITEBOXX's backbone) surfaces only as 'the worker exited', with the cause discarded"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-012",
+    "key": "OWNING_SYSTEM_FINDING:UMBRELLA_TRACK2",
+    "summary": "Track 2's tests default to builder-machine paths (/home/claude/frozen-systems/*, /mnt/user-data/uploads/MIND-MASTER.bundle); when absent, some fail as IndexError from an empty sha256sum output instead of a named refusal"
    }
   ],
   "exportSurface": {

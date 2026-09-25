@@ -44,7 +44,7 @@ class Track2LaneTests(unittest.TestCase):
     def test_track2_lane_blocks_without_pins(self):
         t = S["track2Intake"]
         self.assertEqual(t["verdict"], "NOT_ADOPTABLE_YET")
-        self.assertTrue(t["checks"]["tests"].startswith("NOT_RUN"))
+        self.assertTrue(t["checks"]["tests"].startswith("PARTIAL"))     # suite run as evidence; gate still not reproducible
         self.assertEqual(t["checks"]["packageSha256"], "VERIFIED")
 
     def test_overlap_is_undecided_not_merged(self):

@@ -26,6 +26,14 @@ OVERLAP = {
 }
 
 
+def _suite_line(t):
+    if not t:
+        return "NOT_RUN: the Track-2 gate needs MIND-MASTER.bundle and the WHITEBOXX bundle (not supplied)"
+    return ("%s: %s of %s ran tests passed; failure records by cause %s; module(s) needing WHITEBOXX did not run. "
+            "Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate."
+            % (t["result"], t.get("passed"), t.get("ran"), t.get("causes")))
+
+
 def track2_lane(inp, systems):
     """§062: verify a Track-2 package; never trust it for coming from our own team."""
     u = systems.get("UMBRELLA_TRACK2", {})
@@ -37,7 +45,7 @@ def track2_lane(inp, systems):
         "packageSha256": "VERIFIED" if art.get("hashState") == "VERIFIED_AGAINST_ANCHOR" else "NOT_VERIFIED",
         "candidateIdentity": "VERIFIED" if art.get("identityConfirmed") else "NOT_VERIFIED",
         "tree": "OBSERVED (RESTORE.txt claims no tree)",
-        "tests": "NOT_RUN: the Track-2 gate needs MIND-MASTER.bundle and the WHITEBOXX bundle (not supplied)",
+        "tests": _suite_line(inp.get("track2Suite")),
         "compatibilityContract": "PRESENT: manifest versions %s" % sorted({m.get("manifestVersion") for m in
                                                                            f.get("manifests", {}).values() if isinstance(m, dict)}),
         "exportedApis": "%d python modules under umbrella/" % len(f.get("modules", [])),
@@ -48,7 +56,9 @@ def track2_lane(inp, systems):
     overlap = [{"function": k, "track2": t2, "track1": t1, "track2Present": t2 in present,
                 "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01"}
                for k, (t2, t1) in OVERLAP.items()]
-    return {"package": name, "packageSha256": art.get("sha256"), "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
+    suite = inp.get("track2Suite") or {}
+    return {"suite": {k: suite.get(k) for k in ("result", "ran", "passed", "final", "causes", "dependencies", "absent", "nature")},
+            "package": name, "packageSha256": art.get("sha256"), "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
             "candidate": u.get("candidates", [{}])[0].get("candidateId"),
             "checks": checks, "verdict": "NOT_ADOPTABLE_YET",
             "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here.",

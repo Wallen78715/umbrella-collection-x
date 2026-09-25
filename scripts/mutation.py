@@ -133,6 +133,8 @@ MUTANTS = [
      "tests.test_state", "prose-only governance counted as a present file"),
     ("M58", "empire/intake.py", "        if len(infos) > MAX_MEMBERS:", "        if False:",
      "tests.test_intake", "archive-bomb member limit ignored"),
+    ("M59", "empire/track2.py", '    return "UNATTRIBUTED"', '    return "WHITEBOXX_ABSENT_DIRECT"',
+     "tests.test_track2", "a real Track-2 failure excused as a missing dependency"),
 ]
 
 

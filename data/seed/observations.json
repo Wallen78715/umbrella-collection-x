@@ -12,6 +12,32 @@
     "battery stderr at mind-d54de94-review-candidate, observed 2026-09-25 in this build session"
    ],
    "regression": "belongs to MIND Review 02, not to Track 1"
+  },
+  {
+   "kind": "OWNING_SYSTEM_FINDING",
+   "systems": [
+    "UMBRELLA_TRACK2"
+   ],
+   "severity": "LOW",
+   "summary": "Track 2's worker launcher starts workers with stderr=subprocess.DEVNULL (umbrella/rpc.py), so a worker that cannot start (e.g. the edge worker importing WHITEBOXX's backbone) surfaces only as 'the worker exited', with the cause discarded",
+   "evidence": [
+    "data/intake/track2-suite.json: 23 failures of that shape",
+    "direct worker start: ModuleNotFoundError: No module named 'backbone'"
+   ],
+   "regression": "belongs to Track 2 (observability), not to Track 1"
+  },
+  {
+   "kind": "OWNING_SYSTEM_FINDING",
+   "systems": [
+    "UMBRELLA_TRACK2"
+   ],
+   "severity": "LOW",
+   "summary": "Track 2's tests default to builder-machine paths (/home/claude/frozen-systems/*, /mnt/user-data/uploads/MIND-MASTER.bundle); when absent, some fail as IndexError from an empty sha256sum output instead of a named refusal",
+   "evidence": [
+    "tests/harness.py, tests/test_intake.py, tests/test_portfolio.py at umbrella-universal-01",
+    "first Track-1 run: 2 IndexError failures before the path was supplied"
+   ],
+   "regression": "belongs to Track 2 (portability), not to Track 1"
   }
  ]
 }

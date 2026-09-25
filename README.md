@@ -7,13 +7,13 @@ Portfolio federation for Lion Brand Studios, built by the collection account und
 
 ```sh
 git clone umbrella-empire-track1.bundle empire && cd empire
-git checkout track1-empire-01-candidate-5
+git checkout track1-empire-01-candidate-6
 python3 scripts/battery.py --strict      # expect: Ran N tests / OK, DERIVED STATE MATCHES, TRACK-1 BATTERY: GREEN
-python3 scripts/mutation.py              # expect: MUTATION: 58/58 KILLED
+python3 scripts/mutation.py              # expect: MUTATION: 59/59 KILLED
 ```
 
 Re-running intake or the live MIND probe needs the original uploads:
-`python3 scripts/intake_uploads.py --uploads DIR --reproduce` and `python3 scripts/probe_live.py --uploads DIR`.
+`python3 scripts/intake_uploads.py --uploads DIR --reproduce` and `python3 scripts/probe_live.py --uploads DIR`; Track-2 suite verification: `python3 scripts/verify_track2.py --uploads DIR`.
 Everything else is derived from the committed evidence in `data/`, so the repository restores without this chat.
 
 ## Layout
