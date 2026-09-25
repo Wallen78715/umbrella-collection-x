@@ -126,7 +126,7 @@ MUTANTS = [
      "", "tests.test_gates", "unadmitted system acts in the Empire"),
     ("M54", "empire/intake.py", "if hits and len(top) == len(hits) and len({e[\"sha256\"] for e in hits}) == 1:",
      "if hits:", "tests.test_intake", "an estate that CONTAINS a package collapsed as its duplicate"),
-    ("M55", "empire/intake.py", '        exp = anchors.get(r["sha256"])', '        exp = anchors.get(r["sha256"]) or (r["sha256"] if anchors else None)',
+    ("M55", "empire/intake.py", 'or anchors.get(node.get("sha256")) == node.get("sha256")', "or bool(anchors)",
      "tests.test_intake", "a checksum keyed by NAME anchors bytes (FR-T1-020)"),
     ("M56", "empire/census.py", '    depth = {c["commit"]: sum(1 for o in cands if (o["commit"], c["commit"]) in anc) for c in cands}',
      '    depth = {c["commit"]: 0 for c in cands}', "tests.test_census", "labels, not lineage, decide which candidate is newest"),
