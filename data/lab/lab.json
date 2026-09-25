@@ -191,6 +191,58 @@
     "mayEnable": "healthy-play loops",
     "mustNotClaim": "any health or medical outcome"
    }
+  },
+  {
+   "id": "EXP-CEO-02",
+   "family": "CEO INTELLIGENCE",
+   "title": "MIND advisory synthesis contract (ruling FR-T1-011)",
+   "systems": [
+    "MIND",
+    "LION_EMPIRE_HQ"
+   ],
+   "maturity": "X4_TESTED",
+   "layer": "FRONTIER",
+   "evidence": [
+    "tests/test_synthesis.py::test_honest_synthesis_is_presented_with_original_provenance",
+    "tests/test_synthesis.py::test_manufactured_evidence",
+    "tests/test_synthesis.py::test_conflict_not_resolved_as_fact",
+    "tests/test_synthesis.py::test_route_is_truthful_today"
+   ],
+   "truthCard": {
+    "works": "cited request from machine state; every F1 clause enforced on the response; UMBRELLA re-attaches each source's own provenance and state",
+    "simulated": "the synthesizer (test doubles only)",
+    "missing": "a MIND synthesis surface: MIND's platform has no such operation (capability NOT_IMPLEMENTED)",
+    "tested": "uncited or invented citations, evidence-strength claims, conflicts stated as fact, decision fields and wording, altered sources, wrong label/producer",
+    "failed": "nothing in the contract; the route is BLOCKED_CAPABILITY_ABSENT",
+    "mayEnable": "Founder briefings that MIND explains without laundering truth",
+    "mustNotClaim": "that MIND synthesises the portfolio today"
+   }
+  },
+  {
+   "id": "EXP-CUS-01",
+   "family": "CEO INTELLIGENCE",
+   "title": "Sovereign-system customs border",
+   "systems": [
+    "MIND",
+    "CAPTAIN_MIND",
+    "UMBRELLA_TRACK2"
+   ],
+   "maturity": "X4_TESTED",
+   "layer": "FRONTIER",
+   "evidence": [
+    "tests/test_customs.py::test_current_estate",
+    "tests/test_customs.py::test_hold_reasons_follow_the_failing_check",
+    "tests/test_census.py::test_admission_needs_anchor_green_battery_and_passport"
+   ],
+   "truthCard": {
+    "works": "identity -> claims -> observations -> discrepancies -> export surface -> recommendation, for all 11 systems; admission requires checksum anchor + green battery + VERIFIED passport",
+    "simulated": "nothing",
+    "missing": "8 systems' artifacts; the Master Archive",
+    "tested": "each failing check produces its own hold reason; claims kept apart from observations",
+    "failed": "nothing yet",
+    "mayEnable": "a new system arrives as a bundle and the Empire establishes what it really is before trusting it",
+    "mustNotClaim": "that a customs verdict is a Founder admission decision"
+   }
   }
  ],
  "serendipity": [
@@ -254,6 +306,24 @@
    "value": "Captain's census is machine-sourced; §015's 'cannot fabricate sensing' is now a checked law, not a sentence.",
    "risk": "Captain reports; the Empire only checks consistency. It cannot verify that LOCAL REAL capabilities are good, only that the battery passes.",
    "cheapestNext": "Give Captain a relay surface (Captain programme) that takes a result plus its epistemic state and provenance; Track 1 can then run §037 for real with the existing relay laws as the contract."
+  },
+  {
+   "id": "SER-005",
+   "systems": [
+    "MIND",
+    "CAPTAIN_MIND"
+   ],
+   "capabilities": [
+    "passport probe",
+    "intake",
+    "census",
+    "gates"
+   ],
+   "observed": "Applying the rulings together exposed that the MIND gate had been speaking for the checksum-pending V3.1. Admission now picks the newest candidate that is anchored, green and passport-verified: MIND is admitted as d54de94 with V3.1 as pending successor, and Captain moved to the anchored review bundle that also carries its exact commit.",
+   "evidence": "state/customs.json; data/intake/reproductions.json captain-mind@3018537 from bundle 94c8ab6f…",
+   "value": "Rulings F4 and LAW-1/2 are enforced by the gates, not only by the intake report.",
+   "risk": "a pending successor is invisible to callers until its checksum arrives (intended)",
+   "cheapestNext": "Supply the V3.1 checksum file: the successor is admitted by the same rule, with no code change."
   }
  ],
  "failures": [

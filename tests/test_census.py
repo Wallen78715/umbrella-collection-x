@@ -47,13 +47,27 @@ class CensusTests(unittest.TestCase):
 
     def test_shared_recovery_artifact_is_an_incident(self):
         inc = [i for i in S["incidents"] if i["kind"] == "SOVEREIGNTY_DEPENDENCY"]
-        self.assertTrue(inc and set(inc[0]["systems"]) == {"MIND", "CAPTAIN_MIND"})
+        self.assertEqual(len(inc), 1)                                   # asymmetric: only the resident depends
+        self.assertTrue(inc[0]["summary"].startswith("CAPTAIN_MIND is restored from a bundle"))
+
+    def test_admission_needs_anchor_green_battery_and_passport(self):
+        m = S["systems"]["MIND"]
+        self.assertEqual((m["admittedCandidate"], m["pendingSuccessor"]),
+                         ("mind-d54de94-review-candidate", "mind-v31-closure-candidate-2"))
+        self.assertEqual(S["systems"]["CAPTAIN_MIND"]["admittedCandidate"], "captain-mind@3018537")
+        self.assertIsNone(S["systems"]["UMBRELLA_TRACK2"]["admitted"])     # no probe, no battery: Track-2 lane
+        from empire.census import admissible
+        c = dict(next(x for x in m["candidates"] if x["label"] == "reviewed"))
+        self.assertTrue(admissible(c))
+        for k, v in (("hashAnchor", "CHECKSUM_PENDING_VERIFICATION"), ("reproduced", "NOT_GREEN"), ("lastProbe", {"state": "ERROR"})):
+            self.assertFalse(admissible(dict(c, **{k: v})), k)
 
     def test_unanchored_bundle_raises_one_incident(self):
         inc = [i for i in S["incidents"] if i["kind"] == "UNANCHORED_ARTIFACT"]
         self.assertEqual(len(inc), 1)
-        self.assertEqual(set(inc[0]["systems"]), {"MIND", "CAPTAIN_MIND"})
-        self.assertTrue(inc[0]["needsFounder"])
+        self.assertEqual(set(inc[0]["systems"]), {"MIND"})      # Captain is now sourced from the anchored review bundle
+        self.assertEqual((inc[0]["needsFounder"], inc[0]["answeredBy"]), (False, "FR-T1-014"))   # a file is needed, not a decision
+        self.assertEqual(inc[0]["status"], "OPEN")
         cur = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "current")
         self.assertIn(cur["artifactSha256"], inc[0]["summary"])
 
@@ -65,7 +79,7 @@ class CensusTests(unittest.TestCase):
 
     def test_unanchored_candidate_is_not_called_confirmed(self):
         m = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "current")
-        self.assertEqual((m["identityState"], m["hashAnchor"]), ("OBSERVED", "UNANCHORED"))
+        self.assertEqual((m["identityState"], m["hashAnchor"]), ("OBSERVED", "CHECKSUM_PENDING_VERIFICATION"))
         r = next(c for c in S["systems"]["MIND"]["candidates"] if c["label"] == "reviewed")
         self.assertEqual((r["identityState"], r["hashAnchor"]), ("CONFIRMED", "SIDECAR_AND_EXTERNAL_VERIFIED"))
 

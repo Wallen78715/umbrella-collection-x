@@ -4,6 +4,7 @@
    "gainedContractEdges": [],
    "labExperimentsAffected": [
     "EXP-CS-01",
+    "EXP-CUS-01",
     "EXP-TI-01",
     "EXP-TI-02"
    ],
@@ -71,7 +72,8 @@
   "LION_EMPIRE_HQ": {
    "gainedContractEdges": [],
    "labExperimentsAffected": [
-    "EXP-CEO-01"
+    "EXP-CEO-01",
+    "EXP-CEO-02"
    ],
    "label": "SIMULATION",
    "lostContractEdges": [],
@@ -105,6 +107,8 @@
   "MIND": {
    "gainedContractEdges": [],
    "labExperimentsAffected": [
+    "EXP-CEO-02",
+    "EXP-CUS-01",
     "EXP-CW-01",
     "EXP-TI-01",
     "EXP-TI-02"
@@ -126,7 +130,9 @@
   },
   "UMBRELLA_TRACK2": {
    "gainedContractEdges": [],
-   "labExperimentsAffected": [],
+   "labExperimentsAffected": [
+    "EXP-CUS-01"
+   ],
    "label": "SIMULATION",
    "lostContractEdges": [],
    "mindSynthesis": "n/a",

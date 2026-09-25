@@ -26,8 +26,13 @@ def _where(state):
                 out.append(_line("%s: no artifact supplied yet." % state["systems"][row["system"]]["name"], "OBSERVED",
                                  "registry"))
             else:
-                out.append(_line("%s: %s at %s — %s." % (state["systems"][row["system"]]["name"], row["currentCandidate"],
-                                                         row["commit"][:7], row["verificationState"]), "OBSERVED", "intake"))
+                adm = row.get("admittedCandidate")
+                tail = (" Admitted to the Empire: %s%s." % (adm, "; the newer candidate waits as pending successor"
+                                                            if row.get("pendingSuccessor") else "")) if adm else \
+                       " Not admitted to the Empire."
+                out.append(_line("%s: newest %s at %s — %s.%s" % (state["systems"][row["system"]]["name"],
+                                                                row["currentCandidate"], row["commit"][:7],
+                                                                row["verificationState"], tail), "OBSERVED", "intake"))
         except Exception as e:     # isolation: one broken record never breaks the brief
             out.append(_line("%s: RECORD_UNREADABLE (%s)" % (row.get("system", "?"), type(e).__name__), "UNKNOWN"))
     return out
@@ -75,7 +80,8 @@ def founder_brief(state, available=None):
         _line("An independent reviewer for any UMBRELLA candidate (builder-tested only).", "OBSERVED", "RESTORE.txt")]
     answers["WHAT NEEDS AN ASSET?"] = [_line("%s: %s" % (m["system"], m["needed"]), "OBSERVED", "missing queue")
                                        for m in state["missingQueue"]]
-    answers["WHAT NEEDS MY DECISION?"] = [_line(d["question"], "OBSERVED", d["id"]) for d in founder_decisions(state)]
+    answers["WHAT NEEDS MY DECISION?"] = [_line(d["question"], "OBSERVED", d["id"]) for d in founder_decisions(state)] or [
+        _line("Nothing right now: every open question has a current Founder ruling.", "OBSERVED", "ruling register")]
     ready = [(sid, d) for sid, s in state["systems"].items() for d, v in s["readiness"].items() if v == "READY"]
     answers["WHAT CAN GO TO MARKET?"] = ([_line("Nothing yet. No system is READY on any readiness dimension; passing "
                                                  "tests is not launch readiness.", "OBSERVED", "readiness")] if not ready else
@@ -83,19 +89,16 @@ def founder_brief(state, available=None):
     answers["WHAT CAN'T WE CLAIM YET?"] = [_line(c, "OBSERVED", "MIND claim ceiling")
                                            for c in state["systems"]["MIND"].get("claimCeiling") or []] + [
         _line("That any Lion Brand Studios systems are connected to each other.", "OBSERVED", "gates"),
-        _line("That MIND can synthesise a portfolio briefing (it reasons over screenplays).", "OBSERVED", "INC passport")]
+        _line("That MIND synthesises the portfolio: the advisory contract (FR-T1-011) is built and enforced, but MIND "
+              "ships no synthesis surface yet.", "OBSERVED", "capability mind.portfolio_synthesis")]
     return {"journey": "J-001", "question": "What changed across Lion Brand Studios?", "answers": answers,
             "mindSynthesis": mind_synthesis(state, available), "snapshot": state["snapshot"]}
 
 
 def mind_synthesis(state, available):
-    cap = next((c for c in state["capabilities"] if c["capabilityId"] == "mind.general_reasoning"), None)
-    if cap is None or cap["state"] != "IMPLEMENTED":
-        return {"state": "NOT_AVAILABLE", "why": "MIND has no general-reasoning capability (%s); the brief above is raw "
-                "machine state, not a MIND synthesis." % (cap["state"] if cap else "absent")}
-    if not available.get("MIND"):
-        return {"state": "UNAVAILABLE", "why": "MIND is not reachable; raw machine state is shown without synthesis."}
-    return {"state": "AVAILABLE_BY_CONTRACT", "why": "would be requested through the MIND Edge Gate"}
+    """Ruling FR-T1-011: synthesis comes from MIND through the advisory contract; see empire/synthesis.route."""
+    from .synthesis import route
+    return route(state, available)
 
 
 STOP_CATEGORIES = ("canon", "product meaning", "irreversible commitment", "high-impact authority ambiguity",
@@ -125,7 +128,7 @@ def founder_decisions(state):
                         "question": "Which Lion Beat candidate is the current ruled one? Please send its bundle.",
                         "meanwhile": "Lion Beat's candidate is UNKNOWN; 'Candidate 4' is not adopted."})
     for r in state["rulings"]:
-        if r.get("trackOneInterpretation"):
+        if r.get("trackOneInterpretation") and not r.get("resolvedBy"):
             out.append({"id": "D-" + r["id"], "category": "high-impact authority ambiguity",
                         "question": "Is the uploaded Umbrella bundle the Track-2 line (Track 1 treats it as read-only), "
                                     "or should Track 1 continue on it?",
@@ -147,4 +150,9 @@ def captain_relay(result, presented_state=None):
     if not result.get("provenance"):
         raise TruthViolation("Captain may not relay a result without provenance")
     return {"say": "%s %s" % (RELAY_WORDING.get(shown, "It is stated that"), result["text"]), "state": shown,
-            "provenance": result["provenance"], "sourceState": src}
+            "provenance": result["provenance"], "sourceState": src,
+            "relayedBy": RELAY_HARNESS, "isCaptain": False}
+
+
+# Ruling FR-T1-015: this relay is Track 1's harness, never a Captain capability. Every output says so.
+RELAY_HARNESS = "SIMULATED / FEDERATION HARNESS (Track-1 stand-in; the real Captain Mind has no relay surface)"

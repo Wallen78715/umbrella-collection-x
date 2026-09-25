@@ -10,6 +10,7 @@
    "duplicateCheck confirmed by sha256 in data/intake/artifacts/files__5_.zip.json"
   ],
   "id": "INC-001",
+  "key": "DUPLICATE_UPLOAD:",
   "kind": "DUPLICATE_UPLOAD",
   "needsFounder": false,
   "regression": "tests/test_intake.py::test_duplicate_claim_is_hash_checked",
@@ -19,35 +20,37 @@
   "systems": []
  },
  {
+  "answeredBy": "FR-T1-014",
   "evidence": [
    "intake hashState RECORDED_UNANCHORED"
   ],
   "id": "INC-002",
+  "key": "UNANCHORED_ARTIFACT:MIND",
   "kind": "UNANCHORED_ARTIFACT",
-  "needsFounder": true,
+  "needsFounder": false,
   "regression": "tests/test_census.py::test_unanchored_bundle_raises_one_incident",
   "severity": "MEDIUM",
   "status": "OPEN",
-  "summary": "bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2, CAPTAIN_MIND captain-mind@3018537",
+  "summary": "bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2",
   "systems": [
-   "CAPTAIN_MIND",
    "MIND"
   ]
  },
  {
   "evidence": [
-   "registry candidates share artifactSha256"
+   "registry: admitted artifact is also a candidate artifact of ['MIND']"
   ],
   "id": "INC-003",
+  "key": "SOVEREIGNTY_DEPENDENCY:CAPTAIN_MIND,MIND",
   "kind": "SOVEREIGNTY_DEPENDENCY",
   "needsFounder": false,
   "regression": "tests/test_census.py::test_shared_recovery_artifact_is_an_incident",
   "severity": "MEDIUM",
   "status": "OPEN",
-  "summary": "MIND and CAPTAIN_MIND share one recovery artifact (bundle 6f1a07532165…): CAPTAIN_MIND cannot be restored without the other's bundle, so its recovery package is not independent (directive §083)",
+  "summary": "CAPTAIN_MIND is restored from a bundle (94c8ab6f1a73…) that belongs to MIND: its recovery package is not independent (directive §083)",
   "systems": [
-   "MIND",
-   "CAPTAIN_MIND"
+   "CAPTAIN_MIND",
+   "MIND"
   ]
  },
  {
@@ -56,6 +59,7 @@
    "facts/MIND__v31c2.json provenance"
   ],
   "id": "INC-004",
+  "key": "STALE_CANDIDATE:MIND,UMBRELLA_TRACK2",
   "kind": "STALE_CANDIDATE",
   "needsFounder": false,
   "regression": "tests/test_gates.py::test_stale_candidate_refused",
@@ -68,14 +72,16 @@
   ]
  },
  {
+  "answeredBy": "FR-T1-011",
   "evidence": [
    "directive §013, §034",
    "passport identity.brain",
    "capability mind.general_reasoning = NOT_IMPLEMENTED"
   ],
   "id": "INC-005",
+  "key": "PROSE_MACHINE_DISAGREEMENT:MIND",
   "kind": "PROSE_MACHINE_DISAGREEMENT",
-  "needsFounder": true,
+  "needsFounder": false,
   "regression": "tests/test_journeys.py::test_brief_does_not_fake_mind_synthesis",
   "severity": "HIGH",
   "status": "OPEN",
@@ -85,16 +91,19 @@
   ]
  },
  {
+  "answeredBy": "FR-T1-012",
   "evidence": [
-   "facts/UMBRELLA__universal-01.json portfolioRegistry.LION_BEAT"
+   "facts/UMBRELLA__universal-01.json portfolioRegistry.LION_BEAT",
+   "rulings FR-T1-006, FR-T1-012"
   ],
   "id": "INC-006",
+  "key": "STALE_METADATA:LION_BEAT",
   "kind": "STALE_METADATA",
-  "needsFounder": true,
+  "needsFounder": false,
   "regression": "tests/test_census.py::test_lion_beat_candidate4_not_adopted",
   "severity": "MEDIUM",
   "status": "OPEN",
-  "summary": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'; ruling FR-T1-006 forbids Candidate-4-era metadata overriding the current ruled candidate, and no Lion Beat artifact was supplied: current candidate is UNKNOWN",
+  "summary": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'. Ruling FR-T1-012 names Candidate 18 as the intake target and Candidate 4 as superseded; no Candidate 18 package has been supplied, so Lion Beat stays ARTIFACT_MISSING and its gate stays shut",
   "systems": [
    "LION_BEAT"
   ]
@@ -104,6 +113,7 @@
    "registry recovery = ARTIFACT_MISSING"
   ],
   "id": "INC-007",
+  "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
   "kind": "MISSING_ARTIFACT",
   "needsFounder": false,
   "regression": "tests/test_census.py::test_missing_systems_export_nothing",
@@ -127,6 +137,7 @@
    "materialize.py refuses substitutes"
   ],
   "id": "INC-008",
+  "key": "MISSING_BUNDLE:UMBRELLA_TRACK2,WHITEBOXX",
   "kind": "MISSING_BUNDLE",
   "needsFounder": false,
   "regression": "tests/test_state.py::test_track2_lane_blocks_without_pins",
@@ -139,11 +150,13 @@
   ]
  },
  {
+  "answeredBy": "FR-T1-015",
   "evidence": [
    "data/probes/captain_mind.json relaySurface=false",
    "directive §015, §037"
   ],
   "id": "INC-009",
+  "key": "PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND",
   "kind": "PROSE_MACHINE_DISAGREEMENT",
   "needsFounder": false,
   "regression": "tests/test_captain_live.py::test_no_relay_surface_is_recorded",
@@ -160,6 +173,7 @@
    "battery stderr at mind-d54de94-review-candidate, observed 2026-09-25 in this build session"
   ],
   "id": "INC-010",
+  "key": "OWNING_SYSTEM_FINDING:MIND",
   "kind": "OWNING_SYSTEM_FINDING",
   "needsFounder": false,
   "regression": "belongs to MIND Review 02, not to Track 1",

@@ -69,7 +69,7 @@ def _bundle_hash_state(inp, bundle_sha):
                                if s["claimed"] == bundle_sha)
                 ext = bool(inp["index"].get(name, {}).get("externalAnchors"))
                 return {"artifact": name, "anchor": ("SIDECAR_AND_EXTERNAL_VERIFIED" if anchored and ext else
-                                                     "SIDECAR_VERIFIED" if anchored else "UNANCHORED")}
+                                                     "SIDECAR_VERIFIED" if anchored else "CHECKSUM_PENDING_VERIFICATION")}
     return {"artifact": None, "anchor": "NOT_IN_INTAKE"}
 
 
@@ -94,7 +94,9 @@ def _candidate(inp, system, label, fact_id=None, repro_id=None):
                     for a in inp["artifacts"].values() for c in a.get("identityConfirmed", []))
     hs = _bundle_hash_state(inp, bsha)
     row = candidate_identity(system["systemId"], system["repositoryId"], ref, ref, commit, tree, bsha)
-    row.update(label=label, identityState="CONFIRMED" if confirmed else "OBSERVED", hashAnchor=hs["anchor"],
+    by_pin = bool(repro and repro.get("pinSource") and repro.get("result") == "GREEN")
+    row.update(label=label, identityState="CONFIRMED" if confirmed else ("CONFIRMED_BY_PIN" if by_pin else "OBSERVED"),
+               hashAnchor=hs["anchor"],
                artifact=hs["artifact"], reproduced=(repro or {}).get("result", "NOT_RUN"),
                testsRan=(repro or {}).get("ran"))
     return row
@@ -134,7 +136,28 @@ def build_registry(inp):
     _enrich_mind(inp, systems)
     _enrich_track2(inp, systems)
     _attach_probes(inp, systems)
+    _admit(systems)
     return systems
+
+
+ANCHORED = ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED")
+
+
+def admissible(c):
+    """Customs law: bytes anchored by a checksum (FR-T1-014/018), own battery green, passport probe VERIFIED (FR-T1-017)."""
+    return (c["hashAnchor"] in ANCHORED and c["reproduced"] == "GREEN"
+            and (c.get("lastProbe") or {}).get("state") == "VERIFIED")
+
+
+def _admit(systems):
+    """The admitted candidate is the newest admissible one; a newer candidate that is not admissible yet is recorded as
+    the pending successor. Nothing else may act for the system in the Empire."""
+    for s in systems.values():
+        ordered = sorted(s["candidates"], key=lambda c: c["label"] != "current")      # current first
+        adm = next((c for c in ordered if admissible(c)), None)
+        s["admitted"] = adm["identityKey"] if adm else None
+        s["admittedCandidate"] = adm["candidateId"] if adm else None
+        s["pendingSuccessor"] = next((c["candidateId"] for c in ordered if adm and c is not adm and c["label"] == "current"), None)
 
 
 def _attach_probes(inp, systems):
@@ -167,8 +190,9 @@ def _enrich_mind(inp, systems):
     m["authorityCeiling"] = "ADVISORY"
     m["externalBlockers"].append("Independent review of V3.1 (Review 02) not started")
     for c in m["candidates"]:
-        if c["hashAnchor"] == "UNANCHORED":
-            m["externalBlockers"].append("Bundle sha256 %s… has no independent checksum: Founder must anchor it" % c["artifactSha256"][:12])
+        if c["hashAnchor"] == "CHECKSUM_PENDING_VERIFICATION":
+            m["externalBlockers"].append("CHECKSUM_PENDING_VERIFICATION: bundle sha256 %s… needs its checksum file (ruling FR-T1-014: "
+                                         "a message is not a checksum)" % c["artifactSha256"][:12])
     systems["MIND"]["readiness"]["INDEPENDENT_ASSURANCE"] = "PARTIAL"   # Review 01 happened on d54de94; none on V3.1
 
 
@@ -237,6 +261,13 @@ def build_capabilities(inp, systems):
                      "NOT_IMPLEMENTED", evidence=["passport identity.brain: %s" % p.get("identity", {}).get("brain"),
                                                   "passport external_state.model_provider = %s"
                                                   % p.get("external_state", {}).get("model_provider")]))
+    caps.append(_cap("mind.portfolio_synthesis", "MIND", "advisory portfolio synthesis under the FR-T1-011 contract "
+                     "(synthesize, explain, compare, identify dependencies, frame decisions)", "NOT_IMPLEMENTED",
+                     input="empire/synthesis.build_request (cited machine state)", output="ADVISORY statements with citations",
+                     truth="MODEL_OUTPUT", ceiling="ADVISORY",
+                     evidence=["contract ready and enforced: empire/synthesis.py, tests/test_synthesis.py",
+                               "MIND passport identity.brain: %s" % p.get("identity", {}).get("brain"),
+                               "no such operation in MIND's platform_operations"]))
     cr = inp["repro"].get("captain-mind@3018537", {})
     cm = inp["facts"].get("UMBRELLA@universal-01", {}).get("manifests", {}).get("CAPTAIN_MIND_MANIFEST", {})
     for cid, spec in (cm.get("capabilities") or {}).items():
@@ -300,5 +331,6 @@ def truth_table(inp, systems):
             "verificationState": ("%s identity, %s hash, battery %s" % (cur["identityState"], cur["hashAnchor"], cur["reproduced"]))
                                  if cur else "ARTIFACT_MISSING",
             "historicalAlternatives": alts, "missingMaterial": [b for b in s["externalBlockers"] if "MISSING" in b or "not supplied" in b],
-            "reviewState": s["reviewStatus"], "externalBlockers": s["externalBlockers"]})
+            "reviewState": s["reviewStatus"], "externalBlockers": s["externalBlockers"],
+            "admittedCandidate": s.get("admittedCandidate"), "pendingSuccessor": s.get("pendingSuccessor")})
     return rows

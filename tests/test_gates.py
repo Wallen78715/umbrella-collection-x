@@ -9,7 +9,9 @@ REG, G = S["systems"], S["gates"]
 MIND = G["MIND"]
 
 
-def key(sid, label="current"):
+def key(sid, label=None):
+    if label is None:
+        return REG[sid]["admitted"]
     return next(c["identityKey"] for c in REG[sid]["candidates"] if c["label"] == label)
 
 
@@ -30,8 +32,20 @@ class GateTests(unittest.TestCase):
         self.assertIn("SPOOFED_IDENTITY", v["reasons"])
 
     def test_stale_candidate_refused(self):
-        v = evaluate(MIND, req(requester={"systemId": "MIND", "identityKey": key("MIND", "reviewed")}), REG)
-        self.assertIn("STALE_CANDIDATE", v["reasons"])
+        # the checksum-pending V3.1 may not act for MIND; only the admitted candidate may
+        v = evaluate(G["CAPTAIN_MIND"], req(requester={"systemId": "MIND", "identityKey": key("MIND", "current")},
+                                            capability="captain_mind.status"), REG)
+        self.assertIn("CANDIDATE_NOT_ADMITTED", v["reasons"])
+        v = evaluate(G["CAPTAIN_MIND"], req(requester={"systemId": "MIND", "identityKey": key("MIND")},
+                                            capability="captain_mind.status"), REG)
+        self.assertEqual(v["verdict"], "ACCEPT_BY_CONTRACT")
+        self.assertEqual(MIND["identity"]["candidateId"], "mind-d54de94-review-candidate")
+        self.assertEqual(MIND["pendingSuccessor"], "mind-v31-closure-candidate-2")
+
+    def test_unadmitted_system_cannot_act(self):
+        reg = copy.deepcopy(REG)
+        reg["CAPTAIN_MIND"]["admitted"] = None
+        self.assertIn("REQUESTER_NOT_ADMITTED", evaluate(MIND, req(), reg)["reasons"])
 
     def test_unknown_and_missing_requesters_refused(self):
         self.assertIn("UNKNOWN_REQUESTER", evaluate(MIND, req(requester={"systemId": "EVIL"}), REG)["reasons"])
@@ -96,6 +110,18 @@ class GateTests(unittest.TestCase):
         v = evaluate(G["WHITEBOXX"], req(capability="whiteboxx.session"), REG)
         self.assertIn("TARGET_ARTIFACT_MISSING", v["reasons"])
         self.assertIn("CAPABILITY_NOT_EXPORTED", v["reasons"])
+
+    def test_passport_before_trust(self):
+        from empire.edgegate import build_gate
+        sysrec = copy.deepcopy(REG["MIND"])
+        self.assertTrue(G["MIND"]["exported"])
+        for c in sysrec["candidates"]:
+            c.pop("lastProbe", None)
+        g = build_gate(sysrec, S["capabilities"])
+        self.assertEqual((g["exported"], g["status"]), ({}, "AWAITING_PASSPORT_PROBE"))
+        for c in sysrec["candidates"]:
+            c["lastProbe"] = {"state": "CONTRACT_VIOLATION", "at": "t"}
+        self.assertEqual(build_gate(sysrec, S["capabilities"])["exported"], {})
 
     def test_unexported_capability_refused(self):
         self.assertIn("CAPABILITY_NOT_EXPORTED", evaluate(MIND, req(capability="mind.general_reasoning"), REG)["reasons"])

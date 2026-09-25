@@ -24,7 +24,7 @@
   "system": "HEALTHKIDZ"
  },
  {
-  "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+  "needed": "Lion Beat CANDIDATE 18 package (ruling FR-T1-012), verified mechanically before its Edge Gate opens",
   "pinnedElsewhere": null,
   "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
   "system": "LION_BEAT"
@@ -54,6 +54,16 @@
   "system": "LION_PAWS"
  },
  {
+  "needed": "the checksum file for MIND-V31-CLOSURE-CANDIDATE-2.bundle (expected 6f1a0753…c006e); confirmed only when file and bundle match mechanically (FR-T1-014)",
+  "scaffold": "V3.1 held at CHECKSUM_PENDING_VERIFICATION",
+  "system": "MIND V3.1 checksum file"
+ },
+ {
+  "needed": "the Master Archive: one intake for CyberKidz, HealthKidz, Lion Land, Lion Beat C18, Lion Empire, WHITEBOXX, Hollywood Zero and governance",
+  "scaffold": "archive -> index -> hash -> classification -> passport probe -> census -> gate -> cockpit",
+  "system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25 (preferred)"
+ },
+ {
   "needed": "the Commander Vault artifact (directive §061); probed Captain Mind reports captain_vault NOT CONNECTED",
   "scaffold": "Captain probe law vaultNotConnected guards against a fabricated vault",
   "system": "COMMANDER_VAULT"
@@ -62,10 +72,5 @@
   "needed": "MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)",
   "scaffold": "TRACK2_INTAKE lane records the gap",
   "system": "UMBRELLA_TRACK2 dependencies"
- },
- {
-  "needed": "the master archive named in directive §004",
-  "scaffold": "intake pipeline ready; seed entries needed per artifact",
-  "system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25"
  }
 ]

@@ -7,6 +7,7 @@ from html import escape as e
 from .journeys import founder_brief, founder_decisions
 from .query import ask
 from .campaigns import run_all
+from .customs import all_reports
 
 QUESTIONS = ("Where is Captain used?", "Which products depend on MIND?", "What still lacks independent assurance?",
              "Which systems share My Lion?")
@@ -94,6 +95,10 @@ def render(state):
                % (len(state["systems"]), sum(1 for s in state["systems"].values() if s["candidates"])))
     out.append('<section class="needs" aria-labelledby="needs"><h2 id="needs">Needs you</h2><p>Only decisions that need '
                'human authority. Track 1 keeps building on the safe choice shown until you answer.</p><div class="decisions">')
+    if not decisions:
+        out.append('<article class="decision"><div class="cat">Nothing waiting</div><h3>Every open question has a current '
+                   'ruling from you.</h3><p class="meanwhile">What remains is material to supply, listed under '
+                   '&ldquo;What needs an asset?&rdquo;</p></article>')
     for d in decisions:
         out.append('<article class="decision"><div class="cat">%s</div><h3>%s</h3><p class="meanwhile">Until then: %s</p></article>'
                    % (e(d["category"].capitalize()), e(d["question"]), e(d["meanwhile"])))
@@ -110,6 +115,16 @@ def render(state):
         if q == "WHAT WORKS?":
             out.append('<p class="synth">MIND synthesis: %s</p>' % e(brief["mindSynthesis"]["why"]))
         out.append('</div></div>')
+    out.append('<section class="block"><h2>Customs</h2><p>Every system passes the same border: identity, what is '
+               'claimed, what was observed, discrepancies, what it may export. The verdict is advice to you.</p>'
+               '<div class="scroll"><table><thead><tr><th>System</th><th>Verdict</th><th>Why</th><th>May export</th>'
+               '</tr></thead><tbody>')
+    for sid, r in all_reports(state).items():
+        out.append('<tr class="%s"><td><b>%s</b></td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+            "missing" if r["recommendation"] == "AWAITING_ARTIFACT" else "", e(r["name"]),
+            e(r["recommendation"].replace("_", " ").capitalize()), e(r["why"]),
+            e(", ".join(r["exportSurface"]["exported"]) or "nothing")))
+    out.append('</tbody></table></div></section>')
     out.append('<section class="block"><h2>Systems</h2><p>Identity is commit plus tree plus artifact hash, never a name.</p>'
                '<div class="scroll"><table><thead><tr><th>System</th><th>Current candidate</th><th>Commit / tree</th>'
                '<th>How it is known</th><th>Review</th></tr></thead><tbody>')

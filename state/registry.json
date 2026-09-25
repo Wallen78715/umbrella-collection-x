@@ -1,18 +1,20 @@
 {
  "CAPTAIN_MIND": {
+  "admitted": "b9530362b0f369e7606e4f68",
+  "admittedCandidate": "captain-mind@3018537",
   "authorityCeiling": "COMMUNICATION_ONLY",
   "candidates": [
    {
-    "artifact": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
-    "artifactSha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
+    "artifact": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
+    "artifactSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
     "candidateId": "captain-mind@3018537",
     "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
-    "hashAnchor": "UNANCHORED",
+    "hashAnchor": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identityKey": "b9530362b0f369e7606e4f68",
-    "identityState": "OBSERVED",
+    "identityState": "CONFIRMED_BY_PIN",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T12:42:15Z",
+     "at": "2026-09-25T12:57:05Z",
      "laws": {
       "auditChainVerifies": true,
       "bodyNotConnected": true,
@@ -40,6 +42,7 @@
   "empireParticipant": true,
   "externalBlockers": [],
   "name": "Captain Commander / Captain Mind",
+  "pendingSuccessor": null,
   "privacyClass": "CONVERSATION",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -84,6 +87,8 @@
   "trustDomain": "HUMAN_INTERFACE"
  },
  "CYBERKIDZ": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
@@ -92,6 +97,7 @@
    "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
   ],
   "name": "CyberKidz",
+  "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -135,6 +141,8 @@
   "trustDomain": "CHILD_SAFETY"
  },
  "HEALTHKIDZ": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
@@ -143,6 +151,7 @@
    "ARTIFACT_MISSING: no artifact for HealthKidz has been supplied to Track 1"
   ],
   "name": "HealthKidz",
+  "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -186,6 +195,8 @@
   "trustDomain": "CHILD_WELLNESS"
  },
  "HOLLYWOOD_ZERO": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [],
   "childFacing": false,
   "connectionState": "NOT_CONFIGURED",
@@ -194,6 +205,7 @@
    "ARTIFACT_MISSING: no artifact for Hollywood Zero has been supplied to Track 1"
   ],
   "name": "Hollywood Zero",
+  "pendingSuccessor": null,
   "privacyClass": "PROJECT_CONTENT",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -238,6 +250,8 @@
   "trustDomain": "CANON"
  },
  "LION_BEAT": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
@@ -246,6 +260,7 @@
    "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
   ],
   "name": "Lion Beat",
+  "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -290,6 +305,8 @@
   "trustDomain": "GAME"
  },
  "LION_EMPIRE_HQ": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [],
   "childFacing": false,
   "connectionState": "NOT_CONFIGURED",
@@ -298,6 +315,7 @@
    "ARTIFACT_MISSING: no artifact for Lion Empire / HQ has been supplied to Track 1"
   ],
   "name": "Lion Empire / HQ",
+  "pendingSuccessor": null,
   "privacyClass": "FOUNDER_PRIVATE",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -342,6 +360,8 @@
   "trustDomain": "FOUNDER"
  },
  "LION_LAND": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
@@ -350,6 +370,7 @@
    "ARTIFACT_MISSING: no artifact for Lion Land has been supplied to Track 1"
   ],
   "name": "Lion Land",
+  "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -393,6 +414,8 @@
   "trustDomain": "GAME"
  },
  "LION_PAWS": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
@@ -401,6 +424,7 @@
    "ARTIFACT_MISSING: no artifact for Lion Paws has been supplied to Track 1"
   ],
   "name": "Lion Paws",
+  "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -427,6 +451,8 @@
   "trustDomain": "DEVICE"
  },
  "MIND": {
+  "admitted": "981f56d691bdb78c1da4919d",
+  "admittedCandidate": "mind-d54de94-review-candidate",
   "authorityCeiling": "ADVISORY",
   "candidates": [
    {
@@ -434,12 +460,12 @@
     "artifactSha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
     "candidateId": "mind-v31-closure-candidate-2",
     "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
-    "hashAnchor": "UNANCHORED",
+    "hashAnchor": "CHECKSUM_PENDING_VERIFICATION",
     "identityKey": "e0fbc1e682986d2e56b03d4d",
     "identityState": "OBSERVED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T12:42:14Z",
+     "at": "2026-09-25T12:57:04Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -472,7 +498,7 @@
     "identityState": "CONFIRMED",
     "label": "reviewed",
     "lastProbe": {
-     "at": "2026-09-25T12:42:14Z",
+     "at": "2026-09-25T12:57:05Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -511,7 +537,7 @@
   "empireParticipant": true,
   "externalBlockers": [
    "Independent review of V3.1 (Review 02) not started",
-   "Bundle sha256 6f1a07532165… has no independent checksum: Founder must anchor it"
+   "CHECKSUM_PENDING_VERIFICATION: bundle sha256 6f1a07532165… needs its checksum file (ruling FR-T1-014: a message is not a checksum)"
   ],
   "externalState": {
    "captain_bridge": "NONE",
@@ -540,6 +566,7 @@
   ],
   "machineIdentity": "MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
   "name": "MIND",
+  "pendingSuccessor": "mind-v31-closure-candidate-2",
   "pinnedByTrack2": {
    "bundleSha256": "f54f6cbc06aeccb3f6907697e276d6a4e7dbadc94d01c90994aa8447c50ec181",
    "commit": "47f41a40c42bcfad96d158ea300e31cd4d3d77d2",
@@ -603,6 +630,8 @@
   }
  },
  "UMBRELLA_TRACK2": {
+  "admitted": null,
+  "admittedCandidate": null,
   "candidates": [
    {
     "artifact": "UMBRELLA-BUNDLE__1_.zip",
@@ -628,6 +657,7 @@
    "Umbrella's own gate cannot run: MIND-MASTER.bundle and WHITEBOXX bundle not supplied"
   ],
   "name": "UMBRELLA (original builder line)",
+  "pendingSuccessor": null,
   "privacyClass": "NONE",
   "readiness": {
    "COMMERCIAL": "NOT_ASSESSED",
@@ -667,6 +697,8 @@
   "trustDomain": "FEDERATION"
  },
  "WHITEBOXX": {
+  "admitted": null,
+  "admittedCandidate": null,
   "authorityCeiling": "VERIFY_ONLY (no business decisions: FR-T1-004)",
   "candidates": [],
   "childFacing": false,
@@ -676,6 +708,7 @@
    "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
   ],
   "name": "WHITEBOXX",
+  "pendingSuccessor": null,
   "pinnedByTrack2": {
    "bundleSha256": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286",
    "commit": "469293d8642844288186b33772b48ec6c1871119",

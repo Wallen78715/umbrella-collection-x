@@ -141,6 +141,11 @@
    "type": "OWNS"
   },
   {
+   "from": "MIND",
+   "to": "mind.portfolio_synthesis",
+   "type": "OWNS"
+  },
+  {
    "from": "CAPTAIN_MIND",
    "to": "captain_mind.status",
    "type": "OWNS"
@@ -1483,6 +1488,11 @@
   },
   {
    "id": "mind.general_reasoning",
+   "kind": "CAPABILITY",
+   "state": "NOT_IMPLEMENTED"
+  },
+  {
+   "id": "mind.portfolio_synthesis",
    "kind": "CAPABILITY",
    "state": "NOT_IMPLEMENTED"
   },

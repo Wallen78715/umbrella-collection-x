@@ -1,0 +1,49 @@
+import copy
+import unittest
+
+from empire.state import build_state
+from empire.customs import all_reports, report, RECOMMENDATIONS
+
+S = build_state()
+R = all_reports(S)
+
+
+class CustomsTests(unittest.TestCase):
+    def test_every_system_gets_a_known_recommendation(self):
+        self.assertEqual(set(R), set(S["systems"]))
+        for r in R.values():
+            self.assertIn(r["recommendation"], RECOMMENDATIONS)
+            self.assertEqual(r["nature"], "ADVICE to the Founder, not an admission decision")
+
+    def test_current_estate(self):
+        rec = {k: v["recommendation"] for k, v in R.items()}
+        self.assertEqual(rec["MIND"], "ADMITTED_CONTRACT_ONLY")
+        self.assertIn("mind-v31-closure-candidate-2 held (CHECKSUM_PENDING_VERIFICATION)", R["MIND"]["why"])
+        self.assertEqual(rec["CAPTAIN_MIND"], "ADMITTED_CONTRACT_ONLY")
+        self.assertEqual(rec["UMBRELLA_TRACK2"], "TRACK2_LANE")
+        self.assertEqual(rec["LION_BEAT"], "AWAITING_ARTIFACT")
+
+    def test_claims_are_separated_from_observations(self):
+        lb = R["LION_BEAT"]
+        self.assertTrue(lb["claimed"])
+        self.assertEqual(lb["observed"], [])
+        self.assertTrue(all(c["state"] in ("FOUNDER_STATED", "STATED_NOT_OBSERVED", "REPORTED", "SELF_REPORTED")
+                            for c in lb["claimed"]))
+
+    def test_discrepancies_are_surfaced(self):
+        keys = [d["key"] for d in R["MIND"]["discrepancies"]]
+        self.assertIn("PROSE_MACHINE_DISAGREEMENT:MIND", keys)
+
+    def test_hold_reasons_follow_the_failing_check(self):
+        for field, value, expected in (("hashAnchor", "CHECKSUM_PENDING_VERIFICATION", "HOLD_PENDING_CHECKSUM"),
+                                       ("reproduced", "NOT_GREEN", "HOLD_BATTERY_NOT_GREEN"),
+                                       ("lastProbe", {"state": "CONTRACT_VIOLATION", "at": "t", "laws": {}}, "HOLD_PASSPORT_FAILED")):
+            s = copy.deepcopy(S)
+            c = s["systems"]["CAPTAIN_MIND"]["candidates"][0]
+            c[field] = value
+            s["systems"]["CAPTAIN_MIND"]["admitted"] = None
+            self.assertEqual(report(s, "CAPTAIN_MIND")["recommendation"], expected, field)
+
+
+if __name__ == "__main__":
+    unittest.main()

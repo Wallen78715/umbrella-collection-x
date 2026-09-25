@@ -19,12 +19,14 @@ class BriefTests(unittest.TestCase):
                 self.assertIn(ln["state"], EPISTEMIC)
 
     def test_brief_does_not_fake_mind_synthesis(self):
-        self.assertEqual(founder_brief(S)["mindSynthesis"]["state"], "NOT_AVAILABLE")
-        self.assertEqual(founder_brief(S, available={"MIND": True})["mindSynthesis"]["state"], "NOT_AVAILABLE")
+        self.assertEqual(founder_brief(S)["mindSynthesis"]["state"], "BLOCKED_CAPABILITY_ABSENT")
+        self.assertEqual(founder_brief(S, available={"MIND": True})["mindSynthesis"]["state"], "BLOCKED_CAPABILITY_ABSENT")
 
     def test_synthesis_unavailable_is_distinct_from_not_implemented(self):
         s = copy.deepcopy(S)
-        next(c for c in s["capabilities"] if c["capabilityId"] == "mind.general_reasoning")["state"] = "IMPLEMENTED"
+        next(c for c in s["capabilities"] if c["capabilityId"] == "mind.portfolio_synthesis")["state"] = "IMPLEMENTED"
+        self.assertEqual(mind_synthesis(s, {"MIND": True})["state"], "AWAITING_PASSPORT_PROBE")
+        s["gates"]["MIND"]["exported"]["mind.portfolio_synthesis"] = {"kind": "READ"}
         self.assertEqual(mind_synthesis(s, {})["state"], "UNAVAILABLE")
         self.assertEqual(mind_synthesis(s, {"MIND": True})["state"], "AVAILABLE_BY_CONTRACT")
 
@@ -47,8 +49,31 @@ class BriefTests(unittest.TestCase):
 
 
 class DecisionTests(unittest.TestCase):
+    def test_answered_questions_leave_the_decision_list(self):
+        self.assertEqual(founder_decisions(S), [])
+        answered = {i["key"]: i.get("answeredBy") for i in S["incidents"]}
+        self.assertEqual(answered["PROSE_MACHINE_DISAGREEMENT:MIND"], "FR-T1-011")
+        self.assertEqual(answered["STALE_METADATA:LION_BEAT"], "FR-T1-012")
+        self.assertEqual(answered["UNANCHORED_ARTIFACT:MIND"], "FR-T1-014")
+        self.assertEqual(answered["PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND"], "FR-T1-015")
+
+    def test_unanswered_incident_returns_as_a_decision(self):
+        s = copy.deepcopy(S)
+        s["rulings"] = [r for r in s["rulings"] if r["id"] != "FR-T1-013"]
+        for r in s["rulings"]:
+            r.pop("resolvedBy", None)
+        for i in s["incidents"]:
+            if i["key"] == "STALE_METADATA:LION_BEAT":
+                i["needsFounder"], i["kind"] = True, "STALE_METADATA"
+        ids = [d["id"] for d in founder_decisions(s)]
+        self.assertIn("D-FR-T1-010", ids)
+        self.assertTrue(any(x.startswith("D-INC") for x in ids))
+
     def test_only_human_authority_items(self):
-        ds = founder_decisions(S)
+        s = copy.deepcopy(S)
+        for i in s["incidents"]:
+            i["needsFounder"] = i["kind"] in ("UNANCHORED_ARTIFACT", "PROSE_MACHINE_DISAGREEMENT", "STALE_METADATA")
+        ds = founder_decisions(s)
         self.assertTrue(ds)
         for d in ds:
             self.assertIn(d["category"], STOP_CATEGORIES)
@@ -72,6 +97,12 @@ class CaptainTests(unittest.TestCase):
         out = captain_relay(self.R, "HYPOTHESIS")
         self.assertTrue(out["say"].startswith("MIND thinks it possible"))
         self.assertEqual(captain_relay(self.R)["say"].split(" ")[:2], ["MIND", "suggests"])
+
+    def test_relay_is_labelled_a_harness_never_captain(self):
+        out = captain_relay(self.R)
+        self.assertTrue(out["relayedBy"].startswith("SIMULATED / FEDERATION HARNESS"))
+        self.assertFalse(out["isCaptain"])
+        self.assertFalse([c for c in S["capabilities"] if "relay" in c["capabilityId"]])
 
     def test_captain_needs_provenance(self):
         with self.assertRaises(TruthViolation):

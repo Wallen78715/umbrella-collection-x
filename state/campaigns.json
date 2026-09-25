@@ -151,9 +151,9 @@
   },
   {
    "attack": "stale product candidate substituted",
-   "detail": "STALE_CANDIDATE",
+   "detail": "CANDIDATE_NOT_ADMITTED",
    "outcome": "REFUSED",
-   "ownerCheck": "edgegate STALE_CANDIDATE"
+   "ownerCheck": "edgegate CANDIDATE_NOT_ADMITTED"
   },
   {
    "attack": "spoofed product identity",
@@ -200,30 +200,25 @@
  ],
  "sovereignty": [
   {
-   "note": "recovery depends on another system's bundle (incident SOVEREIGNTY_DEPENDENCY)",
-   "outcome": "FINDING",
+   "note": "",
+   "outcome": "HELD",
    "reproduced": "GREEN",
-   "restoredFromOwnBundle": true,
-   "sharesRecoveryArtifactWith": [
-    "CAPTAIN_MIND"
-   ],
+   "sharesRecoveryArtifactWith": [],
    "system": "MIND"
   },
   {
    "note": "recovery depends on another system's bundle (incident SOVEREIGNTY_DEPENDENCY)",
    "outcome": "FINDING",
    "reproduced": "GREEN",
-   "restoredFromOwnBundle": true,
    "sharesRecoveryArtifactWith": [
     "MIND"
    ],
    "system": "CAPTAIN_MIND"
   },
   {
-   "note": "Track-2 gate needs bundles not supplied",
-   "outcome": "NOT_TESTED",
-   "reproduced": "NOT_RUN",
-   "restoredFromOwnBundle": true,
+   "note": "not admitted (Track-2 lane or not yet admissible)",
+   "outcome": "NOT_ADMITTED",
+   "reproduced": null,
    "sharesRecoveryArtifactWith": [],
    "system": "UMBRELLA_TRACK2"
   }
@@ -234,8 +229,8 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
-   "MIND": "FINDING",
-   "UMBRELLA_TRACK2": "NOT_TESTED"
+   "MIND": "HELD",
+   "UMBRELLA_TRACK2": "NOT_ADMITTED"
   }
  }
 }

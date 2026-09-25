@@ -25,7 +25,8 @@ class CampaignTests(unittest.TestCase):
         s = {x["system"]: x for x in R["sovereignty"]}
         self.assertEqual(s["CAPTAIN_MIND"]["outcome"], "FINDING")
         self.assertIn("MIND", s["CAPTAIN_MIND"]["sharesRecoveryArtifactWith"])
-        self.assertEqual(s["UMBRELLA_TRACK2"]["outcome"], "NOT_TESTED")
+        self.assertEqual(s["UMBRELLA_TRACK2"]["outcome"], "NOT_ADMITTED")
+        self.assertEqual(s["MIND"]["outcome"], "HELD")                  # MIND's bundle is its own
 
 
 if __name__ == "__main__":

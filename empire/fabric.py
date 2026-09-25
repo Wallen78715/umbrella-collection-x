@@ -25,7 +25,7 @@ def build_graph(systems, capabilities, gates):
             edges.append({"from": c["capabilityId"], "to": "EXTERNAL", "type": "EXTERNAL_REQUIRED"})
     # contract edges: evaluate every (requester, READ capability) pair through the real gate
     for rid, r in systems.items():
-        cur = next((c for c in r["candidates"] if c["label"] == "current"), None)
+        cur = next((c for c in r["candidates"] if c["identityKey"] == r.get("admitted")), None)
         for tid, g in gates.items():
             if tid == rid:
                 continue
@@ -72,6 +72,7 @@ def detect_incidents(inp, systems, capabilities):
 
     def add(kind, systems_, summary, evidence, regression, severity="MEDIUM", needsFounder=False):
         inc.append({"id": "INC-%03d" % (len(inc) + 1), "kind": kind, "systems": systems_, "summary": summary,
+                    "key": "%s:%s" % (kind, ",".join(sorted(systems_))),
                     "evidence": evidence, "regression": regression, "severity": severity, "needsFounder": needsFounder,
                     "status": "OPEN"})
 
@@ -84,23 +85,29 @@ def detect_incidents(inp, systems, capabilities):
     unanchored = {}
     for sid, s in systems.items():
         for c in s["candidates"]:
-            if c["hashAnchor"] == "UNANCHORED":
+            if c["hashAnchor"] == "CHECKSUM_PENDING_VERIFICATION":
                 unanchored.setdefault(c["artifactSha256"], []).append((sid, c["candidateId"]))
     for sha, users in sorted(unanchored.items()):
         add("UNANCHORED_ARTIFACT", sorted({u[0] for u in users}), "bundle sha256 %s has no independent checksum; it "
             "carries %s" % (sha, ", ".join("%s %s" % u for u in users)), ["intake hashState RECORDED_UNANCHORED"],
             "tests/test_census.py::test_unanchored_bundle_raises_one_incident", needsFounder=True)
-    by_artifact = {}
+    # §083: a system whose admitted artifact is another system's artifact cannot be restored on its own
+    carriers = {}
     for sid, s in systems.items():
-        cur = next((c for c in s["candidates"] if c["label"] == "current"), None)
-        if cur:
-            by_artifact.setdefault(cur["artifactSha256"], []).append(sid)
-    for sha, sids in sorted(by_artifact.items()):
-        if len(sids) > 1:
-            add("SOVEREIGNTY_DEPENDENCY", sids, "%s share one recovery artifact (bundle %s…): %s cannot be restored "
-                "without the other's bundle, so its recovery package is not independent (directive §083)"
-                % (" and ".join(sids), sha[:12], sids[-1]), ["registry candidates share artifactSha256"],
-                "tests/test_census.py::test_shared_recovery_artifact_is_an_incident", needsFounder=False)
+        for c in s["candidates"]:
+            carriers.setdefault(c["artifactSha256"], set()).add(sid)
+    for sid, s in sorted(systems.items()):
+        adm = next((c for c in s["candidates"] if c["identityKey"] == s.get("admitted")), None)
+        # only a RESIDENT depends: a system whose code lives in a repository that belongs to another system
+        if adm and adm["repositoryId"] != sid.lower().replace("_", "-"):
+            others = sorted(o for o in carriers[adm["artifactSha256"]] - {sid}
+                            if next(iter(systems[o]["candidates"]))["repositoryId"] == adm["repositoryId"])
+            if others:
+                add("SOVEREIGNTY_DEPENDENCY", sorted([sid] + others), "%s is restored from a bundle (%s…) that belongs to "
+                    "%s: its recovery package is not independent (directive §083)" % (sid, adm["artifactSha256"][:12],
+                                                                                     ", ".join(others)),
+                    ["registry: admitted artifact is also a candidate artifact of %s" % others],
+                    "tests/test_census.py::test_shared_recovery_artifact_is_an_incident", needsFounder=False)
     pin = systems.get("MIND", {}).get("pinnedByTrack2")
     cur = next((c for c in systems.get("MIND", {}).get("candidates", []) if c["label"] == "current"), None)
     if pin and cur and pin.get("commit") != cur["commit"]:
@@ -119,9 +126,10 @@ def detect_incidents(inp, systems, capabilities):
             "tests/test_journeys.py::test_brief_does_not_fake_mind_synthesis", severity="HIGH", needsFounder=True)
     lb = (systems.get("LION_BEAT", {}).get("reportedByTrack2") or {})
     if any("Candidate 4" in n for n in (lb.get("notes") or [])):
-        add("STALE_METADATA", ["LION_BEAT"], "Track-2 registry records Lion Beat as 'Founder states Candidate 4'; ruling "
-            "FR-T1-006 forbids Candidate-4-era metadata overriding the current ruled candidate, and no Lion Beat artifact "
-            "was supplied: current candidate is UNKNOWN", ["facts/UMBRELLA__universal-01.json portfolioRegistry.LION_BEAT"],
+        add("STALE_METADATA", ["LION_BEAT"], "Track-2 registry records Lion Beat as 'Founder states Candidate 4'. Ruling "
+            "FR-T1-012 names Candidate 18 as the intake target and Candidate 4 as superseded; no Candidate 18 package has "
+            "been supplied, so Lion Beat stays ARTIFACT_MISSING and its gate stays shut",
+            ["facts/UMBRELLA__universal-01.json portfolioRegistry.LION_BEAT", "rulings FR-T1-006, FR-T1-012"],
             "tests/test_census.py::test_lion_beat_candidate4_not_adopted", needsFounder=True)
     missing = [sid for sid, s in systems.items() if not s["candidates"]]
     if missing:
@@ -143,6 +151,11 @@ def detect_incidents(inp, systems, capabilities):
     for ob in inp.get("observations", []):
         add(ob["kind"], ob["systems"], ob["summary"], ob["evidence"], ob.get("regression", "for the owning system"),
             severity=ob.get("severity", "LOW"))
+    answered = {k: r["id"] for r in inp["rulings"]["rulings"] if r.get("status") == "CURRENT" for k in r.get("answers", [])}
+    for i in inc:
+        if i["key"] in answered:
+            i["answeredBy"] = answered[i["key"]]
+            i["needsFounder"] = False
     return inc
 
 
@@ -150,16 +163,22 @@ def missing_queue(systems):
     q = []
     for sid, s in systems.items():
         if not s["candidates"]:
-            q.append({"system": sid, "needed": "a frozen bundle (git) or archive with a checksum sidecar and an identity claim",
+            q.append({"system": sid, "needed": ("Lion Beat CANDIDATE 18 package (ruling FR-T1-012), verified mechanically "
+                                                "before its Edge Gate opens" if sid == "LION_BEAT" else
+                                                "a frozen bundle (git) or archive with a checksum sidecar and an identity claim"),
                       "scaffold": "registry entry, Edge Gate exporting nothing, stated capabilities as ARTIFACT_MISSING",
                       "pinnedElsewhere": s.get("pinnedByTrack2")})
+    q.append({"system": "MIND V3.1 checksum file", "needed": "the checksum file for MIND-V31-CLOSURE-CANDIDATE-2.bundle "
+              "(expected 6f1a0753…c006e); confirmed only when file and bundle match mechanically (FR-T1-014)",
+              "scaffold": "V3.1 held at CHECKSUM_PENDING_VERIFICATION"})
+    q.append({"system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25 (preferred)", "needed": "the Master Archive: one intake "
+              "for CyberKidz, HealthKidz, Lion Land, Lion Beat C18, Lion Empire, WHITEBOXX, Hollywood Zero and governance",
+              "scaffold": "archive -> index -> hash -> classification -> passport probe -> census -> gate -> cockpit"})
     q.append({"system": "COMMANDER_VAULT", "needed": "the Commander Vault artifact (directive §061); probed Captain Mind "
               "reports captain_vault NOT CONNECTED", "scaffold": "Captain probe law vaultNotConnected guards against a "
               "fabricated vault"})
     q.append({"system": "UMBRELLA_TRACK2 dependencies", "needed": "MIND-MASTER.bundle sha256 f54f6cbc…, "
               "WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)", "scaffold": "TRACK2_INTAKE lane records the gap"})
-    q.append({"system": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25", "needed": "the master archive named in directive §004",
-              "scaffold": "intake pipeline ready; seed entries needed per artifact"})
     return q
 
 

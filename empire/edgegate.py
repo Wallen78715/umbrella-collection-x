@@ -26,18 +26,22 @@ def compatible(caller, platform):
 
 
 def build_gate(system, capabilities):
-    cur = next((c for c in system["candidates"] if c["label"] == "current"), None)
+    # The gate speaks for the ADMITTED candidate only (checksum-anchored, battery green, passport VERIFIED).
+    cur = next((c for c in system["candidates"] if c["identityKey"] == system.get("admitted")), None)
+    # LAW FR-T1-017, passport before trust: nothing is exported until the admitted candidate passed a passport probe
+    passport_ok = bool(cur) and (cur.get("lastProbe") or {}).get("state") == "VERIFIED"
     exported = {c["capabilityId"]: {"kind": "WRITE" if c.get("writes") else "READ", "state": c["state"],
                                     "truthState": c["truthState"], "ceiling": c["authorityCeiling"]}
                 for c in capabilities if c["owner"] == system["systemId"] and c["state"] in ("IMPLEMENTED", "VERIFIED")
-                and c.get("surface", True)}
+                and c.get("surface", True) and passport_ok}
     api = None
     if system["systemId"] == "MIND":
         api = "1.4.0"
     return {
         "systemId": system["systemId"],
         "identity": {k: cur[k] for k in ("identityKey", "candidateId", "commit", "tree")} if cur else None,
-        "superseded": [c["identityKey"] for c in system["candidates"] if c["label"] != "current"],
+        "notAdmitted": [c["identityKey"] for c in system["candidates"] if c["identityKey"] != system.get("admitted")],
+        "pendingSuccessor": system.get("pendingSuccessor"),
         "exported": exported,
         "schemaVersions": {"platformApi": api, "policy": "MAJOR match, caller MINOR <= platform MINOR, fail closed"}
                           if api else {},
@@ -50,7 +54,10 @@ def build_gate(system, capabilities):
         "connectionState": system["connectionState"],
         "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
         "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
-        "status": "CONTRACT_ONLY" if exported else "EXPORTS_NOTHING (artifact missing or no implemented capability)",
+        "passport": "VERIFIED_AT_PROBE %s" % cur["lastProbe"]["at"] if passport_ok else "NO_VERIFIED_PASSPORT_PROBE",
+        "status": "CONTRACT_ONLY" if exported else ("AWAITING_PASSPORT_PROBE" if cur and not passport_ok else
+                                                    "NOT_ADMITTED" if system["candidates"] else
+                                                    "EXPORTS_NOTHING (artifact missing)"),
     }
 
 
@@ -80,12 +87,13 @@ def evaluate(gate, request, registry, decisions=None, replay=None, grants=None):
         reasons.append("NOT_AN_EMPIRE_PARTICIPANT")
     else:
         cands = {c["identityKey"]: c for c in known["candidates"]}
-        cur = next((c for c in known["candidates"] if c["label"] == "current"), None)
         key = req.get("identityKey")
-        if cur is None:
+        if not known["candidates"]:
             reasons.append("REQUESTER_ARTIFACT_MISSING")
-        elif key != cur["identityKey"]:
-            reasons.append("STALE_CANDIDATE" if key in cands else "SPOOFED_IDENTITY")
+        elif known.get("admitted") is None:
+            reasons.append("REQUESTER_NOT_ADMITTED")
+        elif key != known["admitted"]:
+            reasons.append("CANDIDATE_NOT_ADMITTED" if key in cands else "SPOOFED_IDENTITY")
     if replay is not None and not replay.check(request.get("nonce")):
         reasons.append("REPLAY_OR_MISSING_NONCE")
     cap = gate["exported"].get(request.get("capability"))

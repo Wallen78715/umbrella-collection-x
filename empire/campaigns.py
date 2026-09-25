@@ -33,7 +33,8 @@ def _gate_refused(v, code):
 
 def hostile(state):
     S, G = state["systems"], state["gates"]
-    key = lambda sid, lab="current": next(c["identityKey"] for c in S[sid]["candidates"] if c["label"] == lab)  # noqa
+    key = lambda sid, lab=None: (S[sid]["admitted"] if lab is None else  # noqa: E731
+                                 next(c["identityKey"] for c in S[sid]["candidates"] if c["label"] == lab))
     cap_req = {"systemId": "CAPTAIN_MIND", "identityKey": key("CAPTAIN_MIND")}
     base = {"requester": cap_req, "capability": "mind.report", "apiVersion": "1.4.0", "nonce": "h1"}
     k = b"SIMULATED-key"
@@ -81,10 +82,10 @@ def hostile(state):
          lambda: _gate_refused(evaluate(child_gate, dict(base, requester={"systemId": "MIND", "identityKey": key("MIND")},
                                                          capability="cyberkidz.read", dataClasses=["CHILD_DATA"]),
                                         S, grants={("MIND", "CYBERKIDZ", "CHILD_DATA"): True}), "CHILD_DATA_NOT_PERMITTED")),
-        ("stale product candidate substituted", "edgegate STALE_CANDIDATE",
+        ("stale product candidate substituted", "edgegate CANDIDATE_NOT_ADMITTED",
          lambda: _gate_refused(evaluate(G["CAPTAIN_MIND"], dict(base, capability="captain_mind.status",
-                                        requester={"systemId": "MIND", "identityKey": key("MIND", "reviewed")}), S),
-                               "STALE_CANDIDATE")),
+                                        requester={"systemId": "MIND", "identityKey": key("MIND", "current")}), S),
+                               "CANDIDATE_NOT_ADMITTED")),
         ("spoofed product identity", "edgegate SPOOFED_IDENTITY",
          lambda: _gate_refused(evaluate(G["MIND"], dict(base, requester={"systemId": "CAPTAIN_MIND", "identityKey": "x"}), S),
                                "SPOOFED_IDENTITY")),
@@ -131,23 +132,24 @@ def degrade(state):
 
 
 def sovereignty(state):
-    """§089/§083: every present system must be restorable from its OWN artifact. Evidence: reproductions from bundles."""
+    """§089/§083: every admitted system must be restorable from its OWN artifact. Evidence: reproductions from bundles."""
     out = []
-    by_artifact = {}
+    carriers = {}
     for sid, s in state["systems"].items():
         for c in s["candidates"]:
-            if c["label"] == "current":
-                by_artifact.setdefault(c["artifactSha256"], []).append(sid)
+            carriers.setdefault(c["artifactSha256"], set()).add(sid)
     for sid, s in state["systems"].items():
-        cur = next((c for c in s["candidates"] if c["label"] == "current"), None)
-        if cur is None:
+        adm = next((c for c in s["candidates"] if c["identityKey"] == s.get("admitted")), None)
+        if adm is None:
+            if s["candidates"]:
+                out.append({"system": sid, "outcome": "NOT_ADMITTED", "reproduced": None, "sharesRecoveryArtifactWith": [],
+                            "note": "not admitted (Track-2 lane or not yet admissible)"})
             continue
-        shared = [x for x in by_artifact[cur["artifactSha256"]] if x != sid]
-        out.append({"system": sid, "restoredFromOwnBundle": cur["reproduced"] == "GREEN" or sid == "UMBRELLA_TRACK2",
-                    "reproduced": cur["reproduced"], "sharesRecoveryArtifactWith": shared,
-                    "outcome": "FINDING" if shared else ("HELD" if cur["reproduced"] == "GREEN" else "NOT_TESTED"),
-                    "note": "recovery depends on another system's bundle (incident SOVEREIGNTY_DEPENDENCY)" if shared else
-                            ("Track-2 gate needs bundles not supplied" if cur["reproduced"] != "GREEN" else "")})
+        resident = adm["repositoryId"] != sid.lower().replace("_", "-")
+        shared = sorted(carriers[adm["artifactSha256"]] - {sid}) if resident else []
+        out.append({"system": sid, "reproduced": adm["reproduced"], "sharesRecoveryArtifactWith": shared,
+                    "outcome": "FINDING" if shared else ("HELD" if adm["reproduced"] == "GREEN" else "NOT_TESTED"),
+                    "note": "recovery depends on another system's bundle (incident SOVEREIGNTY_DEPENDENCY)" if shared else ""})
     return out
 
 

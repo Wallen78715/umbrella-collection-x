@@ -152,8 +152,8 @@ def main():
                     out.update(bundleSha256=r["sha256"], environment=env)
                     repro[ref] = out
             # Captain Mind: the Track-2 line pins it at a commit inside the MIND history. Reproduce its own battery at that
-            # pin from the NEWEST MIND bundle (the pin must still be carried there, byte-exact).
-            p, r = find_bundle(records, "MIND-V31-CLOSURE-CANDIDATE-2.bundle")
+            # pin from the ANCHORED review bundle (sidecar + external checksum), never from a checksum-pending one.
+            p, r = find_bundle(records, "MIND-INDEPENDENT-REVIEW-d54de94.bundle")
             if p:
                 out = reproduce(p, "3018537ed5e2cc9ae651870de77bd1a2ae88b798", "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
                                 "5960465fa527f7f1c02279d3734e1982a070bd15", "python3 -m unittest discover -s tests", workdir)

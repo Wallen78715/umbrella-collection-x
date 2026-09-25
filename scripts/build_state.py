@@ -15,6 +15,7 @@ from empire.cockpit import render  # noqa: E402
 from empire.journeys import founder_brief, founder_decisions  # noqa: E402
 from empire.query import ask, whatif_disconnect, whatif_upgrade  # noqa: E402
 from empire.campaigns import run_all  # noqa: E402
+from empire.customs import all_reports  # noqa: E402
 
 STANDARD_QUESTIONS = ("Where is Captain used?", "Which products depend on MIND?", "Which projects need external assets?",
                       "What still lacks independent assurance?", "Which systems share My Lion?")
@@ -53,6 +54,7 @@ def outputs():
         "state/whatif.json": j({"label": "SIMULATION", "disconnect": {sid: whatif_disconnect(s, sid) for sid in s["systems"]},
                                 "upgrade": [whatif_upgrade(s, "MIND", v) for v in ("1.5.0", "2.0.0")]}),
         "state/campaigns.json": j(run_all(s)),
+        "state/customs.json": j(all_reports(s)),
         "cockpit/index.html": render(s),
     }
 

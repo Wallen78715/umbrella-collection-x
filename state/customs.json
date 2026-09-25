@@ -1,0 +1,850 @@
+{
+ "CAPTAIN_MIND": {
+  "capabilityStates": {
+   "BLOCKED_EXTERNAL": 5,
+   "IMPLEMENTED": 10,
+   "NOT_IMPLEMENTED": 3
+  },
+  "claimed": [
+   {
+    "claim": "COMMUNICATE / ORCHESTRATE FOR HUMANS / ASSIST",
+    "source": "Founder directive directive §015",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "maturity FUNCTIONAL",
+    "source": "Track-2 registry (OBSERVED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-003",
+    "key": "SOVEREIGNTY_DEPENDENCY:CAPTAIN_MIND,MIND",
+    "summary": "CAPTAIN_MIND is restored from a bundle (94c8ab6f1a73…) that belongs to MIND: its recovery package is not independent (directive §083)"
+   },
+   {
+    "answeredBy": "FR-T1-015",
+    "incident": "INC-009",
+    "key": "PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND",
+    "summary": "The directive's Captain-asks-MIND journey (§037) needs Captain to relay another system's result; the probed Captain Mind (0.1.0-CM01A) has no relay surface. The journey runs only with Track 1's Empire-side relay standing in for Captain."
+   }
+  ],
+  "exportSurface": {
+   "exported": [
+    "captain_mind.status"
+   ],
+   "passport": "VERIFIED_AT_PROBE 2026-09-25T12:57:05Z",
+   "status": "CONTRACT_ONLY"
+  },
+  "identity": {
+   "admitted": "captain-mind@3018537",
+   "newest": "captain-mind@3018537",
+   "pendingSuccessor": null
+  },
+  "name": "Captain Commander / Captain Mind",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [
+   {
+    "battery": "GREEN (707 tests)",
+    "candidate": "captain-mind@3018537",
+    "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
+    "identity": "CONFIRMED_BY_PIN",
+    "passport": "VERIFIED at 2026-09-25T12:57:05Z, 9/9 laws held"
+   }
+  ],
+  "recommendation": "ADMITTED_CONTRACT_ONLY",
+  "system": "CAPTAIN_MIND",
+  "why": "admitted candidate captain-mind@3018537 is checksum-anchored, battery green and passport VERIFIED; exports by contract only"
+ },
+ "CYBERKIDZ": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 8
+  },
+  "claimed": [
+   {
+    "claim": "PROTECT children online; parent authority",
+    "source": "Founder directive directive §016",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "parent authority",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "child online protection",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Captain Shield",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "safe browser/app/social inputs",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "GameStop",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Digital Driver's License",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "age-aware UX",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "safe AI",
+    "source": "Founder directive §016 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "maturity FROZEN",
+    "source": "Track-2 registry (USER_STATED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "CyberKidz",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "CYBERKIDZ",
+  "why": "no artifact supplied; the gate exports nothing"
+ },
+ "HEALTHKIDZ": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 6
+  },
+  "claimed": [
+   {
+    "claim": "SUPPORT healthy play (no medical inference)",
+    "source": "Founder directive directive §017",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "nutrition experiences",
+    "source": "Founder directive §017 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "movement",
+    "source": "Founder directive §017 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "educational health content",
+    "source": "Founder directive §017 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Lion Beat connection",
+    "source": "Founder directive §017 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "parent-facing progress",
+    "source": "Founder directive §017 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "age adaptation",
+    "source": "Founder directive §017 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "maturity PARTIAL",
+    "source": "Track-2 registry (USER_STATED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "HealthKidz",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "HEALTHKIDZ",
+  "why": "no artifact supplied; the gate exports nothing"
+ },
+ "HOLLYWOOD_ZERO": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 8
+  },
+  "claimed": [
+   {
+    "claim": "CREATE cinematic intelligence; owns canon",
+    "source": "Founder directive directive §020",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "cinematic intelligence",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "continuity",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "canon",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "character knowledge",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "setup/payoff",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "counterfactual story branches",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "production systems",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "story reasoning",
+    "source": "Founder directive §020 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "maturity EXPERIMENTAL",
+    "source": "Track-2 registry (USER_STATED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "Hollywood Zero",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "HOLLYWOOD_ZERO",
+  "why": "no artifact supplied; the gate exports nothing"
+ },
+ "LION_BEAT": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 10
+  },
+  "claimed": [
+   {
+    "claim": "MOVE the body (embodied dance game)",
+    "source": "Founder directive directive §018",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "Dance With Captain",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Dance As Captain",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "My Lion",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "trilogy progression",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Family & Party",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Lion Paws",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "semantic action language",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "rewards",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "missions",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "embodied gameplay",
+    "source": "Founder directive §018 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "maturity REVIEW_CANDIDATE",
+    "source": "Track-2 registry (USER_STATED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": "FR-T1-012",
+    "incident": "INC-006",
+    "key": "STALE_METADATA:LION_BEAT",
+    "summary": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'. Ruling FR-T1-012 names Candidate 18 as the intake target and Candidate 4 as superseded; no Candidate 18 package has been supplied, so Lion Beat stays ARTIFACT_MISSING and its gate stays shut"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "Lion Beat",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "LION_BEAT",
+  "why": "no artifact supplied; the gate exports nothing"
+ },
+ "LION_EMPIRE_HQ": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 8
+  },
+  "claimed": [
+   {
+    "claim": "GIVE the Founder command (operating cockpit)",
+    "source": "Founder directive directive §021",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "portfolio state",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "readiness",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "evidence",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "blockers",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "approvals",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "incidents",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "experiments",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "project health",
+    "source": "Founder directive §021 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "maturity FROZEN",
+    "source": "Track-2 registry (USER_STATED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "Lion Empire / HQ",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "LION_EMPIRE_HQ",
+  "why": "no artifact supplied; the gate exports nothing"
+ },
+ "LION_LAND": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 6
+  },
+  "claimed": [
+   {
+    "claim": "BUILD the world (separate game)",
+    "source": "Founder directive directive §019",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "My Lion",
+    "source": "Founder directive §019 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "trilogy-world identity",
+    "source": "Founder directive §019 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Paws semantic actions",
+    "source": "Founder directive §019 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "collectibles",
+    "source": "Founder directive §019 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "verified progress claims",
+    "source": "Founder directive §019 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "Captain-universe canon",
+    "source": "Founder directive §019 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "maturity PARTIAL",
+    "source": "Track-2 registry (USER_STATED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "Lion Land",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "LION_LAND",
+  "why": "no artifact supplied; the gate exports nothing"
+ },
+ "LION_PAWS": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 9
+  },
+  "claimed": [
+   {
+    "claim": "Shared physical interface (future device)",
+    "source": "Founder directive directive §029",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "identity",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "protocol version",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "semantic action",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "calibration state",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "device capability",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "trust/provenance",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "firmware state",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "haptics",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "safety state",
+    "source": "Founder directive §029 ('may include'): stated, not observed",
+    "state": "STATED_NOT_OBSERVED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "Lion Paws",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "LION_PAWS",
+  "why": "no artifact supplied; the gate exports nothing"
+ },
+ "MIND": {
+  "capabilityStates": {
+   "BLOCKED_EXTERNAL": 1,
+   "IMPLEMENTED": 12,
+   "NOT_IMPLEMENTED": 2
+  },
+  "claimed": [
+   {
+    "claim": "THINK / UNDERSTAND / MODEL / CREATE / EXPLAIN",
+    "source": "Founder directive directive §013",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
+    "source": "MIND passport identity.brain",
+    "state": "SELF_REPORTED"
+   },
+   {
+    "claim": "maturity FROZEN",
+    "source": "Track-2 registry (OBSERVED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": "FR-T1-014",
+    "incident": "INC-002",
+    "key": "UNANCHORED_ARTIFACT:MIND",
+    "summary": "bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-003",
+    "key": "SOVEREIGNTY_DEPENDENCY:CAPTAIN_MIND,MIND",
+    "summary": "CAPTAIN_MIND is restored from a bundle (94c8ab6f1a73…) that belongs to MIND: its recovery package is not independent (directive §083)"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-004",
+    "key": "STALE_CANDIDATE:MIND,UMBRELLA_TRACK2",
+    "summary": "Track-2 UMBRELLA pins MIND at mind-realfilm-repair-01-candidate (47f41a4, platform API 1.3.0); the current MIND candidate is mind-v31-closure-candidate-2 (f988e74, API 1.4.0)"
+   },
+   {
+    "answeredBy": "FR-T1-011",
+    "incident": "INC-005",
+    "key": "PROSE_MACHINE_DISAGREEMENT:MIND",
+    "summary": "The directive describes MIND as a general THINK/MODEL/EXPLAIN brain and plans portfolio synthesis on it; MIND's own passport says: MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if). Portfolio synthesis is NOT_IMPLEMENTED on MIND."
+   },
+   {
+    "answeredBy": "FR-T1-015",
+    "incident": "INC-009",
+    "key": "PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND",
+    "summary": "The directive's Captain-asks-MIND journey (§037) needs Captain to relay another system's result; the probed Captain Mind (0.1.0-CM01A) has no relay surface. The journey runs only with Track 1's Empire-side relay standing in for Captain."
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-010",
+    "key": "OWNING_SYSTEM_FINDING:MIND",
+    "summary": "MIND battery hygiene guard (scripts/battery.sh) matches only open(...).read/write chains; tests/test_mind_next_02_corrupt_store.py:95 uses json.load(open(path)) and json.dump(d, open(path, 'w')), which the guard does not catch (ResourceWarning: unclosed file during the d54de94 battery). Suggestion from Track 1's own experience (FAIL-003): a text pattern and even '-W error::ResourceWarning' miss this class; hooking sys.unraisablehook in the test runner catches it."
+   }
+  ],
+  "exportSurface": {
+   "exported": [
+    "mind.anchor",
+    "mind.doctor",
+    "mind.ingest",
+    "mind.register_ingestor",
+    "mind.register_source",
+    "mind.report",
+    "mind.resolve_evidence",
+    "mind.reveal_secret",
+    "mind.to_json",
+    "mind.validate_bridge_request",
+    "mind.validate_bridge_response",
+    "mind.validate_hz_output"
+   ],
+   "passport": "VERIFIED_AT_PROBE 2026-09-25T12:57:05Z",
+   "status": "CONTRACT_ONLY"
+  },
+  "identity": {
+   "admitted": "mind-d54de94-review-candidate",
+   "newest": "mind-v31-closure-candidate-2",
+   "pendingSuccessor": "mind-v31-closure-candidate-2"
+  },
+  "name": "MIND",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [
+   {
+    "battery": "GREEN (1753 tests)",
+    "candidate": "mind-v31-closure-candidate-2",
+    "checksum": "CHECKSUM_PENDING_VERIFICATION",
+    "identity": "OBSERVED",
+    "passport": "VERIFIED at 2026-09-25T12:57:04Z, 10/10 laws held"
+   },
+   {
+    "battery": "GREEN (1612 tests)",
+    "candidate": "mind-d54de94-review-candidate",
+    "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "VERIFIED at 2026-09-25T12:57:05Z, 10/10 laws held"
+   }
+  ],
+  "recommendation": "ADMITTED_CONTRACT_ONLY",
+  "system": "MIND",
+  "why": "admitted candidate mind-d54de94-review-candidate is checksum-anchored, battery green and passport VERIFIED; exports by contract only; newer mind-v31-closure-candidate-2 held (CHECKSUM_PENDING_VERIFICATION)"
+ },
+ "UMBRELLA_TRACK2": {
+  "capabilityStates": {},
+  "claimed": [
+   {
+    "claim": "Federation kernel (Track 2)",
+    "source": "Founder directive directive §002",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "maturity REVIEW_CANDIDATE",
+    "source": "Track-2 registry (OBSERVED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-004",
+    "key": "STALE_CANDIDATE:MIND,UMBRELLA_TRACK2",
+    "summary": "Track-2 UMBRELLA pins MIND at mind-realfilm-repair-01-candidate (47f41a4, platform API 1.3.0); the current MIND candidate is mind-v31-closure-candidate-2 (f988e74, API 1.4.0)"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-008",
+    "key": "MISSING_BUNDLE:UMBRELLA_TRACK2,WHITEBOXX",
+    "summary": "Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "NOT_ADMITTED"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": "umbrella-universal-01",
+   "pendingSuccessor": null
+  },
+  "name": "UMBRELLA (original builder line)",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [
+   {
+    "battery": "NOT_RUN",
+    "candidate": "umbrella-universal-01",
+    "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "NOT_PROBED"
+   }
+  ],
+  "recommendation": "TRACK2_LANE",
+  "system": "UMBRELLA_TRACK2",
+  "why": "Track-2 line (FR-T1-013): verified as a package, adopted only through convergence"
+ },
+ "WHITEBOXX": {
+  "capabilityStates": {
+   "ARTIFACT_MISSING": 4
+  },
+  "claimed": [
+   {
+    "claim": "PROTECT / VERIFY / ISOLATE / PROVE / EXPLAIN TRUST",
+    "source": "Founder directive directive §014",
+    "state": "FOUNDER_STATED"
+   },
+   {
+    "claim": "kernel/ceiling.py make_reference, submit, accept_kernel_claim + kernel/whitebox_kernel.py accept_claim — adjudicates provenance and currentness of an OPAQUE reference; never content, never truth (is_true is always null)",
+    "source": "Track-2 manifest (REPORTED); artifact not supplied to Track 1",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "backbone.loop.AuthorityEnvelope + backbone.loop.execute — ",
+    "source": "Track-2 manifest (REPORTED); artifact not supplied to Track 1",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "backbone.loop.BackboneRequest(path=READ).narrow — ",
+    "source": "Track-2 manifest (REPORTED); artifact not supplied to Track 1",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "backbone.session.login / Session.state — ",
+    "source": "Track-2 manifest (REPORTED); artifact not supplied to Track 1",
+    "state": "STATED_NOT_OBSERVED"
+   },
+   {
+    "claim": "maturity FROZEN",
+    "source": "Track-2 registry (OBSERVED)",
+    "state": "REPORTED"
+   }
+  ],
+  "discrepancies": [
+   {
+    "answeredBy": null,
+    "incident": "INC-007",
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,HEALTHKIDZ,HOLLYWOOD_ZERO,LION_BEAT,LION_EMPIRE_HQ,LION_LAND,LION_PAWS,WHITEBOXX",
+    "summary": "8 Empire systems have no artifact in Track 1"
+   },
+   {
+    "answeredBy": null,
+    "incident": "INC-008",
+    "key": "MISSING_BUNDLE:UMBRELLA_TRACK2,WHITEBOXX",
+    "summary": "Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied"
+   }
+  ],
+  "exportSurface": {
+   "exported": [],
+   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "status": "EXPORTS_NOTHING (artifact missing)"
+  },
+  "identity": {
+   "admitted": null,
+   "newest": null,
+   "pendingSuccessor": null
+  },
+  "name": "WHITEBOXX",
+  "nature": "ADVICE to the Founder, not an admission decision",
+  "observed": [],
+  "recommendation": "AWAITING_ARTIFACT",
+  "system": "WHITEBOXX",
+  "why": "no artifact supplied; the gate exports nothing"
+ }
+}

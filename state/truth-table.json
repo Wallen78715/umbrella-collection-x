@@ -1,39 +1,44 @@
 [
  {
+  "admittedCandidate": "mind-d54de94-review-candidate",
   "bundle": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
   "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
   "currentCandidate": "mind-v31-closure-candidate-2",
   "externalBlockers": [
    "Independent review of V3.1 (Review 02) not started",
-   "Bundle sha256 6f1a07532165… has no independent checksum: Founder must anchor it"
+   "CHECKSUM_PENDING_VERIFICATION: bundle sha256 6f1a07532165… needs its checksum file (ruling FR-T1-014: a message is not a checksum)"
   ],
   "historicalAlternatives": [
    "mind-d54de94-review-candidate",
    "Track-2 pin mind-realfilm-repair-01-candidate (REPORTED)"
   ],
   "missingMaterial": [],
+  "pendingSuccessor": "mind-v31-closure-candidate-2",
   "reviewState": "Review 01 attacked d54de94; V3.1 repairs it. 43, builder-verified 43; Review 02 PENDING for every finding. Independent assurance: NONE (builder self-verification only)",
   "sha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
   "source": "Track-1 intake",
   "system": "MIND",
   "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c",
-  "verificationState": "OBSERVED identity, UNANCHORED hash, battery GREEN"
+  "verificationState": "OBSERVED identity, CHECKSUM_PENDING_VERIFICATION hash, battery GREEN"
  },
  {
-  "bundle": "MIND-V31-CLOSURE-CANDIDATE-2-BUNDLE__1___1_.zip",
+  "admittedCandidate": "captain-mind@3018537",
+  "bundle": "MIND-INDEPENDENT-REVIEW-d54de94__1___2_.zip",
   "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
   "currentCandidate": "captain-mind@3018537",
   "externalBlockers": [],
   "historicalAlternatives": [],
   "missingMaterial": [],
+  "pendingSuccessor": null,
   "reviewState": "No review record in any supplied artifact",
-  "sha256": "6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e",
+  "sha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
   "source": "Track-1 intake",
   "system": "CAPTAIN_MIND",
   "tree": "5960465fa527f7f1c02279d3734e1982a070bd15",
-  "verificationState": "OBSERVED identity, UNANCHORED hash, battery GREEN"
+  "verificationState": "CONFIRMED_BY_PIN identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery GREEN"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -46,6 +51,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for WHITEBOXX has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -54,6 +60,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -64,6 +71,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -72,6 +80,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -82,6 +91,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for HealthKidz has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -90,6 +100,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -100,6 +111,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for Lion Beat has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -108,6 +120,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -118,6 +131,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for Lion Land has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -126,6 +140,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -136,6 +151,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for Hollywood Zero has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -144,6 +160,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -154,6 +171,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for Lion Empire / HQ has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -162,6 +180,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": null,
   "commit": null,
   "currentCandidate": "ARTIFACT_MISSING",
@@ -172,6 +191,7 @@
   "missingMaterial": [
    "ARTIFACT_MISSING: no artifact for Lion Paws has been supplied to Track 1"
   ],
+  "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
   "sha256": null,
   "source": "none",
@@ -180,6 +200,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
+  "admittedCandidate": null,
   "bundle": "UMBRELLA-BUNDLE__1_.zip",
   "commit": "cadab704cfca20e859eae868d47119f38de72895",
   "currentCandidate": "umbrella-universal-01",
@@ -190,6 +211,7 @@
   "missingMaterial": [
    "Umbrella's own gate cannot run: MIND-MASTER.bundle and WHITEBOXX bundle not supplied"
   ],
+  "pendingSuccessor": null,
   "reviewState": "Builder-tested only; not independently reviewed (RESTORE.txt)",
   "sha256": "4f640adbfbffe5a7b7a6a9f2f3f3cc5008e64cf34298e18d6239b0cab5ffe263",
   "source": "Track-1 intake",

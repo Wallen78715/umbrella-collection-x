@@ -18,6 +18,9 @@
    "identityKey": "b9530362b0f369e7606e4f68",
    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
   },
+  "notAdmitted": [],
+  "passport": "VERIFIED_AT_PROBE 2026-09-25T12:57:05Z",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": false,
    "class": "CONVERSATION",
@@ -26,7 +29,6 @@
   "provenanceRequired": true,
   "schemaVersions": {},
   "status": "CONTRACT_ONLY",
-  "superseded": [],
   "systemId": "CAPTAIN_MIND",
   "truthCeiling": "MODEL_OUTPUT"
  },
@@ -37,6 +39,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
    "class": "CHILD_DATA",
@@ -44,8 +49,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "CYBERKIDZ",
   "truthCeiling": "OBSERVED"
  },
@@ -56,6 +60,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
    "class": "CHILD_DATA",
@@ -63,8 +70,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "HEALTHKIDZ",
   "truthCeiling": "OBSERVED"
  },
@@ -75,6 +81,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": false,
    "class": "PROJECT_CONTENT",
@@ -82,8 +91,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "HOLLYWOOD_ZERO",
   "truthCeiling": "OBSERVED"
  },
@@ -94,6 +102,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
    "class": "CHILD_DATA",
@@ -101,8 +112,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "LION_BEAT",
   "truthCeiling": "OBSERVED"
  },
@@ -113,6 +123,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": false,
    "class": "FOUNDER_PRIVATE",
@@ -120,8 +133,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "LION_EMPIRE_HQ",
   "truthCeiling": "OBSERVED"
  },
@@ -132,6 +144,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
    "class": "CHILD_DATA",
@@ -139,8 +154,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "LION_LAND",
   "truthCeiling": "OBSERVED"
  },
@@ -151,6 +165,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
    "class": "CHILD_DATA",
@@ -158,8 +175,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "LION_PAWS",
   "truthCeiling": "OBSERVED"
  },
@@ -243,11 +259,16 @@
    }
   },
   "identity": {
-   "candidateId": "mind-v31-closure-candidate-2",
-   "commit": "f988e749613d8e90cf939c53bf0fe830d775c777",
-   "identityKey": "e0fbc1e682986d2e56b03d4d",
-   "tree": "ebbeff0015576ef2e86b4a52ef9430a4e9df046c"
+   "candidateId": "mind-d54de94-review-candidate",
+   "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+   "identityKey": "981f56d691bdb78c1da4919d",
+   "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
   },
+  "notAdmitted": [
+   "e0fbc1e682986d2e56b03d4d"
+  ],
+  "passport": "VERIFIED_AT_PROBE 2026-09-25T12:57:05Z",
+  "pendingSuccessor": "mind-v31-closure-candidate-2",
   "privacy": {
    "acceptsChildData": false,
    "class": "PROJECT_CONTENT",
@@ -259,9 +280,6 @@
    "policy": "MAJOR match, caller MINOR <= platform MINOR, fail closed"
   },
   "status": "CONTRACT_ONLY",
-  "superseded": [
-   "981f56d691bdb78c1da4919d"
-  ],
   "systemId": "MIND",
   "truthCeiling": "MODEL_OUTPUT"
  },
@@ -271,12 +289,12 @@
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
-  "identity": {
-   "candidateId": "umbrella-universal-01",
-   "commit": "cadab704cfca20e859eae868d47119f38de72895",
-   "identityKey": "2482db51a060dd7624daa1ea",
-   "tree": "a9be317213eba82ad3ac264923bb3d0eae642fb8"
-  },
+  "identity": null,
+  "notAdmitted": [
+   "2482db51a060dd7624daa1ea"
+  ],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": false,
    "class": "NONE",
@@ -284,8 +302,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "NOT_ADMITTED",
   "systemId": "UMBRELLA_TRACK2",
   "truthCeiling": "OBSERVED"
  },
@@ -296,6 +313,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
+  "notAdmitted": [],
+  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": false,
    "class": "SECURITY_EVIDENCE",
@@ -303,8 +323,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing or no implemented capability)",
-  "superseded": [],
+  "status": "EXPORTS_NOTHING (artifact missing)",
   "systemId": "WHITEBOXX",
   "truthCeiling": "VERIFIED_EVIDENCE"
  }

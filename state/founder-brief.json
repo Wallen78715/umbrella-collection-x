@@ -54,9 +54,9 @@
     "text": "That any Lion Brand Studios systems are connected to each other."
    },
    {
-    "source": "INC passport",
+    "source": "capability mind.portfolio_synthesis",
     "state": "OBSERVED",
-    "text": "That MIND can synthesise a portfolio briefing (it reasons over screenplays)."
+    "text": "That MIND synthesises the portfolio: the advisory contract (FR-T1-011) is built and enforced, but MIND ships no synthesis surface yet."
    }
   ],
   "WHAT CHANGED?": [
@@ -93,7 +93,7 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: Track-1 directive received (10 rulings registered)"
+    "text": "2026-09-25 — *: Track-1 directive received (19 rulings registered)"
    },
    {
     "source": "timeline",
@@ -105,12 +105,12 @@
    {
     "source": "incidents",
     "state": "OBSERVED",
-    "text": "bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2, CAPTAIN_MIND captain-mind@3018537 (INC-002)"
+    "text": "bundle sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e has no independent checksum; it carries MIND mind-v31-closure-candidate-2 (INC-002)"
    },
    {
     "source": "incidents",
     "state": "OBSERVED",
-    "text": "MIND and CAPTAIN_MIND share one recovery artifact (bundle 6f1a07532165…): CAPTAIN_MIND cannot be restored without the other's bundle, so its recovery package is not independent (directive §083) (INC-003)"
+    "text": "CAPTAIN_MIND is restored from a bundle (94c8ab6f1a73…) that belongs to MIND: its recovery package is not independent (directive §083) (INC-003)"
    },
    {
     "source": "incidents",
@@ -125,7 +125,7 @@
    {
     "source": "incidents",
     "state": "OBSERVED",
-    "text": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'; ruling FR-T1-006 forbids Candidate-4-era metadata overriding the current ruled candidate, and no Lion Beat artifact was supplied: current candidate is UNKNOWN (INC-006)"
+    "text": "Track-2 registry records Lion Beat as 'Founder states Candidate 4'. Ruling FR-T1-012 names Candidate 18 as the intake target and Candidate 4 as superseded; no Candidate 18 package has been supplied, so Lion Beat stays ARTIFACT_MISSING and its gate stays shut (INC-006)"
    },
    {
     "source": "incidents",
@@ -186,7 +186,7 @@
    {
     "source": "missing queue",
     "state": "OBSERVED",
-    "text": "LION_BEAT: a frozen bundle (git) or archive with a checksum sidecar and an identity claim"
+    "text": "LION_BEAT: Lion Beat CANDIDATE 18 package (ruling FR-T1-012), verified mechanically before its Edge Gate opens"
    },
    {
     "source": "missing queue",
@@ -211,17 +211,22 @@
    {
     "source": "missing queue",
     "state": "OBSERVED",
+    "text": "MIND V3.1 checksum file: the checksum file for MIND-V31-CLOSURE-CANDIDATE-2.bundle (expected 6f1a0753…c006e); confirmed only when file and bundle match mechanically (FR-T1-014)"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
+    "text": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25 (preferred): the Master Archive: one intake for CyberKidz, HealthKidz, Lion Land, Lion Beat C18, Lion Empire, WHITEBOXX, Hollywood Zero and governance"
+   },
+   {
+    "source": "missing queue",
+    "state": "OBSERVED",
     "text": "COMMANDER_VAULT: the Commander Vault artifact (directive §061); probed Captain Mind reports captain_vault NOT CONNECTED"
    },
    {
     "source": "missing queue",
     "state": "OBSERVED",
     "text": "UMBRELLA_TRACK2 dependencies: MIND-MASTER.bundle sha256 f54f6cbc…, WHITEBOXX-PRE-EXTERNAL-01-HANDOFF.zip (bundle sha256 81fb7ffe…)"
-   },
-   {
-    "source": "missing queue",
-    "state": "OBSERVED",
-    "text": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25: the master archive named in directive §004"
    }
   ],
   "WHAT NEEDS MONEY?": [
@@ -233,24 +238,9 @@
   ],
   "WHAT NEEDS MY DECISION?": [
    {
-    "source": "D-INC-002",
+    "source": "ruling register",
     "state": "OBSERVED",
-    "text": "Confirm the checksum of the MIND V3.1 candidate-2 bundle you sent (sha256 6f1a075321658ad1d3b669d57d52f7769f9b12e6f9a613fe54a703f8c43c006e). It also carries Captain Mind."
-   },
-   {
-    "source": "D-INC-005",
-    "state": "OBSERVED",
-    "text": "MIND is a screenplay reasoning engine, not a general brain. Should Empire synthesis (Founder brief, CEO intelligence) come from a different system, or should MIND's scope be widened in a separate MIND programme?"
-   },
-   {
-    "source": "D-INC-006",
-    "state": "OBSERVED",
-    "text": "Which Lion Beat candidate is the current ruled one? Please send its bundle."
-   },
-   {
-    "source": "D-FR-T1-010",
-    "state": "OBSERVED",
-    "text": "Is the uploaded Umbrella bundle the Track-2 line (Track 1 treats it as read-only), or should Track 1 continue on it?"
+    "text": "Nothing right now: every open question has a current Founder ruling."
    }
   ],
   "WHAT WORKS?": [
@@ -284,12 +274,12 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "MIND: mind-v31-closure-candidate-2 at f988e74 — OBSERVED identity, UNANCHORED hash, battery GREEN."
+    "text": "MIND: newest mind-v31-closure-candidate-2 at f988e74 — OBSERVED identity, CHECKSUM_PENDING_VERIFICATION hash, battery GREEN. Admitted to the Empire: mind-d54de94-review-candidate; the newer candidate waits as pending successor."
    },
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "Captain Commander / Captain Mind: captain-mind@3018537 at 3018537 — OBSERVED identity, UNANCHORED hash, battery GREEN."
+    "text": "Captain Commander / Captain Mind: newest captain-mind@3018537 at 3018537 — CONFIRMED_BY_PIN identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery GREEN. Admitted to the Empire: captain-mind@3018537."
    },
    {
     "source": "registry",
@@ -334,18 +324,19 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "UMBRELLA (original builder line): umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery NOT_RUN."
+    "text": "UMBRELLA (original builder line): newest umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
    }
   ]
  },
  "journey": "J-001",
  "mindSynthesis": {
-  "state": "NOT_AVAILABLE",
-  "why": "MIND has no general-reasoning capability (NOT_IMPLEMENTED); the brief above is raw machine state, not a MIND synthesis."
+  "contract": "FR-T1-011 contract enforced by empire/synthesis.py",
+  "state": "BLOCKED_CAPABILITY_ABSENT",
+  "why": "MIND ships no portfolio-synthesis surface (capability NOT_IMPLEMENTED). The contract is ready; MIND's programme must add the surface, and it must pass a passport probe before it is used."
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "4bb1c2033c2282b85143b9f296e25acb840dfdb525e2a5d854470a26ccef6d0e",
+  "evidenceDigest": "609dd07d1209452b1195c5c8d3397c71af52299d9d668a940a4ca1311ae69170",
   "kind": "OFFLINE_SNAPSHOT",
   "latestEvent": "2026-09-25T02:05:28+00:00",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
