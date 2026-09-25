@@ -142,6 +142,8 @@ def main():
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
     ap.add_argument("--reproduce", action="store_true", help="also run each MIND candidate's own battery and checks")
     a = ap.parse_args()
+    from empire.lock import hold_writer
+    lock = hold_writer(ROOT, "intake_uploads")
     with open(os.path.join(ROOT, "data", "seed", "uploads.json"), encoding="utf-8") as f:
         seed = json.load(f)["artifacts"]          # keyed by sha256 of the uploaded bytes (FR-T1-020)
     workdir = tempfile.mkdtemp(prefix="track1-intake-")
@@ -224,6 +226,7 @@ def main():
             print("reproduce %s: %s ran=%s" % (ref, r["result"], r.get("ran")))
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
+        lock.release()
 
 
 if __name__ == "__main__":

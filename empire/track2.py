@@ -35,19 +35,70 @@ def attribute(block):
     return "UNATTRIBUTED"
 
 
-def parse(output):
-    summary = re.findall(r"^Ran (\d+) tests? in", output, re.M)
-    per_test = {}
-    for m in re.finditer(r"^(test_\w+) \((\S+)\)\s*(?:\n.*?)?\.\.\. (ok|FAIL|ERROR|skipped)", output, re.M):
-        per_test[m.group(2) + "." + m.group(1)] = m.group(3)
-    blocks = {}
-    for b in re.split(r"\n={20,}\n", output):
-        m = re.match(r"(ERROR|FAIL): (\S+) \((\S+)\)", b)
-        if m:
-            blocks[m.group(3)] = attribute(b)
-    tail = re.findall(r"^(OK|FAILED \(.*\))\s*$", output, re.M)
-    return {"ran": int(summary[-1]) if summary else 0, "final": tail[-1] if tail else None,
-            "passed": sum(1 for v in per_test.values() if v == "ok"), "perTest": per_test, "attribution": blocks}
+# Outcomes are taken from unittest's own result object, never from verbose text: worker output interleaves with
+# verbose lines and a text parser miscounts (it did: 'passed=75' came from a regex; see ACCOUNTING in the record).
+RUNNER = r'''
+import json, sys, unittest
+sys.path.insert(0, "tests")
+out = {"success": [], "records": [], "skipped": [], "expectedFailure": [], "unexpectedSuccess": [], "started": []}
+class R(unittest.TextTestResult):
+    def startTest(self, t):
+        super().startTest(t); out["started"].append(t.id())
+    def addSuccess(self, t):
+        super().addSuccess(t); out["success"].append(t.id())
+    def _rec(self, kind, t, err, sub=None):
+        level = "SUBTEST" if sub is not None else ("SETUP" if type(t).__name__ == "_ErrorHolder" else "TEST")
+        tid = t.id() if level != "SUBTEST" else sub.test_case.id()
+        out["records"].append({"kind": kind, "level": level, "id": tid if level != "SETUP" else t.description,
+                               "text": self._exc_info_to_string(err, t if level != "SUBTEST" else sub)})
+    def addFailure(self, t, err):
+        super().addFailure(t, err); self._rec("FAIL", t, err)
+    def addError(self, t, err):
+        super().addError(t, err); self._rec("ERROR", t, err)
+    def addSubTest(self, t, sub, err):
+        super().addSubTest(t, sub, err)
+        if err is not None:
+            self._rec("FAIL" if issubclass(err[0], t.failureException) else "ERROR", sub, err, sub=sub)
+    def addSkip(self, t, r):
+        super().addSkip(t, r); out["skipped"].append(t.id())
+    def addExpectedFailure(self, t, e):
+        super().addExpectedFailure(t, e); out["expectedFailure"].append(t.id())
+    def addUnexpectedSuccess(self, t):
+        super().addUnexpectedSuccess(t); out["unexpectedSuccess"].append(t.id())
+suite = unittest.defaultTestLoader.discover("tests")
+out["discovered"] = suite.countTestCases()
+res = unittest.TextTestRunner(resultclass=R, verbosity=0, stream=sys.stderr).run(suite)
+out["testsRun"], out["failures"], out["errors"] = res.testsRun, len(res.failures), len(res.errors)
+print("EMPIRE_T2_JSON=" + json.dumps(out))
+'''
+
+
+def account(o):
+    """The reconciliation, as arithmetic over recorded outcomes (no text parsing)."""
+    bad_tests = {r["id"] for r in o["records"] if r["level"] in ("TEST", "SUBTEST")}
+    per_test_records = {}
+    for r in o["records"]:
+        if r["level"] in ("TEST", "SUBTEST"):
+            per_test_records[r["id"]] = per_test_records.get(r["id"], 0) + 1
+    levels = {}
+    for r in o["records"]:
+        levels[r["level"]] = levels.get(r["level"], 0) + 1
+    passed = len(set(o["success"]) - bad_tests)
+    a = {"discovered": o.get("discovered"), "neverStarted": (o["discovered"] - o["testsRun"]) if o.get("discovered") else None,
+         "testsRun": o["testsRun"], "passed": passed, "testsNotPassing": len(bad_tests),
+         "skipped": len(o["skipped"]), "expectedFailure": len(o["expectedFailure"]),
+         "unexpectedSuccess": len(o["unexpectedSuccess"]),
+         "records": len(o["records"]), "recordsByLevel": dict(sorted(levels.items())),
+         "testsWithMoreThanOneRecord": {k: v for k, v in sorted(per_test_records.items()) if v > 1},
+         "unittestSummary": {"failures": o["failures"], "errors": o["errors"]}}
+    a["identityTestsRun"] = (a["passed"] + a["testsNotPassing"] + a["skipped"] + a["expectedFailure"] +
+                             a["unexpectedSuccess"] == a["testsRun"])
+    a["identityRecords"] = (a["records"] == o["failures"] + o["errors"])
+    a["explanation"] = ("%d records = %d test-level + %d subtest-level + %d setup-level; setup-level records are not tests "
+                        "and are not counted in testsRun; %d tests never started because their class/module setup failed"
+                        % (a["records"], levels.get("TEST", 0), levels.get("SUBTEST", 0), levels.get("SETUP", 0),
+                           a["neverStarted"] or 0))
+    return a
 
 
 def run_suite(track2_bundle, ref, expect, deps, workdir=None, timeout=1800):
@@ -80,20 +131,28 @@ def run_suite(track2_bundle, ref, expect, deps, workdir=None, timeout=1800):
             return rec
         try:
             with SourceGuard(src):
-                p = subprocess.run(["python3", "-m", "unittest", "discover", "-s", "tests", "-v"], cwd=src, env=env,
+                p = subprocess.run(["python3", "-c", RUNNER], cwd=src, env=env,
                                    capture_output=True, text=True, timeout=timeout)
         except SourceMoved as e:
             rec.update(result="VOID_SOURCE_MOVED", detail=str(e)[:300])
             return rec
-        parsed = parse(p.stdout + "\n" + p.stderr)
-        rec.update(parsed, sourceUnchanged=True)
+        line = next((ln for ln in p.stdout.splitlines() if ln.startswith("EMPIRE_T2_JSON=")), None)
+        if line is None:
+            rec.update(result="ERROR", detail=(p.stderr.strip().splitlines() or ["no output"])[-1][:300])
+            return rec
+        import json as _json
+        o = _json.loads(line[len("EMPIRE_T2_JSON="):])
+        acc = account(o)
+        attribution = {"%s:%s" % (r["level"], r["id"]): attribute(r["text"]) for r in o["records"]}
         causes = {}
-        for c in parsed["attribution"].values():
+        for c in attribution.values():
             causes[c] = causes.get(c, 0) + 1
-        rec["causes"] = dict(sorted(causes.items()))
+        rec.update(sourceUnchanged=True, ran=acc["testsRun"], passed=acc["passed"], accounting=acc,
+                   attribution=dict(sorted(attribution.items())), causes=dict(sorted(causes.items())),
+                   final="OK" if not o["records"] else "FAILED (failures=%d, errors=%d)" % (o["failures"], o["errors"]))
         unattributed = causes.get("UNATTRIBUTED", 0)
-        rec["result"] = ("GREEN" if parsed["final"] == "OK" and parsed["ran"] > 0 else
-                         "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES" if not unattributed and parsed["ran"] > 0
+        rec["result"] = ("GREEN" if not o["records"] and acc["testsRun"] > 0 else
+                         "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES" if not unattributed and acc["testsRun"] > 0
                          else "NOT_GREEN_UNATTRIBUTED_FAILURES")
         return rec
     finally:

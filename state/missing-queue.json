@@ -13,21 +13,27 @@
  },
  {
   "group": "2 Newest product packages",
-  "needed": "admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending",
-  "status": "PRESENT_NEWER_PENDING",
-  "system": "2.1 latest MIND"
- },
- {
-  "group": "2 Newest product packages",
   "needed": "not supplied",
   "status": "MISSING",
   "system": "2.2 latest WHITEBOXX"
+ },
+ {
+  "group": "4 Checksums beside every large package",
+  "needed": "pending: ['mind-v31-closure-candidate-2']",
+  "status": "MISSING",
+  "system": "4.1 checksum files for every package lacking one"
  },
  {
   "group": "2 Newest product packages",
   "needed": "not supplied",
   "status": "MISSING",
   "system": "2.3 Lion Beat Candidate 18"
+ },
+ {
+  "group": "2 Newest product packages",
+  "needed": "admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending",
+  "status": "PRESENT_NEWER_PENDING",
+  "system": "2.1 latest MIND"
  },
  {
   "group": "2 Newest product packages",
@@ -94,11 +100,5 @@
   "needed": "not supplied",
   "status": "MISSING",
   "system": "3.6 transfer briefs"
- },
- {
-  "group": "4 Checksums beside every large package",
-  "needed": "pending: ['mind-v31-closure-candidate-2']",
-  "status": "MISSING",
-  "system": "4.1 checksum files for every package lacking one"
  }
 ]

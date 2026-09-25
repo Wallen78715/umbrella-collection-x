@@ -17,6 +17,11 @@ from empire.reproduce import parse_unittest  # noqa: E402
 
 def main():
     strict = "--strict" in sys.argv
+    from empire.lock import foreign_lock
+    held = foreign_lock(ROOT)
+    if held:
+        print("BATTERY VOID: a writer holds the Track-1 lock (%s); evidence now could be against moving source" % held)
+        return 4
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     try:
         with SourceGuard(ROOT, require_clean=strict) as g:

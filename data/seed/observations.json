@@ -38,6 +38,20 @@
     "first Track-1 run: 2 IndexError failures before the path was supplied"
    ],
    "regression": "belongs to Track 2 (portability), not to Track 1"
+  },
+  {
+   "kind": "INTEGRITY_EVENT",
+   "systems": [
+    "TRACK1"
+   ],
+   "severity": "HIGH",
+   "summary": "ORPHANED BUILDER WRITE: a command from the builder's previous turn (the announced §067 timeline work) kept running after the Founder's hold (FR-T1-027) and modified 5 tracked files, then started a re-intake with reproductions. Detected by the builder's clean-tree check at the start of the next action; the process was stopped before it rewrote any evidence; all 5 files were restored; candidate 6 re-proven intact (strict battery GREEN at its exact tree). Root cause: the writer lock (empire/lock.py) existed and was tested but no writing script acquired it. Repaired: every writing script now holds the lock.",
+   "evidence": [
+    "git status: 5 modified files at 13:27:47Z after a clean start",
+    "process list: python3 scripts/intake_uploads.py --reproduce",
+    "strict battery GREEN after restore at tree 9d114431"
+   ],
+   "regression": "tests/test_lock.py::test_writing_scripts_refuse_while_another_writer_holds_the_lock"
   }
  ]
 }

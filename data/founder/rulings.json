@@ -246,6 +246,94 @@
    "status": "CURRENT",
    "source": "Founder instruction for feeding the estate, pasted into the build conversation, 2026-09-25",
    "wording": "EVERYTHING MAY ENTER INTAKE. NOTHING EARNS TRUST UNTIL IT PASSES IDENTITY + HASH + CLASSIFICATION + PASSPORT PROBE. Order: 1 Master Archive (+ .sha256); 2 newest authoritative product packages not already fully represented in the archive (MIND, WHITEBOXX, Lion Beat Candidate 18, Lion Land, Hollywood Zero / Mega-X, Lion Empire / HQ, Captain Mind / CM-05x when the real bundle exists, Commander Vault, asset estate, newest CyberKidz/HealthKidz packages that supersede archive contents); 3 governance / authority material (Work Bible, Founder rulings, Track-1 directive, Track-2 directive, current decision register, transfer briefs); 4 checksums beside every large package; 5 Track-2 package, classified TRACK-2 / EXTERNAL FEDERATION CORE, not silently merged."
+  },
+  {
+   "id": "FR-T1-022",
+   "section": "C6-ACCEPT",
+   "scope": "Track-1 candidate status",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "Candidate 6 is accepted as the current builder-frozen Track-1 continuation, subject to one evidence clarification. Candidate 6 should still be described as builder-frozen, not independently assured."
+  },
+  {
+   "id": "FR-T1-023",
+   "section": "C6-1",
+   "scope": "Track-2 test arithmetic",
+   "systems": [
+    "UMBRELLA_TRACK2"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "RECONCILE THE TEST ARITHMETIC. Explain mechanically why there are 58 failure/error records. Do not alter product code merely to make the arithmetic pretty. Record whether: one test generated multiple records, a setup/collection error is counted separately, or the report contains a counting defect. Fix the report/evidence only if needed."
+  },
+  {
+   "id": "FR-T1-024",
+   "section": "C6-2",
+   "scope": "Track-2 classification",
+   "systems": [
+    "UMBRELLA_TRACK2"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "TRACK 2 = VERIFIED-IN-PART / NOT YET ADOPTABLE. It remains in its own lane. No Track-2 code is to be merged into Track 1 yet. The missing WHITEBOXX dependency blocks the remaining official Track-2 gate evidence."
+  },
+  {
+   "id": "FR-T1-025",
+   "section": "C6-3",
+   "scope": "Track-2 findings",
+   "systems": [
+    "UMBRELLA_TRACK2"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "Preserve the two findings exactly: worker launcher suppresses worker startup error detail; test paths default to original-builder machine locations and fail unclearly when missing. Track 1 does not repair them. They belong in the Track-2 handback package."
+  },
+  {
+   "id": "FR-T1-026",
+   "section": "C6-4",
+   "scope": "next intake order",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "The next material I will provide is: 1. Lion Brand Studios Master Archive + checksum 2. WHITEBOXX bundle 3. MIND V3.1 checksum 4. Lion Beat Candidate 18 5. remaining product/governance packages. Run every new artifact through: HASH → CLASSIFICATION → IDENTITY → PASSPORT PROBE → CAPABILITY CENSUS → EDGE GATE → COCKPIT"
+  },
+  {
+   "id": "FR-T1-027",
+   "section": "C6-5",
+   "scope": "programme pacing",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "DO NOT INVENT WORK. If no new artifacts arrive, do not pad the programme. Hold Candidate 6. When new material arrives, continue automatically."
+  },
+  {
+   "id": "FR-T1-028",
+   "section": "C6-6",
+   "scope": "track separation",
+   "systems": [
+    "UMBRELLA_TRACK2"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "Track 1 builds the Empire. Track 2 builds the hardened federation kernel. Convergence happens only after both sides provide exact frozen candidates and evidence-backed intake packages."
+  },
+  {
+   "id": "FR-T1-029",
+   "section": "C6-7",
+   "scope": "Master Archive",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
+   "wording": "When the Master Archive arrives, treat it as a preservation/intake estate, not as a live repository. Historical material may inform provenance but may not override newer machine-verified candidates. Duplicates collapse by content hash, not filename."
   }
  ]
 }

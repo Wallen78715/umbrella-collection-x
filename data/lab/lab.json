@@ -358,6 +358,22 @@
    "why": "The seed grew one upload at a time, when names happened to be stable.",
    "retry": "Done: seed keyed by sha256; duplicates computed (IDENTICAL / WRAPPER / CONTAINS); bundles located by tag, branch or commit; anchoring by claimed bytes; streaming reader with archive-bomb limits and depth 6. The computed collapse reproduced the previous hand-declared classification exactly (7 duplicates). Mutants M54, M55, M58 guard it.",
    "evidenceToRetry": "n/a (repaired)"
+  },
+  {
+   "id": "FAIL-005",
+   "thought": "Counting Track-2 test outcomes by parsing unittest's verbose text.",
+   "happened": "The report said 132 ran / 75 passed / 58 records; the Founder saw that 132-75=57, not 58. Mechanically: one passing result was printed on its own line after interleaved worker output and the regex missed it (true passed = 76), and the 58 records are 56 test-level plus 2 setup-level (setUpClass test_mesh.Octopus, setUpModule test_umbrella) which unittest counts as errors but not as tests run. Also unreported before: 56 of the 188 discovered tests never started because those setups failed.",
+   "why": "Text is not a data interface; worker output interleaves with verbose lines.",
+   "retry": "Done: outcomes now come from unittest's result object (empire/track2.RUNNER, account()); identities testsRun = passed + not passing + skipped + expected + unexpected and records = failures + errors are checked on every run.",
+   "evidenceToRetry": "n/a (repaired)"
+  },
+  {
+   "id": "FAIL-006",
+   "thought": "A writer lock that is tested protects the repository.",
+   "happened": "No writing script acquired it, so an orphaned command from the builder's own previous turn could modify the tree unseen (INTEGRITY_EVENT).",
+   "why": "The lock was built as a module and tested in isolation, never wired into the writers.",
+   "retry": "Done: intake, probe, Track-2 verification and state-writing scripts hold the lock; a concurrent writer is refused.",
+   "evidenceToRetry": "n/a (repaired)"
   }
  ],
  "opportunities": [

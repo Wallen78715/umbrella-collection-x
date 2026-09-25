@@ -45,6 +45,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
     a = ap.parse_args()
+    from empire.lock import hold_writer
+    lock = hold_writer(ROOT, "probe_live")
     systems = build_registry(load_inputs())
     wd = tempfile.mkdtemp(prefix="probe-")
     try:
@@ -63,6 +65,7 @@ def main():
                 f.write("\n")
     finally:
         shutil.rmtree(wd, ignore_errors=True)
+        lock.release()
 
 if __name__ == "__main__":
     main()

@@ -73,6 +73,31 @@ class LockTests(unittest.TestCase):
                 pass
 
 
+class WriterWiringTests(unittest.TestCase):
+    """FAIL-006 / INTEGRITY_EVENT: the lock must be held by the scripts that write, not merely exist."""
+    ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+    def test_writing_scripts_refuse_while_another_writer_holds_the_lock(self):
+        import sys
+        lk = WriterLock(self.ROOT, "someone-else")
+        lk.acquire()
+        try:
+            p = subprocess.run([sys.executable, "scripts/build_state.py"], cwd=self.ROOT, capture_output=True, text=True)
+            self.assertEqual(p.returncode, 3, p.stdout + p.stderr)
+            self.assertIn("REFUSED", p.stderr)
+            b = subprocess.run([sys.executable, "scripts/battery.py"], cwd=self.ROOT, capture_output=True, text=True)
+            self.assertIn("BATTERY VOID", b.stdout)
+            c = subprocess.run([sys.executable, "scripts/build_state.py", "--check"], cwd=self.ROOT, capture_output=True, text=True)
+            self.assertEqual(c.returncode, 0, c.stdout)                 # reading is never blocked
+        finally:
+            lk.release()
+
+    def test_every_writing_script_takes_the_lock(self):
+        for name in ("build_state.py", "intake_uploads.py", "probe_live.py", "verify_track2.py"):
+            with open(os.path.join(self.ROOT, "scripts", name), encoding="utf-8") as f:
+                self.assertIn("hold_writer(ROOT", f.read(), name)
+
+
 class ReproduceTests(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp()

@@ -135,6 +135,11 @@ MUTANTS = [
      "tests.test_intake", "archive-bomb member limit ignored"),
     ("M59", "empire/track2.py", '    return "UNATTRIBUTED"', '    return "WHITEBOXX_ABSENT_DIRECT"',
      "tests.test_track2", "a real Track-2 failure excused as a missing dependency"),
+    ("M60", "empire/track2.py", '    bad_tests = {r["id"] for r in o["records"] if r["level"] in ("TEST", "SUBTEST")}',
+     '    bad_tests = {r["id"] for r in o["records"]}', "tests.test_track2", "setup-level records counted as tests (FR-T1-023)"),
+    ("M61", "scripts/build_state.py", '        lock = hold_writer(ROOT, "build_state")', '        lock = type("L", (), {"release": lambda self: None})()',
+     "tests.test_lock", "state written without holding the writer lock (FAIL-006)"),
+    ("M62", "scripts/battery.py", "    if held:\n", "    if False:\n", "tests.test_lock", "battery credits evidence under a foreign writer lock"),
 ]
 
 

@@ -7,7 +7,7 @@
   "limitations": "builder-tested only, not independently reviewed",
   "migrationNotes": "ABSENT (no TRACK-2 -> EMPIRE package has been sent)",
   "packageSha256": "VERIFIED",
-  "tests": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 75 of 132 ran tests passed; failure records by cause {'WHITEBOXX_ABSENT_DIRECT': 28, 'WHITEBOXX_ABSENT_SESSION_AUTHORITY': 7, 'WHITEBOXX_ABSENT_WORKER_IMPORT': 23}; module(s) needing WHITEBOXX did not run. Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate.",
+  "tests": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 188 discovered, 56 never started (setup needs WHITEBOXX), 132 ran: 76 passed, 56 not passing; 58 records = 56 test-level + 0 subtest-level + 2 setup-level; setup-level records are not tests and are not counted in testsRun; 56 tests never started because their class/module setup failed. Causes {'WHITEBOXX_ABSENT_DIRECT': 28, 'WHITEBOXX_ABSENT_SESSION_AUTHORITY': 7, 'WHITEBOXX_ABSENT_WORKER_IMPORT': 23}. Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate.",
   "tree": "OBSERVED (RESTORE.txt claims no tree)"
  },
  "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
@@ -68,6 +68,29 @@
   "absent": {
    "UMBRELLA_WBX_ROOT": "WHITEBOXX pre-external-01 (pin 469293d, bundle 81fb7ffe…) not supplied"
   },
+  "accounting": {
+   "discovered": 188,
+   "expectedFailure": 0,
+   "explanation": "58 records = 56 test-level + 0 subtest-level + 2 setup-level; setup-level records are not tests and are not counted in testsRun; 56 tests never started because their class/module setup failed",
+   "identityRecords": true,
+   "identityTestsRun": true,
+   "neverStarted": 56,
+   "passed": 76,
+   "records": 58,
+   "recordsByLevel": {
+    "SETUP": 2,
+    "TEST": 56
+   },
+   "skipped": 0,
+   "testsNotPassing": 56,
+   "testsRun": 132,
+   "testsWithMoreThanOneRecord": {},
+   "unexpectedSuccess": 0,
+   "unittestSummary": {
+    "errors": 31,
+    "failures": 27
+   }
+  },
   "causes": {
    "WHITEBOXX_ABSENT_DIRECT": 28,
    "WHITEBOXX_ABSENT_SESSION_AUTHORITY": 7,
@@ -91,10 +114,10 @@
   },
   "final": "FAILED (failures=27, errors=31)",
   "nature": "verification evidence about Track 2, not a reproduction of Track 2's gate and not adoption",
-  "passed": 75,
+  "passed": 76,
   "ran": 132,
   "result": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES"
  },
- "verdict": "NOT_ADOPTABLE_YET",
+ "verdict": "VERIFIED_IN_PART / NOT_YET_ADOPTABLE",
  "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here."
 }

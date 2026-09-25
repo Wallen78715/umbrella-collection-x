@@ -71,7 +71,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-06-pre-product-trust-mesh-candidate (f630b1f)</span></li>
 <li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-07-two-brain-synergy-candidate (95b2488)</span></li>
 <li><span class="chip">Observed</span><span>2026-09-24 — UMBRELLA_TRACK2: umbrella-08-federation-candidate-1 (f61c843)</span></li>
-<li><span class="chip">Observed</span><span>2026-09-25 — *: Track-1 directive received (21 rulings registered)</span></li>
+<li><span class="chip">Observed</span><span>2026-09-25 — *: Track-1 directive received (29 rulings registered)</span></li>
 <li><span class="chip">Observed</span><span>2026-09-25 — UMBRELLA_TRACK2: umbrella-universal-01 at cadab70</span></li>
 </ul>
 </div></div>
@@ -98,6 +98,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <li><span class="chip">Observed</span><span>8 Empire systems have no artifact in Track 1 (INC-007)</span></li>
 <li><span class="chip">Observed</span><span>Track-2 UMBRELLA gate cannot be reproduced: it needs MIND-MASTER.bundle (f54f6cbc…) and whiteboxx-pre-external-01.bundle (81fb7ffe…), neither supplied (INC-008)</span></li>
 <li><span class="chip">Observed</span><span>The directive&#x27;s Captain-asks-MIND journey (§037) needs Captain to relay another system&#x27;s result; the probed Captain Mind (0.1.0-CM01A) has no relay surface. The journey runs only with Track 1&#x27;s Empire-side relay standing in for Captain. (INC-009)</span></li>
+<li><span class="chip">Observed</span><span>ORPHANED BUILDER WRITE: a command from the builder&#x27;s previous turn (the announced §067 timeline work) kept running after the Founder&#x27;s hold (FR-T1-027) and modified 5 tracked files, then started a re-intake with reproductions. Detected by the builder&#x27;s clean-tree check at the start of the next action; the process was stopped before it rewrote any evidence; all 5 files were restored; candidate 6 re-proven intact (strict battery GREEN at its exact tree). Root cause: the writer lock (empire/lock.py) existed and was tested but no writing script acquired it. Repaired: every writing script now holds the lock. (INC-013)</span></li>
 </ul>
 </div></div>
 <div class="q"><h2>What needs money?</h2><div><ul>
@@ -112,9 +113,10 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <div class="q"><h2>What needs an asset?</h2><div><ul>
 <li><span class="chip">Observed</span><span>1.1 LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25: not supplied</span></li>
 <li><span class="chip">Observed</span><span>1.2 Master Archive checksum file: not supplied</span></li>
-<li><span class="chip">Observed</span><span>2.1 latest MIND: admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending</span></li>
 <li><span class="chip">Observed</span><span>2.2 latest WHITEBOXX: not supplied</span></li>
+<li><span class="chip">Observed</span><span>4.1 checksum files for every package lacking one: pending: [&#x27;mind-v31-closure-candidate-2&#x27;]</span></li>
 <li><span class="chip">Observed</span><span>2.3 Lion Beat Candidate 18: not supplied</span></li>
+<li><span class="chip">Observed</span><span>2.1 latest MIND: admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending</span></li>
 <li><span class="chip">Observed</span><span>2.4 latest Lion Land: not supplied</span></li>
 <li><span class="chip">Observed</span><span>2.5 latest Hollywood Zero / Mega-X: not supplied</span></li>
 <li><span class="chip">Observed</span><span>2.6 latest Lion Empire / HQ: not supplied</span></li>
@@ -126,7 +128,6 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <li><span class="chip">Observed</span><span>3.4 Track-2 directive: not supplied</span></li>
 <li><span class="chip">Observed</span><span>3.5 current decision register: not supplied</span></li>
 <li><span class="chip">Observed</span><span>3.6 transfer briefs: not supplied</span></li>
-<li><span class="chip">Observed</span><span>4.1 checksum files for every package lacking one: pending: [&#x27;mind-v31-closure-candidate-2&#x27;]</span></li>
 </ul>
 </div></div>
 <div class="q"><h2>What can go to market?</h2><div><ul>
@@ -185,6 +186,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <div class="inc LOW"><b>INC-010</b> MIND battery hygiene guard (scripts/battery.sh) matches only open(...).read/write chains; tests/test_mind_next_02_corrupt_store.py:95 uses json.load(open(path)) and json.dump(d, open(path, &#x27;w&#x27;)), which the guard does not catch (ResourceWarning: unclosed file during the d54de94 battery). Suggestion from Track 1&#x27;s own experience (FAIL-003): a text pattern and even &#x27;-W error::ResourceWarning&#x27; miss this class; hooking sys.unraisablehook in the test runner catches it. <span style="color:var(--muted)">(owning system finding, low)</span></div>
 <div class="inc LOW"><b>INC-011</b> Track 2&#x27;s worker launcher starts workers with stderr=subprocess.DEVNULL (umbrella/rpc.py), so a worker that cannot start (e.g. the edge worker importing WHITEBOXX&#x27;s backbone) surfaces only as &#x27;the worker exited&#x27;, with the cause discarded <span style="color:var(--muted)">(owning system finding, low)</span></div>
 <div class="inc LOW"><b>INC-012</b> Track 2&#x27;s tests default to builder-machine paths (/home/claude/frozen-systems/*, /mnt/user-data/uploads/MIND-MASTER.bundle); when absent, some fail as IndexError from an empty sha256sum output instead of a named refusal <span style="color:var(--muted)">(owning system finding, low)</span></div>
+<div class="inc HIGH"><b>INC-013</b> ORPHANED BUILDER WRITE: a command from the builder&#x27;s previous turn (the announced §067 timeline work) kept running after the Founder&#x27;s hold (FR-T1-027) and modified 5 tracked files, then started a re-intake with reproductions. Detected by the builder&#x27;s clean-tree check at the start of the next action; the process was stopped before it rewrote any evidence; all 5 files were restored; candidate 6 re-proven intact (strict battery GREEN at its exact tree). Root cause: the writer lock (empire/lock.py) existed and was tested but no writing script acquired it. Repaired: every writing script now holds the lock. <span style="color:var(--muted)">(integrity event, high)</span></div>
 </section><section class="block"><h2>Ask the portfolio</h2><p>Standard questions, answered from machine state. Questions outside this set are refused rather than guessed.</p>
 <div class="q"><h2>Where is Captain used?</h2><div><p style="margin:0">Owned by CAPTAIN_MIND. Mentioned by CYBERKIDZ, LION_BEAT, LION_LAND. May be asked by contract by MIND.</p></div></div>
 <div class="q"><h2>Which products depend on MIND?</h2><div><p style="margin:0">By contract: CAPTAIN_MIND. Also pinned by the Track-2 line: yes.</p></div></div>

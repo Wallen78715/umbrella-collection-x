@@ -29,9 +29,11 @@ OVERLAP = {
 def _suite_line(t):
     if not t:
         return "NOT_RUN: the Track-2 gate needs MIND-MASTER.bundle and the WHITEBOXX bundle (not supplied)"
-    return ("%s: %s of %s ran tests passed; failure records by cause %s; module(s) needing WHITEBOXX did not run. "
-            "Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate."
-            % (t["result"], t.get("passed"), t.get("ran"), t.get("causes")))
+    a = t.get("accounting") or {}
+    return ("%s: %s discovered, %s never started (setup needs WHITEBOXX), %s ran: %s passed, %s not passing; %s. "
+            "Causes %s. Dependencies from anchored bundles at Track 2's pins; WHITEBOXX absent. Not Track 2's gate."
+            % (t["result"], a.get("discovered"), a.get("neverStarted"), a.get("testsRun"), a.get("passed"),
+               a.get("testsNotPassing"), a.get("explanation"), t.get("causes")))
 
 
 def track2_lane(inp, systems):
@@ -57,10 +59,11 @@ def track2_lane(inp, systems):
                 "classification": "UNDECIDED — compare on evidence at UMBRELLA-CONVERGENCE-01"}
                for k, (t2, t1) in OVERLAP.items()]
     suite = inp.get("track2Suite") or {}
-    return {"suite": {k: suite.get(k) for k in ("result", "ran", "passed", "final", "causes", "dependencies", "absent", "nature")},
+    return {"suite": {k: suite.get(k) for k in ("result", "ran", "passed", "final", "causes", "dependencies", "absent", "nature",
+                                                 "accounting")},
             "package": name, "packageSha256": art.get("sha256"), "classifiedAs": "TRACK-2 / EXTERNAL FEDERATION CORE (FR-T1-013, FR-T1-021)",
             "candidate": u.get("candidates", [{}])[0].get("candidateId"),
-            "checks": checks, "verdict": "NOT_ADOPTABLE_YET",
+            "checks": checks, "verdict": "VERIFIED_IN_PART / NOT_YET_ADOPTABLE",
             "why": "It is not a frozen TRACK-2 -> EMPIRE package, and its own gate cannot be reproduced here.",
             "overlap": overlap}
 

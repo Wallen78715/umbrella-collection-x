@@ -20,16 +20,6 @@
   "title": "Master Archive checksum file"
  },
  {
-  "detail": "admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending",
-  "group": "2 Newest product packages",
-  "id": "2.1",
-  "satisfiedBy": {
-   "system": "MIND"
-  },
-  "status": "PRESENT_NEWER_PENDING",
-  "title": "latest MIND"
- },
- {
   "detail": "not supplied",
   "group": "2 Newest product packages",
   "id": "2.2",
@@ -40,6 +30,16 @@
   "title": "latest WHITEBOXX"
  },
  {
+  "detail": "pending: ['mind-v31-closure-candidate-2']",
+  "group": "4 Checksums beside every large package",
+  "id": "4.1",
+  "satisfiedBy": {
+   "noUnanchoredBundles": true
+  },
+  "status": "MISSING",
+  "title": "checksum files for every package lacking one"
+ },
+ {
   "detail": "not supplied",
   "group": "2 Newest product packages",
   "id": "2.3",
@@ -48,6 +48,16 @@
   },
   "status": "MISSING",
   "title": "Lion Beat Candidate 18"
+ },
+ {
+  "detail": "admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending",
+  "group": "2 Newest product packages",
+  "id": "2.1",
+  "satisfiedBy": {
+   "system": "MIND"
+  },
+  "status": "PRESENT_NEWER_PENDING",
+  "title": "latest MIND"
  },
  {
   "detail": "not supplied",
@@ -182,16 +192,6 @@
   },
   "status": "MISSING",
   "title": "transfer briefs"
- },
- {
-  "detail": "pending: ['mind-v31-closure-candidate-2']",
-  "group": "4 Checksums beside every large package",
-  "id": "4.1",
-  "satisfiedBy": {
-   "noUnanchoredBundles": true
-  },
-  "status": "MISSING",
-  "title": "checksum files for every package lacking one"
  },
  {
   "detail": "classified TRACK2_REFERENCE",

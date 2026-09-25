@@ -43,7 +43,7 @@ class LabTests(unittest.TestCase):
 class Track2LaneTests(unittest.TestCase):
     def test_track2_lane_blocks_without_pins(self):
         t = S["track2Intake"]
-        self.assertEqual(t["verdict"], "NOT_ADOPTABLE_YET")
+        self.assertEqual(t["verdict"], "VERIFIED_IN_PART / NOT_YET_ADOPTABLE")
         self.assertTrue(t["checks"]["tests"].startswith("PARTIAL"))     # suite run as evidence; gate still not reproducible
         self.assertEqual(t["checks"]["packageSha256"], "VERIFIED")
 
@@ -58,7 +58,7 @@ class FeedQueueTests(unittest.TestCase):
     Q = {q["id"]: q for q in S["feedQueue"]}
 
     def test_founder_order_is_kept(self):
-        self.assertEqual([q["id"] for q in S["feedQueue"]][:3], ["1.1", "1.2", "2.1"])
+        self.assertEqual([q["id"] for q in S["feedQueue"]][:5], ["1.1", "1.2", "2.2", "4.1", "2.3"])   # FR-T1-026
         self.assertTrue(S["missingQueue"][0]["system"].startswith("1.1 LION-BRAND-STUDIOS-MASTER-ARCHIVE"))
 
     def test_statuses_come_from_machine_state(self):

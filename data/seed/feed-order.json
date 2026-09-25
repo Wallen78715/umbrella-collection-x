@@ -1,23 +1,169 @@
-{"_about": "The Founder's feeding order (ruling FR-T1-021). Each slot's STATUS is computed from machine state by empire/fabric.feed_queue: a slot is satisfied by an artifact that passed intake and was classified or identified as the slot's system, never by a file name.",
+{
+ "_about": "The Founder's feeding order (ruling FR-T1-021, re-ordered by FR-T1-026: archive, WHITEBOXX, MIND V3.1 checksum, Lion Beat C18, then the rest). Each slot's STATUS is computed from machine state by empire/fabric.feed_queue: a slot is satisfied by an artifact that passed intake and was classified or identified as the slot's system, never by a file name.",
  "slots": [
-  {"id": "1.1", "group": "1 Master Archive", "title": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25", "satisfiedBy": {"class": "MASTER_ARCHIVE"}},
-  {"id": "1.2", "group": "1 Master Archive", "title": "Master Archive checksum file", "satisfiedBy": {"externalAnchorFor": "MASTER_ARCHIVE"}},
-  {"id": "2.1", "group": "2 Newest product packages", "title": "latest MIND", "satisfiedBy": {"system": "MIND"}},
-  {"id": "2.2", "group": "2 Newest product packages", "title": "latest WHITEBOXX", "satisfiedBy": {"system": "WHITEBOXX"}},
-  {"id": "2.3", "group": "2 Newest product packages", "title": "Lion Beat Candidate 18", "satisfiedBy": {"system": "LION_BEAT"}},
-  {"id": "2.4", "group": "2 Newest product packages", "title": "latest Lion Land", "satisfiedBy": {"system": "LION_LAND"}},
-  {"id": "2.5", "group": "2 Newest product packages", "title": "latest Hollywood Zero / Mega-X", "satisfiedBy": {"system": "HOLLYWOOD_ZERO"}},
-  {"id": "2.6", "group": "2 Newest product packages", "title": "latest Lion Empire / HQ", "satisfiedBy": {"system": "LION_EMPIRE_HQ"}},
-  {"id": "2.7", "group": "2 Newest product packages", "title": "Captain Mind / CM-05x (real bundle)", "satisfiedBy": {"system": "CAPTAIN_MIND", "ownBundle": true}},
-  {"id": "2.8", "group": "2 Newest product packages", "title": "Commander Vault", "satisfiedBy": {"class": "COMMANDER_VAULT"}},
-  {"id": "2.9", "group": "2 Newest product packages", "title": "asset estate", "satisfiedBy": {"class": "ASSET_ESTATE"}},
-  {"id": "2.10", "group": "2 Newest product packages", "title": "newest CyberKidz / HealthKidz superseding the archive", "satisfiedBy": {"systemsAll": ["CYBERKIDZ", "HEALTHKIDZ"]}},
-  {"id": "3.1", "group": "3 Governance / authority", "title": "Work Bible", "satisfiedBy": {"class": "WORK_BIBLE"}},
-  {"id": "3.2", "group": "3 Governance / authority", "title": "Founder rulings", "satisfiedBy": {"rulingsRegistered": true}},
-  {"id": "3.3", "group": "3 Governance / authority", "title": "Track-1 directive", "satisfiedBy": {"rulingsRegistered": true}},
-  {"id": "3.4", "group": "3 Governance / authority", "title": "Track-2 directive", "satisfiedBy": {"class": "TRACK2_DIRECTIVE"}},
-  {"id": "3.5", "group": "3 Governance / authority", "title": "current decision register", "satisfiedBy": {"class": "DECISION_REGISTER"}},
-  {"id": "3.6", "group": "3 Governance / authority", "title": "transfer briefs", "satisfiedBy": {"class": "TRANSFER_BRIEF"}},
-  {"id": "4.1", "group": "4 Checksums beside every large package", "title": "checksum files for every package lacking one", "satisfiedBy": {"noUnanchoredBundles": true}},
-  {"id": "5.1", "group": "5 Track-2 package", "title": "Track-2 package (TRACK-2 / EXTERNAL FEDERATION CORE)", "satisfiedBy": {"class": "TRACK2_REFERENCE"}}
- ]}
+  {
+   "id": "1.1",
+   "group": "1 Master Archive",
+   "title": "LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25",
+   "satisfiedBy": {
+    "class": "MASTER_ARCHIVE"
+   }
+  },
+  {
+   "id": "1.2",
+   "group": "1 Master Archive",
+   "title": "Master Archive checksum file",
+   "satisfiedBy": {
+    "externalAnchorFor": "MASTER_ARCHIVE"
+   }
+  },
+  {
+   "id": "2.2",
+   "group": "2 Newest product packages",
+   "title": "latest WHITEBOXX",
+   "satisfiedBy": {
+    "system": "WHITEBOXX"
+   }
+  },
+  {
+   "id": "4.1",
+   "group": "4 Checksums beside every large package",
+   "title": "checksum files for every package lacking one",
+   "satisfiedBy": {
+    "noUnanchoredBundles": true
+   }
+  },
+  {
+   "id": "2.3",
+   "group": "2 Newest product packages",
+   "title": "Lion Beat Candidate 18",
+   "satisfiedBy": {
+    "system": "LION_BEAT"
+   }
+  },
+  {
+   "id": "2.1",
+   "group": "2 Newest product packages",
+   "title": "latest MIND",
+   "satisfiedBy": {
+    "system": "MIND"
+   }
+  },
+  {
+   "id": "2.4",
+   "group": "2 Newest product packages",
+   "title": "latest Lion Land",
+   "satisfiedBy": {
+    "system": "LION_LAND"
+   }
+  },
+  {
+   "id": "2.5",
+   "group": "2 Newest product packages",
+   "title": "latest Hollywood Zero / Mega-X",
+   "satisfiedBy": {
+    "system": "HOLLYWOOD_ZERO"
+   }
+  },
+  {
+   "id": "2.6",
+   "group": "2 Newest product packages",
+   "title": "latest Lion Empire / HQ",
+   "satisfiedBy": {
+    "system": "LION_EMPIRE_HQ"
+   }
+  },
+  {
+   "id": "2.7",
+   "group": "2 Newest product packages",
+   "title": "Captain Mind / CM-05x (real bundle)",
+   "satisfiedBy": {
+    "system": "CAPTAIN_MIND",
+    "ownBundle": true
+   }
+  },
+  {
+   "id": "2.8",
+   "group": "2 Newest product packages",
+   "title": "Commander Vault",
+   "satisfiedBy": {
+    "class": "COMMANDER_VAULT"
+   }
+  },
+  {
+   "id": "2.9",
+   "group": "2 Newest product packages",
+   "title": "asset estate",
+   "satisfiedBy": {
+    "class": "ASSET_ESTATE"
+   }
+  },
+  {
+   "id": "2.10",
+   "group": "2 Newest product packages",
+   "title": "newest CyberKidz / HealthKidz superseding the archive",
+   "satisfiedBy": {
+    "systemsAll": [
+     "CYBERKIDZ",
+     "HEALTHKIDZ"
+    ]
+   }
+  },
+  {
+   "id": "3.1",
+   "group": "3 Governance / authority",
+   "title": "Work Bible",
+   "satisfiedBy": {
+    "class": "WORK_BIBLE"
+   }
+  },
+  {
+   "id": "3.2",
+   "group": "3 Governance / authority",
+   "title": "Founder rulings",
+   "satisfiedBy": {
+    "rulingsRegistered": true
+   }
+  },
+  {
+   "id": "3.3",
+   "group": "3 Governance / authority",
+   "title": "Track-1 directive",
+   "satisfiedBy": {
+    "rulingsRegistered": true
+   }
+  },
+  {
+   "id": "3.4",
+   "group": "3 Governance / authority",
+   "title": "Track-2 directive",
+   "satisfiedBy": {
+    "class": "TRACK2_DIRECTIVE"
+   }
+  },
+  {
+   "id": "3.5",
+   "group": "3 Governance / authority",
+   "title": "current decision register",
+   "satisfiedBy": {
+    "class": "DECISION_REGISTER"
+   }
+  },
+  {
+   "id": "3.6",
+   "group": "3 Governance / authority",
+   "title": "transfer briefs",
+   "satisfiedBy": {
+    "class": "TRANSFER_BRIEF"
+   }
+  },
+  {
+   "id": "5.1",
+   "group": "5 Track-2 package",
+   "title": "Track-2 package (TRACK-2 / EXTERNAL FEDERATION CORE)",
+   "satisfiedBy": {
+    "class": "TRACK2_REFERENCE"
+   }
+  }
+ ]
+}

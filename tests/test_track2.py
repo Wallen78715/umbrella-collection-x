@@ -1,7 +1,7 @@
 import unittest
 
 from empire.state import build_state
-from empire.track2 import attribute, parse, CAUSES
+from empire.track2 import attribute, account, CAUSES
 
 S = build_state()
 
@@ -14,18 +14,33 @@ class Track2AttributionTests(unittest.TestCase):
         self.assertEqual(attribute("No such file: '/mnt/user-data/uploads/MIND-MASTER.bundle'"), "MIND_MASTER_BUNDLE_ABSENT")
         self.assertEqual(attribute("AssertionError: 3 != 4"), "UNATTRIBUTED")      # a real failure is never excused
 
-    def test_parse_counts(self):
-        out = ("test_a (m.C.test_a) ... ok\ntest_b (m.C.test_b) ... FAIL\n" + "=" * 70 +
-               "\nFAIL: test_b (m.C.test_b)\n" + "-" * 70 + "\nAssertionError: no\n\n" + "-" * 70 +
-               "\nRan 2 tests in 0.1s\n\nFAILED (failures=1)\n")
-        p = parse(out)
-        self.assertEqual((p["ran"], p["passed"], p["attribution"]), (2, 1, {"m.C.test_b": "UNATTRIBUTED"}))
+    def test_accounting_separates_setup_records_from_tests(self):
+        o = {"discovered": 6, "testsRun": 4, "success": ["a", "b"], "skipped": [], "expectedFailure": [],
+             "unexpectedSuccess": [], "failures": 1, "errors": 2,
+             "records": [{"level": "TEST", "id": "c", "kind": "FAIL"}, {"level": "TEST", "id": "d", "kind": "ERROR"},
+                         {"level": "SETUP", "id": "setUpClass (m.K)", "kind": "ERROR"}]}
+        a = account(o)
+        self.assertEqual((a["passed"], a["testsNotPassing"], a["records"], a["neverStarted"]), (2, 2, 3, 2))
+        self.assertEqual(a["recordsByLevel"], {"SETUP": 1, "TEST": 2})
+        self.assertTrue(a["identityTestsRun"] and a["identityRecords"])
+
+    def test_one_test_with_several_subtest_failures_counts_once(self):
+        o = {"discovered": 2, "testsRun": 2, "success": ["a", "b"], "skipped": [], "expectedFailure": [],
+             "unexpectedSuccess": [], "failures": 2, "errors": 0,
+             "records": [{"level": "SUBTEST", "id": "b", "kind": "FAIL"}, {"level": "SUBTEST", "id": "b", "kind": "FAIL"}]}
+        a = account(o)
+        self.assertEqual((a["passed"], a["testsNotPassing"], a["testsWithMoreThanOneRecord"]), (1, 1, {"b": 2}))
+        self.assertTrue(a["identityTestsRun"])
 
     def test_lane_reports_partial_evidence_and_stays_unadopted(self):
         t = S["track2Intake"]
-        self.assertEqual(t["verdict"], "NOT_ADOPTABLE_YET")
+        self.assertEqual(t["verdict"], "VERIFIED_IN_PART / NOT_YET_ADOPTABLE")          # FR-T1-024
         self.assertTrue(t["checks"]["tests"].startswith("PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES"))
-        self.assertEqual(t["suite"]["ran"], 132)
+        a = t["suite"]["accounting"]
+        self.assertEqual((a["discovered"], a["neverStarted"], a["testsRun"], a["passed"], a["testsNotPassing"], a["records"]),
+                         (188, 56, 132, 76, 56, 58))                                   # FR-T1-023 reconciliation
+        self.assertEqual(a["recordsByLevel"], {"SETUP": 2, "TEST": 56})
+        self.assertTrue(a["identityTestsRun"] and a["identityRecords"])
         self.assertNotIn("UNATTRIBUTED", t["suite"]["causes"])
         self.assertIn("SUBSTITUTE", t["suite"]["dependencies"]["UMBRELLA_MIND_BUNDLE"]["substitute"])
         self.assertIn("not a reproduction of Track 2's gate", t["suite"]["nature"])

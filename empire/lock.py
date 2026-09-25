@@ -118,3 +118,24 @@ class SourceGuard:
             if exc_type is None:
                 raise SourceMoved("source moved during the run: before=%s after=%s" % (self.before, self.after))
         return False
+
+
+def hold_writer(root, holder):
+    """For writing scripts: acquire the Track-1 writer lock or exit with a clear refusal (FAIL-006)."""
+    import sys
+    lk = WriterLock(root, holder)
+    try:
+        lk.acquire()
+    except LockHeld as e:
+        sys.stderr.write("REFUSED: another writer holds the Track-1 lock: %s\n" % e)
+        raise SystemExit(3)
+    return lk
+
+
+def foreign_lock(root):
+    """A live lock held by some other process means evidence produced now could be against moving source."""
+    lk = WriterLock(root, "battery")
+    info = lk.read()
+    if info is None or lk.is_stale(info):
+        return None
+    return info if info.get("corrupt") or info.get("pid") != os.getpid() else None

@@ -41,6 +41,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
     a = ap.parse_args()
+    from empire.lock import hold_writer
+    lock = hold_writer(ROOT, "verify_track2")
     inp = load_inputs()
     t2 = inp["facts"]["UMBRELLA@universal-01"]
     man = t2["manifests"]
@@ -69,6 +71,7 @@ def main():
         return 0
     finally:
         shutil.rmtree(wd, ignore_errors=True)
+        lock.release()
 
 
 if __name__ == "__main__":
