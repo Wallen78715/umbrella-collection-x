@@ -39,6 +39,7 @@ def readiness_lint(systems):
     problems = []
     for sid, s in systems.items():
         for d, v in s["readiness"].items():
-            if v in ("READY", "INDEPENDENTLY_REVIEWED", "BUILDER_TESTED") and not s.get("admitted"):   # H21
+            if ((v in ("READY", "INDEPENDENTLY_REVIEWED") and not s.get("admitted")) or        # H21: needs admission
+                    (v == "BUILDER_TESTED" and not s["candidates"])):                      # a reproduced battery is a fact
                 problems.append("%s shows %s=%s without an artifact" % (sid, d, v))
     return problems

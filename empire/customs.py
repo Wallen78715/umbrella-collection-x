@@ -10,8 +10,8 @@ from collections import Counter
 
 from .census import admissible, ANCHORED
 
-RECOMMENDATIONS = ("ADMITTED_CONTRACT_ONLY", "HOLD_PENDING_CHECKSUM", "HOLD_PASSPORT_FAILED", "HOLD_BATTERY_NOT_GREEN",
-                   "TRACK2_LANE", "AWAITING_ARTIFACT")
+RECOMMENDATIONS = ("ADMITTED_CONTRACT_ONLY", "HOLD_PENDING_CHECKSUM", "HOLD_PASSPORT_FAILED", "HOLD_AWAITING_PASSPORT_PROBE",
+                   "HOLD_BATTERY_NOT_GREEN", "TRACK2_LANE", "AWAITING_ARTIFACT")
 
 
 def _claims(state, sid, s):
@@ -68,7 +68,8 @@ def report(state, sid):
         elif c["reproduced"] != "GREEN":
             rec, why = "HOLD_BATTERY_NOT_GREEN", "own battery not reproduced green"
         else:
-            rec, why = "HOLD_PASSPORT_FAILED", "passport probe not VERIFIED"
+            rec, why = (("HOLD_PASSPORT_FAILED", "passport probe ran and was not VERIFIED") if c.get("lastProbe")
+                        else ("HOLD_AWAITING_PASSPORT_PROBE", "no passport probe has run yet"))   # missing is not failed
     return {"system": sid, "name": s["name"], "identity": {"newest": newest["candidateId"] if newest else None,
                                                           "admitted": s.get("admittedCandidate"),
                                                           "pendingSuccessor": s.get("pendingSuccessor")},

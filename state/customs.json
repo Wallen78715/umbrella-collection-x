@@ -390,9 +390,9 @@
     "passport": "NOT_PROBED"
    }
   ],
-  "recommendation": "HOLD_PASSPORT_FAILED",
+  "recommendation": "HOLD_AWAITING_PASSPORT_PROBE",
   "system": "LION_BEAT",
-  "why": "passport probe not VERIFIED"
+  "why": "no passport probe has run yet"
  },
  "LION_EMPIRE_HQ": {
   "capabilityStates": {

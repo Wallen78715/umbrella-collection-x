@@ -193,7 +193,7 @@
   },
   {
    "attack": "missing asset presented ready",
-   "detail": "LION_BEAT shows TECHNOLOGY=BUILDER_TESTED without an artifact",
+   "detail": "LION_BEAT shows PRODUCT=READY without an artifact",
    "outcome": "REFUSED",
    "ownerCheck": "guards.readiness_lint"
   }

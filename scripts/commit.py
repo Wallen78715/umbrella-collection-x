@@ -42,6 +42,10 @@ def main():
     if missing:
         print("REFUSED: named files that did not change: %s" % missing)
         return 3
+    t = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "run_tests.py")], cwd=ROOT, capture_output=True, text=True)
+    if t.returncode != 0:
+        print("REFUSED: the test suite is not green; nothing is committed on a red suite")
+        return 4
     subprocess.run(["git", "add", "--"] + [p for p in changed], cwd=ROOT, check=True)
     subprocess.run(["git", "commit", "-q", "-m", a.m], cwd=ROOT, check=True)
     print("COMMITTED %d files" % len(changed))
