@@ -160,6 +160,10 @@ MUTANTS = [
      "            return True", "tests.test_resume", "diverged Track-1 bundles resumed as if linear (fork missed)"),
     ("M72", "empire/resume.py", '    return {"class": "TRACK1_SELF", "why": "carries Track-1 candidate tags %s" % sorted(tags)[-3:]}',
      "    return None", "tests.test_resume", "Track 1's own bundle left unclassified at intake"),
+    ("M73", "empire/intake.py", '    if h.hexdigest() != manifest["sha256"]:', "    if False:",
+     "tests.test_upload_kit", "a rebuilt upload accepted without matching its whole checksum"),
+    ("M74", "empire/intake.py", '            if ph.hexdigest() != p["sha256"]:', "            if False:",
+     "tests.test_upload_kit", "a part that is not what the manifest says is accepted"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

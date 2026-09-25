@@ -32,6 +32,36 @@ def dump(path, obj):
         f.write("\n")
 
 
+def prepare_uploads(uploads, workdir):
+    """Every regular upload, plus files rebuilt from verified parts (founder-kit/prepare_upload.py). Manifests are
+    recognised by CONTENT; parts are matched by sha256; a failed rebuild leaves its parts visible as ordinary uploads."""
+    from empire.intake import reassemble, PARTS_FORMAT
+    files = [(n, os.path.join(uploads, n)) for n in sorted(os.listdir(uploads)) if os.path.isfile(os.path.join(uploads, n))]
+    by_sha = {}
+    for n, p in files:
+        by_sha.setdefault(sha256_file(p), p)
+    manifests = []
+    for n, p in files:
+        if os.path.getsize(p) < (1 << 20):
+            try:
+                with open(p, encoding="utf-8") as f:
+                    m = json.load(f)
+            except (ValueError, UnicodeDecodeError, OSError):
+                continue
+            if isinstance(m, dict) and m.get("format") == PARTS_FORMAT:
+                manifests.append((n, p, m))
+    consumed, extra, results = set(), [], []
+    for n, p, m in manifests:
+        out = os.path.join(workdir, "rebuilt-%d-%s" % (len(results), os.path.basename(str(m.get("name", "x")))))
+        r = reassemble(m, by_sha, out)
+        results.append(dict({k: v for k, v in r.items() if k != "path"}, manifest=n))
+        consumed.add(p)
+        if r["state"] == "REASSEMBLED":
+            consumed |= {by_sha[x] for x in r["partShas"]}
+            extra.append(("%s [rebuilt from %d parts]" % (m["name"], r["parts"]), out))
+    return [(n, p) for n, p in files if p not in consumed] + extra, results
+
+
 def track1_self(path, workdir):
     """Track 1's own bundle, recognised by CONTENT (candidate tags inside git), never by its file name."""
     from empire.intake import inspect
@@ -158,10 +188,8 @@ def main():
     records, index = {}, {}
     try:
         anchors_found = []
-        for name in sorted(os.listdir(a.uploads)):
-            path = os.path.join(a.uploads, name)
-            if not os.path.isfile(path):
-                continue
+        uploads, reassembly = prepare_uploads(a.uploads, workdir)
+        for name, path in uploads:
             if name.endswith(".sha256"):
                 anchors_found.append(read_anchor_file(path))
                 continue
@@ -229,6 +257,7 @@ def main():
         dump(os.path.join(OUT, "INDEX.json"), index)
         import time as _t
         dump(os.path.join(OUT, "RUN.json"), {"at": _t.strftime("%Y-%m-%dT%H:%M:%SZ", _t.gmtime()), "uploads": len(index),
+                                             "reassembly": reassembly,
                                              "anchorFiles": len(anchors_found),
                                              "duplicates": sum(1 for i in index.values() if i["class"] == "DUPLICATE"),
                                              "reproduced": bool(a.reproduce)})

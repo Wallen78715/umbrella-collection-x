@@ -418,3 +418,33 @@ def collapse_duplicates(records):
         elif hits:
             out[n] = {"relation": "CONTAINS", "contains": sorted({canon[by_sha[e["sha256"]][0]] for e in hits})}
     return out
+
+
+PARTS_FORMAT = "track1-parts/1"
+
+
+def reassemble(manifest, available, out_path):
+    """Rebuild a split upload. available: {sha256: path} of every uploaded file. Parts are matched by CONTENT; each
+    part and the whole are verified; anything short of an exact rebuild is reported and nothing is produced."""
+    res = {"name": manifest.get("name"), "expected": manifest.get("sha256"), "parts": len(manifest.get("parts") or [])}
+    if manifest.get("format") != PARTS_FORMAT or not manifest.get("parts") or not manifest.get("sha256"):
+        return dict(res, state="MANIFEST_INVALID")
+    missing = [p["file"] for p in manifest["parts"] if p.get("sha256") not in available]
+    if missing:
+        return dict(res, state="PARTS_INCOMPLETE", missing=missing)
+    h = hashlib.sha256()
+    with open(out_path, "wb") as out:
+        for p in manifest["parts"]:
+            ph = hashlib.sha256()
+            with open(available[p["sha256"]], "rb") as src:
+                for chunk in iter(lambda: src.read(1 << 20), b""):
+                    ph.update(chunk)
+                    h.update(chunk)
+                    out.write(chunk)
+            if ph.hexdigest() != p["sha256"]:
+                os.remove(out_path)
+                return dict(res, state="PART_MISMATCH", part=p["file"])
+    if h.hexdigest() != manifest["sha256"]:
+        os.remove(out_path)
+        return dict(res, state="WHOLE_MISMATCH", got=h.hexdigest())
+    return dict(res, state="REASSEMBLED", path=out_path, partShas=[p["sha256"] for p in manifest["parts"]])

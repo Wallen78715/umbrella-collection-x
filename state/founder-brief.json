@@ -93,12 +93,12 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: 10 uploads, 4 checksum files, 7 duplicates collapsed by content"
+    "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
+    "text": "2026-09-25 — *: 10 uploads, 4 checksum files, 7 duplicates collapsed by content"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -378,7 +378,7 @@
  "snapshot": {
   "evidenceDigest": "1d10884183169e6e65099a0cd93d7bedbe3ff62da6ebafaf4b6be08f8777072d",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T13:42:06Z",
+  "latestEvent": "2026-09-25T14:55:44Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }
