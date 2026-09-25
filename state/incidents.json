@@ -235,5 +235,22 @@
   "systems": [
    "TRACK1"
   ]
+ },
+ {
+  "evidence": [
+   "git blame scripts/sweep.py: render()/--embedded lines from e5fb89b",
+   "e5fb89b commit message does not mention them"
+  ],
+  "id": "INC-014",
+  "key": "INTEGRITY_EVENT:TRACK1",
+  "kind": "INTEGRITY_EVENT",
+  "needsFounder": false,
+  "regression": "tests/test_harness.py::test_unnamed_non_derived_changes_are_refused",
+  "severity": "HIGH",
+  "status": "OPEN",
+  "summary": "UNREVIEWED CODE IN FROZEN CANDIDATES 12 AND 13: 41 lines of embedded-code sweep support in scripts/sweep.py were committed in e5fb89b without review. Most likely an interrupted builder command (the embedded sweep announced just before the Founder's FR-T1-034 message) kept running and edited the file; the next turn skipped its clean-tree check, and `git add -A` committed the edit with unrelated work. Impact: tooling only (no Empire runtime code); its embedded path had never run, so no candidate evidence depended on it. Reviewed at candidate 14 (sound, with a baseline guard; two small defects fixed); scripts/commit.py now refuses any changed file that is neither named nor derived.",
+  "systems": [
+   "TRACK1"
+  ]
  }
 ]

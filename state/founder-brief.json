@@ -146,6 +146,11 @@
     "source": "incidents",
     "state": "OBSERVED",
     "text": "ORPHANED BUILDER WRITE: a command from the builder's previous turn (the announced §067 timeline work) kept running after the Founder's hold (FR-T1-027) and modified 5 tracked files, then started a re-intake with reproductions. Detected by the builder's clean-tree check at the start of the next action; the process was stopped before it rewrote any evidence; all 5 files were restored; candidate 6 re-proven intact (strict battery GREEN at its exact tree). Root cause: the writer lock (empire/lock.py) existed and was tested but no writing script acquired it. Repaired: every writing script now holds the lock. (INC-013)"
+   },
+   {
+    "source": "incidents",
+    "state": "OBSERVED",
+    "text": "UNREVIEWED CODE IN FROZEN CANDIDATES 12 AND 13: 41 lines of embedded-code sweep support in scripts/sweep.py were committed in e5fb89b without review. Most likely an interrupted builder command (the embedded sweep announced just before the Founder's FR-T1-034 message) kept running and edited the file; the next turn skipped its clean-tree check, and `git add -A` committed the edit with unrelated work. Impact: tooling only (no Empire runtime code); its embedded path had never run, so no candidate evidence depended on it. Reviewed at candidate 14 (sound, with a baseline guard; two small defects fixed); scripts/commit.py now refuses any changed file that is neither named nor derived. (INC-014)"
    }
   ],
   "WHAT IS STILL FAKE / SIMULATED?": [
@@ -388,7 +393,7 @@
  "snapshot": {
   "evidenceDigest": "1d10884183169e6e65099a0cd93d7bedbe3ff62da6ebafaf4b6be08f8777072d",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T17:54:11Z",
+  "latestEvent": "2026-09-25T18:15:45Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

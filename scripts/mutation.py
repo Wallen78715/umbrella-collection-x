@@ -206,6 +206,11 @@ MUTANTS = [
      '    failed = sorted(k for k, v in ops.items() if not v.get("ok")) + sorted(k for k, v in refusals.items() if not v)',
      '    failed = sorted(k for k, v in ops.items() if not v.get("ok"))', "tests.test_capability_probe",
      "Captain passes although a refusal (tamper, fact, promotion) did not hold"),
+    ("M94", "empire/capability_probe.py", "    refusals = {k: v == EXPECTED_REFUSALS.get(k) for k, v in raised.items()}",
+     "    refusals = {k: bool(v) for k, v in raised.items()}", "tests.test_capability_probe",
+     "an unrelated crash counts as Captain refusing"),
+    ("M95", "empire/capability_probe.py", '    refused = out["refusesUnknownFormat"] == EXPECTED_REFUSALS["unknownFormat"]',
+     '    refused = bool(out["refusesUnknownFormat"])', "tests.test_capability_probe", "an unrelated crash counts as MIND refusing a format"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

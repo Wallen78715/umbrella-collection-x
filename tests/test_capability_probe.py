@@ -17,7 +17,7 @@ class MindPlatform:
         pass
     def ingest(self, text, fmt="fountain", name=None):
         if fmt != "fountain" and %(refuse)s:
-            raise SourceFormatNotRegistered(fmt)
+            raise %(exc)s(fmt)
         return {"truth": "OBSERVATION", "scenes": %(scenes)d, "characters_created": %(chars)r}
     def report(self, kind):
         if kind == "%(broken)s":
@@ -33,8 +33,9 @@ class CapabilityProbeTests(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.d, ignore_errors=True)
 
-    def stub(self, name, refuse=True, scenes=3, chars=("ARNE", "THE WOMAN", "MAYA"), broken="", truth="DERIVED_VIEW"):
-        src = STUB % {"refuse": refuse, "scenes": scenes, "chars": list(chars), "broken": broken, "truth": truth}
+    def stub(self, name, refuse=True, scenes=3, chars=("ARNE", "THE WOMAN", "MAYA"), broken="", truth="DERIVED_VIEW",
+             exc="SourceFormatNotRegistered"):
+        src = STUB % {"refuse": refuse, "scenes": scenes, "chars": list(chars), "broken": broken, "truth": truth, "exc": exc}
         ids = make_repo(os.path.join(self.d, name), {"mind_universe/__init__.py": "", "mind_universe/platform.py": src}, tag="pin")
         b = make_bundle(os.path.join(self.d, name), os.path.join(self.d, name + ".bundle"))
         return probe(b, {"ref": "pin", "commit": ids["commit"], "tree": ids["tree"]}, self.d)
@@ -48,6 +49,11 @@ class CapabilityProbeTests(unittest.TestCase):
         self.assertEqual(self.stub("broken", broken="continuity")["state"], "CAPABILITY_FAILURE")
         self.assertEqual(self.stub("nolabel", truth=None)["state"], "CAPABILITY_FAILURE")
         self.assertEqual(self.stub("scenes", scenes=2)["state"], "CAPABILITY_FAILURE")
+
+    def test_a_crash_is_not_a_refusal(self):
+        r = self.stub("crash", exc="TypeError")                                    # an unrelated error, not MIND's refusal
+        self.assertEqual(r["state"], "CAPABILITY_FAILURE")
+        self.assertIn("refusesUnknownFormat (TypeError)", r["why"])
 
     def test_accepting_an_unknown_format_is_a_failure(self):
         r = self.stub("lax", refuse=False)
@@ -202,6 +208,11 @@ class CaptainCapabilityProbeTests(unittest.TestCase):
         r = self.run_stub("ok")
         self.assertEqual((r["state"], r["exercised"]), ("EXERCISED", "5/5"), r.get("why"))
         self.assertTrue(all(r["refusals"].values()))
+
+    def test_an_unrelated_crash_never_counts_as_a_captain_refusal(self):
+        r = self.run_stub("crashy", refuse_fact="(1/0)")                           # ZeroDivisionError instead of refusing
+        self.assertEqual(r["state"], "CAPABILITY_FAILURE")
+        self.assertIn("founderSpeechNotStoredAsFact (ZeroDivisionError)", r["why"])
 
     def test_each_broken_behaviour_or_refusal_fails_the_probe(self):
         for name, kw, part in (("tamper", {"detect": False}, "tamperedAuditDetected"),

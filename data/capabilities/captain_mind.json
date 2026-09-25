@@ -2,7 +2,7 @@
  "_about": "Dated capability probes: what the admitted CAPTAIN_MIND DID on synthetic input in a disposable workspace. 'Exercised' means it ran and behaved as it says; quality is not judged.",
  "probes": [
   {
-   "at": "2026-09-25T17:54:11Z",
+   "at": "2026-09-25T18:15:45Z",
    "bundleSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
    "candidateId": "captain-mind@3018537",
    "discrepancies": [],
@@ -43,6 +43,11 @@
     "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
     "ref": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
     "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+   },
+   "raised": {
+    "founderSpeechNotStoredAsFact": "MemoryValidationError",
+    "onlyFounderPromotesToFact": "MemoryAuthorityError",
+    "tamperedAuditDetected": "AuditIntegrityError"
    },
    "refusals": {
     "founderSpeechNotStoredAsFact": true,

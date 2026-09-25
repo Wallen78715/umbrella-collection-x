@@ -88,6 +88,10 @@ LIMITATION_TEXT = {
 }
 
 
+EXPECTED_REFUSALS = {"unknownFormat": "SourceFormatNotRegistered", "tamperedAuditDetected": "AuditIntegrityError",
+                     "founderSpeechNotStoredAsFact": "MemoryValidationError", "onlyFounderPromotesToFact": "MemoryAuthorityError"}
+
+
 def probe(bundle, pin, workdir=None, timeout=300, now=None):
     code = CHILD % (json.dumps(FIXTURE), json.dumps(list(REPORTS)))
     rec, out = run_pinned("MIND", bundle, pin, code, workdir, timeout, now)
@@ -97,13 +101,16 @@ def probe(bundle, pin, workdir=None, timeout=300, now=None):
         return rec
     ops = out["ops"]
     failed = sorted(k for k, v in ops.items() if not v.get("ok") or not v.get("truth"))
+    # a refusal holds only when the system raises ITS OWN refusal, never an unrelated crash (a TypeError from a changed API
+    # would otherwise read as 'refused')
+    refused = out["refusesUnknownFormat"] == EXPECTED_REFUSALS["unknownFormat"]
     rec.update(ops=ops, refusesUnknownFormat=out["refusesUnknownFormat"], limitations=out["limitations"],
-               refusals={"unknownFormat": bool(out["refusesUnknownFormat"])})
+               refusals={"unknownFormat": refused})
     rec["exercised"] = "%d/%d" % (len(ops) - len(failed), len(ops))
     if ops.get("ingest", {}).get("scenes") != 3:
         failed.append("ingest.sceneCount")
-    if not out["refusesUnknownFormat"]:
-        failed.append("refusesUnknownFormat")
+    if not refused:
+        failed.append("refusesUnknownFormat (%s)" % out["refusesUnknownFormat"])
     rec["discrepancies"] = sorted("declared limitation no longer observed: %s" % k
                                   for k, v in out["limitations"].items() if not v)
     rec["state"] = "CAPABILITY_FAILURE" if failed else "EXERCISED"
@@ -176,9 +183,11 @@ def probe_captain(bundle, pin, workdir=None, timeout=300, now=None):
     rec["fixture"] = "disposable Captain root; one synthetic Founder statement ('launch in spring')"
     if out is None:
         return rec
-    ops, refusals = out["ops"], out["refusals"]
-    failed = sorted(k for k, v in ops.items() if not v.get("ok")) + sorted(k for k, v in refusals.items() if not v)
-    rec.update(ops=ops, refusals={k: bool(v) for k, v in refusals.items()}, limitations={}, discrepancies=[])
+    ops = out["ops"]
+    raised = out["refusals"]                                   # the exception NAME each refusal raised, or False
+    refusals = {k: v == EXPECTED_REFUSALS.get(k) for k, v in raised.items()}
+    failed = sorted(k for k, v in ops.items() if not v.get("ok")) + sorted("%s (%s)" % (k, raised[k]) for k, v in refusals.items() if not v)
+    rec.update(ops=ops, refusals=refusals, raised=raised, limitations={}, discrepancies=[])
     rec["exercised"] = "%d/%d" % (sum(1 for v in ops.values() if v.get("ok")), len(ops))
     rec["state"] = "CAPABILITY_FAILURE" if failed else "EXERCISED"
     if failed:

@@ -144,7 +144,11 @@ def main():
         holder = next(n for n in tree.body if isinstance(n, ast.Assign) and any(getattr(t, "id", None) == a.embedded
                                                                                   for t in n.targets))
         inner_src = holder.value.value
-        tree = ast.parse(inner_src)
+        try:
+            tree = ast.parse(inner_src)
+        except SyntaxError:        # a %-template: its code only exists after formatting (reviewed defect 2)
+            print("%s: TEMPLATE_NOT_PARSEABLE; covered by hand mutants and stub tests only" % label)
+            return 0
 
     def render(inner_tree):
         if not a.embedded:
@@ -191,7 +195,7 @@ def main():
             p = subprocess.run([sys.executable, "-m", "unittest"] + OWNERS[a.module], cwd=work, capture_output=True,
                                text=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE="1"), timeout=240)
             results[key] = {"outcome": "SURVIVED" if p.returncode == 0 else "KILLED", "op": s[4], "srcSha": src_sha,
-                            "line": src.splitlines()[s[1] - 1].strip()[:140]}
+                            "line": (inner_src if a.embedded else src).splitlines()[s[1] - 1].strip()[:140]}
         with open(target, "w", encoding="utf-8") as f:
             f.write(src)
     finally:
