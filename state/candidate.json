@@ -1,0 +1,278 @@
+{
+ "capabilityGraph": {
+  "capabilities": 92,
+  "edges": 231,
+  "nodes": 104
+ },
+ "endgameChecklist": [
+  {
+   "evidence": "data/intake/INDEX.json",
+   "item": "project intake checks",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_intake.py"
+  },
+  {
+   "evidence": "state/capabilities.json",
+   "item": "capability census",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_census.py"
+  },
+  {
+   "evidence": "state/gates.json",
+   "item": "route census",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_gates.py"
+  },
+  {
+   "evidence": "state/founder-brief.json",
+   "item": "cross-product journeys",
+   "note": "journeys run on machine state and simulated products; no two real products are connected yet",
+   "status": "PARTIAL",
+   "test": "tests/test_journeys.py"
+  },
+  {
+   "evidence": "state/whatif.json",
+   "item": "plug/unplug",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_query.py"
+  },
+  {
+   "evidence": "state/campaigns.json",
+   "item": "degraded-state campaign",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_campaigns.py"
+  },
+  {
+   "evidence": "state/campaigns.json",
+   "item": "hostile campaign",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_campaigns.py"
+  },
+  {
+   "evidence": "scripts/mutation.py",
+   "item": "mutation campaign",
+   "note": "evidence/CANDIDATE-<n>-EVIDENCE.json",
+   "status": "EVIDENCED_AT_FREEZE",
+   "test": "tests/test_harness.py"
+  },
+  {
+   "evidence": "state/campaigns.json",
+   "item": "stale-state campaign",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_gates.py"
+  },
+  {
+   "evidence": "state/campaigns.json",
+   "item": "identity campaign",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_gates.py"
+  },
+  {
+   "evidence": "state/campaigns.json",
+   "item": "authority campaign",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_synthesis.py"
+  },
+  {
+   "evidence": "scripts/resume_check.py",
+   "item": "recovery",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_resume.py"
+  },
+  {
+   "evidence": "scripts/battery.py",
+   "item": "clean room",
+   "note": "evidence/CANDIDATE-<n>-EVIDENCE.json",
+   "status": "EVIDENCED_AT_FREEZE",
+   "test": "tests/test_lock.py"
+  },
+  {
+   "evidence": "state/feed-queue.json",
+   "item": "portfolio artifact census",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_state.py"
+  },
+  {
+   "evidence": "cockpit/index.html",
+   "item": "cockpit truth audit",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_state.py"
+  },
+  {
+   "evidence": "scripts/build_state.py",
+   "item": "documentation drift audit",
+   "note": "",
+   "status": "EVIDENCED",
+   "test": "tests/test_state.py"
+  }
+ ],
+ "externalBlockers": [
+  "1.1 LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25",
+  "1.2 Master Archive checksum file",
+  "2.2 latest WHITEBOXX",
+  "4.1 checksum files for every package lacking one",
+  "2.3 Lion Beat Candidate 18",
+  "2.1 latest MIND",
+  "2.4 latest Lion Land",
+  "2.5 latest Hollywood Zero / Mega-X",
+  "2.6 latest Lion Empire / HQ",
+  "2.7 Captain Mind / CM-05x (real bundle)",
+  "2.8 Commander Vault",
+  "2.9 asset estate",
+  "2.10 newest CyberKidz / HealthKidz superseding the archive",
+  "3.1 Work Bible",
+  "3.4 Track-2 directive",
+  "3.5 current decision register",
+  "3.6 transfer briefs"
+ ],
+ "hostile": {
+  "degradeHeld": "11/11",
+  "directiveHostileItemsCovered": "10/10",
+  "hostileRefused": "16/16",
+  "sovereignty": {
+   "CAPTAIN_MIND": "FINDING",
+   "MIND": "HELD",
+   "UMBRELLA_TRACK2": "NOT_ADMITTED"
+  }
+ },
+ "identity": "bound outside the tree: the candidate tag message and the EMPIRE-PACKAGE/1 manifest beside the bundle",
+ "knownLimitations": [
+  "No standing connection between any systems: every Edge Gate is contract-only; probes are dated moments.",
+  "The Captain relay is a SIMULATED / FEDERATION HARNESS; the real Captain Mind has no relay surface.",
+  "MIND portfolio synthesis: contract enforced, route BLOCKED_CAPABILITY_ABSENT (FR-T1-011).",
+  "8 systems have no artifact: CYBERKIDZ, HEALTHKIDZ, HOLLYWOOD_ZERO, LION_BEAT, LION_EMPIRE_HQ, LION_LAND, LION_PAWS, WHITEBOXX.",
+  "Checksum pending: mind-v31-closure-candidate-2 (FR-T1-014).",
+  "Captain Mind can only be restored from MIND's bundle (§083).",
+  "Track 2: VERIFIED_IN_PART / NOT_YET_ADOPTABLE; its official gate cannot run without WHITEBOXX.",
+  "Shared-universe and asset/rights/localization contracts are exercised on SIMULATED or synthetic records only.",
+  "Builder-verified only: no independent assurance of Track 1 or of any product (FR-T1-016).",
+  "The mutation campaign runs in slices because one builder command is limited to 300 seconds."
+ ],
+ "missingSystems": [
+  "CYBERKIDZ",
+  "HEALTHKIDZ",
+  "HOLLYWOOD_ZERO",
+  "LION_BEAT",
+  "LION_EMPIRE_HQ",
+  "LION_LAND",
+  "LION_PAWS",
+  "WHITEBOXX"
+ ],
+ "onboardedSystems": [
+  "CAPTAIN_MIND",
+  "MIND"
+ ],
+ "recovery": "git clone <bundle>; checkout the candidate tag; python3 scripts/battery.py --strict; scripts/resume_check.py chooses the newest Track-1 bundle among uploads",
+ "registry": {
+  "CAPTAIN_MIND": {
+   "admitted": "captain-mind@3018537",
+   "pendingSuccessor": null,
+   "recovery": "RESTORABLE_FROM_BUNDLE"
+  },
+  "CYBERKIDZ": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  },
+  "HEALTHKIDZ": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  },
+  "HOLLYWOOD_ZERO": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  },
+  "LION_BEAT": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  },
+  "LION_EMPIRE_HQ": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  },
+  "LION_LAND": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  },
+  "LION_PAWS": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  },
+  "MIND": {
+   "admitted": "mind-d54de94-review-candidate",
+   "pendingSuccessor": "mind-v31-closure-candidate-2",
+   "recovery": "RESTORABLE_FROM_BUNDLE"
+  },
+  "UMBRELLA_TRACK2": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "RESTORABLE_FROM_BUNDLE (gate needs MIND-MASTER + WHITEBOXX bundles: not supplied)"
+  },
+  "WHITEBOXX": {
+   "admitted": null,
+   "pendingSuccessor": null,
+   "recovery": "ARTIFACT_MISSING"
+  }
+ },
+ "reviewState": "BUILDER_VERIFIED_ONLY",
+ "routeInventory": [
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": false,
+   "from": "MIND",
+   "to": "captain_mind.status"
+  }
+ ]
+}

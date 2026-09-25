@@ -16,6 +16,7 @@ from empire.journeys import founder_brief, founder_decisions  # noqa: E402
 from empire.query import ask, whatif_disconnect, whatif_upgrade  # noqa: E402
 from empire.campaigns import run_all  # noqa: E402
 from empire.customs import all_reports  # noqa: E402
+from empire import candidate as cand, package_spec  # noqa: E402
 
 STANDARD_QUESTIONS = ("Where is Captain used?", "Which products depend on MIND?", "Which projects need external assets?",
                       "What still lacks independent assurance?", "Which systems share My Lion?")
@@ -64,6 +65,8 @@ def handback_md(s):
 
 def outputs():
     s = build_state()
+    s["campaignSummary"] = run_all(s)["summary"]
+    doc = cand.build(s)
     brief = founder_brief(s)
     return {
         "state/registry.json": j(s["systems"]), "state/capabilities.json": j(s["capabilities"]),
@@ -76,7 +79,9 @@ def outputs():
         "state/portfolio-search.json": j([ask(s, q) for q in STANDARD_QUESTIONS]),
         "state/whatif.json": j({"label": "SIMULATION", "disconnect": {sid: whatif_disconnect(s, sid) for sid in s["systems"]},
                                 "upgrade": [whatif_upgrade(s, "MIND", v) for v in ("1.5.0", "2.0.0")]}),
-        "state/campaigns.json": j(run_all(s)), "state/cost.json": j(s["cost"]), "state/assets.json": j(s["assets"]),
+        "state/campaigns.json": j(run_all(s)), "state/cost.json": j(s["cost"]),
+        "state/candidate.json": j(doc), "docs/TRACK1-CANDIDATE.md": cand.markdown(doc),
+        "docs/TRACK2-TO-EMPIRE-PACKAGE-SPEC.md": package_spec.spec_markdown(), "state/assets.json": j(s["assets"]),
         "state/customs.json": j(all_reports(s)),
         "cockpit/index.html": render(s),
     }

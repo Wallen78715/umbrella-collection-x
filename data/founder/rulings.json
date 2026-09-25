@@ -340,7 +340,7 @@
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
    "wording": "DO NOT INVENT WORK. If no new artifacts arrive, do not pad the programme. Hold Candidate 6. When new material arrives, continue automatically.",
-   "narrowedBy": "FR-T1-030, FR-T1-031",
+   "narrowedBy": "FR-T1-030, FR-T1-031, FR-T1-032",
    "date": "2026-09-25"
   },
   {
@@ -392,6 +392,19 @@
    "source": "Founder message in the build conversation, 2026-09-25",
    "wording": "do any other job you can think of for now",
    "trackOneInterpretation": "Authorises reversible Track-1 work chosen by the builder while no artifacts arrive. Read together with FR-T1-027 (do not pad): chosen work must de-risk the coming intake. Chosen: (1) recognise Track 1's own bundle by content and refuse to resume from a stale one; (2) an upload-preparation kit with verified split/reassembly for large packages; (3) a labelled rehearsal of Master Archive intake built from the real packages."
+  },
+  {
+   "id": "FR-T1-032",
+   "section": "HOLD-NARROWED-3",
+   "scope": "programme pacing",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "date": "2026-09-25",
+   "source": "Founder message in the build conversation, 2026-09-25",
+   "wording": "do something work\\",
+   "trackOneInterpretation": "Renewed authorisation for builder-chosen reversible work (as FR-T1-031), still read with FR-T1-027 (no padding). Chosen: the §101 exact-candidate manifest with the §100 endgame checklist (required by the directive, not yet produced as one document), and the §062/§065/§103 Track-2 → Empire package specification with a validator that Track 1's own package must also pass."
   }
  ]
 }
