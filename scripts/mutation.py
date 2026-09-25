@@ -176,7 +176,7 @@ def run_tests(root, module):
 
 
 def copy_tree(dst):
-    for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit"):
+    for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit", "founder-kit"):
         shutil.copytree(os.path.join(ROOT, name), os.path.join(dst, name),
                         ignore=shutil.ignore_patterns("__pycache__"))
 
