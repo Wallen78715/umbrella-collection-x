@@ -15,7 +15,9 @@ CANON_NAMES = ("Captain Commander", "Captain", "My Lion", "Lion Beat", "Lion Lan
 
 
 def _decision_valid(decision_id, decisions, rulings):
-    d = decisions.get(decision_id or "")
+    if not isinstance(decision_id, str):
+        return False
+    d = decisions.get(decision_id)
     if d and d.get("status") == "CURRENT":
         return True
     r = next((x for x in rulings if x.get("id") == decision_id), None)
@@ -26,8 +28,13 @@ def _decision_valid(decision_id, decisions, rulings):
 def classify_asset(entry, approvals, decisions, rulings):
     """entry: an intake index entry {name, sha256, kind}. approvals: {sha256: {class, decisionId, source}}.
     The class comes ONLY from an approval that names these exact bytes and cites a CURRENT Founder decision."""
-    rec = {"sha256": entry["sha256"], "seenAs": entry.get("name"), "class": "UNKNOWN_PROVENANCE", "why": "no approval"}
-    a = approvals.get(entry["sha256"])
+    entry = entry if isinstance(entry, dict) else {}
+    approvals = approvals if isinstance(approvals, dict) else {}                                     # hardening H11
+    decisions = decisions if isinstance(decisions, dict) else {}
+    rec = {"sha256": entry.get("sha256"), "seenAs": entry.get("name"), "class": "UNKNOWN_PROVENANCE", "why": "no approval"}
+    a = approvals.get(entry.get("sha256")) if isinstance(entry.get("sha256"), str) else None
+    if not isinstance(a, dict):
+        return rec
     if a is None:
         return rec
     if a.get("class") not in ASSET_CLASSES:
@@ -71,8 +78,13 @@ RIGHTS_FIELDS = ("owner", "license", "territories", "platforms", "start", "end",
 def rights_state(record, use):
     """record: a DOCUMENTED rights record or None; use: {territory, platform, date (YYYY-MM-DD), purpose}.
     UMBRELLA surfaces rights; it never creates them: no record, or a record without its source, is UNKNOWN."""
-    if not record:
+    if not record or not isinstance(record, dict):
         return {"state": "UNKNOWN", "why": "no rights record"}
+    if not isinstance(use, dict):
+        return {"state": "UNKNOWN", "why": "no intended use stated"}                                  # hardening H12
+    shapes = {"territories": list, "platforms": list, "restrictions": list, "start": str, "end": str}
+    if any(not isinstance(record.get(k), t) for k, t in shapes.items()):
+        return {"state": "UNKNOWN", "why": "record fields are not the documented shapes"}
     missing = [f for f in RIGHTS_FIELDS if f not in record]
     if missing or not record.get("source"):
         return {"state": "UNKNOWN", "why": "record incomplete or undocumented: %s" % (missing or ["source"])}
@@ -93,7 +105,10 @@ def rights_state(record, use):
 # ------------------------------------------------------------------------------------------------ §076
 def check_translation(source_text, translated_text, lang, approved_forms=None):
     """approved_forms: {(canon_name, lang): localized_form} — each from a Founder decision. Returns violations."""
-    approved_forms = approved_forms or {}
+    from .universe import ContractRefused
+    if not isinstance(source_text, str) or not isinstance(translated_text, str):
+        raise ContractRefused("NOT_TEXT", "translations are checked as text")                        # hardening H10
+    approved_forms = approved_forms if isinstance(approved_forms, dict) else {}
     violations, src, dst = [], source_text.lower(), translated_text.lower()
     for name in sorted(CANON_NAMES, key=len, reverse=True):
         n = name.lower()

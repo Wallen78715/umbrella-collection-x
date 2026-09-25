@@ -15,7 +15,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from empire.census import load_inputs  # noqa: E402
-from empire.intake import sha256_file  # noqa: E402
+from empire.intake import sha256_file, open_zip_or_none  # noqa: E402
 from empire.track2 import run_suite  # noqa: E402
 
 
@@ -23,9 +23,10 @@ def extract(uploads, want_sha, wd):
     """Find a bundle by its BYTES anywhere one zip level deep (names are not trusted)."""
     for name in sorted(os.listdir(uploads)):
         p = os.path.join(uploads, name)
-        if not zipfile.is_zipfile(p):
+        z = open_zip_or_none(p)
+        if z is None:
             continue
-        with zipfile.ZipFile(p) as z:
+        with z:
             for m in z.namelist():
                 if m.endswith(".bundle"):
                     out = os.path.join(wd, "b-" + os.path.basename(m))

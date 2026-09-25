@@ -13,7 +13,9 @@ import re
 import shutil
 import subprocess
 import tempfile
+import lzma
 import zipfile
+import zlib
 
 STAGES = ("RECEIVED", "HASH_VERIFIED", "STRUCTURE_VERIFIED", "IDENTITY_VERIFIED", "CLASSIFIED", "REGISTERED",
           "ELIGIBLE_FOR_ONBOARDING")
@@ -33,6 +35,18 @@ class IntakeError(Exception):
     pass
 
 
+READ_ERRORS = (zipfile.BadZipFile, NotImplementedError, ValueError, OSError, EOFError, RuntimeError, zlib.error,
+               lzma.LZMAError, IntakeError)
+
+
+def open_zip_or_none(path):
+    """For helper scans over many uploads: a malformed archive is skipped (intake records why), never fatal."""
+    try:
+        return zipfile.ZipFile(path) if zipfile.is_zipfile(path) else None
+    except (zipfile.BadZipFile, NotImplementedError, ValueError, OSError, EOFError, RuntimeError, zlib.error):
+        return None
+
+
 def sha256_file(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -42,8 +56,8 @@ def sha256_file(path):
 
 
 def git(*args, cwd=None, check=True):
-    r = subprocess.run(("git",) + args, cwd=cwd, capture_output=True, text=True,
-                       env=dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_CONFIG_NOSYSTEM="1"))
+    r = subprocess.run(("git",) + args, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                       env=dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_CONFIG_NOSYSTEM="1"))   # hardening H7
     if check and r.returncode != 0:
         raise IntakeError("git %s failed: %s" % (" ".join(args), r.stderr.strip()[:300]))
     return r.stdout.strip()
@@ -127,8 +141,8 @@ def inspect_zip(path, workdir, depth=0):
         return rec
     try:
         zf = zipfile.ZipFile(path)
-    except zipfile.BadZipFile as e:
-        rec["structureError"] = "not a zip: %s" % e
+    except (zipfile.BadZipFile, NotImplementedError, ValueError, OSError, EOFError, RuntimeError, zlib.error) as e:
+        rec["structureError"] = "not a readable zip: %s" % str(e)[:160]                              # hardening H13
         return rec
     with zf:
         infos = [i for i in zf.infolist() if not i.is_dir()]
@@ -138,8 +152,17 @@ def inspect_zip(path, workdir, depth=0):
         if sum(i.file_size for i in infos) > MAX_ARCHIVE_BYTES:
             rec["structureError"] = "declared uncompressed size exceeds %d bytes: refused" % MAX_ARCHIVE_BYTES
             return rec
+        names = [i.filename for i in infos]
+        dups = sorted({n for n in names if names.count(n) > 1})
+        if dups:
+            # a second member with the same name would hide the first from every by-name reader (hardening H3)
+            rec["structureError"] = "ambiguous archive: duplicate member names %s" % dups[:5]
+            return rec
         payload = {}
         for info in infos:
+            if info.compress_type not in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED, zipfile.ZIP_BZIP2, zipfile.ZIP_LZMA):
+                rec["structureError"] = "member %s uses unsupported compression method %d" % (info.filename, info.compress_type)
+                return rec
             if unsafe_member(info.filename):
                 rec["unsafeMembers"].append(info.filename)
                 continue
@@ -164,7 +187,8 @@ def inspect_zip(path, workdir, depth=0):
                     finally:
                         if out:
                             out.close()
-            except (zipfile.BadZipFile, IntakeError, OSError, EOFError) as e:
+            except (zipfile.BadZipFile, IntakeError, OSError, EOFError, RuntimeError, NotImplementedError,
+                    ValueError, zlib.error, lzma.LZMAError) as e:          # corrupt compressed data (hardening H5)
                 rec["structureError"] = "member %s unreadable: %s" % (info.filename, str(e)[:120])
                 return rec
             digest = h.hexdigest()
@@ -253,6 +277,10 @@ def _hash_stage(rec, anchors):
             visit(sub, here)
 
     visit(rec, False)
+    has_bundle = any(r.get("kind") == "GIT_BUNDLE" for _, r in walk_payloads(rec))
+    if not has_bundle and anchors.get(rec.get("sha256")) != rec.get("sha256") and rec.get("sha256") not in good_claims:
+        # no bundle to anchor and no anchor for the artifact itself: its bytes are recorded, not verified (hardening H4)
+        unanchored.append("artifact " + str(rec.get("sha256"))[:16])
     return problems, unanchored
 
 
@@ -370,7 +398,8 @@ def read_anchor_file(path):
     with open(path, "rb") as f:
         raw = f.read(1 << 20)
     # Windows PowerShell 5 '>' writes UTF-16 with a byte-order mark; everything else is UTF-8 (with or without BOM)
-    text = raw.decode("utf-16") if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else raw.decode("utf-8-sig", errors="replace")
+    text = (raw.decode("utf-16", errors="replace") if raw[:2] in (b"\xff\xfe", b"\xfe\xff")     # hardening H6
+            else raw.decode("utf-8-sig", errors="replace"))
     if True:
         for ln in text.splitlines():
             line = ln.strip()
@@ -443,9 +472,16 @@ PARTS_FORMAT = "track1-parts/1"
 def reassemble(manifest, available, out_path):
     """Rebuild a split upload. available: {sha256: path} of every uploaded file. Parts are matched by CONTENT; each
     part and the whole are verified; anything short of an exact rebuild is reported and nothing is produced."""
-    res = {"name": manifest.get("name"), "expected": manifest.get("sha256"), "parts": len(manifest.get("parts") or [])}
-    if manifest.get("format") != PARTS_FORMAT or not manifest.get("parts") or not manifest.get("sha256"):
-        return dict(res, state="MANIFEST_INVALID")
+    parts = manifest.get("parts") if isinstance(manifest, dict) else None
+    shaped = (isinstance(parts, list) and parts and all(isinstance(p, dict) and isinstance(p.get("file"), str)
+                                                         and isinstance(p.get("sha256"), str) and re.fullmatch(r"[0-9a-f]{64}", p["sha256"])
+                                                         for p in parts)
+              and isinstance(manifest.get("sha256"), str) and re.fullmatch(r"[0-9a-f]{64}", manifest["sha256"]))
+    res = {"name": manifest.get("name") if isinstance(manifest, dict) else None,
+           "expected": manifest.get("sha256") if isinstance(manifest, dict) else None,
+           "parts": len(parts) if isinstance(parts, list) else 0}
+    if not isinstance(manifest, dict) or manifest.get("format") != PARTS_FORMAT or not shaped:
+        return dict(res, state="MANIFEST_INVALID")                                                # hardening H9
     missing = [p["file"] for p in manifest["parts"] if p.get("sha256") not in available]
     if missing:
         return dict(res, state="PARTS_INCOMPLETE", missing=missing)

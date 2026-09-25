@@ -176,8 +176,9 @@ MUTANTS = [
      '    return name + ".json"', "tests.test_intake_script", "member evidence written into subfolders the census never reads (R3)"),
     ("M80", "empire/intake.py", '            ps = re.match(r"^SHA256\\s+([0-9A-Fa-f]{64})(\\s|$)", line)', "            ps = None",
      "tests.test_intake", "a PowerShell checksum file is silently ignored"),
-    ("M81", "empire/intake.py", '    text = raw.decode("utf-16") if raw[:2] in (b"\\xff\\xfe", b"\\xfe\\xff") else raw.decode("utf-8-sig", errors="replace")',
-     '    text = raw.decode("utf-8-sig", errors="replace")', "tests.test_intake", "a UTF-16 (PowerShell 5) checksum file is silently ignored"),
+    ("M81", "empire/intake.py", '    text = (raw.decode("utf-16", errors="replace") if raw[:2] in (b"\\xff\\xfe", b"\\xfe\\xff")     # hardening H6',
+     '    text = (raw.decode("utf-8-sig", errors="replace") if False     # hardening H6',
+     "tests.test_intake", "a UTF-16 (PowerShell 5) checksum file is silently ignored"),
     ("M82", "empire/package_spec.py", "    if not isinstance(m[\"limitations\"], list) or not m[\"limitations\"]:", "    if False:",
      "tests.test_package", "a package claiming no limitations is admitted"),
     ("M83", "empire/package_spec.py", '    elif m["reviewState"] == "INDEPENDENTLY_REVIEWED" and (not m.get("reviewer") or m.get("reviewer") == m.get("builder")):',
@@ -186,6 +187,12 @@ MUTANTS = [
      "tests.test_package", "mutation survivors hidden in a package"),
     ("M85", "empire/candidate.py", "        ok = os.path.exists(os.path.join(ROOT, evidence)) and os.path.exists(os.path.join(ROOT, test))",
      "        ok = True", "tests.test_package", "an endgame item claimed without its evidence (§100)"),
+    ("M86", "empire/intake.py", "        if dups:\n", "        if False:\n", "tests.test_fuzz",
+     "duplicate member names let one member hide another (H3)"),
+    ("M87", "empire/intake.py", '    if not has_bundle and anchors.get(rec.get("sha256")) != rec.get("sha256") and rec.get("sha256") not in good_claims:',
+     "    if False:", "tests.test_fuzz", "an archive with no bundle and no checksum passes as verified (H4)"),
+    ("M89", "empire/universe.py", '            raise ContractRefused("MALFORMED_CLAIM", "a claim is an object of text/number fields")',
+     "            pass", "tests.test_fuzz", "a malformed progression claim crashes the verifier (H8)"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]
@@ -233,7 +240,12 @@ def main():
             else:
                 with open(path, "w", encoding="utf-8") as f:
                     f.write(src.replace(anchor, repl))
-                results[mid] = "SURVIVED" if run_tests(work, mod) else "KILLED"
+                try:
+                    compile(src.replace(anchor, repl), path, "exec")
+                except SyntaxError:
+                    results[mid] = "INVALID_SYNTAX"          # a mutant that does not compile proves nothing
+                else:
+                    results[mid] = "SURVIVED" if run_tests(work, mod) else "KILLED"
             print("%s %-11s %-22s %s" % (mid, results[mid], mod, what))
             shutil.rmtree(work, ignore_errors=True)
     finally:

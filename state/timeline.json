@@ -231,7 +231,7 @@
   "at": "2026-09-25",
   "event": "FOUNDER_RULING",
   "system": "*",
-  "what": "FR-T1-027 programme pacing (CURRENT), narrowed by FR-T1-030, FR-T1-031, FR-T1-032"
+  "what": "FR-T1-027 programme pacing (CURRENT), narrowed by FR-T1-030, FR-T1-031, FR-T1-032, FR-T1-033"
  },
  {
   "at": "2026-09-25",
@@ -262,6 +262,12 @@
   "event": "FOUNDER_RULING",
   "system": "*",
   "what": "FR-T1-032 programme pacing (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-033 programme pacing (CURRENT)"
  },
  {
   "at": "2026-09-25T02:05:28+00:00",
@@ -312,7 +318,7 @@
   "what": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
  },
  {
-  "at": "2026-09-25T15:01:02Z",
+  "at": "2026-09-25T16:15:16Z",
   "event": "INTAKE_RUN",
   "system": "*",
   "what": "10 uploads, 4 checksum files, 7 duplicates collapsed by content"

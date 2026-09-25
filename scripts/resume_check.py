@@ -15,7 +15,7 @@ import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from empire.intake import inspect_bundle, sha256_file  # noqa: E402
+from empire.intake import inspect_bundle, sha256_file, open_zip_or_none, READ_ERRORS  # noqa: E402
 from empire.resume import choose, track1_tags  # noqa: E402
 
 
@@ -24,13 +24,18 @@ def candidates(uploads, wd):
     for name in sorted(os.listdir(uploads)):
         p = os.path.join(uploads, name)
         paths = []
-        if zipfile.is_zipfile(p):
-            with zipfile.ZipFile(p) as z:
+        z = open_zip_or_none(p)
+        if z is not None:
+            with z:
                 for m in z.namelist():
                     if m.endswith(".bundle"):
                         out = os.path.join(wd, "z%d.bundle" % len(os.listdir(wd)))
-                        with z.open(m) as s, open(out, "wb") as d:
-                            shutil.copyfileobj(s, d)
+                        try:
+                            with z.open(m) as s, open(out, "wb") as d:
+                                shutil.copyfileobj(s, d)
+                        except READ_ERRORS:
+                            print("SKIPPED unreadable member %s in %s (intake records why)" % (m, name))
+                            continue
                         paths.append(out)
         elif os.path.isfile(p):
             with open(p, "rb") as f:

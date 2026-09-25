@@ -1,0 +1,84 @@
+{
+ "_about": "Hardening round 1 (FR-T1-033): crafted hostile archives and deterministic fuzzing of every surface that takes untrusted input. Each finding was reproduced before it was fixed and is pinned by a test.",
+ "id": "HARDENING-1",
+ "date": "2026-09-25",
+ "findings": [
+  {
+   "id": "H1",
+   "finding": "an encrypted archive member crashed intake (RuntimeError), also when nested",
+   "fix": "refused as unreadable: Python's own error names the encryption; an explicit second check was removed because no test could tell it from the first (mutant M88 survived, correctly)"
+  },
+  {
+   "id": "H2",
+   "finding": "an unsupported compression method (e.g. Zstandard) crashed intake (NotImplementedError)",
+   "fix": "refused with a named reason"
+  },
+  {
+   "id": "H3",
+   "finding": "duplicate member names: a second member silently replaced the first for every by-name reader",
+   "fix": "archives with duplicate member names are refused as ambiguous"
+  },
+  {
+   "id": "H4",
+   "finding": "an archive with no bundle and no checksum was marked hash-verified",
+   "fix": "no bundle and no anchor for the artifact itself = RECORDED_UNANCHORED"
+  },
+  {
+   "id": "H5",
+   "finding": "corrupt compressed data raised zlib.error through intake",
+   "fix": "caught as a structure error"
+  },
+  {
+   "id": "H6",
+   "finding": "a checksum file with a UTF-16 mark but illegal content crashed the decoder",
+   "fix": "decoded with replacement; claims must still be well-formed hex"
+  },
+  {
+   "id": "H7",
+   "finding": "git output that is not UTF-8 (a forged bundle) crashed the git helper",
+   "fix": "decoded with replacement"
+  },
+  {
+   "id": "H8",
+   "finding": "a progression claim that is not an object of text/number fields crashed the verifier",
+   "fix": "MALFORMED_CLAIM refusal"
+  },
+  {
+   "id": "H9",
+   "finding": "a parts manifest with malformed parts crashed reassembly",
+   "fix": "MANIFEST_INVALID unless every part is {file, 64-hex sha256}"
+  },
+  {
+   "id": "H10",
+   "finding": "non-text input crashed the translation check",
+   "fix": "NOT_TEXT refusal"
+  },
+  {
+   "id": "H11",
+   "finding": "a malformed approvals register crashed asset classification",
+   "fix": "treated as no approvals: UNKNOWN_PROVENANCE"
+  },
+  {
+   "id": "H12",
+   "finding": "a rights record of the wrong shape could crash or mislead the rights check",
+   "fix": "UNKNOWN unless every documented field has its documented shape"
+  },
+  {
+   "id": "H13",
+   "finding": "a zip whose central directory claims a future version crashed the zip constructor in intake and in three helper scans",
+   "fix": "structure error in intake; helper scans skip unreadable uploads (intake records why)"
+  },
+  {
+   "id": "H14",
+   "finding": "fuzz fixtures were not reproducible (git timestamps changed the bytes), so one crash could not be re-run from its seed",
+   "fix": "fixture git dates pinned"
+  }
+ ],
+ "deepRun": {
+  "seeds": 40,
+  "testRuns": 400,
+  "failures": 0,
+  "seconds": 12
+ },
+ "realEvidenceChanged": "no (only the intake run record)"
+}

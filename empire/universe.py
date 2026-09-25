@@ -86,6 +86,9 @@ class ClaimVerifier:
         self.seen = set()
 
     def verify(self, claim):
+        if not isinstance(claim, dict) or not all(isinstance(claim.get(k), (str, int)) and not isinstance(claim.get(k), bool)
+                                                  for k in CLAIM_FIELDS | {"mac"}):
+            raise ContractRefused("MALFORMED_CLAIM", "a claim is an object of text/number fields")      # hardening H8
         extra = set(claim) - CLAIM_FIELDS - {"mac"}
         if extra:
             raise ContractRefused("SHARED_DATABASE_FORBIDDEN", "claim carries non-contract fields %s" % sorted(extra))

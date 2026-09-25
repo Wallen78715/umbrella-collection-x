@@ -5,7 +5,8 @@ import subprocess
 import zipfile
 
 ENV = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@t", GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@t",
-           GIT_CONFIG_NOSYSTEM="1")
+           GIT_CONFIG_NOSYSTEM="1", GIT_AUTHOR_DATE="2026-01-01T00:00:00Z",
+           GIT_COMMITTER_DATE="2026-01-01T00:00:00Z")    # fixed dates: fixture bytes (and fuzz runs) are reproducible
 
 
 def sh(cwd, *args):

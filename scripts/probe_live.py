@@ -17,7 +17,7 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from empire.census import load_inputs, build_registry  # noqa: E402
-from empire.intake import sha256_file  # noqa: E402
+from empire.intake import sha256_file, open_zip_or_none  # noqa: E402
 from empire import mind_live, captain_live  # noqa: E402
 
 ADAPTERS = {"MIND": mind_live.probe, "CAPTAIN_MIND": captain_live.probe}
@@ -27,9 +27,10 @@ def extract_bundle(uploads, want_sha, workdir):
     """Find the bundle with exactly this sha256 inside the uploads (one level of zip), by content, not by name."""
     for name in sorted(os.listdir(uploads)):
         path = os.path.join(uploads, name)
-        if not zipfile.is_zipfile(path):
+        z = open_zip_or_none(path)
+        if z is None:
             continue
-        with zipfile.ZipFile(path) as z:
+        with z:
             for m in z.namelist():
                 if m.endswith(".bundle"):
                     out = os.path.join(workdir, os.path.basename(m))
