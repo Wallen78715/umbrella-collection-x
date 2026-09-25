@@ -237,8 +237,29 @@ def timeline(inp):
             if br:
                 ev.append({"at": br["committerDate"], "event": "LINE_ADVANCED", "system": "UMBRELLA_TRACK2",
                            "what": "umbrella-universal-01 at %s" % br["commit"][:7]})
-    ev.append({"at": inp["rulings"]["source"]["received"], "event": "FOUNDER_DIRECTIVE", "system": "*",
-               "what": "Track-1 directive received (%d rulings registered)" % len(inp["rulings"]["rulings"])})
+    for r in inp["rulings"]["rulings"]:
+        ev.append({"at": r["date"], "event": "FOUNDER_RULING", "system": ",".join(r["systems"]),
+                   "what": "%s %s (%s)%s" % (r["id"], r["scope"], r["status"],
+                                              ", resolved by %s" % r["resolvedBy"] if r.get("resolvedBy") else
+                                              ", narrowed by %s" % r["narrowedBy"] if r.get("narrowedBy") else "")})
+    for p in inp.get("probes", []):
+        ev.append({"at": p["at"], "event": "PASSPORT_PROBE", "system": p["system"],
+                   "what": "%s at %s: %s" % (p["system"], p["pin"]["ref"][:34], p["state"])})
+    for k, r in inp["repro"].items():
+        if r.get("at"):                                   # undated evidence is never given an invented date
+            ev.append({"at": r["at"], "event": "BATTERY_REPRODUCED", "system": "CAPTAIN_MIND" if k.startswith("captain") else "MIND",
+                       "what": "%s: %s (%s tests)" % (k, r["result"], r.get("ran"))})
+    if inp.get("intakeRun"):
+        ir = inp["intakeRun"]
+        ev.append({"at": ir["at"], "event": "INTAKE_RUN", "system": "*",
+                   "what": "%d uploads, %d checksum files, %d duplicates collapsed by content"
+                           % (ir["uploads"], ir["anchorFiles"], ir["duplicates"])})
+    t2 = inp.get("track2Suite") or {}
+    if t2.get("at"):
+        a = t2.get("accounting") or {}
+        ev.append({"at": t2["at"], "event": "TRACK2_SUITE_VERIFIED", "system": "UMBRELLA_TRACK2",
+                   "what": "%s: %s ran, %s passed, %s never started" % (t2["result"], a.get("testsRun"), a.get("passed"),
+                                                                        a.get("neverStarted"))})
     uniq = {(e["at"], e["event"], e["system"], e["what"]): e for e in ev}
     return sorted(uniq.values(), key=lambda e: (e["at"], e["what"]))
 

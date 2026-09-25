@@ -132,3 +132,32 @@ class DerivationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TimelineTests(unittest.TestCase):
+    """§067: a machine-readable timeline where every event's date comes from evidence."""
+    T = S["timeline"]
+
+    def test_every_event_is_dated_by_evidence(self):
+        for e in self.T:
+            self.assertRegex(e["at"], r"^\d{4}-\d{2}-\d{2}", e)
+
+    def test_event_kinds_cover_the_directive(self):
+        kinds = {e["event"] for e in self.T}
+        for k in ("CANDIDATE_FROZEN", "FOUNDER_RULING", "PASSPORT_PROBE", "BATTERY_REPRODUCED", "INTAKE_RUN",
+                  "TRACK2_SUITE_VERIFIED"):
+            self.assertIn(k, kinds)
+        self.assertEqual(sum(1 for e in self.T if e["event"] == "FOUNDER_RULING"), len(S["rulings"]))
+
+    def test_undated_evidence_is_never_given_a_date(self):
+        import copy
+        from empire.census import load_inputs
+        from empire.fabric import timeline
+        inp = load_inputs()
+        inp = copy.deepcopy(inp)
+        for r in inp["repro"].values():
+            r.pop("at", None)
+        self.assertFalse([e for e in timeline(inp) if e["event"] == "BATTERY_REPRODUCED"])
+
+    def test_timeline_is_ordered(self):
+        self.assertEqual(self.T, sorted(self.T, key=lambda e: (e["at"], e["what"])))

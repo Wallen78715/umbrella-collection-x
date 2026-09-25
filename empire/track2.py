@@ -104,7 +104,9 @@ def account(o):
 def run_suite(track2_bundle, ref, expect, deps, workdir=None, timeout=1800):
     """deps: {ENV_VAR: {'bundle', 'commit', 'tree'} or {'path'}}; every materialised dependency is identity-checked."""
     wd = tempfile.mkdtemp(prefix="t2-", dir=workdir)
-    rec = {"ref": ref, "expect": expect, "dependencies": {}, "result": "NOT_RUN"}
+    import time as _time
+    rec = {"ref": ref, "expect": expect, "dependencies": {}, "result": "NOT_RUN",
+           "at": _time.strftime("%Y-%m-%dT%H:%M:%SZ", _time.gmtime())}
     try:
         env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
         for var, d in sorted(deps.items()):

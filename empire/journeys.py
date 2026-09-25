@@ -128,11 +128,10 @@ def founder_decisions(state):
                         "question": "Which Lion Beat candidate is the current ruled one? Please send its bundle.",
                         "meanwhile": "Lion Beat's candidate is UNKNOWN; 'Candidate 4' is not adopted."})
     for r in state["rulings"]:
-        if r.get("trackOneInterpretation") and not r.get("resolvedBy"):
+        # only an interpretation that explicitly asks for confirmation becomes a decision, with ITS OWN question
+        if r.get("confirmationQuestion") and not r.get("resolvedBy"):
             out.append({"id": "D-" + r["id"], "category": "high-impact authority ambiguity",
-                        "question": "Is the uploaded Umbrella bundle the Track-2 line (Track 1 treats it as read-only), "
-                                    "or should Track 1 continue on it?",
-                        "meanwhile": r["trackOneInterpretation"]})
+                        "question": r["confirmationQuestion"], "meanwhile": r["trackOneInterpretation"]})
     return out
 
 

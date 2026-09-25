@@ -46,6 +46,8 @@ def load_inputs(root=None):
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
             "feedOrder": rd("data", "seed", "feed-order.json"),
+            "intakeRun": rd("data", "intake", "RUN.json")
+            if os.path.exists(os.path.join(base, "data", "intake", "RUN.json")) else None,
             "track2Suite": rd("data", "intake", "track2-suite.json")
             if os.path.exists(os.path.join(base, "data", "intake", "track2-suite.json")) else None,
             "observations": rd("data", "seed", "observations.json")["observations"],

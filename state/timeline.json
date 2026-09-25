@@ -73,14 +73,236 @@
  },
  {
   "at": "2026-09-25",
-  "event": "FOUNDER_DIRECTIVE",
+  "event": "FOUNDER_RULING",
+  "system": "UMBRELLA_TRACK2",
+  "what": "FR-T1-001 all (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
   "system": "*",
-  "what": "Track-1 directive received (29 rulings registered)"
+  "what": "FR-T1-002 authority (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "MIND",
+  "what": "FR-T1-003 MIND (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "WHITEBOXX",
+  "what": "FR-T1-004 WHITEBOXX (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "CAPTAIN_MIND",
+  "what": "FR-T1-005 Captain (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "LION_BEAT",
+  "what": "FR-T1-006 Lion Beat (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "LION_BEAT,LION_LAND",
+  "what": "FR-T1-007 shared universe (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-008 privacy (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-009 estate (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "UMBRELLA_TRACK2",
+  "what": "FR-T1-010 repository lineage (CURRENT), resolved by FR-T1-013"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "MIND",
+  "what": "FR-T1-011 Empire synthesis (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "LION_BEAT",
+  "what": "FR-T1-012 Lion Beat (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "UMBRELLA_TRACK2",
+  "what": "FR-T1-013 repository lineage (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "MIND,CAPTAIN_MIND",
+  "what": "FR-T1-014 MIND V3.1 checksum (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "CAPTAIN_MIND,MIND",
+  "what": "FR-T1-015 Captain relay (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-016 independent assurance (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-017 permanent Empire intake law (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-018 permanent Empire intake law (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-019 permanent Empire intake law (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-020 permanent Empire intake rule (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-021 estate feeding order (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-022 Track-1 candidate status (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "UMBRELLA_TRACK2",
+  "what": "FR-T1-023 Track-2 test arithmetic (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "UMBRELLA_TRACK2",
+  "what": "FR-T1-024 Track-2 classification (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "UMBRELLA_TRACK2",
+  "what": "FR-T1-025 Track-2 findings (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-026 next intake order (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-027 programme pacing (CURRENT), narrowed by FR-T1-030"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "UMBRELLA_TRACK2",
+  "what": "FR-T1-028 track separation (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-029 Master Archive (CURRENT)"
+ },
+ {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-030 programme pacing (CURRENT)"
  },
  {
   "at": "2026-09-25T02:05:28+00:00",
   "event": "LINE_ADVANCED",
   "system": "UMBRELLA_TRACK2",
   "what": "umbrella-universal-01 at cadab70"
+ },
+ {
+  "at": "2026-09-25T12:57:04Z",
+  "event": "PASSPORT_PROBE",
+  "system": "MIND",
+  "what": "MIND at mind-v31-closure-candidate-2: VERIFIED"
+ },
+ {
+  "at": "2026-09-25T12:57:05Z",
+  "event": "PASSPORT_PROBE",
+  "system": "CAPTAIN_MIND",
+  "what": "CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
+ },
+ {
+  "at": "2026-09-25T12:57:05Z",
+  "event": "PASSPORT_PROBE",
+  "system": "MIND",
+  "what": "MIND at mind-d54de94-review-candidate: VERIFIED"
+ },
+ {
+  "at": "2026-09-25T13:39:20Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "MIND",
+  "what": "mind-d54de94-review-candidate: GREEN (1612 tests)"
+ },
+ {
+  "at": "2026-09-25T13:40:31Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "MIND",
+  "what": "mind-v31-closure-candidate-2: GREEN (1753 tests)"
+ },
+ {
+  "at": "2026-09-25T13:41:53Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "CAPTAIN_MIND",
+  "what": "captain-mind@3018537: GREEN (707 tests)"
+ },
+ {
+  "at": "2026-09-25T13:42:05Z",
+  "event": "INTAKE_RUN",
+  "system": "*",
+  "what": "10 uploads, 4 checksum files, 7 duplicates collapsed by content"
+ },
+ {
+  "at": "2026-09-25T13:42:06Z",
+  "event": "TRACK2_SUITE_VERIFIED",
+  "system": "UMBRELLA_TRACK2",
+  "what": "PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
  }
 ]

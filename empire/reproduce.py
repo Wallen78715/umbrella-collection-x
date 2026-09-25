@@ -24,7 +24,7 @@ def parse_unittest(output):
 
 
 def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout=3600):
-    rec = {"ref": ref, "command": command, "result": "NOT_RUN"}
+    rec = {"ref": ref, "command": command, "result": "NOT_RUN", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     root = tempfile.mkdtemp(prefix="repro-", dir=workdir)
     try:
         git("clone", "-q", bundle, root)

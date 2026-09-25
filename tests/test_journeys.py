@@ -57,6 +57,13 @@ class DecisionTests(unittest.TestCase):
         self.assertEqual(answered["UNANCHORED_ARTIFACT:MIND"], "FR-T1-014")
         self.assertEqual(answered["PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND"], "FR-T1-015")
 
+    def test_an_interpretation_is_not_a_decision_unless_it_asks(self):
+        s = copy.deepcopy(S)
+        s["rulings"].append({"id": "FR-X", "trackOneInterpretation": "some reading", "wording": "w", "status": "CURRENT"})
+        self.assertEqual(founder_decisions(s), [])
+        s["rulings"][-1]["confirmationQuestion"] = "Did you mean X?"
+        self.assertEqual([d["question"] for d in founder_decisions(s)], ["Did you mean X?"])
+
     def test_unanswered_incident_returns_as_a_decision(self):
         s = copy.deepcopy(S)
         s["rulings"] = [r for r in s["rulings"] if r["id"] != "FR-T1-013"]

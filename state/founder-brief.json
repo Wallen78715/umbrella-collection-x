@@ -63,42 +63,42 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-24 — UMBRELLA_TRACK2: umbrella-03-mesh-resilience-candidate (d9efb17)"
+    "text": "2026-09-25 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-24 — UMBRELLA_TRACK2: umbrella-04-observatory-candidate (394a2ba)"
+    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-24 — UMBRELLA_TRACK2: umbrella-05-reachability-candidate (278ae78)"
+    "text": "2026-09-25 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-24 — UMBRELLA_TRACK2: umbrella-06-pre-product-trust-mesh-candidate (f630b1f)"
+    "text": "2026-09-25 — MIND: mind-d54de94-review-candidate: GREEN (1612 tests)"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-24 — UMBRELLA_TRACK2: umbrella-07-two-brain-synergy-candidate (95b2488)"
+    "text": "2026-09-25 — MIND: mind-v31-closure-candidate-2: GREEN (1753 tests)"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-24 — UMBRELLA_TRACK2: umbrella-08-federation-candidate-1 (f61c843)"
+    "text": "2026-09-25 — CAPTAIN_MIND: captain-mind@3018537: GREEN (707 tests)"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — *: Track-1 directive received (29 rulings registered)"
+    "text": "2026-09-25 — *: 10 uploads, 4 checksum files, 7 duplicates collapsed by content"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — UMBRELLA_TRACK2: umbrella-universal-01 at cadab70"
+    "text": "2026-09-25 — UMBRELLA_TRACK2: PARTIAL_ALL_FAILURES_ATTRIBUTED_TO_MISSING_DEPENDENCIES: 132 ran, 76 passed, 56 never started"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -366,9 +366,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "3d4f92baebd4fd5e1cc51ccf2e16b70cf4f12b3135ab37e466a32e6e623e567c",
+  "evidenceDigest": "1d10884183169e6e65099a0cd93d7bedbe3ff62da6ebafaf4b6be08f8777072d",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-25T02:05:28+00:00",
+  "latestEvent": "2026-09-25T13:42:06Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

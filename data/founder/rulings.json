@@ -2,7 +2,8 @@
  "_about": "Founder Ruling Register (directive section 068). Exact wording only; interpretation is recorded separately and marked as Track-1's, never as the Founder's.",
  "source": {
   "document": "LION BRAND STUDIOS / UMBRELLA TRACK 1 directive, pasted by the Founder into the build conversation",
-  "received": "2026-09-25"
+  "received": "2026-09-25",
+  "note": "each ruling's date is the date its source records it was received"
  },
  "rulings": [
   {
@@ -13,7 +14,8 @@
     "UMBRELLA_TRACK2"
    ],
    "status": "CURRENT",
-   "wording": "Track 1 does not write Track 2's live repository. Track 2 does not write Track 1's live repository."
+   "wording": "Track 1 does not write Track 2's live repository. Track 2 does not write Track 1's live repository.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-002",
@@ -23,7 +25,8 @@
     "*"
    ],
    "status": "CURRENT",
-   "wording": "HUMAN AUTHORITY > AI AUTHORITY. UMBRELLA may route. MIND may recommend. WHITEBOXX may verify. Captain may communicate. Product may mutate its own authorized state. Founder authorizes consequential decisions."
+   "wording": "HUMAN AUTHORITY > AI AUTHORITY. UMBRELLA may route. MIND may recommend. WHITEBOXX may verify. Captain may communicate. Product may mutate its own authorized state. Founder authorizes consequential decisions.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-003",
@@ -33,7 +36,8 @@
     "MIND"
    ],
    "status": "CURRENT",
-   "wording": "MIND may not: become evidence merely because it said something; establish canon; authorize actions; silently mutate product state"
+   "wording": "MIND may not: become evidence merely because it said something; establish canon; authorize actions; silently mutate product state",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-004",
@@ -43,7 +47,8 @@
     "WHITEBOXX"
    ],
    "status": "CURRENT",
-   "wording": "It does not make business/product decisions."
+   "wording": "It does not make business/product decisions.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-005",
@@ -53,7 +58,8 @@
     "CAPTAIN_MIND"
    ],
    "status": "CURRENT",
-   "wording": "Captain cannot: fabricate observation; fabricate sensing; fabricate Founder authority; hide uncertainty; transform advisory output into fact"
+   "wording": "Captain cannot: fabricate observation; fabricate sensing; fabricate Founder authority; hide uncertainty; transform advisory output into fact",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-006",
@@ -63,7 +69,8 @@
     "LION_BEAT"
    ],
    "status": "CURRENT",
-   "wording": "Use the newest authoritative candidate available in the collection. Do not allow stale Candidate 4-era metadata to override the current ruled candidate."
+   "wording": "Use the newest authoritative candidate available in the collection. Do not allow stale Candidate 4-era metadata to override the current ruled candidate.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-007",
@@ -74,7 +81,8 @@
     "LION_LAND"
    ],
    "status": "CURRENT",
-   "wording": "Never: SHARED UNIVERSE = SHARED DATABASE"
+   "wording": "Never: SHARED UNIVERSE = SHARED DATABASE",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-008",
@@ -84,7 +92,8 @@
     "*"
    ],
    "status": "CURRENT",
-   "wording": "Connection ≠ permission. Prefer: minimum context. For children: apply strict boundaries."
+   "wording": "Connection ≠ permission. Prefer: minimum context. For children: apply strict boundaries.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-009",
@@ -94,7 +103,8 @@
     "*"
    ],
    "status": "CURRENT",
-   "wording": "Missing artifacts remain: MISSING. Do not reconstruct them from descriptions."
+   "wording": "Missing artifacts remain: MISSING. Do not reconstruct them from descriptions.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-010",
@@ -106,7 +116,9 @@
    "status": "CURRENT",
    "wording": "yes i know just build from what you got and the directives",
    "trackOneInterpretation": "Proceed without further questions. Because the uploaded Umbrella bundle's label (Track 1 or Track 2) was not stated, Track 1 takes the choice that is safe under both readings: a fresh Track-1 repository; the Umbrella bundle is a frozen, read-only intake. Reversible: if the Founder rules the Umbrella line IS Track 1, this repository becomes an Empire layer to be adopted onto it through the convergence process.",
-   "resolvedBy": "FR-T1-013"
+   "resolvedBy": "FR-T1-013",
+   "date": "2026-09-25",
+   "confirmationQuestion": "Is the uploaded Umbrella bundle the Track-2 line (Track 1 treats it as read-only), or should Track 1 continue on it?"
   },
   {
    "id": "FR-T1-011",
@@ -120,7 +132,8 @@
    "answers": [
     "PROSE_MACHINE_DISAGREEMENT:MIND"
    ],
-   "wording": "Empire synthesis should come from MIND, through an explicit advisory contract. MIND may: synthesize portfolio state; explain; compare; identify dependencies; frame decisions. MIND may NOT: manufacture evidence; silently alter source truth; resolve conflicts as fact; make Founder decisions. UMBRELLA preserves every contributing system's provenance and truth state. MIND SYNTHESIS = ADVISORY."
+   "wording": "Empire synthesis should come from MIND, through an explicit advisory contract. MIND may: synthesize portfolio state; explain; compare; identify dependencies; frame decisions. MIND may NOT: manufacture evidence; silently alter source truth; resolve conflicts as fact; make Founder decisions. UMBRELLA preserves every contributing system's provenance and truth state. MIND SYNTHESIS = ADVISORY.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-012",
@@ -134,7 +147,8 @@
    "answers": [
     "STALE_METADATA:LION_BEAT"
    ],
-   "wording": "Current Empire intake target: LION BEAT CANDIDATE 18. Candidate 4 and all earlier expectations are historical/superseded for active onboarding. Verify Candidate 18 mechanically from the supplied evidence/package before activating its Edge Gate."
+   "wording": "Current Empire intake target: LION BEAT CANDIDATE 18. Candidate 4 and all earlier expectations are historical/superseded for active onboarding. Verify Candidate 18 mechanically from the supplied evidence/package before activating its Edge Gate.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-013",
@@ -148,7 +162,8 @@
    "answers": [
     "LINEAGE:UMBRELLA_TRACK2"
    ],
-   "wording": "UMBRELLA-BUNDLE IS THE TRACK-2 LINE. But Track 1 must continue treating it as an externally supplied sovereign package until its identity/checksum/lineage is mechanically verified. Track 1 must not merge its moving source directly. Future Track-2 adoption happens through the frozen Track-2 → Empire intake process."
+   "wording": "UMBRELLA-BUNDLE IS THE TRACK-2 LINE. But Track 1 must continue treating it as an externally supplied sovereign package until its identity/checksum/lineage is mechanically verified. Track 1 must not merge its moving source directly. Future Track-2 adoption happens through the frozen Track-2 → Empire intake process.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-014",
@@ -164,7 +179,8 @@
     "UNANCHORED_ARTIFACT:MIND",
     "UNANCHORED_ARTIFACT:CAPTAIN_MIND,MIND"
    ],
-   "wording": "Do not mark the V3.1 checksum confirmed merely from this Founder message. Confirm it only when the actual checksum file/archive pair mechanically matches. Until then: CHECKSUM_PENDING_VERIFICATION"
+   "wording": "Do not mark the V3.1 checksum confirmed merely from this Founder message. Confirm it only when the actual checksum file/archive pair mechanically matches. Until then: CHECKSUM_PENDING_VERIFICATION",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-015",
@@ -179,7 +195,8 @@
    "answers": [
     "PROSE_MACHINE_DISAGREEMENT:CAPTAIN_MIND,MIND"
    ],
-   "wording": "Real Captain Mind cannot yet relay MIND output. The Track-1 stand-in relay remains: SIMULATED / FEDERATION HARNESS. It must never be represented as a live Captain capability. Build no fake Captain bridge. When Captain gains the real relay capability, run it through the passport probe and replace the stand-in deliberately."
+   "wording": "Real Captain Mind cannot yet relay MIND output. The Track-1 stand-in relay remains: SIMULATED / FEDERATION HARNESS. It must never be represented as a live Captain capability. Build no fake Captain bridge. When Captain gains the real relay capability, run it through the passport probe and replace the stand-in deliberately.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-016",
@@ -190,7 +207,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RULINGS — TRACK 1 / CANDIDATE 3, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "Candidate 3 remains: BUILDER-VERIFIED / NOT INDEPENDENTLY ASSURED. Do not commission final Empire independent assurance yet. First onboard the major verified artifacts and later converge Track 1 + Track 2. Independent review belongs against the resulting exact candidate, not today's incomplete portfolio federation."
+   "wording": "Candidate 3 remains: BUILDER-VERIFIED / NOT INDEPENDENTLY ASSURED. Do not commission final Empire independent assurance yet. First onboard the major verified artifacts and later converge Track 1 + Track 2. Independent review belongs against the resulting exact candidate, not today's incomplete portfolio federation.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-017",
@@ -201,7 +219,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RULINGS — TRACK 1 / CANDIDATE 3, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "Passport before trust. A project's documentation saying it supports X is insufficient. Restore the artifact and interrogate actual behavior."
+   "wording": "Passport before trust. A project's documentation saying it supports X is insufficient. Restore the artifact and interrogate actual behavior.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-018",
@@ -212,7 +231,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RULINGS — TRACK 1 / CANDIDATE 3, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "Checksum by content, not filename. Filename is transport metadata; bytes are identity."
+   "wording": "Checksum by content, not filename. Filename is transport metadata; bytes are identity.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-019",
@@ -223,7 +243,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RULINGS — TRACK 1 / CANDIDATE 3, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "A dated probe ≠ a live connection."
+   "wording": "A dated probe ≠ a live connection.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-020",
@@ -234,7 +255,8 @@
    ],
    "status": "CURRENT",
    "source": "Founder instruction for feeding the estate, pasted into the build conversation, 2026-09-25",
-   "wording": "INGEST ALL. TRUST NONE BY FILENAME. VERIFY BY BYTES, IDENTITY, LINEAGE, AND BEHAVIOR. HISTORICAL MATERIAL MAY INFORM PROVENANCE BUT MAY NOT OVERRIDE CURRENT VERIFIED CANDIDATES. DUPLICATES MUST COLLAPSE BY CONTENT HASH, NOT NAME. UNKNOWN REMAINS UNKNOWN. MISSING REMAINS MISSING. PROSE-ONLY STATES MAY NOT BECOME MACHINE TRUTH. EVERY VERIFIED SYSTEM GOES THROUGH PASSPORT PROBE → CENSUS → EDGE GATE → CAPABILITY GRAPH → COCKPIT."
+   "wording": "INGEST ALL. TRUST NONE BY FILENAME. VERIFY BY BYTES, IDENTITY, LINEAGE, AND BEHAVIOR. HISTORICAL MATERIAL MAY INFORM PROVENANCE BUT MAY NOT OVERRIDE CURRENT VERIFIED CANDIDATES. DUPLICATES MUST COLLAPSE BY CONTENT HASH, NOT NAME. UNKNOWN REMAINS UNKNOWN. MISSING REMAINS MISSING. PROSE-ONLY STATES MAY NOT BECOME MACHINE TRUTH. EVERY VERIFIED SYSTEM GOES THROUGH PASSPORT PROBE → CENSUS → EDGE GATE → CAPABILITY GRAPH → COCKPIT.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-021",
@@ -245,7 +267,8 @@
    ],
    "status": "CURRENT",
    "source": "Founder instruction for feeding the estate, pasted into the build conversation, 2026-09-25",
-   "wording": "EVERYTHING MAY ENTER INTAKE. NOTHING EARNS TRUST UNTIL IT PASSES IDENTITY + HASH + CLASSIFICATION + PASSPORT PROBE. Order: 1 Master Archive (+ .sha256); 2 newest authoritative product packages not already fully represented in the archive (MIND, WHITEBOXX, Lion Beat Candidate 18, Lion Land, Hollywood Zero / Mega-X, Lion Empire / HQ, Captain Mind / CM-05x when the real bundle exists, Commander Vault, asset estate, newest CyberKidz/HealthKidz packages that supersede archive contents); 3 governance / authority material (Work Bible, Founder rulings, Track-1 directive, Track-2 directive, current decision register, transfer briefs); 4 checksums beside every large package; 5 Track-2 package, classified TRACK-2 / EXTERNAL FEDERATION CORE, not silently merged."
+   "wording": "EVERYTHING MAY ENTER INTAKE. NOTHING EARNS TRUST UNTIL IT PASSES IDENTITY + HASH + CLASSIFICATION + PASSPORT PROBE. Order: 1 Master Archive (+ .sha256); 2 newest authoritative product packages not already fully represented in the archive (MIND, WHITEBOXX, Lion Beat Candidate 18, Lion Land, Hollywood Zero / Mega-X, Lion Empire / HQ, Captain Mind / CM-05x when the real bundle exists, Commander Vault, asset estate, newest CyberKidz/HealthKidz packages that supersede archive contents); 3 governance / authority material (Work Bible, Founder rulings, Track-1 directive, Track-2 directive, current decision register, transfer briefs); 4 checksums beside every large package; 5 Track-2 package, classified TRACK-2 / EXTERNAL FEDERATION CORE, not silently merged.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-022",
@@ -256,7 +279,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "Candidate 6 is accepted as the current builder-frozen Track-1 continuation, subject to one evidence clarification. Candidate 6 should still be described as builder-frozen, not independently assured."
+   "wording": "Candidate 6 is accepted as the current builder-frozen Track-1 continuation, subject to one evidence clarification. Candidate 6 should still be described as builder-frozen, not independently assured.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-023",
@@ -267,7 +291,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "RECONCILE THE TEST ARITHMETIC. Explain mechanically why there are 58 failure/error records. Do not alter product code merely to make the arithmetic pretty. Record whether: one test generated multiple records, a setup/collection error is counted separately, or the report contains a counting defect. Fix the report/evidence only if needed."
+   "wording": "RECONCILE THE TEST ARITHMETIC. Explain mechanically why there are 58 failure/error records. Do not alter product code merely to make the arithmetic pretty. Record whether: one test generated multiple records, a setup/collection error is counted separately, or the report contains a counting defect. Fix the report/evidence only if needed.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-024",
@@ -278,7 +303,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "TRACK 2 = VERIFIED-IN-PART / NOT YET ADOPTABLE. It remains in its own lane. No Track-2 code is to be merged into Track 1 yet. The missing WHITEBOXX dependency blocks the remaining official Track-2 gate evidence."
+   "wording": "TRACK 2 = VERIFIED-IN-PART / NOT YET ADOPTABLE. It remains in its own lane. No Track-2 code is to be merged into Track 1 yet. The missing WHITEBOXX dependency blocks the remaining official Track-2 gate evidence.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-025",
@@ -289,7 +315,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "Preserve the two findings exactly: worker launcher suppresses worker startup error detail; test paths default to original-builder machine locations and fail unclearly when missing. Track 1 does not repair them. They belong in the Track-2 handback package."
+   "wording": "Preserve the two findings exactly: worker launcher suppresses worker startup error detail; test paths default to original-builder machine locations and fail unclearly when missing. Track 1 does not repair them. They belong in the Track-2 handback package.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-026",
@@ -300,7 +327,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "The next material I will provide is: 1. Lion Brand Studios Master Archive + checksum 2. WHITEBOXX bundle 3. MIND V3.1 checksum 4. Lion Beat Candidate 18 5. remaining product/governance packages. Run every new artifact through: HASH → CLASSIFICATION → IDENTITY → PASSPORT PROBE → CAPABILITY CENSUS → EDGE GATE → COCKPIT"
+   "wording": "The next material I will provide is: 1. Lion Brand Studios Master Archive + checksum 2. WHITEBOXX bundle 3. MIND V3.1 checksum 4. Lion Beat Candidate 18 5. remaining product/governance packages. Run every new artifact through: HASH → CLASSIFICATION → IDENTITY → PASSPORT PROBE → CAPABILITY CENSUS → EDGE GATE → COCKPIT",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-027",
@@ -311,7 +339,9 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "DO NOT INVENT WORK. If no new artifacts arrive, do not pad the programme. Hold Candidate 6. When new material arrives, continue automatically."
+   "wording": "DO NOT INVENT WORK. If no new artifacts arrive, do not pad the programme. Hold Candidate 6. When new material arrives, continue automatically.",
+   "narrowedBy": "FR-T1-030",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-028",
@@ -322,7 +352,8 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "Track 1 builds the Empire. Track 2 builds the hardened federation kernel. Convergence happens only after both sides provide exact frozen candidates and evidence-backed intake packages."
+   "wording": "Track 1 builds the Empire. Track 2 builds the hardened federation kernel. Convergence happens only after both sides provide exact frozen candidates and evidence-backed intake packages.",
+   "date": "2026-09-25"
   },
   {
    "id": "FR-T1-029",
@@ -333,7 +364,21 @@
    ],
    "status": "CURRENT",
    "source": "FOUNDER RESPONSE — TRACK 1 CANDIDATE 6, pasted by the Founder into the build conversation, 2026-09-25",
-   "wording": "When the Master Archive arrives, treat it as a preservation/intake estate, not as a live repository. Historical material may inform provenance but may not override newer machine-verified candidates. Duplicates collapse by content hash, not filename."
+   "wording": "When the Master Archive arrives, treat it as a preservation/intake estate, not as a live repository. Historical material may inform provenance but may not override newer machine-verified candidates. Duplicates collapse by content hash, not filename.",
+   "date": "2026-09-25"
+  },
+  {
+   "id": "FR-T1-030",
+   "section": "HOLD-NARROWED",
+   "scope": "programme pacing",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "source": "Founder's selection in the build conversation, 2026-09-25, answering 'What did you mean?' after the message 'Staty anyting'; the options offered listed §067 timeline, §078 cost, §073-§076 asset/Captain-asset/rights/localization contracts and §066 searchable cockpit",
+   "wording": "Start the unbuilt items now",
+   "trackOneInterpretation": "Authorises exactly the four listed directive items without new artifacts. FR-T1-027 (hold; do not invent work) stays in force for everything else.",
+   "date": "2026-09-25"
   }
  ]
 }

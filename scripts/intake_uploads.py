@@ -219,6 +219,11 @@ def main():
                            "class": (rec.get("classification") or {}).get("class"), "problems": rec["problems"],
                            "blockers": rec.get("eligibilityBlockers", [])}
         dump(os.path.join(OUT, "INDEX.json"), index)
+        import time as _t
+        dump(os.path.join(OUT, "RUN.json"), {"at": _t.strftime("%Y-%m-%dT%H:%M:%SZ", _t.gmtime()), "uploads": len(index),
+                                             "anchorFiles": len(anchors_found),
+                                             "duplicates": sum(1 for i in index.values() if i["class"] == "DUPLICATE"),
+                                             "reproduced": bool(a.reproduce)})
         for n, i in index.items():
             print("%-50s %-18s %s %s" % (n, i["class"], "ELIGIBLE" if not i["stoppedAt"] else "HELD at " + i["stoppedAt"],
                                         "; ".join(i["problems"] + i["blockers"])))
