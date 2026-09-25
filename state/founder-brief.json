@@ -263,7 +263,12 @@
    {
     "source": null,
     "state": "UNKNOWN",
-    "text": "Unknown: no cost, budget or commercial record has been supplied to Track 1."
+    "text": "Unknown: no budget or commercial record has been supplied to Track 1."
+   },
+   {
+    "source": "cost",
+    "state": "OBSERVED",
+    "text": "Running cost: Captain Commander / Captain Mind and MIND run locally with no metered model use, by their own evidence. Every other system's running cost is unknown."
    }
   ],
   "WHAT NEEDS MY DECISION?": [

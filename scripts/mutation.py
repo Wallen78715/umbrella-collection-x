@@ -13,6 +13,7 @@ import sys
 import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
 
 # (id, file, exact anchor, replacement, owning test module, what it breaks)
 MUTANTS = [
@@ -140,6 +141,13 @@ MUTANTS = [
     ("M61", "scripts/build_state.py", '        lock = hold_writer(ROOT, "build_state")', '        lock = type("L", (), {"release": lambda self: None})()',
      "tests.test_lock", "state written without holding the writer lock (FAIL-006)"),
     ("M62", "scripts/battery.py", "    if held:\n", "    if False:\n", "tests.test_lock", "battery credits evidence under a foreign writer lock"),
+    ("M63", "empire/cost.py", '            out[sid] = _row(dict(unknown), ["no cost evidence in any supplied artifact"])',
+     '            out[sid] = _row({d: "NONE_OBSERVED" for d in DIMENSIONS}, ["no cost evidence in any supplied artifact"])',
+     "tests.test_cost", "no evidence reported as no cost (§078)"),
+    ("M64", "empire/fabric.py", "        if r.get(\"at\"):                                   # undated evidence", "        if True:  # undated evidence",
+     "tests.test_state", "undated evidence given a date on the timeline (§067)"),
+    ("M65", "empire/harness.py", "    return sorted(set(requested) - set(known))", "    return []",
+     "tests.test_harness", "a mutation run naming unknown mutants reports success"),
 ]
 
 
@@ -157,12 +165,17 @@ def copy_tree(dst):
 
 def main():
     only = sys.argv[1:]
+    from empire.harness import unknown_selection
+    unknown = unknown_selection(only, [m[0] for m in MUTANTS])
+    if unknown:                                   # refuse before doing anything (no baseline, no copies)
+        print("MUTATION RUN INVALID: unknown mutants %s" % unknown)
+        return 2
     base = tempfile.mkdtemp(prefix="t1-mut-")
     results = {}
     try:
         clean = os.path.join(base, "clean")
         copy_tree(clean)
-        modules = sorted({m[4] for m in MUTANTS})
+        modules = sorted({m[4] for m in MUTANTS if not only or m[0] in only})
         for mod in modules:
             if not run_tests(clean, mod):
                 print("BASELINE NOT GREEN for %s: nothing is counted" % mod)

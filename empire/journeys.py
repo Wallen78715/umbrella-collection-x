@@ -73,8 +73,14 @@ def founder_brief(state, available=None):
               % sum(1 for c in caps if c["state"] == "ARTIFACT_MISSING"), "OBSERVED", "census")]
     answers["WHAT IS BLOCKED?"] = [_line("%s (%s)" % (i["summary"], i["id"]), "OBSERVED", "incidents")
                                    for i in state["incidents"] if i["severity"] in ("HIGH", "MEDIUM")]
-    answers["WHAT NEEDS MONEY?"] = [_line("Unknown: no cost, budget or commercial record has been supplied to Track 1.",
-                                          "UNKNOWN")]
+    answers["WHAT NEEDS MONEY?"] = [_line("Unknown: no budget or commercial record has been supplied to Track 1.", "UNKNOWN")]
+    cost = state.get("cost") or {}
+    unmetered = sorted(sid for sid, c in cost.items() if sid in state["systems"]
+                       and c["dimensions"]["MODEL_INFERENCE"] == "NONE_OBSERVED")
+    if unmetered:
+        answers["WHAT NEEDS MONEY?"].append(_line(
+            "Running cost: %s run locally with no metered model use, by their own evidence. Every other system's running "
+            "cost is unknown." % " and ".join(state["systems"][s]["name"] for s in unmetered), "OBSERVED", "cost"))
     answers["WHAT NEEDS A PARTNER?"] = [
         _line("An independent reviewer for MIND V3.1 (Review 02 has not started).", "OBSERVED", "MIND tag message"),
         _line("An independent reviewer for any UMBRELLA candidate (builder-tested only).", "OBSERVED", "RESTORE.txt")]

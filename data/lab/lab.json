@@ -374,6 +374,14 @@
    "why": "The lock was built as a module and tested in isolation, never wired into the writers.",
    "retry": "Done: intake, probe, Track-2 verification and state-writing scripts hold the lock; a concurrent writer is refused.",
    "evidenceToRetry": "n/a (repaired)"
+  },
+  {
+   "id": "FAIL-007",
+   "thought": "Adding two mutants by string replacement in the harness file.",
+   "happened": "The edit's anchor did not match (Python's str.replace is silent), so the mutants were never registered; the harness then reported 'MUTATION: 0/0 KILLED' with exit 0 for mutant ids it did not know. Adding a harness self-test then caused recursion (the harness baselines every owning module, including the test that runs the harness), leaving 273 scratch directories before it was stopped.",
+   "why": "Success was defined as 'every mutant that ran was killed', which is vacuously true when none ran; and baseline selection ignored the requested subset.",
+   "retry": "Done: unknown mutant ids make the run INVALID before any work (empire/harness.unknown_selection, mutant M65); baselines cover only the selected mutants; builder edit scripts now assert each anchor occurs exactly once before writing.",
+   "evidenceToRetry": "n/a (repaired)"
   }
  ],
  "opportunities": [

@@ -1,0 +1,164 @@
+{
+ "CAPTAIN_MIND": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "NONE_OBSERVED",
+   "REALTIME_AI": "NONE_OBSERVED",
+   "STORAGE": "LOCAL",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "probe law deterministicBrainOnly held (2026-09-25T12:57:05Z)",
+   "Captain reports external_network BLOCKED EXTERNAL because its build environment had no egress: that is not a design property, so cloud calls stay UNKNOWN",
+   "status() stores under its own root directory"
+  ],
+  "localDeterministic": true
+ },
+ "CYBERKIDZ": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "HEALTHKIDZ": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "HOLLYWOOD_ZERO": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "LION_BEAT": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "LION_EMPIRE_HQ": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "LION_LAND": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "LION_PAWS": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "MIND": {
+  "dimensions": {
+   "CLOUD_CALLS": "NONE_OBSERVED",
+   "MODEL_INFERENCE": "NONE_OBSERVED",
+   "REALTIME_AI": "NONE_OBSERVED",
+   "STORAGE": "LOCAL",
+   "TELEMETRY": "NONE_OBSERVED"
+  },
+  "evidence": [
+   "passport cost_state: none metered: no model provider is configured",
+   "probe law modelProviderNotConfigured held",
+   "passport workstation_binds ['127.0.0.1']",
+   "passport data_boundary: project data lives under the workstation's own runtime roots on this machine; nothing is sent elsewhere"
+  ],
+  "localDeterministic": true
+ },
+ "TRACK1_EMPIRE": {
+  "dimensions": {
+   "CLOUD_CALLS": "NONE_OBSERVED",
+   "MODEL_INFERENCE": "NONE_OBSERVED",
+   "REALTIME_AI": "NONE_OBSERVED",
+   "STORAGE": "LOCAL",
+   "TELEMETRY": "NONE_OBSERVED"
+  },
+  "evidence": [
+   "tests/test_cost.py::test_track1_makes_no_network_or_model_calls scans empire/ and scripts/",
+   "state is files in this repository"
+  ],
+  "localDeterministic": true
+ },
+ "UMBRELLA_TRACK2": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ },
+ "WHITEBOXX": {
+  "dimensions": {
+   "CLOUD_CALLS": "UNKNOWN",
+   "MODEL_INFERENCE": "UNKNOWN",
+   "REALTIME_AI": "UNKNOWN",
+   "STORAGE": "UNKNOWN",
+   "TELEMETRY": "UNKNOWN"
+  },
+  "evidence": [
+   "no cost evidence in any supplied artifact"
+  ],
+  "localDeterministic": null
+ }
+}
