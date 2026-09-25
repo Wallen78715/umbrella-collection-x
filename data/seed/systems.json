@@ -114,6 +114,24 @@
      "ref": "healthkidz-master-beauty-final-candidate-v5.6.0",
      "bundleSha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62"
     }
+   },
+   "reproductions": {
+    "current": "healthkidz-recovery-983dca2"
+   },
+   "battery": {
+    "command": "sh healthkidz/recovery/verify.sh 983dca2",
+    "parser": [
+     "text-marker",
+     "RECOVERY VERIFY OK"
+    ],
+    "mayWrite": [],
+    "route": {
+     "ref": "healthkidz-transfer-seal-repair",
+     "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+     "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a",
+     "why": "HealthKidz's own portable route (START-HERE.md steps 2-3): the frozen tag's gate is bound to /home/claude; the transfer head's product files are byte-identical to the frozen tag (checked by Track 1: all four recorded product-file hashes match at both commits)"
+    },
+    "source": "the package's verify.sh (hash recorded in handoff-manifest.txt) reads EXPECTED_HEAD=983dca2 and runs healthkidz/recovery/verify.sh: frozen identity, product bytes, canonical artifacts, secret sweep, UI harness, prohibited-path gate; prints 'RECOVERY VERIFY OK' only when every step passed"
    }
   },
   {

@@ -68,6 +68,13 @@ class DeclaredWriteTests(unittest.TestCase):
                                  '"census": {"ok": false}}', "GATE_GREEN")
         self.assertEqual(why["gateDetail"], {"failed": ["test_x.py"], "census": {"ok": False}})
 
+    def test_text_marker_verdicts(self):
+        from empire.reproduce import parse_text_marker
+        ok = parse_text_marker("step 1\nRECOVERY VERIFY OK - all checks\n", "RECOVERY VERIFY OK")
+        self.assertEqual((ok["ran"], ok["ok"]), (1, True))
+        self.assertFalse(parse_text_marker("  RECOVERY VERIFY OK (quoted, not a result)\nfailed", "RECOVERY VERIFY OK")["ok"])
+        self.assertFalse(parse_text_marker("tree dirty before verification", "RECOVERY VERIFY OK")["ok"])
+
     def test_reproduction_with_a_declared_write_and_a_json_gate(self):
         ids = {"commit": sh(self.r, "git", "rev-parse", "HEAD"), "tree": sh(self.r, "git", "rev-parse", "HEAD^{tree}")}
         b = make_bundle(self.r, os.path.join(self.d, "r.bundle"))

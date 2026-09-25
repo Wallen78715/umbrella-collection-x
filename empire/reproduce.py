@@ -59,6 +59,13 @@ def parse_json_verdict(output, ok_verdict):
     return {"ran": 0, "ok": False, "failed": False, "verdict": None}
 
 
+def parse_text_marker(output, marker):
+    """A verifier that prints one success line (HealthKidz: 'RECOVERY VERIFY OK ...'). The unit is verifier runs."""
+    ok = any(ln.startswith(marker) for ln in output.splitlines())
+    return {"ran": 1 if ok else 0, "ok": ok, "failed": not ok, "verdict": marker if ok else None, "unit": "verifier runs",
+            "lastLines": [ln[:200] for ln in output.strip().splitlines()[-4:]]}
+
+
 def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout=3600, may_write=(), parser=None):
     """parser: None (unittest summary) or ("json-verdict", "<the gate's own success verdict>")."""
     rec = {"ref": ref, "command": command, "result": "NOT_RUN", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
@@ -88,7 +95,8 @@ def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout
             rec["result"] = "TIMEOUT"
             return rec
         out = p.stdout + "\n" + p.stderr
-        parsed = parse_json_verdict(out, parser[1]) if parser and parser[0] == "json-verdict" else parse_unittest(out)
+        parsed = (parse_json_verdict(out, parser[1]) if parser and parser[0] == "json-verdict" else
+                  parse_text_marker(out, parser[1]) if parser and parser[0] == "text-marker" else parse_unittest(out))
         rec.update(exitStatus=p.returncode, seconds=round(time.time() - started, 1), **parsed)
         rec["tail"] = [ln for ln in out.strip().splitlines() if ln.startswith(("Ran ", "OK", "FAILED"))][-3:]
         rec["result"] = "GREEN" if (p.returncode == 0 and parsed["ran"] > 0 and parsed["ok"]) else "NOT_GREEN"
