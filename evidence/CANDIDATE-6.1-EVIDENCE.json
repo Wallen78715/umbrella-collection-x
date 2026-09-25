@@ -1,0 +1,132 @@
+{
+ "battery": {
+  "command": "python3 scripts/battery.py --strict",
+  "derivedStateCheck": "MATCHES",
+  "result": "GREEN",
+  "sourceUnchanged": true,
+  "tests": 173,
+  "worktreeCleanAtStart": true
+ },
+ "cleanRoom": {
+  "method": "bundle --all -> fresh clone -> tested commit -> tree check -> battery --strict",
+  "result": "TRACK-1 BATTERY: GREEN"
+ },
+ "environment": {
+  "git": "git version 2.43.0",
+  "python": "3.12.3"
+ },
+ "integrityEvent": "orphaned builder command after the Founder's hold modified 5 files; stopped before rewriting evidence; restored; candidate 6 re-proven GREEN at its exact tree; writer lock now enforced (FAIL-006)",
+ "mutation": {
+  "command": "python3 scripts/mutation.py",
+  "lines": [
+   "M01 KILLED      tests.test_journeys    relays may strengthen claims",
+   "M02 KILLED      tests.test_journeys    MIND may originate decisions",
+   "M03 KILLED      tests.test_intake      sidecar mismatch ignored",
+   "M04 KILLED      tests.test_intake      unanchored artifacts become eligible",
+   "M05 KILLED      tests.test_intake      path traversal accepted",
+   "M06 KILLED      tests.test_intake      duplicate claims believed without hash",
+   "M07 KILLED      tests.test_intake      Track-2 material onboarded as a product",
+   "M08 KILLED      tests.test_gates       spoofed or stale identity accepted",
+   "M09 KILLED      tests.test_gates       a decision for one capability authorises another",
+   "M10 KILLED      tests.test_gates       newer-minor callers accepted",
+   "M11 KILLED      tests.test_gates       MIND can be asked for evidence",
+   "M12 KILLED      tests.test_gates       child data to non-child-facing systems",
+   "M13 KILLED      tests.test_gates       Track-2 line acts inside the Empire",
+   "M14 KILLED      tests.test_gates       contract acceptance reported as delivery",
+   "M15 KILLED      tests.test_census      passing tests become launch readiness",
+   "M16 KILLED      tests.test_census      MIND claimed as a general reasoner",
+   "M17 KILLED      tests.test_census      observed identity promoted to confirmed",
+   "M18 KILLED      tests.test_journeys    brief fakes MIND synthesis",
+   "M19 KILLED      tests.test_journeys    one broken record breaks the whole brief",
+   "M20 KILLED      tests.test_journeys    Captain relays without provenance",
+   "M21 KILLED      tests.test_universe    forged progression claims accepted",
+   "M22 KILLED      tests.test_universe    replayed claims accepted",
+   "M23 KILLED      tests.test_universe    raw progress data crosses products",
+   "M24 KILLED      tests.test_universe    counterfeit Captain as My Lion",
+   "M25 KILLED      tests.test_lock        evidence credited against moving source",
+   "M26 KILLED      tests.test_lock        corrupt locks broken as stale",
+   "M27 KILLED      tests.test_lock        exit status 0 counted as green",
+   "M28 KILLED      tests.test_census      unanchored artifacts raise no incident",
+   "M29 KILLED      tests.test_query       WHITEBOXX evidence widened beyond its scope",
+   "M30 KILLED      tests.test_query       evidence accepted from a system with no artifact",
+   "M31 KILLED      tests.test_query       superseded ruling revived",
+   "M32 KILLED      tests.test_query       missing asset shown ready",
+   "M33 KILLED      tests.test_mind_live   a MIND that accepts FACT demands is verified",
+   "M34 KILLED      tests.test_mind_live   broken self-laws still VERIFIED",
+   "M35 KILLED      tests.test_mind_live   probe runs an unpinned MIND",
+   "M36 KILLED      tests.test_mind_live   incompatible MIND API verified",
+   "M37 KILLED      tests.test_query       what-if mutates the twin",
+   "M38 KILLED      tests.test_census      federation readiness without a verified probe",
+   "M39 KILLED      tests.test_state       state derivation leaks file handles (FAIL-003)",
+   "M40 KILLED      tests.test_captain_live Captain may fabricate body sensing",
+   "M41 KILLED      tests.test_captain_live hidden model brain passes",
+   "M42 KILLED      tests.test_captain_live Captain internals exported through its gate",
+   "M43 KILLED      tests.test_gates       trust without a passport probe (FR-T1-017)",
+   "M44 KILLED      tests.test_journeys    answered questions keep nagging the Founder",
+   "M45 KILLED      tests.test_journeys    harness relay passed off as Captain (FR-T1-015)",
+   "M46 KILLED      tests.test_synthesis   uncited synthesis accepted (manufactured evidence)",
+   "M47 KILLED      tests.test_synthesis   citations to sources never supplied accepted",
+   "M48 KILLED      tests.test_synthesis   conflict resolved as fact",
+   "M49 KILLED      tests.test_synthesis   source truth silently altered",
+   "M50 KILLED      tests.test_synthesis   synthesis not labelled advisory",
+   "M51 KILLED      tests.test_synthesis   synthesis claims evidence strength",
+   "M52 KILLED      tests.test_gates       checksum-pending candidate admitted (FR-T1-014)",
+   "M53 KILLED      tests.test_gates       unadmitted system acts in the Empire",
+   "M54 KILLED      tests.test_intake      an estate that CONTAINS a package collapsed as its duplicate",
+   "M55 KILLED      tests.test_intake      a checksum keyed by NAME anchors bytes (FR-T1-020)",
+   "M56 KILLED      tests.test_census      labels, not lineage, decide which candidate is newest",
+   "M57 KILLED      tests.test_state       prose-only governance counted as a present file",
+   "M58 KILLED      tests.test_intake      archive-bomb member limit ignored",
+   "M59 KILLED      tests.test_track2      a real Track-2 failure excused as a missing dependency",
+   "M60 KILLED      tests.test_track2      setup-level records counted as tests (FR-T1-023)",
+   "M61 KILLED      tests.test_lock        state written without holding the writer lock (FAIL-006)",
+   "M62 KILLED      tests.test_lock        battery credits evidence under a foreign writer lock",
+   "MUTATION: 62/62 KILLED"
+  ],
+  "result": "62/62 KILLED"
+ },
+ "reportCorrection": {
+  "cause": "Track-1 text-parser counting defect (FAIL-005) plus setup-level records counted by unittest as errors but not as tests",
+  "measured": {
+   "discovered": 188,
+   "neverStarted": 56,
+   "notPassing": 56,
+   "passed": 76,
+   "ran": 132,
+   "records": 58,
+   "setupLevelRecords": 2
+  },
+  "previouslyReported": {
+   "passed": 75,
+   "ran": 132,
+   "records": 58
+  }
+ },
+ "status": "BUILDER-FROZEN, NOT INDEPENDENTLY ASSURED (FR-T1-022)",
+ "supersedes": "nothing: candidate 6 (c6b5819) stays the accepted continuation; this is its evidence clarification (FR-T1-022, FR-T1-023)",
+ "testedCommit": "9707acb305777545cd4b95c7bd64df3e3e59e99b",
+ "testedTree": "b5c88ee10436bf5ef97d3bd019ceef5da9cc39dc",
+ "track2Reconciliation": {
+  "discovered": 188,
+  "expectedFailure": 0,
+  "explanation": "58 records = 56 test-level + 0 subtest-level + 2 setup-level; setup-level records are not tests and are not counted in testsRun; 56 tests never started because their class/module setup failed",
+  "identityRecords": true,
+  "identityTestsRun": true,
+  "neverStarted": 56,
+  "passed": 76,
+  "records": 58,
+  "recordsByLevel": {
+   "SETUP": 2,
+   "TEST": 56
+  },
+  "skipped": 0,
+  "testsNotPassing": 56,
+  "testsRun": 132,
+  "testsWithMoreThanOneRecord": {},
+  "unexpectedSuccess": 0,
+  "unittestSummary": {
+   "errors": 31,
+   "failures": 27
+  }
+ }
+}
