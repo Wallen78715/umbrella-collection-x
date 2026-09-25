@@ -57,9 +57,27 @@
   },
   "empire/query.py": {
    "KILLED": 47
+  },
+  "empire/track2.py": {
+   "KILLED": 24
+  },
+  "empire/reproduce.py": {
+   "KILLED": 4
+  },
+  "empire/mind_live.py": {
+   "KILLED": 11
+  },
+  "empire/captain_live.py": {
+   "KILLED": 14
+  },
+  "empire/candidate.py": {
+   "KILLED": 19
+  },
+  "empire/campaigns.py": {
+   "KILLED": 14
   }
  },
- "totalSites": 637,
+ "totalSites": 723,
  "gapsClosed": {
   "empire/edgegate.py": 4,
   "empire/synthesis.py": 1,
@@ -76,7 +94,10 @@
   "empire/customs.py": 13,
   "empire/cost.py": 6,
   "empire/identity.py": 4,
-  "empire/query.py": 18
+  "empire/query.py": 18,
+  "empire/track2.py": 13,
+  "empire/candidate.py": 17,
+  "empire/campaigns.py": 4
  },
  "equivalentSurvivors": {
   "empire/intake.py": {
@@ -94,9 +115,14 @@
   "identity.py (the \u00a7008 rule) had no direct tests at all",
   "ruling impact read a state field that does not exist, so 'decisions affected' was always empty",
   "the what-if answer still carried a pre-F1 phrase for MIND synthesis instead of the route's real state",
-  "'Where is MIND used?' counted Captain Mind as an owner (substring); exact names now win"
+  "'Where is MIND used?' counted Captain Mind as an owner (substring); exact names now win",
+  "the Track-2 suite runner (run_suite) had no tests; a run of zero tests was labelled 'unattributed failures' (now NOTHING_RAN)",
+  "derived limitations were only checked for presence; each is now tested to disappear with its own cause"
  ],
  "harnessDefectsFound": [
   "results keyed by line number went stale after edits; fixed by source-hash keys"
+ ],
+ "limits": [
+  "the sweep parses Python source, so code embedded in strings (the probes' child scripts, the Track-2 runner script, the cockpit's search JavaScript) is covered only by hand mutants, not systematically"
  ]
 }

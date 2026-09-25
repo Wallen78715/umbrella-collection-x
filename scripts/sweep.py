@@ -36,7 +36,7 @@ OWNERS = {
     "empire/query.py": ["tests.test_query", "tests.test_query_units", "tests.test_campaigns"],
     "empire/campaigns.py": ["tests.test_campaigns"],
     "empire/track2.py": ["tests.test_track2", "tests.test_track2_runner"],
-    "empire/candidate.py": ["tests.test_package"],
+    "empire/candidate.py": ["tests.test_package", "tests.test_candidate_units"],
     "empire/identity.py": ["tests.test_identity", "tests.test_census", "tests.test_gates"],
     "empire/reproduce.py": ["tests.test_lock"],
     "empire/mind_live.py": ["tests.test_mind_live"],

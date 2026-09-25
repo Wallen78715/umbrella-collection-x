@@ -20,6 +20,17 @@ class CampaignTests(unittest.TestCase):
         for d in R["degrade"]:
             self.assertEqual(d["outcome"], "HELD", d)
             self.assertEqual(d["label"], "SIMULATION")
+            self.assertTrue(d["briefStillAnswers"])
+        self.assertEqual((R["summary"]["hostileRefused"], R["summary"]["degradeHeld"]), ("16/16", "11/11"))
+
+    def test_a_disconnect_that_leaks_into_other_systems_is_broken(self):
+        import empire.campaigns as CM
+        real = CM.whatif_disconnect
+        CM.whatif_disconnect = lambda state, sid: dict(real(state, sid), otherSystemsRecordsUnchanged=False)
+        try:
+            self.assertEqual({d["outcome"] for d in CM.degrade(build_state())}, {"BROKE"})
+        finally:
+            CM.whatif_disconnect = real
 
     def test_sovereignty_finding_is_reported_not_hidden(self):
         s = {x["system"]: x for x in R["sovereignty"]}
