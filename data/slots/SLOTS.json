@@ -18,7 +18,8 @@
     "kind": "production-key",
     "path": "data/founder/production-key.json"
    },
-   "whoActs": "FOUNDER"
+   "whoActs": "FOUNDER",
+   "systems": []
   },
   {
    "id": "SLOT-INDEPENDENT-REVIEW",
@@ -37,7 +38,8 @@
     "kind": "independent-review",
     "path": "data/review/independent-review.json"
    },
-   "whoActs": "FOUNDER"
+   "whoActs": "FOUNDER",
+   "systems": []
   },
   {
    "id": "SLOT-MIND-ADMITTED-ARTIFACT",
@@ -57,7 +59,11 @@
     "kind": "connection",
     "system": "MIND"
    },
-   "whoActs": "FOUNDER"
+   "whoActs": "FOUNDER",
+   "systems": [
+    "MIND",
+    "CAPTAIN_MIND"
+   ]
   },
   {
    "id": "SLOT-WHITEBOXX-REPRODUCIBLE-GATE",
@@ -76,7 +82,10 @@
     "kind": "reproduction",
     "key": "whiteboxx-pre-external-01"
    },
-   "whoActs": "PRODUCT_WRITER"
+   "whoActs": "PRODUCT_WRITER",
+   "systems": [
+    "WHITEBOXX"
+   ]
   },
   {
    "id": "SLOT-COMMANDER-VAULT",
@@ -95,7 +104,8 @@
     "kind": "missing-queue",
     "item": "2.8"
    },
-   "whoActs": "FOUNDER"
+   "whoActs": "FOUNDER",
+   "systems": []
   },
   {
    "id": "SLOT-CAPTAIN-MIND-OWN-BUNDLE",
@@ -114,7 +124,10 @@
     "kind": "missing-queue",
     "item": "2.7"
    },
-   "whoActs": "FOUNDER"
+   "whoActs": "FOUNDER",
+   "systems": [
+    "CAPTAIN_MIND"
+   ]
   },
   {
    "id": "SLOT-LION-BEAT-PLAYER-PORT",
@@ -133,7 +146,10 @@
     "kind": "port",
     "path": "data/ports/LION_BEAT.json"
    },
-   "whoActs": "PRODUCT_WRITER"
+   "whoActs": "PRODUCT_WRITER",
+   "systems": [
+    "LION_BEAT"
+   ]
   },
   {
    "id": "SLOT-LION-LAND-RECEIVING-PORT",
@@ -152,7 +168,10 @@
     "kind": "port",
     "path": "data/ports/LION_LAND.json"
    },
-   "whoActs": "PRODUCT_WRITER"
+   "whoActs": "PRODUCT_WRITER",
+   "systems": [
+    "LION_LAND"
+   ]
   },
   {
    "id": "SLOT-NON-LINUX-PROOF",
@@ -174,7 +193,8 @@
      "windows"
     ]
    },
-   "whoActs": "EXTERNAL"
+   "whoActs": "EXTERNAL",
+   "systems": []
   },
   {
    "id": "SLOT-EXTERNAL-CREDENTIALS",
@@ -193,7 +213,8 @@
     "kind": "external",
     "path": "data/external"
    },
-   "whoActs": "FOUNDER"
+   "whoActs": "FOUNDER",
+   "systems": []
   },
   {
    "id": "SLOT-NEWER-EMPIRE-LINE",
@@ -218,7 +239,8 @@
      "c4cacbe"
     ]
    },
-   "whoActs": "FOUNDER"
+   "whoActs": "FOUNDER",
+   "systems": []
   },
   {
    "id": "SLOT-SYSTEM-SIGNING-KEYS",
@@ -237,7 +259,8 @@
     "kind": "keys",
     "path": "data/keys"
    },
-   "whoActs": "PRODUCT_WRITER"
+   "whoActs": "PRODUCT_WRITER",
+   "systems": []
   }
  ]
 }

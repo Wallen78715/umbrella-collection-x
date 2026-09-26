@@ -355,6 +355,14 @@ MUTANTS = [
      "tests.test_hardening2", "an oversized request travels the whole path"),
     ("X04", "empire/transport.py", "            if os.path.getsize(replay_log) > COMPACT_AT:     # H7: bounded -- expired keys go, live keys always stay", "            if False:",
      "tests.test_hardening2", "the durable replay log grows without bound"),
+    ("U01", "empire/collection_map.py", '                         else _u("candidates exist but none is admitted" if s["candidates"] else "no artifact has ever been supplied")),',
+     '                         else _v(s["candidates"][0] if s["candidates"] else None, "guessed")),', "tests.test_collection_map", "an identity filled in when no candidate is admitted"),
+    ("U02", "empire/collection_map.py", '            "frozen": _u("the registry carries no frozen marker; names are labels, not evidence"),',
+     '            "frozen": _v(any("FREEZE" in c["candidateId"].upper() for c in s["candidates"]), "name"),', "tests.test_collection_map", "a name that says FREEZE makes a product frozen"),
+    ("U03", "empire/collection_map.py", '            "forbidden": _v(forbidden, "state/graph.json MAY_NOT_WRITE") if forbidden else _u("no restriction recorded -- absence is not permission"),',
+     '            "forbidden": _v(forbidden, "state/graph.json MAY_NOT_WRITE"),', "tests.test_collection_map", "an empty restriction list shown as no restrictions (absence as permission)"),
+    ("U04", "empire/collection_map.py", '        if x.get("status") != "SATISFIED":\n            for sys_ in x.get("systems") or []:', '        if False:\n            for sys_ in x.get("systems") or []:',
+     "tests.test_collection_map", "a product's open slots missing from its blockers"),
 ]
 
 

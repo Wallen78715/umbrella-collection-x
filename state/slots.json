@@ -13,6 +13,7 @@
   "insertion": "the Founder runs the key ceremony and supplies data/founder/production-key.json (public key only)",
   "provenance": "created by the Founder alone with founder-kit; Umbrella never generates or holds Founder keys",
   "status": "FOUNDER_ACTION_PENDING",
+  "systems": [],
   "usableWithout": [
    "everything read-only; contract checks; the cockpit; tests with a clearly labelled development key"
   ],
@@ -34,6 +35,7 @@
   "insertion": "the Founder sends Package A and records the returned report in data/review/independent-review.json",
   "provenance": "a reviewer who is not the builder (no Claude session of this programme)",
   "status": "EXTERNAL_PENDING",
+  "systems": [],
   "usableWithout": [
    "everything else; the candidate stays BUILDER_VERIFIED_ONLY"
   ],
@@ -56,6 +58,10 @@
   "insertion": "upload the bundle; run the Empire intake, then scripts/connect_live.py",
   "provenance": "the MIND builder's delivered package",
   "status": "MISSING",
+  "systems": [
+   "MIND",
+   "CAPTAIN_MIND"
+  ],
   "usableWithout": [
    "MIND contract checks; the Captain connection through a labelled SUBSTITUTE bundle"
   ],
@@ -77,6 +83,9 @@
   "insertion": "the WHITEBOXX owner fixes the /tmp/dispose.py dependency (data/intake/WHITEBOXX-REPRODUCTION-FINDING.json) and delivers a new bundle",
   "provenance": "the WHITEBOXX builder",
   "status": "WAITING_ON_PRODUCT_WRITER",
+  "systems": [
+   "WHITEBOXX"
+  ],
   "usableWithout": [
    "everything that does not need WHITEBOXX's verdicts"
   ],
@@ -98,6 +107,7 @@
   "insertion": "a Founder-stated role for Commander Vault (it is not a declared system), a seed entry saying whose evidence the bytes are, then the Empire intake over the COMPLETE upload set (a partial set is refused). Rehearsal 2026-09-26 on the copies that arrived in the Captain Mind V1 package: git reconstructed from both archives, HELD at CLASSIFIED (no classification supplied)",
   "provenance": "the Commander Vault builder",
   "status": "MISSING",
+  "systems": [],
   "usableWithout": [
    "everything else"
   ],
@@ -119,6 +129,9 @@
   "insertion": "a seed entry assigning the CM-05C/CM-05D bytes to CAPTAIN_MIND, then the Empire intake over the COMPLETE upload set (a partial set is refused). Rehearsal 2026-09-26: git reconstructed from both archives, HELD at CLASSIFIED (no classification supplied)",
   "provenance": "the Captain Mind builder",
   "status": "MISSING",
+  "systems": [
+   "CAPTAIN_MIND"
+  ],
   "usableWithout": [
    "the Captain connection at 3018537"
   ],
@@ -140,6 +153,9 @@
   "insertion": "the Lion Beat writer ships the port; Umbrella records it after intake",
   "provenance": "the Lion Beat writer",
   "status": "WAITING_ON_PRODUCT_WRITER",
+  "systems": [
+   "LION_BEAT"
+  ],
   "usableWithout": [
    "the Empire-side conformance contract and receiving interface (SIMULATED)"
   ],
@@ -161,6 +177,9 @@
   "insertion": "the Lion Land writer ships the port; Umbrella records it after intake",
   "provenance": "the Lion Land writer",
   "status": "WAITING_ON_PRODUCT_WRITER",
+  "systems": [
+   "LION_LAND"
+  ],
   "usableWithout": [
    "the Empire-side conformance contract (SIMULATED)"
   ],
@@ -185,6 +204,7 @@
   "insertion": "run scripts/battery.py --strict on that OS and record the result",
   "provenance": "a machine running that operating system",
   "status": "VERIFICATION_LIMITATION",
+  "systems": [],
   "usableWithout": [
    "everything on Linux (verified)"
   ],
@@ -206,6 +226,7 @@
   "insertion": "configure outside the repository; record only the adapter's existence and scope",
   "provenance": "the Founder or service owner",
   "status": "EXTERNAL_PENDING",
+  "systems": [],
   "usableWithout": [
    "everything local; all offline answers"
   ],
@@ -233,6 +254,7 @@
   "insertion": "upload the newer Empire bundle; reconcile it into this line",
   "provenance": "the Empire builder in the Collection account",
   "status": "MISSING",
+  "systems": [],
   "usableWithout": [
    "this line, built on candidate-19 (FR-T1-040, FR-T1-041)"
   ],
@@ -254,6 +276,7 @@
   "insertion": "each writer supplies a public key; it is recorded in data/keys/ after its provenance is checked",
   "provenance": "each system's own writer (the Founder's key comes only through the production-key slot)",
   "status": "WAITING_ON_PRODUCT_WRITER",
+  "systems": [],
   "usableWithout": [
    "contract evaluation at every Edge Gate; the builder's local connection check"
   ],

@@ -1,0 +1,1918 @@
+{
+ "note": "derived from the Empire's state only; every field is a VALUE with its source or UNKNOWN with its reason",
+ "products": {
+  "CAPTAIN_MIND": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "MODEL_OUTPUT"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "SLOT-MIND-ADMITTED-ARTIFACT: MISSING",
+     "SLOT-CAPTAIN-MIND-OWN-BUNDLE: MISSING"
+    ]
+   },
+   "bridges": {
+    "source": "state/graph.json MAY_REQUEST",
+    "value": [
+     {
+      "deliverable": false,
+      "to": "mind.doctor"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.report"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.resolve_evidence"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.to_json"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_request"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_response"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_hz_output"
+     }
+    ]
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "captain_mind.self.audit",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.captain_body_3d",
+      "maturity": "UNKNOWN",
+      "state": "BLOCKED_EXTERNAL"
+     },
+     {
+      "id": "captain_mind.self.captain_vault",
+      "maturity": "UNKNOWN",
+      "state": "BLOCKED_EXTERNAL"
+     },
+     {
+      "id": "captain_mind.self.captain_voice",
+      "maturity": "UNKNOWN",
+      "state": "BLOCKED_EXTERNAL"
+     },
+     {
+      "id": "captain_mind.self.creator_model",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.executive_planning",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.external_network",
+      "maturity": "UNKNOWN",
+      "state": "BLOCKED_EXTERNAL"
+     },
+     {
+      "id": "captain_mind.self.hollywood_zero.production",
+      "maturity": "UNKNOWN",
+      "state": "BLOCKED_EXTERNAL"
+     },
+     {
+      "id": "captain_mind.self.identity_persistence",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.memory_core",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.memory_learning",
+      "maturity": "UNKNOWN",
+      "state": "NOT_IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.model_brain",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.planning",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.self_evaluation",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.self_improvement",
+      "maturity": "UNKNOWN",
+      "state": "NOT_IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.skill_engine",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.self.video_generation",
+      "maturity": "UNKNOWN",
+      "state": "NOT_IMPLEMENTED"
+     },
+     {
+      "id": "captain_mind.status",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": [
+     "FR-T1-005",
+     "FR-T1-014",
+     "FR-T1-015"
+    ]
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "source": "state/registry.json, state/capabilities.json, state/gates.json",
+    "value": {
+     "capabilityEvidenceItems": 57,
+     "connection": {
+      "artifact": "SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present)",
+      "at": "2026-09-26T12:39:34Z",
+      "capability": "captain_mind.status",
+      "evidence": "data/connections/CAPTAIN_MIND.json",
+      "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network"
+     },
+     "passportProbe": "VERIFIED",
+     "reproduced": "GREEN"
+    }
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": "2026-09-26T12:39:34Z",
+     "passportProbeAt": "2026-09-26T01:10:31Z"
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "source": "state/registry.json admitted candidate",
+    "value": {
+     "artifactSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+     "candidateId": "captain-mind@3018537",
+     "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+     "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+    }
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-003",
+     "INC-009"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "CONNECTED",
+     "exported": {
+      "captain_mind.status": "READ"
+     }
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "Captain Commander / Captain Mind"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "COMMUNICATE / ORCHESTRATE FOR HUMANS / ASSIST",
+     "roleSource": "directive §015"
+    }
+   },
+   "unknowns": [
+    "frozen",
+    "health"
+   ],
+   "version": {
+    "source": "state/registry.json admitted candidate",
+    "value": "captain-mind@3018537"
+   }
+  },
+  "CYBERKIDZ": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "NOT ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "state": "UNKNOWN",
+    "why": "no blocker recorded"
+   },
+   "bridges": {
+    "state": "UNKNOWN",
+    "why": "no request path recorded"
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "cyberkidz.stated.01",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "cyberkidz.stated.02",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "cyberkidz.stated.03",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "cyberkidz.stated.04",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "cyberkidz.stated.05",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "cyberkidz.stated.06",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "cyberkidz.stated.07",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "cyberkidz.stated.08",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": []
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate to hold evidence"
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": null
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "state": "UNKNOWN",
+    "why": "candidates exist but none is admitted"
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-020",
+     "INC-021"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "CyberKidz"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "PROTECT children online; parent authority",
+     "roleSource": "directive §016"
+    }
+   },
+   "unknowns": [
+    "blockers",
+    "bridges",
+    "evidence",
+    "frozen",
+    "health",
+    "identity",
+    "version"
+   ],
+   "version": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate"
+   }
+  },
+  "HEALTHKIDZ": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "state": "UNKNOWN",
+    "why": "no blocker recorded"
+   },
+   "bridges": {
+    "source": "state/graph.json MAY_REQUEST",
+    "value": [
+     {
+      "deliverable": false,
+      "to": "mind.doctor"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.report"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.resolve_evidence"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.to_json"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_request"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_response"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_hz_output"
+     },
+     {
+      "deliverable": true,
+      "to": "captain_mind.status"
+     }
+    ]
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "healthkidz.stated.01",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "healthkidz.stated.02",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "healthkidz.stated.03",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "healthkidz.stated.04",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "healthkidz.stated.05",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "healthkidz.stated.06",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": [
+     "FR-T1-039"
+    ]
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "source": "state/registry.json, state/capabilities.json, state/gates.json",
+    "value": {
+     "capabilityEvidenceItems": 6,
+     "connection": null,
+     "passportProbe": "VERIFIED",
+     "reproduced": "PORTABLE_VERIFICATION_CARRIER"
+    }
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": "2026-09-26T01:11:09Z"
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "source": "state/registry.json admitted candidate",
+    "value": {
+     "artifactSha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+     "candidateId": "healthkidz-master-beauty-final-candidate-v5.6.0",
+     "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+     "tree": "af75072b196179c38cfbf6c063870acc817e12f0"
+    }
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-018"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "HealthKidz"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "SUPPORT healthy play (no medical inference)",
+     "roleSource": "directive §017"
+    }
+   },
+   "unknowns": [
+    "blockers",
+    "frozen",
+    "health"
+   ],
+   "version": {
+    "source": "state/registry.json admitted candidate",
+    "value": "healthkidz-master-beauty-final-candidate-v5.6.0"
+   }
+  },
+  "HOLLYWOOD_ZERO": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "state": "UNKNOWN",
+    "why": "no blocker recorded"
+   },
+   "bridges": {
+    "source": "state/graph.json MAY_REQUEST",
+    "value": [
+     {
+      "deliverable": false,
+      "to": "mind.doctor"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.report"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.resolve_evidence"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.to_json"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_request"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_response"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_hz_output"
+     },
+     {
+      "deliverable": true,
+      "to": "captain_mind.status"
+     }
+    ]
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "hollywood_zero.stated.01",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "hollywood_zero.stated.02",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "hollywood_zero.stated.03",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "hollywood_zero.stated.04",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "hollywood_zero.stated.05",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "hollywood_zero.stated.06",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "hollywood_zero.stated.07",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "hollywood_zero.stated.08",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": []
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "source": "state/registry.json, state/capabilities.json, state/gates.json",
+    "value": {
+     "capabilityEvidenceItems": 8,
+     "connection": null,
+     "passportProbe": "VERIFIED",
+     "reproduced": "GREEN"
+    }
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": "2026-09-26T01:11:10Z"
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "source": "state/registry.json admitted candidate",
+    "value": {
+     "artifactSha256": "dc7df6e07df4a78e7110cc3c840d692ba478ee35a704fc3ed9cd7c0d909d20fd",
+     "candidateId": "build/hz-frontier-001-s2",
+     "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
+     "tree": "aa88f33f92ce47fcf1d43ba34b05458d53787e9c"
+    }
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": []
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "Hollywood Zero"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "CREATE cinematic intelligence; owns canon",
+     "roleSource": "directive §020"
+    }
+   },
+   "unknowns": [
+    "blockers",
+    "frozen",
+    "health"
+   ],
+   "version": {
+    "source": "state/registry.json admitted candidate",
+    "value": "build/hz-frontier-001-s2"
+   }
+  },
+  "LION_BEAT": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "NOT ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "SLOT-LION-BEAT-PLAYER-PORT: WAITING_ON_PRODUCT_WRITER"
+    ]
+   },
+   "bridges": {
+    "state": "UNKNOWN",
+    "why": "no request path recorded"
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "lion_beat.stated.01",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.02",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.03",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.04",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.05",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.06",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.07",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.08",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.09",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_beat.stated.10",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": [
+     "FR-T1-006",
+     "FR-T1-007",
+     "FR-T1-012"
+    ]
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate to hold evidence"
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": null
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "state": "UNKNOWN",
+    "why": "candidates exist but none is admitted"
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-006",
+     "INC-016"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "Lion Beat"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "MOVE the body (embodied dance game)",
+     "roleSource": "directive §018"
+    }
+   },
+   "unknowns": [
+    "bridges",
+    "evidence",
+    "frozen",
+    "health",
+    "identity",
+    "version"
+   ],
+   "version": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate"
+   }
+  },
+  "LION_EMPIRE_HQ": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "ARTIFACT MISSING"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "ARTIFACT_MISSING: no artifact for Lion Empire / HQ has been supplied to Track 1"
+    ]
+   },
+   "bridges": {
+    "state": "UNKNOWN",
+    "why": "no request path recorded"
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "lion_empire_hq.stated.01",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_empire_hq.stated.02",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_empire_hq.stated.03",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_empire_hq.stated.04",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_empire_hq.stated.05",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_empire_hq.stated.06",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_empire_hq.stated.07",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_empire_hq.stated.08",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": []
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate to hold evidence"
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": null
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "state": "UNKNOWN",
+    "why": "no artifact has ever been supplied"
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-007"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "Lion Empire / HQ"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "GIVE the Founder command (operating cockpit)",
+     "roleSource": "directive §021"
+    }
+   },
+   "unknowns": [
+    "bridges",
+    "evidence",
+    "frozen",
+    "health",
+    "identity",
+    "version"
+   ],
+   "version": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate"
+   }
+  },
+  "LION_LAND": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "SLOT-LION-LAND-RECEIVING-PORT: WAITING_ON_PRODUCT_WRITER"
+    ]
+   },
+   "bridges": {
+    "source": "state/graph.json MAY_REQUEST",
+    "value": [
+     {
+      "deliverable": false,
+      "to": "mind.doctor"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.report"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.resolve_evidence"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.to_json"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_request"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_bridge_response"
+     },
+     {
+      "deliverable": false,
+      "to": "mind.validate_hz_output"
+     },
+     {
+      "deliverable": true,
+      "to": "captain_mind.status"
+     }
+    ]
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "lion_land.stated.01",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_land.stated.02",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_land.stated.03",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_land.stated.04",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_land.stated.05",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_land.stated.06",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": [
+     "FR-T1-007"
+    ]
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "source": "state/registry.json, state/capabilities.json, state/gates.json",
+    "value": {
+     "capabilityEvidenceItems": 6,
+     "connection": null,
+     "passportProbe": "VERIFIED",
+     "reproduced": "GREEN"
+    }
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": "2026-09-26T01:11:08Z"
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "source": "state/registry.json admitted candidate",
+    "value": {
+     "artifactSha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
+     "candidateId": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+     "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+     "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
+    }
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": []
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "Lion Land"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "BUILD the world (separate game)",
+     "roleSource": "directive §019"
+    }
+   },
+   "unknowns": [
+    "frozen",
+    "health"
+   ],
+   "version": {
+    "source": "state/registry.json admitted candidate",
+    "value": "lionland-superbuild-w7-v11.5.0-learning-provenance"
+   }
+  },
+  "LION_PAWS": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "ARTIFACT MISSING"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "ARTIFACT_MISSING: no artifact for Lion Paws has been supplied to Track 1"
+    ]
+   },
+   "bridges": {
+    "state": "UNKNOWN",
+    "why": "no request path recorded"
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "lion_paws.stated.01",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.02",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.03",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.04",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.05",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.06",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.07",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.08",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "lion_paws.stated.09",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": []
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate to hold evidence"
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": null
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "state": "UNKNOWN",
+    "why": "no artifact has ever been supplied"
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-007"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "Lion Paws"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "Shared physical interface (future device)",
+     "roleSource": "directive §029"
+    }
+   },
+   "unknowns": [
+    "bridges",
+    "evidence",
+    "frozen",
+    "health",
+    "identity",
+    "version"
+   ],
+   "version": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate"
+   }
+  },
+  "MIND": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "MODEL_OUTPUT"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "Independent review of V3.1 (Review 02) not started",
+     "CHECKSUM_PENDING_VERIFICATION: bundle sha256 6f1a07532165… needs its checksum file (ruling FR-T1-014: a message is not a checksum)",
+     "SLOT-MIND-ADMITTED-ARTIFACT: MISSING"
+    ]
+   },
+   "bridges": {
+    "source": "state/graph.json MAY_REQUEST",
+    "value": [
+     {
+      "deliverable": true,
+      "to": "captain_mind.status"
+     }
+    ]
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "mind.anchor",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.doctor",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.general_reasoning",
+      "maturity": "UNKNOWN",
+      "state": "NOT_IMPLEMENTED"
+     },
+     {
+      "id": "mind.hz_exchange",
+      "maturity": "UNKNOWN",
+      "state": "BLOCKED_EXTERNAL"
+     },
+     {
+      "id": "mind.ingest",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.portfolio_synthesis",
+      "maturity": "UNKNOWN",
+      "state": "NOT_IMPLEMENTED"
+     },
+     {
+      "id": "mind.register_ingestor",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.register_source",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.report",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.resolve_evidence",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.reveal_secret",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.to_json",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.validate_bridge_request",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.validate_bridge_response",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     },
+     {
+      "id": "mind.validate_hz_output",
+      "maturity": "BUILDER_TESTED",
+      "state": "IMPLEMENTED"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": [
+     "FR-T1-003",
+     "FR-T1-011",
+     "FR-T1-014",
+     "FR-T1-015"
+    ]
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     },
+     {
+      "on": "HOLLYWOOD_ZERO",
+      "type": "REQUIRES"
+     }
+    ]
+   },
+   "evidence": {
+    "source": "state/registry.json, state/capabilities.json, state/gates.json",
+    "value": {
+     "capabilityEvidenceItems": 54,
+     "connection": null,
+     "passportProbe": "VERIFIED",
+     "reproduced": "GREEN"
+    }
+   },
+   "forbidden": {
+    "state": "UNKNOWN",
+    "why": "no restriction recorded -- absence is not permission"
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": "2026-09-26T01:10:31Z"
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "source": "state/registry.json admitted candidate",
+    "value": {
+     "artifactSha256": "94c8ab6f1a73fa0c9e46450c7ce932ebb21df19fc571c04f02e9cc267e45248a",
+     "candidateId": "mind-d54de94-review-candidate",
+     "commit": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+     "tree": "cbf9d002cd8f95824ee44508ceede9389aebe233"
+    }
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-002",
+     "INC-003",
+     "INC-004",
+     "INC-005",
+     "INC-009",
+     "INC-010"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {
+      "mind.anchor": "WRITE",
+      "mind.doctor": "READ",
+      "mind.ingest": "WRITE",
+      "mind.register_ingestor": "WRITE",
+      "mind.register_source": "WRITE",
+      "mind.report": "READ",
+      "mind.resolve_evidence": "READ",
+      "mind.reveal_secret": "WRITE",
+      "mind.to_json": "READ",
+      "mind.validate_bridge_request": "READ",
+      "mind.validate_bridge_response": "READ",
+      "mind.validate_hz_output": "READ"
+     }
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "MIND"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "THINK / UNDERSTAND / MODEL / CREATE / EXPLAIN",
+     "roleSource": "directive §013"
+    }
+   },
+   "unknowns": [
+    "forbidden",
+    "frozen",
+    "health"
+   ],
+   "version": {
+    "source": "state/registry.json admitted candidate",
+    "value": "mind-d54de94-review-candidate"
+   }
+  },
+  "UMBRELLA_TRACK2": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "NOT ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "OBSERVED"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "Umbrella's own gate cannot run: MIND-MASTER.bundle and WHITEBOXX bundle not supplied"
+    ]
+   },
+   "bridges": {
+    "state": "UNKNOWN",
+    "why": "no request path recorded"
+   },
+   "capabilities": {
+    "state": "UNKNOWN",
+    "why": "no capability recorded"
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": [
+     "FR-T1-001",
+     "FR-T1-010",
+     "FR-T1-013",
+     "FR-T1-023",
+     "FR-T1-024",
+     "FR-T1-025",
+     "FR-T1-028"
+    ]
+   },
+   "dependencies": {
+    "state": "UNKNOWN",
+    "why": "no dependency recorded"
+   },
+   "evidence": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate to hold evidence"
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": null
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "state": "UNKNOWN",
+    "why": "candidates exist but none is admitted"
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-004",
+     "INC-008",
+     "INC-011",
+     "INC-012"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "UMBRELLA (original builder line)"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "Federation kernel (Track 2)",
+     "roleSource": "directive §002"
+    }
+   },
+   "unknowns": [
+    "bridges",
+    "capabilities",
+    "dependencies",
+    "evidence",
+    "frozen",
+    "health",
+    "identity",
+    "version"
+   ],
+   "version": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate"
+   }
+  },
+  "WHITEBOXX": {
+   "admission": {
+    "source": "state/status-model.json",
+    "value": "NOT ADMITTED"
+   },
+   "authority": {
+    "source": "state/gates.json, state/graph.json",
+    "value": {
+     "authorizedBy": [
+      "FOUNDER"
+     ],
+     "truthCeiling": "VERIFIED_EVIDENCE"
+    }
+   },
+   "blockers": {
+    "source": "state/registry.json, state/slots.json",
+    "value": [
+     "SLOT-WHITEBOXX-REPRODUCIBLE-GATE: WAITING_ON_PRODUCT_WRITER"
+    ]
+   },
+   "bridges": {
+    "state": "UNKNOWN",
+    "why": "no request path recorded"
+   },
+   "capabilities": {
+    "source": "state/capabilities.json",
+    "value": [
+     {
+      "id": "whiteboxx.claim_verdict",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "whiteboxx.protected_gate",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "whiteboxx.read_gate",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     },
+     {
+      "id": "whiteboxx.session",
+      "maturity": "UNKNOWN",
+      "state": "ARTIFACT_MISSING"
+     }
+    ]
+   },
+   "decisions": {
+    "source": "data/founder/rulings.json",
+    "value": [
+     "FR-T1-004"
+    ]
+   },
+   "dependencies": {
+    "source": "state/graph.json",
+    "value": [
+     {
+      "on": "EXTERNAL",
+      "type": "EXTERNAL_REQUIRED"
+     }
+    ]
+   },
+   "evidence": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate to hold evidence"
+   },
+   "forbidden": {
+    "source": "state/graph.json MAY_NOT_WRITE",
+    "value": [
+     "mind.anchor",
+     "mind.ingest",
+     "mind.register_ingestor",
+     "mind.register_source",
+     "mind.reveal_secret"
+    ]
+   },
+   "freshness": {
+    "source": "state/registry.json, state/gates.json",
+    "value": {
+     "connectionVerifiedAt": null,
+     "passportProbeAt": null
+    }
+   },
+   "frozen": {
+    "state": "UNKNOWN",
+    "why": "the registry carries no frozen marker; names are labels, not evidence"
+   },
+   "health": {
+    "state": "UNKNOWN",
+    "why": "an offline snapshot cannot know what is live now"
+   },
+   "identity": {
+    "state": "UNKNOWN",
+    "why": "candidates exist but none is admitted"
+   },
+   "incidents": {
+    "source": "state/incidents.json",
+    "value": [
+     "INC-008",
+     "INC-017"
+    ]
+   },
+   "interfaces": {
+    "source": "state/gates.json",
+    "value": {
+     "connectionState": "NOT_CONFIGURED",
+     "exported": {}
+    }
+   },
+   "name": {
+    "source": "state/registry.json",
+    "value": "WHITEBOXX"
+   },
+   "role": {
+    "source": "state/registry.json",
+    "value": {
+     "role": "PROTECT / VERIFY / ISOLATE / PROVE / EXPLAIN TRUST",
+     "roleSource": "directive §014"
+    }
+   },
+   "unknowns": [
+    "bridges",
+    "evidence",
+    "frozen",
+    "health",
+    "identity",
+    "version"
+   ],
+   "version": {
+    "state": "UNKNOWN",
+    "why": "no admitted candidate"
+   }
+  }
+ },
+ "undeclared": {
+  "COMMANDER_VAULT": {
+   "source": "data/founder/open-questions.json",
+   "state": "NOT A DECLARED SYSTEM",
+   "why": "its role is an open Founder question (Q-CV-ROLE)"
+  }
+ }
+}

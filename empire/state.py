@@ -88,6 +88,8 @@ def build_state(root=None):
     out["openQuestions"] = inp.get("openQuestions") or []
     from .status_model import build as _status                          # §025: the one status model, derived last
     out["statusModel"] = _status(out)
+    from .collection_map import build as _map                            # COLLECTION-X §001: one card per product
+    out["collectionMap"] = _map(out)
     return out
 
 
