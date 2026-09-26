@@ -28,14 +28,15 @@ def compile(state, defn):
                 problems.append("UNKNOWN_DEPENDENCY: %s -> %s" % (s["id"], dep))
     deps = {s["id"]: set(s.get("dependsOn") or []) for s in defn["steps"]}
     done, remaining = set(), dict(deps)
-    while remaining:                                                       # a step whose dependencies can never all run
+    for _ in range(len(deps) + 1):                                         # bounded: terminates whatever the guard says
         ready = [k for k, v in remaining.items() if v <= done]
         if not ready:
-            problems.append("DEADLOCK: %s wait on each other" % ", ".join(sorted(remaining)))
             break
         done.update(ready)
         for k in ready:
             remaining.pop(k)
+    if remaining:                                                          # steps whose dependencies can never all run
+        problems.append("DEADLOCK: %s wait on each other" % ", ".join(sorted(remaining)))
     return {"mission": defn["id"], "valid": not problems, "problems": problems}
 
 

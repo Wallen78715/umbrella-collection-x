@@ -436,7 +436,8 @@ MUTANTS = [
      "tests.test_missions", "disagreeing systems reported as a completed mission (consensus manufactured)"),
     ("MI4", "empire/missions.py", '        blocked = [d for d in (s.get("dependsOn") or []) if steps.get(d, {}).get("state") != "RESULT"]', "        blocked = []",
      "tests.test_missions", "a step runs although the step it depends on did not answer"),
-    ("MI5", "empire/missions.py", '        if not ready:\n            problems.append("DEADLOCK', '        if False:\n            problems.append("DEADLOCK', "tests.test_missions", "steps that wait on each other are not refused before running"),
+    ('MI5', 'empire/missions.py', '    if remaining:                                                          # steps whose dependencies can never all run', '    if False:',
+     'tests.test_missions', 'steps that wait on each other are not refused before running'),
 ]
 
 
