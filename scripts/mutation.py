@@ -460,6 +460,10 @@ MUTANTS = [
      'tests.test_cockpit2', "the cockpit hides a card's unknowns (every card says UNKNOWN (0): none)"),
     ("CK2", "empire/cockpit.py", '                  ("Connected (recorded, read-only): %s." % ", ".join(connected)) if connected else "No two systems are connected yet."))', '                  "No two systems are connected yet."))',
      "tests.test_cockpit2", "the cockpit keeps stale prose regardless of the state"),
+    ("LG1", "empire/ledgers.py", '               "recordsThatDisagree": ["review:MIND"] if any(s.get("readiness", {}).get("INDEPENDENT_ASSURANCE") == "PARTIAL" for s in state["systems"].values()) else []}',
+     '               "recordsThatDisagree": []}', "tests.test_ledgers_protocol", "the UNKNOWN ledger omits the records that disagree"),
+    ("LG2", "empire/ledgers.py", '    for p in sorted(glob.glob(os.path.join(root, "data", "integrity", "INTEGRITY_EVENT-*.json"))):', '    for p in []:',
+     "tests.test_ledgers_protocol", "the incident ledger omits the integrity events"),
 ]
 
 

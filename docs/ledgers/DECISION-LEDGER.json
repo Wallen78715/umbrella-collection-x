@@ -1,0 +1,220 @@
+{
+ "openQuestions": [
+  {
+   "blocking": false,
+   "id": "Q-CV-ROLE"
+  }
+ ],
+ "rulings": [
+  {
+   "id": "FR-T1-001",
+   "section": "003",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-002",
+   "section": "058",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-003",
+   "section": "013",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-004",
+   "section": "014",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-005",
+   "section": "015",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-006",
+   "section": "018",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-007",
+   "section": "019",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-008",
+   "section": "056",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-009",
+   "section": "004",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-010",
+   "section": "chat",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-011",
+   "section": "F1",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-012",
+   "section": "F2",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-013",
+   "section": "F3",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-014",
+   "section": "F4",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-015",
+   "section": "F5",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-016",
+   "section": "F6",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-017",
+   "section": "LAW-1",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-018",
+   "section": "LAW-2",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-019",
+   "section": "LAW-3",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-020",
+   "section": "INTAKE-RULE",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-021",
+   "section": "FEED-ORDER",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-022",
+   "section": "C6-ACCEPT",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-023",
+   "section": "C6-1",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-024",
+   "section": "C6-2",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-025",
+   "section": "C6-3",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-026",
+   "section": "C6-4",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-027",
+   "section": "C6-5",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-028",
+   "section": "C6-6",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-029",
+   "section": "C6-7",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-030",
+   "section": "HOLD-NARROWED",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-031",
+   "section": "HOLD-NARROWED-2",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-032",
+   "section": "HOLD-NARROWED-3",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-033",
+   "section": "HARDEN",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-034",
+   "section": "OPEN-AUTHORITY",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-035",
+   "section": "JS-SWEEP",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-036",
+   "section": "HARDEN-MORE",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-037",
+   "section": "RECONCILE-FIRST",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-038",
+   "section": "CHECKSUM-DISCIPLINE",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-039",
+   "section": "PORTABLE-VERIFICATION-CARRIER",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-040",
+   "section": "CANONICAL-WRITER",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-041",
+   "section": "CANONICAL-BASE",
+   "status": "CURRENT"
+  },
+  {
+   "id": "FR-T1-042",
+   "section": "COLLECTION-X",
+   "status": "CURRENT"
+  }
+ ]
+}

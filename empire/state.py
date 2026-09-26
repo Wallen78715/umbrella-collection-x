@@ -100,6 +100,9 @@ def build_state(root=None):
     out["radar"] = _radar(out)
     from .brains import facts as _brains                                  # COLLECTION-X §021: what each brain owns, mechanically
     out["brains"] = _brains(out)
+    from .ledgers import build as _ledgers                                # COLLECTION-X §034: five ledgers, derived
+    import os as _os
+    out["ledgers"] = _ledgers(out, root or _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
     return out
 
 

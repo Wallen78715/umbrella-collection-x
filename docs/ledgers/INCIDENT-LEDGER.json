@@ -1,0 +1,140 @@
+{
+ "incidents": [
+  {
+   "id": "INC-001",
+   "kind": "DUPLICATE_UPLOAD",
+   "severity": "LOW",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-002",
+   "kind": "UNANCHORED_ARTIFACT",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-003",
+   "kind": "SOVEREIGNTY_DEPENDENCY",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-004",
+   "kind": "STALE_CANDIDATE",
+   "severity": "HIGH",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-005",
+   "kind": "PROSE_MACHINE_DISAGREEMENT",
+   "severity": "HIGH",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-006",
+   "kind": "STALE_METADATA",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-007",
+   "kind": "MISSING_ARTIFACT",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-008",
+   "kind": "MISSING_BUNDLE",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-009",
+   "kind": "PROSE_MACHINE_DISAGREEMENT",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-010",
+   "kind": "OWNING_SYSTEM_FINDING",
+   "severity": "LOW",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-011",
+   "kind": "OWNING_SYSTEM_FINDING",
+   "severity": "LOW",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-012",
+   "kind": "OWNING_SYSTEM_FINDING",
+   "severity": "LOW",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-013",
+   "kind": "INTEGRITY_EVENT",
+   "severity": "HIGH",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-014",
+   "kind": "INTEGRITY_EVENT",
+   "severity": "HIGH",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-015",
+   "kind": "INTEGRITY_EVENT",
+   "severity": "HIGH",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-016",
+   "kind": "OWNING_SYSTEM_FINDING",
+   "severity": "LOW",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-017",
+   "kind": "OWNING_SYSTEM_FINDING",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-018",
+   "kind": "OWNING_SYSTEM_FINDING",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-019",
+   "kind": "INTEGRITY_EVENT",
+   "severity": "HIGH",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-020",
+   "kind": "TRACK1_ERROR",
+   "severity": "LOW",
+   "status": "OPEN"
+  },
+  {
+   "id": "INC-021",
+   "kind": "OBSERVATION",
+   "severity": "MEDIUM",
+   "status": "OPEN"
+  }
+ ],
+ "integrityEvents": [
+  {
+   "event": "INTEGRITY_EVENT-5 (the canonical line): a second branch of this conversation wrote to the Empire line",
+   "file": "INTEGRITY_EVENT-5.json"
+  },
+  {
+   "event": "INTEGRITY_EVENT-6: a second branch of this conversation, forked AFTER the post-fork token existed, wrote in the working tree",
+   "file": "INTEGRITY_EVENT-6.json"
+  }
+ ]
+}

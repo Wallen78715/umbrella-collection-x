@@ -1,0 +1,171 @@
+{
+ "connections": {
+  "CAPTAIN_MIND": {
+   "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network",
+   "state": "CONNECTED",
+   "verifiedAt": "2026-09-26T12:39:34Z"
+  }
+ },
+ "requestPaths": [
+  {
+   "deliverable": true,
+   "from": "MIND",
+   "to": "captain_mind.status"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "CAPTAIN_MIND",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": true,
+   "from": "HEALTHKIDZ",
+   "to": "captain_mind.status"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "LION_LAND",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": true,
+   "from": "LION_LAND",
+   "to": "captain_mind.status"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": true,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "captain_mind.status"
+  }
+ ]
+}

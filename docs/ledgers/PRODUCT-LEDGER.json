@@ -1,0 +1,131 @@
+{
+ "CAPTAIN_MIND": {
+  "admission": "ADMITTED",
+  "connection": "CONNECTED",
+  "identity": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+  "unknowns": [
+   "frozen",
+   "health"
+  ]
+ },
+ "CYBERKIDZ": {
+  "admission": "NOT ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "UNKNOWN",
+  "unknowns": [
+   "blockers",
+   "bridges",
+   "evidence",
+   "frozen",
+   "health",
+   "identity",
+   "version"
+  ]
+ },
+ "HEALTHKIDZ": {
+  "admission": "ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+  "unknowns": [
+   "blockers",
+   "frozen",
+   "health"
+  ]
+ },
+ "HOLLYWOOD_ZERO": {
+  "admission": "ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
+  "unknowns": [
+   "blockers",
+   "frozen",
+   "health"
+  ]
+ },
+ "LION_BEAT": {
+  "admission": "NOT ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "UNKNOWN",
+  "unknowns": [
+   "bridges",
+   "evidence",
+   "frozen",
+   "health",
+   "identity",
+   "version"
+  ]
+ },
+ "LION_EMPIRE_HQ": {
+  "admission": "ARTIFACT MISSING",
+  "connection": "NOT_CONFIGURED",
+  "identity": "UNKNOWN",
+  "unknowns": [
+   "bridges",
+   "evidence",
+   "frozen",
+   "health",
+   "identity",
+   "version"
+  ]
+ },
+ "LION_LAND": {
+  "admission": "ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",
+  "unknowns": [
+   "frozen",
+   "health"
+  ]
+ },
+ "LION_PAWS": {
+  "admission": "ARTIFACT MISSING",
+  "connection": "NOT_CONFIGURED",
+  "identity": "UNKNOWN",
+  "unknowns": [
+   "bridges",
+   "evidence",
+   "frozen",
+   "health",
+   "identity",
+   "version"
+  ]
+ },
+ "MIND": {
+  "admission": "ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "d54de9425b7334177eeb4e7c957d0c41d809db09",
+  "unknowns": [
+   "forbidden",
+   "frozen",
+   "health"
+  ]
+ },
+ "UMBRELLA_TRACK2": {
+  "admission": "NOT ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "UNKNOWN",
+  "unknowns": [
+   "bridges",
+   "capabilities",
+   "dependencies",
+   "evidence",
+   "frozen",
+   "health",
+   "identity",
+   "version"
+  ]
+ },
+ "WHITEBOXX": {
+  "admission": "NOT ADMITTED",
+  "connection": "NOT_CONFIGURED",
+  "identity": "UNKNOWN",
+  "unknowns": [
+   "bridges",
+   "evidence",
+   "frozen",
+   "health",
+   "identity",
+   "version"
+  ]
+ }
+}

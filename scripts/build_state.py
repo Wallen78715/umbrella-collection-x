@@ -72,7 +72,7 @@ def outputs():
         "state/registry.json": j(s["systems"]), "state/capabilities.json": j(s["capabilities"]),
         "state/gates.json": j(s["gates"]), "state/graph.json": j(s["graph"]), "state/incidents.json": j(s["incidents"]),
         "state/timeline.json": j(s["timeline"]), "state/truth-table.json": j(s["truthTable"]),
-        "state/missing-queue.json": j(s["missingQueue"]), "state/slots.json": j(s["slots"]), "state/status-model.json": j(s["statusModel"]), "state/collection-map.json": j(s["collectionMap"]), "state/claims.json": j(s["claims"]), "state/market.json": j(s["market"]), "state/passports.json": j(s["passports"]), "state/radar.json": j(s["radar"]), "state/brains.json": j(s["brains"]), "state/feed-queue.json": j(s["feedQueue"]), "state/track2-intake.json": j(s["track2Intake"]),
+        "state/missing-queue.json": j(s["missingQueue"]), "state/slots.json": j(s["slots"]), "state/status-model.json": j(s["statusModel"]), "state/collection-map.json": j(s["collectionMap"]), "state/claims.json": j(s["claims"]), "state/market.json": j(s["market"]), "state/passports.json": j(s["passports"]), "state/radar.json": j(s["radar"]), "state/brains.json": j(s["brains"]), "docs/ledgers/PRODUCT-LEDGER.json": j(s["ledgers"]["product"]), "docs/ledgers/BRIDGE-LEDGER.json": j(s["ledgers"]["bridge"]), "docs/ledgers/DECISION-LEDGER.json": j(s["ledgers"]["decision"]), "docs/ledgers/INCIDENT-LEDGER.json": j(s["ledgers"]["incident"]), "docs/ledgers/UNKNOWN-LEDGER.json": j(s["ledgers"]["unknown"]), "state/feed-queue.json": j(s["feedQueue"]), "state/track2-intake.json": j(s["track2Intake"]),
         "state/founder-brief.json": j(brief), "state/founder-decisions.json": j(founder_decisions(s)),
         "state/snapshot.json": j(s["snapshot"]), "docs/PORTFOLIO-TRUTH-TABLE.md": truth_table_md(s),
         "docs/EMPIRE-GRAPH.mermaid": s["mermaid"], "docs/TRACK2-HANDBACK.md": handback_md(s),
@@ -104,6 +104,7 @@ def main():
                 drift.append(rel + " (missing)")
         else:
             from empire.atomic import write_text
+            os.makedirs(os.path.dirname(path), exist_ok=True)   # docs/ledgers/ is new in COLLECTION-X
             write_text(path, text)                         # atomic (H16)
     if check:
         print("DERIVED STATE MATCHES the evidence" if not drift else "DRIFT: %s" % drift)
