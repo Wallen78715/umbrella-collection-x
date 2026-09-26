@@ -1,0 +1,32 @@
+{
+ "record": "TRACK-2 INTAKE (FINAL MASSIVE INTEGRATION \u00a7002) -- claims classified; nothing adopted by this record",
+ "package": {
+  "file": "TRACK2-EMPIRE-INTAKE-PACKAGE.zip",
+  "bytes": 5795080,
+  "sha256": "578e6b9fae22975d4f4a33d674eb24488334e07a7d0c53016fa1587dc2175d97",
+  "internalChecksums": "29/29 VERIFIED"
+ },
+ "candidate": {
+  "tag": "umbrella-track2-candidate-1",
+  "tagObject": "0705141",
+  "commit": "2d32ad9",
+  "tree": "d651aa5",
+  "testedCode": "b8bf831",
+  "identity": "VERIFIED from the package's own bundle; bundle sha256 matches its identity file; the evidence commit changes only evidence"
+ },
+ "claims": {
+  "277 tests pass x3": "VERIFIED (same-builder reproduction in an isolated directory, 2026-09-26; NOT independent): gate PASS x3 over 277 tests, frozen systems unchanged",
+  "WHITEBOXX kernel re-qualified": "VERIFIED (same-builder reproduction in an isolated directory, 2026-09-26; NOT independent): 24/24 batteries, 377 checks",
+  "chaos clean; a planted defect is detected": "VERIFIED (same-builder reproduction in an isolated directory, 2026-09-26; NOT independent)",
+  "358/358 planted faults caught": "VERIFIED (same builder) from Package A of the IDENTICAL candidate earlier on 2026-09-26: 358/358 KILLED with 226 controls, source STABLE; not re-run inside this intake",
+  "358/358 guarded lines reached": "VERIFIED (same builder) from Package A of the IDENTICAL candidate earlier on 2026-09-26: 358/358 REACHED, STABLE; not re-run inside this intake",
+  "standalone kernel": "VERIFIED: no umbrella/core module except triad.py imports the old orchestrator, adapters or mesh; triad.py reaches the real systems only through the proven adapters",
+  "sensitivity ceilings, signed wrappers, dispatch-time attribution, deterministic replay with tamper detection, offline mode, atomic compaction, replacement and dropout, archive-only restoration": "VERIFIED (same-builder reproduction in an isolated directory, 2026-09-26; NOT independent) by their owning batteries inside the gate",
+  "load and performance numbers": "SUPPORTED BUT NOT REPRODUCED as numbers (machine-specific); the in-flight bound held on reproduction",
+  "Package A reproduces the candidate": "VERIFIED (same builder) earlier on 2026-09-26: quick and full modes from the delivered zip",
+  "Package B sealed": "VERIFIED as a file; its contents are for the reviewer after the first report",
+  "independent review": "NOT APPLICABLE -- not claimed; PENDING",
+  "real products routed through the kernel": "MISSING -- only reference simulations and the read-only triad (Captain status only)"
+ },
+ "authority": "Track 2 receives no authority from its package; adoption decisions are made capability by capability in the reconciliation (\u00a7003)"
+}
