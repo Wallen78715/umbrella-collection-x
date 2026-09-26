@@ -12,7 +12,8 @@ from . import census, collection_map, knowledge, market, status_model
 
 def repository_loss(bundle):
     d = tempfile.mkdtemp(prefix="drill-repo-")
-    ok = subprocess.run(["git", "bundle", "verify", "-q", bundle], capture_output=True).returncode == 0
+    subprocess.run(["git", "init", "-q", os.path.join(d, "verify")], check=True)   # verify needs a repository to run in
+    ok = subprocess.run(["git", "bundle", "verify", "-q", bundle], cwd=os.path.join(d, "verify"), capture_output=True).returncode == 0
     if ok:                                                                   # verify alone misses pack corruption; the clone's
         ok = subprocess.run(["git", "clone", "-q", bundle, os.path.join(d, "repo")], capture_output=True).returncode == 0   # index-pack does not
     if ok:
