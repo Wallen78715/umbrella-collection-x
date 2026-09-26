@@ -15,7 +15,8 @@ def build(state, sid):
     card = state["collectionMap"]["products"].get(sid)
     if card is None:
         return {"system": sid, "state": "UNKNOWN", "why": "not a declared system"}
-    g, mk = state["gates"].get(sid) or {}, market.build(state)["capabilities"]
+    g = state["gates"].get(sid) or {}
+    mk = (state.get("market") or market.build(state))["capabilities"]        # §031: built once per state, not once per passport
     mine = {k: v for k, v in mk.items() if v["owner"] == sid}
     audiences = sorted({e["from"] for e in state["graph"]["edges"] if e["type"] == "MAY_REQUEST" and e["to"] in mine})
     limits = [s["artifact"] for s in state.get("slots") or [] if s["status"] != "SATISFIED" and sid in (s.get("systems") or [])]
@@ -38,7 +39,7 @@ def build(state, sid):
 def validate(passport, state):
     """Refuse any passport that claims beyond the evidence. Returns the list of violations ([] = consistent)."""
     v, sid = [], passport.get("system")
-    mk = market.build(state)["capabilities"]
+    mk = (state.get("market") or market.build(state))["capabilities"]
     caps = (passport.get("capabilities") or {}).get("value") or {}
     for cap, top in caps.items():
         if cap not in mk or mk[cap]["owner"] != sid:

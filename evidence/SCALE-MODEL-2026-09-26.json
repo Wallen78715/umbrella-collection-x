@@ -1,0 +1,62 @@
+{
+ "record": "SCALE MODEL (COLLECTION-X \u00a7031)",
+ "machine": "x86_64",
+ "runs": [
+  {
+   "products": 10,
+   "capabilities": 1000,
+   "evidenceRecords": 10000,
+   "edges": 2010,
+   "seconds": {
+    "collectionMap": 0.003,
+    "knowledgeCatalogueAndAssess": 0.003,
+    "market": 0.001,
+    "allPassports": 0.002,
+    "radar": 0.002
+   },
+   "claims": 1031
+  },
+  {
+   "products": 50,
+   "capabilities": 1000,
+   "evidenceRecords": 10000,
+   "edges": 2050,
+   "seconds": {
+    "collectionMap": 0.013,
+    "knowledgeCatalogueAndAssess": 0.003,
+    "market": 0.008,
+    "allPassports": 0.007,
+    "radar": 0.001
+   },
+   "claims": 1151
+  },
+  {
+   "products": 100,
+   "capabilities": 1000,
+   "evidenceRecords": 10000,
+   "edges": 2100,
+   "seconds": {
+    "collectionMap": 0.027,
+    "knowledgeCatalogueAndAssess": 0.004,
+    "market": 0.001,
+    "allPassports": 0.014,
+    "radar": 0.001
+   },
+   "claims": 1301
+  }
+ ],
+ "blackbox10kVerifySeconds": 0.075,
+ "blackbox10kAppendSecondsPerRecord": null,
+ "transport500SignedDeliveriesSeconds": 1.113,
+ "finding": {
+  "bottleneck": "passport.build rebuilt the whole market for every product (products x capabilities): 0.02 / 0.09 / 0.19 s at 10 / 50 / 100 products",
+  "fix": "passports read the market the state already built (built once per state)",
+  "after": {
+   "10": 0.002,
+   "50": 0.007,
+   "100": 0.014
+  },
+  "unchanged": "everything else is linear and sub-second at 100 products, 1,000 capabilities, 10,000 evidence records; the black box verifies 10,000 records in 0.07 s; 500 signed deliveries take 1.11 s (two fsyncs each)",
+  "notMeasured": "1,000 products (the trend is linear after the fix; not asserted), concurrent missions beyond 16 threads, a real network"
+ }
+}
