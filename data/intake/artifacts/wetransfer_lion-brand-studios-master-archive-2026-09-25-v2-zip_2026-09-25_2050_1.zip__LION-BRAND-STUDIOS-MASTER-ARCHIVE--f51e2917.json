@@ -1,7 +1,23 @@
 {
  "artifact": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac.zip",
+ "classification": {
+  "class": "VERIFIED",
+  "system": "CYBERKIDZ",
+  "why": "CyberKidz frozen for final review at e0803da; a raw repository carried as files (reconstructed)"
+ },
+ "eligibilityBlockers": [
+  "no independent checksum anchor",
+  "authenticated only through a container checksum; its own hash is not recorded (FR-T1-038)"
+ ],
  "hashState": "CONTAINER_ANCHORED",
- "identityConfirmed": [],
+ "identityConfirmed": [
+  {
+   "commit": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+   "ref": "cyberkidz-final-review-freeze-e0803da",
+   "source": "CyberKidz's own granskningspaket/cyberkidz-final-review-freeze-e0803da-identity.json (commit, tree, branch hardening/v1.1); the freeze tag points at that commit; the consolidation room's index agrees (e0803da / tree 5fcfff83, 15/15 refs)",
+   "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f"
+  }
+ ],
  "inheritedAnchor": true,
  "inspection": {
   "absentReferences": [
@@ -10042,13 +10058,9 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
-  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['89a1c0a9de68aac3']",
-  "no identity claim to check against: identity is OBSERVED, not confirmed",
-  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['89a1c0a9de68aac3']"
  ],
- "problems": [
-  "no classification supplied"
- ],
+ "problems": [],
  "recordName": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/03-CYBERKIDZ/CYBERKIDZ-FRYST-ALLT-e0803da.zip",
  "sha256": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac",
  "soleContentOfWrapper": false,
@@ -10056,7 +10068,9 @@
   "RECEIVED",
   "HASH_RECORDED",
   "STRUCTURE_VERIFIED",
-  "IDENTITY_OBSERVED"
+  "IDENTITY_VERIFIED",
+  "CLASSIFIED",
+  "REGISTERED"
  ],
- "stoppedAt": "CLASSIFIED"
+ "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
 }

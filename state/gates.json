@@ -39,7 +39,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
-  "notAdmitted": [],
+  "notAdmitted": [
+   "c8e8e6badccd841195e31d2b"
+  ],
   "passport": "NO_VERIFIED_PASSPORT_PROBE",
   "pendingSuccessor": null,
   "privacy": {
@@ -49,7 +51,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing)",
+  "status": "NOT_ADMITTED",
   "systemId": "CYBERKIDZ",
   "truthCeiling": "OBSERVED"
  },

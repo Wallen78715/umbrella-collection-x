@@ -454,20 +454,23 @@
   "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/03-CYBERKIDZ/CYBERKIDZ-FRYST-ALLT-e0803da.zip": {
-  "blockers": [],
-  "class": null,
-  "externalAnchors": [],
-  "problems": [
-   "no classification supplied"
+  "blockers": [
+   "no independent checksum anchor",
+   "authenticated only through a container checksum; its own hash is not recorded (FR-T1-038)"
   ],
+  "class": "VERIFIED",
+  "externalAnchors": [],
+  "problems": [],
   "sha256": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac",
   "stagesPassed": [
    "RECEIVED",
    "HASH_RECORDED",
    "STRUCTURE_VERIFIED",
-   "IDENTITY_OBSERVED"
+   "IDENTITY_VERIFIED",
+   "CLASSIFIED",
+   "REGISTERED"
   ],
-  "stoppedAt": "CLASSIFIED"
+  "stoppedAt": "ELIGIBLE_FOR_ONBOARDING"
  },
  "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2/04-HEALTHKIDZ/HEALTHKIDZ-v5.6.0-TRANSFER-SEAL-R1-983dca2.tar.gz": {
   "blockers": [],

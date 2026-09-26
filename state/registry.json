@@ -92,14 +92,31 @@
  "CYBERKIDZ": {
   "admitted": null,
   "admittedCandidate": null,
-  "candidates": [],
+  "candidates": [
+   {
+    "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+    "artifactSha256": "89a1c0a9de68aac3df3a93a45ee12ea49180a46c0ce6528cdc8f26e1525e000f",
+    "candidateId": "cyberkidz-final-review-freeze-e0803da",
+    "commit": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+    "hashAnchor": "CARRIER_HASH_VERIFIED",
+    "identityKey": "c8e8e6badccd841195e31d2b",
+    "identityState": "CONFIRMED",
+    "label": "current",
+    "repositoryId": "cyberkidz",
+    "reproduced": "NOT_RUN",
+    "systemId": "CYBERKIDZ",
+    "testsRan": null,
+    "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f",
+    "version": "cyberkidz-final-review-freeze-e0803da"
+   }
+  ],
   "childFacing": true,
   "connectionState": "NOT_CONFIGURED",
   "empireParticipant": true,
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
+  "externalBlockers": [],
+  "lineageOrder": [
+   "cyberkidz-final-review-freeze-e0803da"
   ],
-  "lineageOrder": [],
   "name": "CyberKidz",
   "pendingSuccessor": null,
   "privacyClass": "CHILD_DATA",
@@ -119,7 +136,7 @@
    "SECURITY": "NOT_ASSESSED",
    "TECHNOLOGY": "NOT_ASSESSED"
   },
-  "recovery": "ARTIFACT_MISSING",
+  "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {
    "blockers": [
     "ARTIFACT_MISSING: no artefact for this project was supplied to this session"

@@ -86,7 +86,28 @@
     "Digital Driver's License",
     "age-aware UX",
     "safe AI"
-   ]
+   ],
+   "facts": {
+    "current": "CYBERKIDZ@e0803da"
+   },
+   "candidateFacts": {
+    "CYBERKIDZ@e0803da": {
+     "ref": "cyberkidz-final-review-freeze-e0803da",
+     "bundleSha256": "89a1c0a9de68aac3df3a93a45ee12ea49180a46c0ce6528cdc8f26e1525e000f"
+    }
+   },
+   "reproductions": {
+    "current": "cyberkidz-e0803da"
+   },
+   "battery": {
+    "command": "sh backend/run_final_gate.sh all",
+    "parser": [
+     "text-marker",
+     "GATE: GREEN"
+    ],
+    "mayWrite": [],
+    "source": "backend/run_final_gate.sh's own usage ('sh run_final_gate.sh all': begin -> A -> B -> hard -> drills -> client -> verdict; refused on a dirty tree; manifest-driven, phase-counted, run-bound through scripts/gate_run.js, which re-derives every count from captured output and prints 'GATE: GREEN' only then); runtime evidence goes to the git-ignored .gate-runs/ ('never into tracked files')"
+   }
   },
   {
    "systemId": "HEALTHKIDZ",

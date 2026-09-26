@@ -223,6 +223,13 @@
    "system": "WHITEBOXX"
   },
   {
+   "note": "not admitted (Track-2 lane or not yet admissible)",
+   "outcome": "NOT_ADMITTED",
+   "reproduced": null,
+   "sharesRecoveryArtifactWith": [],
+   "system": "CYBERKIDZ"
+  },
+  {
    "note": "",
    "outcome": "NOT_TESTED",
    "reproduced": "PORTABLE_VERIFICATION_CARRIER",
@@ -264,6 +271,7 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
+   "CYBERKIDZ": "NOT_ADMITTED",
    "HEALTHKIDZ": "NOT_TESTED",
    "HOLLYWOOD_ZERO": "HELD",
    "LION_BEAT": "NOT_ADMITTED",

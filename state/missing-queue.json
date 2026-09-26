@@ -48,12 +48,6 @@
   "system": "2.9 asset estate"
  },
  {
-  "group": "2 Newest product packages",
-  "needed": "present: ['HEALTHKIDZ']",
-  "status": "MISSING",
-  "system": "2.10 newest CyberKidz / HealthKidz superseding the archive"
- },
- {
   "group": "3 Governance / authority",
   "needed": "not supplied",
   "status": "MISSING",

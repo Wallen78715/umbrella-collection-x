@@ -130,7 +130,7 @@
    {
     "source": "incidents",
     "state": "OBSERVED",
-    "text": "3 Empire systems have no artifact in Track 1 (INC-007)"
+    "text": "2 Empire systems have no artifact in Track 1 (INC-007)"
    },
    {
     "source": "incidents",
@@ -237,11 +237,6 @@
     "source": "missing queue",
     "state": "OBSERVED",
     "text": "2.9 asset estate: not supplied"
-   },
-   {
-    "source": "missing queue",
-    "state": "OBSERVED",
-    "text": "2.10 newest CyberKidz / HealthKidz superseding the archive: present: ['HEALTHKIDZ']"
    },
    {
     "source": "missing queue",
@@ -357,9 +352,9 @@
     "text": "WHITEBOXX: newest product-01 at 469293d — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_GREEN. Not admitted to the Empire."
    },
    {
-    "source": "registry",
+    "source": "intake",
     "state": "OBSERVED",
-    "text": "CyberKidz: no artifact supplied yet."
+    "text": "CyberKidz: newest cyberkidz-final-review-freeze-e0803da at e0803da — CONFIRMED identity, CARRIER_HASH_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
    },
    {
     "source": "intake",
@@ -406,9 +401,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "c9cc34a7f5376bb7e524b251f9b65159a5f0a110878d2edc25b6aa6e65367e2e",
+  "evidenceDigest": "4ad766c48166847408ca10e3fd8fbaa2e14b7a2bed3abf8e039b81b77a1a01fd",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-26T01:38:20Z",
+  "latestEvent": "2026-09-26T01:53:04Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

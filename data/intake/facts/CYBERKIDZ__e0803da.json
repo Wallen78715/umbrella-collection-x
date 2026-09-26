@@ -1,0 +1,10 @@
+{
+ "found": "by the bundle's bytes (sha256), ref resolved inside git",
+ "provenance": {
+  "bundleSha256": "89a1c0a9de68aac3df3a93a45ee12ea49180a46c0ce6528cdc8f26e1525e000f",
+  "commit": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+  "ref": "cyberkidz-final-review-freeze-e0803da",
+  "system": "CYBERKIDZ",
+  "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f"
+ }
+}

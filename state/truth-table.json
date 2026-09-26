@@ -57,23 +57,19 @@
  },
  {
   "admittedCandidate": null,
-  "bundle": null,
-  "commit": null,
-  "currentCandidate": "ARTIFACT_MISSING",
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
-  ],
+  "bundle": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+  "commit": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+  "currentCandidate": "cyberkidz-final-review-freeze-e0803da",
+  "externalBlockers": [],
   "historicalAlternatives": [],
-  "missingMaterial": [
-   "ARTIFACT_MISSING: no artifact for CyberKidz has been supplied to Track 1"
-  ],
+  "missingMaterial": [],
   "pendingSuccessor": null,
   "reviewState": "UNKNOWN",
-  "sha256": null,
-  "source": "none",
+  "sha256": "89a1c0a9de68aac3df3a93a45ee12ea49180a46c0ce6528cdc8f26e1525e000f",
+  "source": "Track-1 intake",
   "system": "CYBERKIDZ",
-  "tree": null,
-  "verificationState": "ARTIFACT_MISSING"
+  "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f",
+  "verificationState": "CONFIRMED identity, CARRIER_HASH_VERIFIED hash, battery NOT_RUN"
  },
  {
   "admittedCandidate": "healthkidz-master-beauty-final-candidate-v5.6.0",

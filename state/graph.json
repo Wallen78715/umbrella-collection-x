@@ -981,7 +981,7 @@
   {
    "from": "CYBERKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.anchor",
@@ -990,7 +990,7 @@
   {
    "from": "CYBERKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.ingest",
@@ -999,7 +999,7 @@
   {
    "from": "CYBERKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_ingestor",
@@ -1008,7 +1008,7 @@
   {
    "from": "CYBERKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_source",
@@ -1017,7 +1017,7 @@
   {
    "from": "CYBERKIDZ",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.reveal_secret",
@@ -1508,7 +1508,7 @@
   {
    "id": "CYBERKIDZ",
    "kind": "SYSTEM",
-   "state": "ARTIFACT_MISSING"
+   "state": "PRESENT"
   },
   {
    "id": "HEALTHKIDZ",

@@ -118,30 +118,31 @@
     "state": "REPORTED"
    }
   ],
-  "discrepancies": [
-   {
-    "answeredBy": null,
-    "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,LION_EMPIRE_HQ,LION_PAWS",
-    "summary": "3 Empire systems have no artifact in Track 1"
-   }
-  ],
+  "discrepancies": [],
   "exportSurface": {
    "exported": [],
    "passport": "NO_VERIFIED_PASSPORT_PROBE",
-   "status": "EXPORTS_NOTHING (artifact missing)"
+   "status": "NOT_ADMITTED"
   },
   "identity": {
    "admitted": null,
-   "newest": null,
+   "newest": "cyberkidz-final-review-freeze-e0803da",
    "pendingSuccessor": null
   },
   "name": "CyberKidz",
   "nature": "ADVICE to the Founder, not an admission decision",
-  "observed": [],
-  "recommendation": "AWAITING_ARTIFACT",
+  "observed": [
+   {
+    "battery": "NOT_RUN",
+    "candidate": "cyberkidz-final-review-freeze-e0803da",
+    "checksum": "CARRIER_HASH_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "NOT_PROBED"
+   }
+  ],
+  "recommendation": "HOLD_PENDING_CHECKSUM",
   "system": "CYBERKIDZ",
-  "why": "no artifact supplied; the gate exports nothing"
+  "why": "a raw repository carried as files has no hash of its own; its carrier archive is verified by its own recorded hash, which does not authenticate the repository unless the Founder rules so (FR-T1-038 covers bundles)"
  },
  "HEALTHKIDZ": {
   "capabilityStates": {
@@ -469,8 +470,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,LION_EMPIRE_HQ,LION_PAWS",
-    "summary": "3 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "2 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -622,8 +623,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,LION_EMPIRE_HQ,LION_PAWS",
-    "summary": "3 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "2 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {

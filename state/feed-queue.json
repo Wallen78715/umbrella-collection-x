@@ -121,7 +121,7 @@
   "title": "asset estate"
  },
  {
-  "detail": "present: ['HEALTHKIDZ']",
+  "detail": "present: ['CYBERKIDZ', 'HEALTHKIDZ']",
   "group": "2 Newest product packages",
   "id": "2.10",
   "satisfiedBy": {
@@ -130,7 +130,7 @@
     "HEALTHKIDZ"
    ]
   },
-  "status": "MISSING",
+  "status": "PRESENT",
   "title": "newest CyberKidz / HealthKidz superseding the archive"
  },
  {

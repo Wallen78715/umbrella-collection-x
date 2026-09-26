@@ -127,7 +127,6 @@
   "2.7 Captain Mind / CM-05x (real bundle)",
   "2.8 Commander Vault",
   "2.9 asset estate",
-  "2.10 newest CyberKidz / HealthKidz superseding the archive",
   "3.1 Work Bible",
   "3.4 Track-2 directive",
   "3.5 current decision register",
@@ -139,6 +138,7 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
+   "CYBERKIDZ": "NOT_ADMITTED",
    "HEALTHKIDZ": "NOT_TESTED",
    "HOLLYWOOD_ZERO": "HELD",
    "LION_BEAT": "NOT_ADMITTED",
@@ -153,7 +153,7 @@
   "No standing connection between any systems: every Edge Gate is contract-only; probes are dated moments.",
   "The Captain relay is a SIMULATED / FEDERATION HARNESS; the real Captain Mind has no relay surface.",
   "MIND portfolio synthesis: contract enforced, route BLOCKED_CAPABILITY_ABSENT (FR-T1-011).",
-  "3 systems have no artifact: CYBERKIDZ, LION_EMPIRE_HQ, LION_PAWS.",
+  "2 systems have no artifact: LION_EMPIRE_HQ, LION_PAWS.",
   "Checksum pending: mind-v31-closure-candidate-2 (FR-T1-014).",
   "Captain Mind can only be restored from MIND's bundle (§083).",
   "Track 2: VERIFIED_IN_PART / NOT_YET_ADOPTABLE; its official gate cannot run without WHITEBOXX.",
@@ -162,7 +162,6 @@
   "The mutation campaign runs in slices because one builder command is limited to 300 seconds."
  ],
  "missingSystems": [
-  "CYBERKIDZ",
   "LION_EMPIRE_HQ",
   "LION_PAWS"
  ],
@@ -183,7 +182,7 @@
   "CYBERKIDZ": {
    "admitted": null,
    "pendingSuccessor": null,
-   "recovery": "ARTIFACT_MISSING"
+   "recovery": "RESTORABLE_FROM_BUNDLE"
   },
   "HEALTHKIDZ": {
    "admitted": "healthkidz-master-beauty-final-candidate-v5.6.0",

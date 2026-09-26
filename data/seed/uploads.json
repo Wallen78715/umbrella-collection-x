@@ -166,6 +166,22 @@
     "system": "HOLLYWOOD_ZERO",
     "why": "Hollywood Zero V1 frozen at HZ-FRONTIER-001; the gated product candidate named by its own freeze declaration"
    }
+  },
+  "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac": {
+   "anchors": {},
+   "expectations": [
+    {
+     "tag": "cyberkidz-final-review-freeze-e0803da",
+     "commit": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+     "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f",
+     "source": "CyberKidz's own granskningspaket/cyberkidz-final-review-freeze-e0803da-identity.json (commit, tree, branch hardening/v1.1); the freeze tag points at that commit; the consolidation room's index agrees (e0803da / tree 5fcfff83, 15/15 refs)"
+    }
+   ],
+   "classification": {
+    "class": "VERIFIED",
+    "system": "CYBERKIDZ",
+    "why": "CyberKidz frozen for final review at e0803da; a raw repository carried as files (reconstructed)"
+   }
   }
  }
 }
