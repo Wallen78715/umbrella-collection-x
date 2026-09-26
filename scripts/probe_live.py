@@ -18,10 +18,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from empire.census import load_inputs, build_registry  # noqa: E402
 from empire.intake import sha256_file, open_zip_or_none  # noqa: E402
-from empire import mind_live, captain_live, lionbeat_live, lionland_live, healthkidz_live  # noqa: E402
+from empire import mind_live, captain_live, lionbeat_live, lionland_live, healthkidz_live, hollywoodzero_live  # noqa: E402
 
 ADAPTERS = {"MIND": mind_live.probe, "CAPTAIN_MIND": captain_live.probe, "LION_BEAT": lionbeat_live.probe,
-            "LION_LAND": lionland_live.probe, "HEALTHKIDZ": healthkidz_live.probe}
+            "LION_LAND": lionland_live.probe, "HEALTHKIDZ": healthkidz_live.probe, "HOLLYWOOD_ZERO": hollywoodzero_live.probe}
 
 
 def find_bundle_any_depth(uploads, want_sha, wd):

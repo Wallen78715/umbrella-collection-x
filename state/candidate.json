@@ -1,7 +1,7 @@
 {
  "capabilityGraph": {
   "capabilities": 92,
-  "edges": 246,
+  "edges": 254,
   "nodes": 104
  },
  "endgameChecklist": [
@@ -140,7 +140,7 @@
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
    "HEALTHKIDZ": "NOT_TESTED",
-   "HOLLYWOOD_ZERO": "NOT_ADMITTED",
+   "HOLLYWOOD_ZERO": "HELD",
    "LION_BEAT": "NOT_ADMITTED",
    "LION_LAND": "HELD",
    "MIND": "HELD",
@@ -169,6 +169,7 @@
  "onboardedSystems": [
   "CAPTAIN_MIND",
   "HEALTHKIDZ",
+  "HOLLYWOOD_ZERO",
   "LION_LAND",
   "MIND"
  ],
@@ -190,7 +191,7 @@
    "recovery": "RESTORABLE_FROM_BUNDLE"
   },
   "HOLLYWOOD_ZERO": {
-   "admitted": null,
+   "admitted": "build/hz-frontier-001-s2",
    "pendingSuccessor": null,
    "recovery": "RESTORABLE_FROM_BUNDLE"
   },
@@ -305,6 +306,46 @@
   {
    "deliverable": false,
    "from": "HEALTHKIDZ",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "captain_mind.status"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
    "to": "mind.validate_hz_output"
   },
   {

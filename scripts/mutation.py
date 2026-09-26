@@ -272,6 +272,12 @@ MUTANTS = [
     ("M120", "empire/reproduce.py", '"checkout", "-q", "--detach", resolve_ref(root, ref), cwd=root)',
      '"checkout", "-q", "--detach", ref, cwd=root)', "tests.test_declared_writes",
      "a branch-named candidate cannot be reproduced from a fresh clone (the Hollywood Zero failure)"),
+    ("M121", "empire/hollywoodzero_live.py", '"neverWritesTheUniverse": s("universe_write") == "IMPOSSIBLE" and s("publishing_gateway") == "NOT CONNECTED",',
+     '"neverWritesTheUniverse": s("publishing_gateway") == "NOT CONNECTED",', "tests.test_hollywoodzero_live",
+     "a studio that can write the Universe passes"),
+    ("M122", "empire/hollywoodzero_live.py", '"isolatedFromTheUniverse": (iso.get("verdict") == "ISOLATED" and iso.get("universe_modules_loaded") == []',
+     '"isolatedFromTheUniverse": (iso.get("universe_modules_loaded") == []', "tests.test_hollywoodzero_live",
+     "a studio whose own isolation self-test fails passes"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

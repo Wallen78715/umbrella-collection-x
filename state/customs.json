@@ -35,7 +35,7 @@
    "exported": [
     "captain_mind.status"
    ],
-   "passport": "VERIFIED_AT_PROBE 2026-09-26T00:27:19Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-26T01:10:31Z",
    "status": "CONTRACT_ONLY"
   },
   "identity": {
@@ -51,7 +51,7 @@
     "candidate": "captain-mind@3018537",
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED_BY_PIN",
-    "passport": "VERIFIED at 2026-09-26T00:27:19Z, 9/9 laws held"
+    "passport": "VERIFIED at 2026-09-26T01:10:31Z, 9/9 laws held"
    },
    {
     "candidate": "captain-mind@3018537",
@@ -199,7 +199,7 @@
   ],
   "exportSurface": {
    "exported": [],
-   "passport": "VERIFIED_AT_PROBE 2026-09-26T00:28:08Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-26T01:11:09Z",
    "status": "NOT_ADMITTED"
   },
   "identity": {
@@ -215,7 +215,7 @@
     "candidate": "healthkidz-master-beauty-final-candidate-v5.6.0",
     "checksum": "RECORDED_HASH_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "VERIFIED at 2026-09-26T00:28:08Z, 11/11 laws held"
+    "passport": "VERIFIED at 2026-09-26T01:11:09Z, 11/11 laws held"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",
@@ -281,11 +281,11 @@
   "discrepancies": [],
   "exportSurface": {
    "exported": [],
-   "passport": "NO_VERIFIED_PASSPORT_PROBE",
+   "passport": "VERIFIED_AT_PROBE 2026-09-26T01:11:10Z",
    "status": "NOT_ADMITTED"
   },
   "identity": {
-   "admitted": null,
+   "admitted": "build/hz-frontier-001-s2",
    "newest": "build/hz-frontier-001-s2",
    "pendingSuccessor": null
   },
@@ -297,12 +297,12 @@
     "candidate": "build/hz-frontier-001-s2",
     "checksum": "SIDECAR_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "NOT_PROBED"
+    "passport": "VERIFIED at 2026-09-26T01:11:10Z, 10/10 laws held"
    }
   ],
-  "recommendation": "HOLD_AWAITING_PASSPORT_PROBE",
+  "recommendation": "ADMITTED_CONTRACT_ONLY",
   "system": "HOLLYWOOD_ZERO",
-  "why": "no passport probe has run yet"
+  "why": "admitted candidate build/hz-frontier-001-s2 is checksum-anchored, battery green and passport VERIFIED; exports by contract only"
  },
  "LION_BEAT": {
   "capabilityStates": {
@@ -402,7 +402,7 @@
     "candidate": "lion-beat-candidate-18",
     "checksum": "RECORDED_HASH_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "CONTRACT_VIOLATION at 2026-09-26T00:28:06Z, 5/6 laws held"
+    "passport": "CONTRACT_VIOLATION at 2026-09-26T01:11:07Z, 5/6 laws held"
    }
   ],
   "recommendation": "HOLD_PASSPORT_FAILED",
@@ -539,7 +539,7 @@
   "discrepancies": [],
   "exportSurface": {
    "exported": [],
-   "passport": "VERIFIED_AT_PROBE 2026-09-26T00:28:07Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-26T01:11:08Z",
    "status": "NOT_ADMITTED"
   },
   "identity": {
@@ -555,7 +555,7 @@
     "candidate": "lionland-superbuild-w7-v11.5.0-learning-provenance",
     "checksum": "SIDECAR_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "VERIFIED at 2026-09-26T00:28:07Z, 8/8 laws held"
+    "passport": "VERIFIED at 2026-09-26T01:11:08Z, 8/8 laws held"
    }
   ],
   "recommendation": "ADMITTED_CONTRACT_ONLY",
@@ -719,7 +719,7 @@
     "mind.validate_bridge_response",
     "mind.validate_hz_output"
    ],
-   "passport": "VERIFIED_AT_PROBE 2026-09-26T00:27:18Z",
+   "passport": "VERIFIED_AT_PROBE 2026-09-26T01:10:31Z",
    "status": "CONTRACT_ONLY"
   },
   "identity": {
@@ -735,14 +735,14 @@
     "candidate": "mind-v31-closure-candidate-2",
     "checksum": "CHECKSUM_PENDING_VERIFICATION",
     "identity": "OBSERVED",
-    "passport": "VERIFIED at 2026-09-26T00:27:18Z, 10/10 laws held"
+    "passport": "VERIFIED at 2026-09-26T01:10:30Z, 10/10 laws held"
    },
    {
     "battery": "GREEN (1612 tests)",
     "candidate": "mind-d54de94-review-candidate",
     "checksum": "SIDECAR_AND_EXTERNAL_VERIFIED",
     "identity": "CONFIRMED",
-    "passport": "VERIFIED at 2026-09-26T00:27:18Z, 10/10 laws held"
+    "passport": "VERIFIED at 2026-09-26T01:10:31Z, 10/10 laws held"
    },
    {
     "candidate": "mind-d54de94-review-candidate",

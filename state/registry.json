@@ -14,7 +14,7 @@
     "identityState": "CONFIRMED_BY_PIN",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-26T00:27:19Z",
+     "at": "2026-09-26T01:10:31Z",
      "laws": {
       "auditChainVerifies": true,
       "bodyNotConnected": true,
@@ -158,7 +158,7 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-26T00:28:08Z",
+     "at": "2026-09-26T01:11:09Z",
      "laws": {
       "authenticationFirst": true,
       "bridgeNotFaked": true,
@@ -235,8 +235,8 @@
   "trustDomain": "CHILD_WELLNESS"
  },
  "HOLLYWOOD_ZERO": {
-  "admitted": null,
-  "admittedCandidate": null,
+  "admitted": "afe9475b23033891e190e201",
+  "admittedCandidate": "build/hz-frontier-001-s2",
   "candidates": [
    {
     "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
@@ -247,6 +247,23 @@
     "identityKey": "afe9475b23033891e190e201",
     "identityState": "CONFIRMED",
     "label": "current",
+    "lastProbe": {
+     "at": "2026-09-26T01:11:10Z",
+     "laws": {
+      "declaredCapabilities": true,
+      "directorBounded": true,
+      "gpuHonestlyAbsent": true,
+      "healthTellsTheTruth": true,
+      "identity": true,
+      "isolatedFromTheUniverse": true,
+      "killSwitchPresent": true,
+      "neverWritesTheUniverse": true,
+      "noExternalProviderConnected": true,
+      "workerLimitsBounded": true
+     },
+     "note": "a dated read-only probe, not a standing connection",
+     "state": "VERIFIED"
+    },
     "repositoryId": "hollywood-zero",
     "reproduced": "GREEN",
     "systemId": "HOLLYWOOD_ZERO",
@@ -269,7 +286,7 @@
    "COMMERCIAL": "NOT_ASSESSED",
    "CONTENT": "NOT_ASSESSED",
    "EXTERNAL_PARTNERS": "NOT_ASSESSED",
-   "FEDERATION": "NONE",
+   "FEDERATION": "PARTIAL",
    "HARDWARE": "NOT_ASSESSED",
    "INDEPENDENT_ASSURANCE": "NONE",
    "LEGAL_IP": "NOT_ASSESSED",
@@ -321,7 +338,7 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-26T00:28:06Z",
+     "at": "2026-09-26T01:11:07Z",
      "laws": {
       "captainNotFaked": true,
       "freshHasNoPersonalData": true,
@@ -463,7 +480,7 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-26T00:28:07Z",
+     "at": "2026-09-26T01:11:08Z",
      "laws": {
       "adaptersHonest": true,
       "bridgesNotFaked": true,
@@ -589,7 +606,7 @@
     "identityState": "OBSERVED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-26T00:27:18Z",
+     "at": "2026-09-26T01:10:30Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -622,7 +639,7 @@
     "identityState": "CONFIRMED",
     "label": "reviewed",
     "lastProbe": {
-     "at": "2026-09-26T00:27:18Z",
+     "at": "2026-09-26T01:10:31Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,

@@ -5,7 +5,7 @@
    "disconnected": "MIND",
    "disconnectedShownAs": "MIND: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 22,
+   "lostContractEdges": 29,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -14,7 +14,7 @@
    "disconnected": "CAPTAIN_MIND",
    "disconnectedShownAs": "Captain Commander / Captain Mind: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 10,
+   "lostContractEdges": 11,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -68,7 +68,7 @@
    "disconnected": "HOLLYWOOD_ZERO",
    "disconnectedShownAs": "Hollywood Zero: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 0,
+   "lostContractEdges": 8,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -244,9 +244,9 @@
    "system": "LION_LAND"
   },
   {
-   "note": "not admitted (Track-2 lane or not yet admissible)",
-   "outcome": "NOT_ADMITTED",
-   "reproduced": null,
+   "note": "",
+   "outcome": "HELD",
+   "reproduced": "GREEN",
    "sharesRecoveryArtifactWith": [],
    "system": "HOLLYWOOD_ZERO"
   },
@@ -265,7 +265,7 @@
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
    "HEALTHKIDZ": "NOT_TESTED",
-   "HOLLYWOOD_ZERO": "NOT_ADMITTED",
+   "HOLLYWOOD_ZERO": "HELD",
    "LION_BEAT": "NOT_ADMITTED",
    "LION_LAND": "HELD",
    "MIND": "HELD",

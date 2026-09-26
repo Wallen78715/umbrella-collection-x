@@ -63,7 +63,7 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-26 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
+    "text": "2026-09-26 — MIND: hollywood-zero-f6cf264: GREEN (28 tests)"
    },
    {
     "source": "timeline",
@@ -74,6 +74,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-26 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
    },
    {
     "source": "timeline",
@@ -93,12 +98,7 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-26 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-26 — MIND: hollywood-zero-f6cf264: GREEN (28 tests)"
+    "text": "2026-09-26 — HOLLYWOOD_ZERO: HOLLYWOOD_ZERO at build/hz-frontier-001-s2: VERIFIED"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -307,6 +307,11 @@
    {
     "source": "data/probes",
     "state": "OBSERVED",
+    "text": "Hollywood Zero build/hz-frontier-001-s2 answered a live read-only probe on 2026-09-26: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
+   },
+   {
+    "source": "data/probes",
+    "state": "OBSERVED",
     "text": "Lion Land lionland-superbuild-w7-v11.5.0-learning-provenance answered a live read-only probe on 2026-09-26: identity, platform API and 8 of its own laws held. A probe is a moment, not a standing connection."
    },
    {
@@ -369,7 +374,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "Hollywood Zero: newest build/hz-frontier-001-s2 at f6cf264 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN. Not admitted to the Empire."
+    "text": "Hollywood Zero: newest build/hz-frontier-001-s2 at f6cf264 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN. Admitted to the Empire: build/hz-frontier-001-s2."
    },
    {
     "source": "registry",
@@ -398,7 +403,7 @@
  "snapshot": {
   "evidenceDigest": "d5e200cf579a6e8a4bd30efdf73f6ab19d07a79e84071b44a3e76429087d33a4",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-26T00:46:18Z",
+  "latestEvent": "2026-09-26T01:11:10Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

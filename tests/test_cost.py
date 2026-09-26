@@ -36,7 +36,7 @@ class CostTests(unittest.TestCase):
 
     # Probe adapters whose sandboxed child asks a product's OWN server about itself, on loopback only (HealthKidz is
     # described only through HTTP). Every other file: no network at all. Everywhere: no model or provider library.
-    LOOPBACK_PROBES = {"healthkidz_live.py"}
+    LOOPBACK_PROBES = {"healthkidz_live.py", "hollywoodzero_live.py"}
 
     def test_track1_makes_no_external_network_or_model_calls(self):
         net = re.compile(r"\b(import|from)\s+(urllib|http|requests|httpx|aiohttp)\b|socket\.(socket|create_connection)|\bfetch\(")

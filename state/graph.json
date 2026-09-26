@@ -1247,16 +1247,20 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.anchor",
    "type": "MAY_NOT_WRITE"
   },
   {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.doctor",
+   "type": "MAY_REQUEST"
+  },
+  {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.ingest",
@@ -1265,7 +1269,6 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_ingestor",
@@ -1274,20 +1277,60 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_source",
    "type": "MAY_NOT_WRITE"
   },
   {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.report",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.resolve_evidence",
+   "type": "MAY_REQUEST"
+  },
+  {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.reveal_secret",
    "type": "MAY_NOT_WRITE"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.to_json",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_bridge_request",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_bridge_response",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "mind.validate_hz_output",
+   "type": "MAY_REQUEST"
+  },
+  {
+   "deliverable": false,
+   "from": "HOLLYWOOD_ZERO",
+   "to": "captain_mind.status",
+   "type": "MAY_REQUEST"
   },
   {
    "from": "LION_EMPIRE_HQ",

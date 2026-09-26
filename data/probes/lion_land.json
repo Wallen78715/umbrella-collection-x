@@ -2,7 +2,7 @@
  "_about": "Dated live-probe observations of LION_LAND. A probe is a moment, not a connection.",
  "probes": [
   {
-   "at": "2026-09-26T00:28:07Z",
+   "at": "2026-09-26T01:11:08Z",
    "bundleSha256": "19b0a8a7a58119549c4c3cc6ea4c411e8f65a348e235be0b2b466337e66b99ca",
    "candidateLabel": "current",
    "capabilities": {
@@ -33,7 +33,7 @@
     "readinessConsistent": true,
     "secretsNeverRevealed": true
    },
-   "meaning": "VERIFIED at 2026-09-26T00:28:07Z: a dated observation of the pinned tree, not a live connection (FR-T1-019)",
+   "meaning": "VERIFIED at 2026-09-26T01:11:08Z: a dated observation of the pinned tree, not a live connection (FR-T1-019)",
    "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
    "observedIdentity": {
     "commit": "169a581fb7e63d06a5fcfb9ed4dcbbf9f5f5032d",

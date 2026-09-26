@@ -384,42 +384,6 @@
   "what": "healthkidz-carrier-proof-983dca2: GREEN (30 tests)"
  },
  {
-  "at": "2026-09-26T00:27:18Z",
-  "event": "PASSPORT_PROBE",
-  "system": "MIND",
-  "what": "MIND at mind-d54de94-review-candidate: VERIFIED"
- },
- {
-  "at": "2026-09-26T00:27:18Z",
-  "event": "PASSPORT_PROBE",
-  "system": "MIND",
-  "what": "MIND at mind-v31-closure-candidate-2: VERIFIED"
- },
- {
-  "at": "2026-09-26T00:27:19Z",
-  "event": "PASSPORT_PROBE",
-  "system": "CAPTAIN_MIND",
-  "what": "CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
- },
- {
-  "at": "2026-09-26T00:28:06Z",
-  "event": "PASSPORT_PROBE",
-  "system": "LION_BEAT",
-  "what": "LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
- },
- {
-  "at": "2026-09-26T00:28:07Z",
-  "event": "PASSPORT_PROBE",
-  "system": "LION_LAND",
-  "what": "LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED"
- },
- {
-  "at": "2026-09-26T00:28:08Z",
-  "event": "PASSPORT_PROBE",
-  "system": "HEALTHKIDZ",
-  "what": "HEALTHKIDZ at healthkidz-master-beauty-final-can: VERIFIED"
- },
- {
   "at": "2026-09-26T00:36:53Z",
   "event": "INTAKE_RUN",
   "system": "*",
@@ -430,5 +394,47 @@
   "event": "BATTERY_REPRODUCED",
   "system": "MIND",
   "what": "hollywood-zero-f6cf264: GREEN (28 tests)"
+ },
+ {
+  "at": "2026-09-26T01:10:30Z",
+  "event": "PASSPORT_PROBE",
+  "system": "MIND",
+  "what": "MIND at mind-v31-closure-candidate-2: VERIFIED"
+ },
+ {
+  "at": "2026-09-26T01:10:31Z",
+  "event": "PASSPORT_PROBE",
+  "system": "CAPTAIN_MIND",
+  "what": "CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
+ },
+ {
+  "at": "2026-09-26T01:10:31Z",
+  "event": "PASSPORT_PROBE",
+  "system": "MIND",
+  "what": "MIND at mind-d54de94-review-candidate: VERIFIED"
+ },
+ {
+  "at": "2026-09-26T01:11:07Z",
+  "event": "PASSPORT_PROBE",
+  "system": "LION_BEAT",
+  "what": "LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
+ },
+ {
+  "at": "2026-09-26T01:11:08Z",
+  "event": "PASSPORT_PROBE",
+  "system": "LION_LAND",
+  "what": "LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED"
+ },
+ {
+  "at": "2026-09-26T01:11:09Z",
+  "event": "PASSPORT_PROBE",
+  "system": "HEALTHKIDZ",
+  "what": "HEALTHKIDZ at healthkidz-master-beauty-final-can: VERIFIED"
+ },
+ {
+  "at": "2026-09-26T01:11:10Z",
+  "event": "PASSPORT_PROBE",
+  "system": "HOLLYWOOD_ZERO",
+  "what": "HOLLYWOOD_ZERO at build/hz-frontier-001-s2: VERIFIED"
  }
 ]

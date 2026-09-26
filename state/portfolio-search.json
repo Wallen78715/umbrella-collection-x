@@ -2,6 +2,7 @@
  {
   "mayRequestByContract": [
    "HEALTHKIDZ",
+   "HOLLYWOOD_ZERO",
    "LION_LAND",
    "MIND"
   ],
@@ -20,6 +21,7 @@
   "byContract": [
    "CAPTAIN_MIND",
    "HEALTHKIDZ",
+   "HOLLYWOOD_ZERO",
    "LION_LAND"
   ],
   "capabilitiesRequiring": [],

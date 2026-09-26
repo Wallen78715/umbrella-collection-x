@@ -124,7 +124,7 @@
   "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN"
  },
  {
-  "admittedCandidate": null,
+  "admittedCandidate": "build/hz-frontier-001-s2",
   "bundle": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
   "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
   "currentCandidate": "build/hz-frontier-001-s2",
