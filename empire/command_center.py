@@ -39,6 +39,19 @@ def getting_stale(state, now=None):
     return {"evidence": rows, "windows": knowledge.WINDOW, "sources": ["state/claims.json (assessed now)"]}
 
 
+def expires_next(state, now=None):
+    """Which evidence goes stale next, in order, with the hours left -- from the knowledge layer's explicit windows."""
+    now = time.time() if now is None else now
+    rows = []
+    for c in state["claims"]:
+        f, w = c["facts"], knowledge.WINDOW.get({"connection": "connection", "admission": "passportProbe"}.get(c["kind"]))
+        t = knowledge._t(f.get("at")) if w else None
+        if t is not None and (c["kind"] != "connection" or f.get("connectionState") == "CONNECTED") and (c["kind"] != "admission" or f.get("admitted")):
+            rows.append({"claim": c["id"], "expiresAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(t + w)), "hoursLeft": round((t + w - now) / 3600, 1)})
+    rows.sort(key=lambda r: r["hoursLeft"])
+    return {"next": rows, "windows": knowledge.WINDOW, "sources": ["state/claims.json"]}
+
+
 def who_disagrees(state, now=None):
     now = time.time() if now is None else now
     rows = [dict(claim=a["claim"], **a["disagreement"]) for _, a in _claims_at(state, now) if a["epistemic"] == "RECORDS_DISAGREE"]
@@ -113,6 +126,8 @@ def ask(root, state, question, runtime=None, now=None, system=None):
         return what_broke(state, runtime, now)
     if q in ("which evidence is getting stale", "what is getting stale"):
         return getting_stale(state, now)
+    if q in ("what expires next", "which evidence expires next"):
+        return expires_next(state, now)
     if q in ("which systems disagree", "who disagrees"):
         return who_disagrees(state, now)
     if q in ("what is the biggest unresolved technical risk", "biggest risk"):

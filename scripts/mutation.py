@@ -451,6 +451,11 @@ MUTANTS = [
      "tests.test_simlab", "a simulated connection record derives a real CONNECTED state"),
     ("SL3", "empire/simlab.py", '            behaviour, hang, req["timeoutMs"] = "hang", 3.0, 1000            # the peer answers after the deadline: outcome UNKNOWN', '            behaviour = "ok"',
      "tests.test_simlab", "the network-interruption scenario simulates nothing (reports success)"),
+    ("PR1", "empire/present.py", '            problems.append("UNTAGGED: sentence %d carries no [claim | epistemic | freshness] tag" % i)\n            continue', "            continue",
+     "tests.test_present", "a sentence without its claim tag is presented"),
+    ("PR2", "empire/present.py", "        for word in FORBIDDEN.get(ep, ()):", "        for word in ():", "tests.test_present", "a surface may say more than the knowledge layer knows (overclaim)"),
+    ("PR3", "empire/command_center.py", '        f, w = c["facts"], knowledge.WINDOW.get({"connection": "connection", "admission": "passportProbe"}.get(c["kind"]))',
+     '        f, w = c["facts"], knowledge.WINDOW["passportProbe"]', "tests.test_present", "expiry computed with the wrong window (a connection given 30 days)"),
 ]
 
 
