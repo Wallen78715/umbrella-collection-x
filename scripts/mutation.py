@@ -442,6 +442,10 @@ MUTANTS = [
      "tests.test_brains_specs", "the vacant verification brain goes unnamed"),
     ("BS2", "empire/brains.py", '                    "admitted": bool(s.get("admitted")), "connectionState": g.get("connectionState")}', '                    "admitted": True, "connectionState": g.get("connectionState")}',
      "tests.test_brains_specs", "a brain reported admitted regardless of the registry"),
+    ("RC1", "empire/recovery_drills.py", '    return {"drill": "REPOSITORY_LOSS", "restored": [], "notRestored": ["everything: the archive is corrupt and refused"], "dir": d}',
+     '    return {"drill": "REPOSITORY_LOSS", "restored": ["code"], "notRestored": [], "dir": d}', "tests.test_recovery_drills", "a corrupt archive reported as restoring the code"),
+    ("RC2", "empire/recovery_drills.py", '            rec["identity"]["tree"] = "0" * 40                                 # the restored artefact is not the admitted one', "            pass",
+     "tests.test_recovery_drills", "the compromised-identity drill no longer compromises anything (a drill that cannot fail)"),
 ]
 
 
