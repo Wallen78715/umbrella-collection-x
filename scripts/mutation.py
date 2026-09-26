@@ -438,6 +438,10 @@ MUTANTS = [
      "tests.test_missions", "a step runs although the step it depends on did not answer"),
     ('MI5', 'empire/missions.py', '    if remaining:                                                          # steps whose dependencies can never all run', '    if False:',
      'tests.test_missions', 'steps that wait on each other are not refused before running'),
+    ("BS1", "empire/brains.py", '        overlaps.append("the only VERIFIED_EVIDENCE ceiling belongs to WHITEBOXX, which is not admitted: the verification brain is VACANT")', "        pass",
+     "tests.test_brains_specs", "the vacant verification brain goes unnamed"),
+    ("BS2", "empire/brains.py", '                    "admitted": bool(s.get("admitted")), "connectionState": g.get("connectionState")}', '                    "admitted": True, "connectionState": g.get("connectionState")}',
+     "tests.test_brains_specs", "a brain reported admitted regardless of the registry"),
 ]
 
 

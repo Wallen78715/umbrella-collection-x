@@ -98,6 +98,8 @@ def build_state(root=None):
     out["passports"] = {sid: _passport(out, sid) for sid in sorted(out["systems"])}
     from .radar import scan as _radar                                     # COLLECTION-X §004: findings, never changes
     out["radar"] = _radar(out)
+    from .brains import facts as _brains                                  # COLLECTION-X §021: what each brain owns, mechanically
+    out["brains"] = _brains(out)
     return out
 
 

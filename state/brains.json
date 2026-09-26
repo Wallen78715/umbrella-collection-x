@@ -1,0 +1,78 @@
+{
+ "brains": {
+  "CAPTAIN_MIND": {
+   "admitted": true,
+   "authorityCeilings": {
+    "COMMUNICATION_ONLY": 18
+   },
+   "capabilityStates": {
+    "BLOCKED_EXTERNAL": 5,
+    "IMPLEMENTED": 10,
+    "NOT_IMPLEMENTED": 3
+   },
+   "connectionState": "CONNECTED",
+   "edgesFrom": {
+    "MAY_ADVISE": 1,
+    "MAY_NOT_WRITE": 5,
+    "MAY_REQUEST": 7,
+    "OWNS": 18
+   },
+   "exported": 1,
+   "role": "COMMUNICATE / ORCHESTRATE FOR HUMANS / ASSIST",
+   "roleSource": "directive §015",
+   "truthCeiling": "MODEL_OUTPUT"
+  },
+  "MIND": {
+   "admitted": true,
+   "authorityCeilings": {
+    "ADVISORY": 8,
+    "NONE": 2,
+    "OWN_STATE_ONLY": 5
+   },
+   "capabilityStates": {
+    "BLOCKED_EXTERNAL": 1,
+    "IMPLEMENTED": 12,
+    "NOT_IMPLEMENTED": 2
+   },
+   "connectionState": "NOT_CONFIGURED",
+   "edgesFrom": {
+    "MAY_ADVISE": 1,
+    "MAY_REQUEST": 1,
+    "OWNS": 15
+   },
+   "exported": 12,
+   "role": "THINK / UNDERSTAND / MODEL / CREATE / EXPLAIN",
+   "roleSource": "directive §013",
+   "truthCeiling": "MODEL_OUTPUT"
+  },
+  "WHITEBOXX": {
+   "admitted": false,
+   "authorityCeilings": {
+    "VERIFY_ONLY": 4
+   },
+   "capabilityStates": {
+    "ARTIFACT_MISSING": 4
+   },
+   "connectionState": "NOT_CONFIGURED",
+   "edgesFrom": {
+    "MAY_NOT_WRITE": 5,
+    "MAY_VERIFY": 1,
+    "OWNS": 4
+   },
+   "exported": 0,
+   "role": "PROTECT / VERIFY / ISOLATE / PROVE / EXPLAIN TRUST",
+   "roleSource": "directive §014",
+   "truthCeiling": "VERIFIED_EVIDENCE"
+  }
+ },
+ "notABrain": [
+  "orchestration (the Empire transport)",
+  "security (transport, immune system)",
+  "evidence (knowledge layer)"
+ ],
+ "overlaps": [
+  "MIND and CAPTAIN_MIND share the truth ceiling MODEL_OUTPUT and both carry a MAY_ADVISE edge: 'explain' is not owned by one brain",
+  "the only VERIFIED_EVIDENCE ceiling belongs to WHITEBOXX, which is not admitted: the verification brain is VACANT",
+  "memory is held by MIND, CAPTAIN_MIND (each its own kind); cross-system memory (black box, time machine) is the Empire's, which is not a brain"
+ ]
+}
