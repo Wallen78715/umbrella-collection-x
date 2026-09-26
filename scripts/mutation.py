@@ -297,8 +297,8 @@ MUTANTS = [
      "tests.test_connections", "a connection proven at another identity counts as connected"),
     ("C02", "empire/census.py", 'rec.get("gateVerdict") == "ACCEPT_BY_CONTRACT" and rec.get("kernelState") == "RESULT"',
      'rec.get("gateVerdict") == "ACCEPT_BY_CONTRACT"', "tests.test_connections", "a connection that was never answered counts as connected"),
-    ("C03", "empire/census.py", '            s["externalBlockers"].append("CONNECTION_EVIDENCE_REJECTED', '            pass  # ("CONNECTION_EVIDENCE_REJECTED',
-     "tests.test_connections", "rejected connection evidence dropped silently"),
+    ('C03', 'empire/census.py', '            s["externalBlockers"].append("CONNECTION_EVIDENCE_REJECTED: the record does not prove an answered request at the admitted identity")', '            pass  # ("CONNECTION_EVIDENCE_REJECTED: the record does not prove an answered request at the admitted identity")',
+     'tests.test_connections', 'rejected connection evidence dropped silently (no blocker) [anchor made unique when the simulation rule was added]'),
     ("S01", "empire/slots.py", "FK.load(os.path.join(root, ev[\"path\"]), mode=\"production\")", "FK.load(os.path.join(root, ev[\"path\"]), mode=\"integration\")",
      "tests.test_slots", "a development key fills the production Founder-key slot"),
     ("S02", "empire/slots.py", "                  and not any(b in str(r[\"reviewer\"]).lower() for b in BUILDERS))", "                  )",
@@ -446,6 +446,11 @@ MUTANTS = [
      '    return {"drill": "REPOSITORY_LOSS", "restored": ["code"], "notRestored": [], "dir": d}', "tests.test_recovery_drills", "a corrupt archive reported as restoring the code"),
     ("RC2", "empire/recovery_drills.py", '            rec["identity"]["tree"] = "0" * 40                                 # the restored artefact is not the admitted one', "            pass",
      "tests.test_recovery_drills", "the compromised-identity drill no longer compromises anything (a drill that cannot fail)"),
+    ("SL1", "empire/simlab.py", 'LABEL = "SIMULATION -- reference peers in a scratch directory; not production evidence"', 'LABEL = "RESULT"', "tests.test_simlab", "simulated results presented without the SIMULATION label"),
+    ("SL2", "empire/census.py", '            if "SIMULATION" in str(rec.get("scope") or "").upper():                       # §018: a simulation is never production evidence', "            if False:",
+     "tests.test_simlab", "a simulated connection record derives a real CONNECTED state"),
+    ("SL3", "empire/simlab.py", '            behaviour, hang, req["timeoutMs"] = "hang", 3.0, 1000            # the peer answers after the deadline: outcome UNKNOWN', '            behaviour = "ok"',
+     "tests.test_simlab", "the network-interruption scenario simulates nothing (reports success)"),
 ]
 
 
