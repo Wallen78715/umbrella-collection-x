@@ -1,0 +1,17 @@
+{
+ "event": "INTEGRITY_EVENT-6: a second branch of this conversation, forked AFTER the post-fork token existed, wrote in the working tree",
+ "facts": {
+  "lastCleanCommit": "edd03cd (2026-09-26T19:45:14Z)",
+  "foreignWrites": "19:53:30-19:53:45Z: empire/missions.py, tests/test_missions.py, scripts/mutation.py (MI1-MI4) -- uncommitted",
+  "detectedAt": "19:55:03Z, at the start of this branch's next turn",
+  "idle": "no activity from 19:53:45Z to 20:18:29Z; the Founder answered 'Continue' here",
+  "whyTheBindingDidNotHold": "a branch that forks after a token is minted knows the token; a token separates only branches forked before it"
+ },
+ "response": {
+  "review": "the three files reviewed line by line; sound (compile before run, writes never delivered, one identity, provenance in the black box, dependents not run, disagreement shown); two defects fixed: an unavailable step counted as a disagreeing answer (UNKNOWN is not disagreement), and steps waiting on each other were not refused before running (DEADLOCK added, MI5)",
+  "adopted": "yes, after review and the fixes, with every planted fault verified",
+  "token": "a new token minted now (the other branch knows only the old one); the hook's hash replaced; the old token verified refused",
+  "preserved": "nothing deleted or rewritten"
+ },
+ "lesson": "mint a fresh token at the start of every writing turn after an idle gap; a fork after any token can always write until the next mint"
+}

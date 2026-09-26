@@ -428,6 +428,15 @@ MUTANTS = [
     ("RD1", "empire/radar.py", "    for cyc in _cycles(edges):", "    for cyc in []:", "tests.test_radar", "dependency cycles go unreported"),
     ("RD2", "empire/radar.py", '        if m["top"] in ("ADMITTED", "AVAILABLE") and not asked.get(cid):', "        if False:", "tests.test_radar", "orphaned capabilities go unreported"),
     ("RD3", "empire/radar.py", '        if e["type"] == "MAY_REQUEST" and market.get(e["to"], {}).get("top") == "BLOCKED":', "        if False:", "tests.test_radar", "a request path to a blocked capability goes unreported"),
+    ("MI1", "empire/missions.py", '    elif any(v["state"] == "RESULT" for v in steps.values()):\n        state_ = "PARTIALLY_COMPLETED"', '    elif any(v["state"] == "RESULT" for v in steps.values()):\n        state_ = "COMPLETED"',
+     "tests.test_missions", "a partially completed mission reported as completed"),
+    ("MI2", "empire/missions.py", '            problems.append("WRITE_NEVER_DELIVERED: %s/%s -- the transport has no write path; dry run only" % (s["target"], s["capability"]))', "            pass",
+     "tests.test_missions", "a write step compiled as runnable"),
+    ("MI3", "empire/missions.py", '    conflicts = {q: a for q, a in answers.items() if len({str(x["answer"]) for x in a}) > 1}', "    conflicts = {}",
+     "tests.test_missions", "disagreeing systems reported as a completed mission (consensus manufactured)"),
+    ("MI4", "empire/missions.py", '        blocked = [d for d in (s.get("dependsOn") or []) if steps.get(d, {}).get("state") != "RESULT"]', "        blocked = []",
+     "tests.test_missions", "a step runs although the step it depends on did not answer"),
+    ("MI5", "empire/missions.py", '        if not ready:\n            problems.append("DEADLOCK', '        if False:\n            problems.append("DEADLOCK', "tests.test_missions", "steps that wait on each other are not refused before running"),
 ]
 
 
