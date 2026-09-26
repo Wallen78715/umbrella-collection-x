@@ -4627,7 +4627,51 @@
        }
       ],
       "kind": "TAR",
-      "nested": {},
+      "nested": {
+       "lion-empire-core-adoption/.git#reconstructed.bundle": {
+        "anchorBasis": "CONTAINER",
+        "branches": {
+         "heads/master": {
+          "commit": "2f92b8d7211887361e9bf3dd6d2818dd3460a463",
+          "committerDate": "2026-09-21T18:50:00+00:00",
+          "tree": "2acf031a6cd18c4c7c4dc55b0642f1086b6e728e"
+         }
+        },
+        "bundleHead": "2f92b8d7211887361e9bf3dd6d2818dd3460a463",
+        "derived": {
+         "carrierSha256": "4aad546467785e005a6ac2aed868134869de9a357c11f2a53611aa76787be603",
+         "fsck": "OK",
+         "gitRoot": "lion-empire-core-adoption/.git",
+         "neverCopied": "config, hooks, info, logs, index, modules, worktrees",
+         "partsTaken": 59,
+         "refs": 2
+        },
+        "fsck": {
+         "ok": true,
+         "output": ""
+        },
+        "heads": {
+         "HEAD": "2f92b8d7211887361e9bf3dd6d2818dd3460a463",
+         "refs/heads/master": "2f92b8d7211887361e9bf3dd6d2818dd3460a463",
+         "refs/tags/lion-empire-core-01-adoption": "b29c234845e7597ec6146b0cfeb0c1b021e6e1ca"
+        },
+        "kind": "GIT_BUNDLE",
+        "refsMissingAfterRestore": [],
+        "refsRestored": 2,
+        "sha256": "42375cc144e0496483b77cfb3baf195bbe68cd1a2171e244978a221eeaef8248",
+        "size": 67148,
+        "tags": {
+         "lion-empire-core-01-adoption": {
+          "commit": "2f92b8d7211887361e9bf3dd6d2818dd3460a463",
+          "objectType": "tag",
+          "subject": "LION-EMPIRE-CORE-01 adopted: Commander Vault 577b9c2 (commander-vault-ui-v1.2, bytes unaltered) + Captain HQ Ops abbf457 (captain-hq-ops-v1.0.1). Captain Mind EXCLUDED. Record digest 194961daf48ac1bfd",
+          "tagObject": "b29c234845e7597ec6146b0cfeb0c1b021e6e1ca",
+          "taggerDate": "2026-09-21T18:50:00+00:00",
+          "tree": "2acf031a6cd18c4c7c4dc55b0642f1086b6e728e"
+         }
+        }
+       }
+      },
       "sha256": "4aad546467785e005a6ac2aed868134869de9a357c11f2a53611aa76787be603",
       "sidecars": [
        {
@@ -9152,7 +9196,72 @@
        }
       ],
       "kind": "TAR",
-      "nested": {},
+      "nested": {
+       "captain-hq-ops/.git#reconstructed.bundle": {
+        "anchorBasis": "CONTAINER",
+        "branches": {
+         "heads/master": {
+          "commit": "abbf4574b6068d88cc302b01b508c3cc6f2d6987",
+          "committerDate": "2026-09-21T17:50:30+00:00",
+          "tree": "870c39257ba1c90a086a9b6ac86e39cc51776d2b"
+         },
+         "remotes/origin/HEAD": {
+          "commit": "58b5a05190cb55a9715095e4a67f9fd352731316",
+          "committerDate": "2026-09-08T03:22:08+00:00",
+          "tree": "cdefa9c63901edf934d7692d2e6dff132d717eaf"
+         },
+         "remotes/origin/master": {
+          "commit": "58b5a05190cb55a9715095e4a67f9fd352731316",
+          "committerDate": "2026-09-08T03:22:08+00:00",
+          "tree": "cdefa9c63901edf934d7692d2e6dff132d717eaf"
+         }
+        },
+        "bundleHead": "abbf4574b6068d88cc302b01b508c3cc6f2d6987",
+        "derived": {
+         "carrierSha256": "a4ce0d32a10d434010ff3097233dc18412e1b7780dfeb41994e85519a5da1c31",
+         "fsck": "OK",
+         "gitRoot": "captain-hq-ops/.git",
+         "neverCopied": "config, hooks, info, logs, index, modules, worktrees",
+         "partsTaken": 277,
+         "refs": 5
+        },
+        "fsck": {
+         "ok": true,
+         "output": ""
+        },
+        "heads": {
+         "HEAD": "abbf4574b6068d88cc302b01b508c3cc6f2d6987",
+         "refs/heads/master": "abbf4574b6068d88cc302b01b508c3cc6f2d6987",
+         "refs/remotes/origin/HEAD": "58b5a05190cb55a9715095e4a67f9fd352731316",
+         "refs/remotes/origin/master": "58b5a05190cb55a9715095e4a67f9fd352731316",
+         "refs/tags/captain-hq-ops-v1": "b04701fd358c30a1b13f749fb5de955e09cc6a4b",
+         "refs/tags/captain-hq-ops-v1.0.1": "0bc16262c42765b0cd3acb3636e9f18c45e7e476"
+        },
+        "kind": "GIT_BUNDLE",
+        "refsMissingAfterRestore": [],
+        "refsRestored": 5,
+        "sha256": "5da8ac4802400e5a5b05b94033cf60850b3a7cfae1f02f18d438218dd20ed38a",
+        "size": 322697,
+        "tags": {
+         "captain-hq-ops-v1": {
+          "commit": "58b5a05190cb55a9715095e4a67f9fd352731316",
+          "objectType": "tag",
+          "subject": "HQ-OPS-01 \u2014 Captain HQ Operations V1. Persistent founder/HQ operational state beside frozen Captain Mind (20b23a4) and Commander Vault V1 (c7b0660). Digest cf3bc9ee9800ec57d979cac18fb9cdf583d725c4a817",
+          "tagObject": "b04701fd358c30a1b13f749fb5de955e09cc6a4b",
+          "taggerDate": "2026-09-08T03:22:43+00:00",
+          "tree": "cdefa9c63901edf934d7692d2e6dff132d717eaf"
+         },
+         "captain-hq-ops-v1.0.1": {
+          "commit": "abbf4574b6068d88cc302b01b508c3cc6f2d6987",
+          "objectType": "tag",
+          "subject": "HQ-OPS v1.0.1 \u2014 Lion Empire Core closure (assurance only). Owning test for the audit-ledger link property (HQ-A1); M25L killed by its owner alone; campaign 30/30 fresh, crash != kill; 172/172 x3; no p",
+          "tagObject": "0bc16262c42765b0cd3acb3636e9f18c45e7e476",
+          "taggerDate": "2026-09-21T17:50:37+00:00",
+          "tree": "870c39257ba1c90a086a9b6ac86e39cc51776d2b"
+         }
+        }
+       }
+      },
       "sha256": "a4ce0d32a10d434010ff3097233dc18412e1b7780dfeb41994e85519a5da1c31",
       "sidecars": [],
       "size": 765996,
@@ -13029,7 +13138,81 @@
        }
       ],
       "kind": "TAR",
-      "nested": {},
+      "nested": {
+       "commander-vault-ui/.git#reconstructed.bundle": {
+        "anchorBasis": "CONTAINER",
+        "branches": {
+         "heads/master": {
+          "commit": "577b9c2cc67740a1413ec871587a9f5b9ba8e2ed",
+          "committerDate": "2026-09-21T18:05:25+00:00",
+          "tree": "d9b318b40e4afb91d0b7ab4f49e9e763e6d3e232"
+         },
+         "remotes/origin/HEAD": {
+          "commit": "28484e4c472c4624290a15d61d5a01504f484599",
+          "committerDate": "2026-09-08T03:24:07+00:00",
+          "tree": "33c9dc508a47ceb39e713fb4dc7ba08709f14f03"
+         },
+         "remotes/origin/master": {
+          "commit": "28484e4c472c4624290a15d61d5a01504f484599",
+          "committerDate": "2026-09-08T03:24:07+00:00",
+          "tree": "33c9dc508a47ceb39e713fb4dc7ba08709f14f03"
+         }
+        },
+        "bundleHead": "577b9c2cc67740a1413ec871587a9f5b9ba8e2ed",
+        "derived": {
+         "carrierSha256": "59cf628057cf61758f2a2ac7db614e04de274808ec1968072dd8c021ebbd2dd2",
+         "fsck": "OK",
+         "gitRoot": "commander-vault-ui/.git",
+         "neverCopied": "config, hooks, info, logs, index, modules, worktrees",
+         "partsTaken": 237,
+         "refs": 6
+        },
+        "fsck": {
+         "ok": true,
+         "output": ""
+        },
+        "heads": {
+         "HEAD": "577b9c2cc67740a1413ec871587a9f5b9ba8e2ed",
+         "refs/heads/master": "577b9c2cc67740a1413ec871587a9f5b9ba8e2ed",
+         "refs/remotes/origin/HEAD": "28484e4c472c4624290a15d61d5a01504f484599",
+         "refs/remotes/origin/master": "28484e4c472c4624290a15d61d5a01504f484599",
+         "refs/tags/commander-vault-ui-v1": "e08f6d3d87d567d47f097768854329d504798575",
+         "refs/tags/commander-vault-ui-v1.1": "cebac92c43ea6eabf2ea3b474b634f87f61c06fc",
+         "refs/tags/commander-vault-ui-v1.2": "318d54e166dbebd7d0cd445e7ea7f10ba9387dfe"
+        },
+        "kind": "GIT_BUNDLE",
+        "refsMissingAfterRestore": [],
+        "refsRestored": 6,
+        "sha256": "8a40bf4549c8ff94187322cb935c0b514497c9ccd2df0bad2b01fd9bf3a05a0c",
+        "size": 182156,
+        "tags": {
+         "commander-vault-ui-v1": {
+          "commit": "c7b0660434e8db82e395ad3fc6a79a18e7aa3219",
+          "objectType": "tag",
+          "subject": "CV-01 Commander Vault V1 \u2014 founder command and control above frozen Captain Mind CM-05D (20b23a4). 134 tests, 24 security, 12 false-green, 9 ablations, 61 QA screenshots, clean-checkout proof, live in",
+          "tagObject": "e08f6d3d87d567d47f097768854329d504798575",
+          "taggerDate": "2026-09-08T01:03:00+00:00",
+          "tree": "698ebeea39c51ff17def1801aa2ad0c18bfb2bc3"
+         },
+         "commander-vault-ui-v1.1": {
+          "commit": "28484e4c472c4624290a15d61d5a01504f484599",
+          "objectType": "tag",
+          "subject": "CV-01.1 \u2014 Commander Vault V1.1 (additive over frozen V1 c7b0660). Competition Mode, applications and the founder queue served by the real Captain HQ Operations backend; no browser-owned operational tr",
+          "tagObject": "cebac92c43ea6eabf2ea3b474b634f87f61c06fc",
+          "taggerDate": "2026-09-08T03:24:07+00:00",
+          "tree": "33c9dc508a47ceb39e713fb4dc7ba08709f14f03"
+         },
+         "commander-vault-ui-v1.2": {
+          "commit": "577b9c2cc67740a1413ec871587a9f5b9ba8e2ed",
+          "objectType": "tag",
+          "subject": "CV-01.2 Commander Vault V1.2 \u2014 Lion Empire Core truth descendant (additive over V1.1 28484e4). Captain Mind EXTERNAL \u00b7 NOT CONNECTED, never called; DEMO/STALE/EXTERNAL first-class, never green; open p",
+          "tagObject": "318d54e166dbebd7d0cd445e7ea7f10ba9387dfe",
+          "taggerDate": "2026-09-21T18:05:38+00:00",
+          "tree": "d9b318b40e4afb91d0b7ab4f49e9e763e6d3e232"
+         }
+        }
+       }
+      },
       "sha256": "59cf628057cf61758f2a2ac7db614e04de274808ec1968072dd8c021ebbd2dd2",
       "sidecars": [],
       "size": 597063,
@@ -15370,7 +15553,41 @@
        }
       ],
       "kind": "TAR",
-      "nested": {},
+      "nested": {
+       "lion-empire-closure/.git#reconstructed.bundle": {
+        "anchorBasis": "CONTAINER",
+        "branches": {
+         "heads/master": {
+          "commit": "0d258fe5804dc2b436f5f63bfa981eda7c35a40d",
+          "committerDate": "2026-09-21T18:20:24+00:00",
+          "tree": "91948af5f18920b76d4ea2a73060169eed876f3b"
+         }
+        },
+        "bundleHead": "0d258fe5804dc2b436f5f63bfa981eda7c35a40d",
+        "derived": {
+         "carrierSha256": "787f67c4d2013b11c580b704bea576cfce67d8d1acf1a5465c445a0ba0b53fee",
+         "fsck": "OK",
+         "gitRoot": "lion-empire-closure/.git",
+         "neverCopied": "config, hooks, info, logs, index, modules, worktrees",
+         "partsTaken": 96,
+         "refs": 1
+        },
+        "fsck": {
+         "ok": true,
+         "output": ""
+        },
+        "heads": {
+         "HEAD": "0d258fe5804dc2b436f5f63bfa981eda7c35a40d",
+         "refs/heads/master": "0d258fe5804dc2b436f5f63bfa981eda7c35a40d"
+        },
+        "kind": "GIT_BUNDLE",
+        "refsMissingAfterRestore": [],
+        "refsRestored": 1,
+        "sha256": "258c49de879c907dd4f6eb6c0320df28fe6a83621a2cde6cd2d5b1dc3db77909",
+        "size": 1383912,
+        "tags": {}
+       }
+      },
       "sha256": "787f67c4d2013b11c580b704bea576cfce67d8d1acf1a5465c445a0ba0b53fee",
       "sidecars": [],
       "size": 4258893,
@@ -30371,7 +30588,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
-  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['d086fe75e223af8a', 'a7e88b86e32f1816', '8dd9604e0130b0b0', 'b00caa35a478ee10', '653ed6350c5c391c']",
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['d086fe75e223af8a', 'a7e88b86e32f1816', '8dd9604e0130b0b0', 'b00caa35a478ee10', '5da8ac4802400e5a', '8a40bf4549c8ff94', '258c49de879c907d', '42375cc144e04964', '653ed6350c5c391c']",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
  "problems": [

@@ -1,6 +1,6 @@
 {
  "artifact": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac.zip",
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
@@ -9851,7 +9851,147 @@
    }
   ],
   "kind": "ZIP",
-  "nested": {},
+  "nested": {
+   "cyberkidz/.git#reconstructed.bundle": {
+    "anchorBasis": "CONTAINER",
+    "branches": {
+     "heads/ck-ext-01": {
+      "commit": "adaf92c102b43103af663d433cbdc258eef12099",
+      "committerDate": "2026-09-08T15:36:23+00:00",
+      "tree": "fded7b0e5bc419328678f7c60abebfe931171236"
+     },
+     "heads/hardening/v1.1": {
+      "commit": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+      "committerDate": "2026-09-22T10:10:23+00:00",
+      "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f"
+     },
+     "heads/master": {
+      "commit": "c21ec4218c1eb66e5daa88a7567b54d3b8cc59c5",
+      "committerDate": "2026-09-08T10:00:16+00:00",
+      "tree": "973f3ba55728cad7b20e216fc2063bc5f08c90b4"
+     },
+     "heads/quarantine/foreign-8904850": {
+      "commit": "89048507851a9eb74f0128fef09ffe4f4b1ef398",
+      "committerDate": "2026-09-21T20:51:47+00:00",
+      "tree": "7201745c895a351b6424723b002953a5cb7d481e"
+     },
+     "heads/quarantine/foreign-ac812ef": {
+      "commit": "ac812ef3fae5d2fd72aee9e6ea7970b3c1420fe6",
+      "committerDate": "2026-09-08T13:08:17+00:00",
+      "tree": "51f1e648bbe4fdb5a2fb6974e9307c249a0bcd3c"
+     },
+     "heads/quarantine/foreign-f3ace7b": {
+      "commit": "f3ace7b681a6eb9f59e20fb0041c4825134e5253",
+      "committerDate": "2026-09-08T12:58:03+00:00",
+      "tree": "de3382365087051cf290d81b76df71094f4fb120"
+     },
+     "heads/quarantine/unverified-b76e01a": {
+      "commit": "b76e01a858a9881991656367965c72b8a6693073",
+      "committerDate": "2026-09-08T12:12:51+00:00",
+      "tree": "ab6ca96bf0672b71a24eb214061004a0e5df8ee4"
+     },
+     "heads/quarantine/unverified-d3ec843": {
+      "commit": "d3ec843dfc4c17c8d098d50733a0bea6ba06127e",
+      "committerDate": "2026-09-21T20:26:21+00:00",
+      "tree": "6f8708d6698674649c9c65acc91e2b22ab772814"
+     }
+    },
+    "bundleHead": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+    "derived": {
+     "carrierSha256": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac",
+     "fsck": "OK",
+     "gitRoot": "cyberkidz/.git",
+     "neverCopied": "config, hooks, info, logs, index, modules, worktrees",
+     "partsTaken": 570,
+     "refs": 15
+    },
+    "fsck": {
+     "ok": true,
+     "output": ""
+    },
+    "heads": {
+     "HEAD": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+     "refs/heads/ck-ext-01": "adaf92c102b43103af663d433cbdc258eef12099",
+     "refs/heads/hardening/v1.1": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+     "refs/heads/master": "c21ec4218c1eb66e5daa88a7567b54d3b8cc59c5",
+     "refs/heads/quarantine/foreign-8904850": "89048507851a9eb74f0128fef09ffe4f4b1ef398",
+     "refs/heads/quarantine/foreign-ac812ef": "ac812ef3fae5d2fd72aee9e6ea7970b3c1420fe6",
+     "refs/heads/quarantine/foreign-f3ace7b": "f3ace7b681a6eb9f59e20fb0041c4825134e5253",
+     "refs/heads/quarantine/unverified-b76e01a": "b76e01a858a9881991656367965c72b8a6693073",
+     "refs/heads/quarantine/unverified-d3ec843": "d3ec843dfc4c17c8d098d50733a0bea6ba06127e",
+     "refs/tags/cyberkidz-final-review-freeze-e0803da": "d4b3f1df3c8bc7d42b173f85d1644788c8f3e58e",
+     "refs/tags/cyberkidz-pre-beauty-checkpoint": "f2ba3000118018a43eab994583019b5d6a4023da",
+     "refs/tags/cyberkidz-v1-software-launch-candidate": "1cbe7889c0d1fa3c1913c9acd1d3743ed2b8e16c",
+     "refs/tags/cyberkidz-v1.1-hardened-candidate": "a87dab59a2c643004fdb59016a2ded0eff0bb569",
+     "refs/tags/cyberkidz-v1.2-fortress-candidate": "88000f6e29f22cfc36561c236da30fce821b4981",
+     "refs/tags/cyberkidz-v1.3-fortress-candidate": "ea3c8c07b63f88f03d94e127eec7b27ac2570ca2",
+     "refs/tags/cyberkidz-v23-canonical-baseline": "fa99ac8a3db0382d81d33ca1dc93c3effc3a2eda"
+    },
+    "kind": "GIT_BUNDLE",
+    "refsMissingAfterRestore": [],
+    "refsRestored": 15,
+    "sha256": "89a1c0a9de68aac3df3a93a45ee12ea49180a46c0ce6528cdc8f26e1525e000f",
+    "size": 12860892,
+    "tags": {
+     "cyberkidz-final-review-freeze-e0803da": {
+      "commit": "e0803da2805372fe38efe22dec3cae4cac4ed69f",
+      "objectType": "tag",
+      "subject": "CyberKidz \u2014 final review / freeze tag (\u00a7015, founder freeze authorization 2026-09-22)",
+      "tagObject": "d4b3f1df3c8bc7d42b173f85d1644788c8f3e58e",
+      "taggerDate": "2026-09-22T10:45:08+00:00",
+      "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f"
+     },
+     "cyberkidz-pre-beauty-checkpoint": {
+      "commit": "743c76b11fd40cdfe823d850e2b5682e3a9b70b8",
+      "objectType": "tag",
+      "subject": "CK-FINAL-01 \u00a7046 pre-beauty checkpoint \u2014 all core safety/security floors green before any visual change",
+      "tagObject": "f2ba3000118018a43eab994583019b5d6a4023da",
+      "taggerDate": "2026-09-08T09:34:38+00:00",
+      "tree": "83a5300f76c5a1722fe0320780f09d4d51ad2a87"
+     },
+     "cyberkidz-v1-software-launch-candidate": {
+      "commit": "c21ec4218c1eb66e5daa88a7567b54d3b8cc59c5",
+      "objectType": "tag",
+      "subject": "CYBERKIDZ V1 SOFTWARE LAUNCH CANDIDATE \u2014 FROZEN (CK-FINAL-01 \u00a7063) client cyberkidz-v24-slc.html f7b6b75b5d0c \u00b7 backend bridge-0.5.0-sandbox RELEASE_DIGEST 6825b8e0f7b86cfaed2348eca029044f509a9f372a81",
+      "tagObject": "1cbe7889c0d1fa3c1913c9acd1d3743ed2b8e16c",
+      "taggerDate": "2026-09-08T10:00:16+00:00",
+      "tree": "973f3ba55728cad7b20e216fc2063bc5f08c90b4"
+     },
+     "cyberkidz-v1.1-hardened-candidate": {
+      "commit": "6cc0102631f646fe013e6d9a4262c9f78e52c456",
+      "objectType": "tag",
+      "subject": "CYBERKIDZ V1.1 HARDENED CANDIDATE (post CK-D7) backend bridge-0.6.0-sandbox \u00b7 client v24 f7b6b75b5d0c unchanged Gate 19/19 with readiness gating \u00b7 mutants 23/0 \u00b7 CK-D6 lockout ledger-derived \u00b7 CK-D7 g",
+      "tagObject": "a87dab59a2c643004fdb59016a2ded0eff0bb569",
+      "taggerDate": "2026-09-08T10:27:07+00:00",
+      "tree": "9d9ddfbc454bc62fd32b95e91ee21db19be90400"
+     },
+     "cyberkidz-v1.2-fortress-candidate": {
+      "commit": "2b5d3bc85d0b78c6aaa6aef7c490986f25b2a078",
+      "objectType": "tag",
+      "subject": "CYBERKIDZ V1.2 FORTRESS CANDIDATE backend bridge-0.7.0-sandbox \u00b7 client v24 f7b6b75b5d0c unchanged Gate 22/22 \u00b7 mutants 25/0 survivors \u00b7 CK-D6/D7/D8 closed CK-HARDEN-02 \u00a7001-\u00a7035 executed; \u00a7036+ NOT R",
+      "tagObject": "88000f6e29f22cfc36561c236da30fce821b4981",
+      "taggerDate": "2026-09-08T10:51:39+00:00",
+      "tree": "75880d36127de1da87040cbded1ca121887ef6d7"
+     },
+     "cyberkidz-v1.3-fortress-candidate": {
+      "commit": "e2b82548b0217d5ef5b558d654f3cb0aa1a5eaeb",
+      "objectType": "tag",
+      "subject": "CYBERKIDZ V1.3 FORTRESS CANDIDATE backend bridge-0.8.0-sandbox \u00b7 client v24 f7b6b75b5d0c unchanged Gate 24/24 \u00b7 mutants 28/0 survivors \u00b7 CK-D6..CK-D10 closed Server-side curfew anchored to explicit fa",
+      "tagObject": "ea3c8c07b63f88f03d94e127eec7b27ac2570ca2",
+      "taggerDate": "2026-09-08T11:44:19+00:00",
+      "tree": "119f3326bd938d348f6329ba82d9924b87a6b37d"
+     },
+     "cyberkidz-v23-canonical-baseline": {
+      "commit": "b9b4b333c69c18d42a9c3a3958e32012d4b6eb7a",
+      "objectType": "tag",
+      "subject": "CK-FINAL-01 \u00a7005 canonical baseline \u2014 exact v23 + bridge-0.5.0 bytes, immutable",
+      "tagObject": "fa99ac8a3db0382d81d33ca1dc93c3effc3a2eda",
+      "taggerDate": "2026-09-08T09:23:50+00:00",
+      "tree": "17fe1d21aeec5d10c9ed6ec305cffc42d72548d3"
+     }
+    }
+   }
+  },
   "sha256": "3ef57112dbd5bc463c4327b6f900d761e7d55605a5880129b45fbc50a1bceaac",
   "sidecars": [
    {
@@ -9902,6 +10042,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['89a1c0a9de68aac3']",
   "no identity claim to check against: identity is OBSERVED, not confirmed",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
@@ -9913,7 +10054,7 @@
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "STRUCTURE_VERIFIED",
   "IDENTITY_OBSERVED"
  ],

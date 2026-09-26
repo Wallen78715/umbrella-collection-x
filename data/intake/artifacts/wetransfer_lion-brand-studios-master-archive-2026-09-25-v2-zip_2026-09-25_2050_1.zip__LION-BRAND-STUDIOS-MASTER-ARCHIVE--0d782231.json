@@ -1,6 +1,6 @@
 {
  "artifact": "dcc62a2439199be061bedb0252476d632db1ac688785eb27a2878fd3694f0353.gz",
- "hashState": "VERIFIED_AGAINST_ANCHOR",
+ "hashState": "CONTAINER_ANCHORED",
  "identityConfirmed": [],
  "inheritedAnchor": true,
  "inspection": {
@@ -12199,6 +12199,70 @@
     ],
     "kind": "TAR",
     "nested": {
+     "whitebox-citadel/.git#reconstructed.bundle": {
+      "anchorBasis": "CONTAINER",
+      "branches": {
+       "heads/wbc-h1-forward": {
+        "commit": "c5da192e7bd3dcdd4602a9bb4cc6b847456bd6b2",
+        "committerDate": "2026-09-14T13:46:18+00:00",
+        "tree": "fa82e85fcd29a71abc0d946cc32bb0abef0d1fe0"
+       },
+       "heads/wbc-mega-001": {
+        "commit": "a35cd4fa9df3c2ed28e60436e6c006e94f472d9f",
+        "committerDate": "2026-09-14T10:22:56+00:00",
+        "tree": "8fe9fc07e6f225833e4602d575b61b625ee6fc77"
+       },
+       "heads/wbc-mega-002": {
+        "commit": "d791a94b7a517526e408241f22556934e17f0f28",
+        "committerDate": "2026-09-14T20:15:06+00:00",
+        "tree": "7d4582adde9438edcb6348f5334784fcdd9971b7"
+       }
+      },
+      "bundleHead": "d791a94b7a517526e408241f22556934e17f0f28",
+      "derived": {
+       "carrierSha256": "c75558871ba8abdb1aeb585866dd42304d27ac9826c5770fdcd88f9fd60ba187",
+       "fsck": "OK",
+       "gitRoot": "whitebox-citadel/.git",
+       "neverCopied": "config, hooks, info, logs, index, modules, worktrees",
+       "partsTaken": 490,
+       "refs": 5
+      },
+      "fsck": {
+       "ok": true,
+       "output": ""
+      },
+      "heads": {
+       "HEAD": "d791a94b7a517526e408241f22556934e17f0f28",
+       "refs/heads/wbc-h1-forward": "c5da192e7bd3dcdd4602a9bb4cc6b847456bd6b2",
+       "refs/heads/wbc-mega-001": "a35cd4fa9df3c2ed28e60436e6c006e94f472d9f",
+       "refs/heads/wbc-mega-002": "d791a94b7a517526e408241f22556934e17f0f28",
+       "refs/tags/wbc-mega-002-builder-candidate": "9c3503ff0c2dba46acdd47fcedf4dc700330a8ca",
+       "refs/tags/wbc-mega-002-evidence": "e3b7c76c383dbe9a20b531d00e5fc2775818b849"
+      },
+      "kind": "GIT_BUNDLE",
+      "refsMissingAfterRestore": [],
+      "refsRestored": 5,
+      "sha256": "04ce9fca3986f5ff795c4135fd2b22ad599d235a03a451709b8263e5e44ad049",
+      "size": 723055,
+      "tags": {
+       "wbc-mega-002-builder-candidate": {
+        "commit": "29e364a1a973be6ee2699116fba98c012841251a",
+        "objectType": "tag",
+        "subject": "WBC-MEGA-002 BUILDER CANDIDATE",
+        "tagObject": "9c3503ff0c2dba46acdd47fcedf4dc700330a8ca",
+        "taggerDate": "2026-09-14T19:13:27+00:00",
+        "tree": "b720cf53895f8c42150bf72ed6c3cc4a41c7e4a0"
+       },
+       "wbc-mega-002-evidence": {
+        "commit": "ea2a24dca6ae478e75bd34ae95af209f8e40121e",
+        "objectType": "tag",
+        "subject": "Evidence for candidate 29e364a. Not the candidate.",
+        "tagObject": "e3b7c76c383dbe9a20b531d00e5fc2775818b849",
+        "taggerDate": "2026-09-14T19:14:50+00:00",
+        "tree": "ce8019493176345f0662e7f808c950c97fbfd083"
+       }
+      }
+     },
      "whitebox-citadel/wbc-frozen-candidate.tar": {
       "documents": [
        {
@@ -12672,6 +12736,7 @@
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
  "notes": [
+  "anchored ONLY through a container checksum (FR-T1-038: own hash not recorded): ['04ce9fca3986f5ff']",
   "no identity claim to check against: identity is OBSERVED, not confirmed",
   "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
  ],
@@ -12683,7 +12748,7 @@
  "soleContentOfWrapper": false,
  "stagesPassed": [
   "RECEIVED",
-  "HASH_VERIFIED",
+  "HASH_RECORDED",
   "STRUCTURE_VERIFIED",
   "IDENTITY_OBSERVED"
  ],

@@ -260,6 +260,14 @@ def extract_facts(records, workdir):
     return facts
 
 
+def _code_provenance():
+    """Which code produced this run (INTEGRITY_EVENT-4 follow-up): the commit, and whether any CODE was uncommitted."""
+    import subprocess as _sp
+    head = _sp.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    st = _sp.run(["git", "status", "--porcelain", "--", "empire", "scripts", "tests"], cwd=ROOT, capture_output=True, text=True).stdout
+    return {"commit": head, "uncommittedCode": sorted(l[3:] for l in st.splitlines())}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
@@ -360,7 +368,7 @@ def main():
                            "blockers": rec.get("eligibilityBlockers", [])}
         dump(os.path.join(OUT, "INDEX.json"), index)
         import time as _t
-        dump(os.path.join(OUT, "RUN.json"), {"at": _t.strftime("%Y-%m-%dT%H:%M:%SZ", _t.gmtime()), "uploads": len(index),
+        dump(os.path.join(OUT, "RUN.json"), {"code": _code_provenance(), "at": _t.strftime("%Y-%m-%dT%H:%M:%SZ", _t.gmtime()), "uploads": len(index),
                                              "reassembly": reassembly,
                                              "anchorFiles": len(anchors_found),
                                              "duplicates": sum(1 for i in index.values() if i["class"] == "DUPLICATE"),
