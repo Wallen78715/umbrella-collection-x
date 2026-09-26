@@ -1,0 +1,20 @@
+{
+ "record": "CANDIDATE 2 CLEAN ROOM (closure \u00a73) -- builder-run, not independent",
+ "candidate": {
+  "tag": "umbrella-canonical-integration-candidate-2",
+  "commit": "c8d76bd",
+  "tree": "6d9e687",
+  "testedCode": "91edac0"
+ },
+ "reconstruction": "a git bundle of the whole repository (sha256 f1824b102ea7c1d97ab9e1436da152a35884d9a3a47b92168e9887ee35e9ecd8) cloned into an empty directory with a minimal environment (env -i)",
+ "verification": "battery --strict x3: GREEN every time, 436 tests, DERIVED STATE MATCHES the evidence; the clone stayed clean",
+ "tamper": {
+  "archive": "a one-byte change REFUSED by the recorded checksum, git bundle verify and clone",
+  "evidence": "committed tampering of the Captain connection record turns the battery NOT GREEN (DRIFT in the derived state)",
+  "identity": "proven by Package A's reproduce script (an identity file naming another commit is refused)"
+ },
+ "recovery": {
+  "code/configuration/data/evidence": "recovered from the bundle as for candidate 1 (docs/handoff/RECOVERY.md)",
+  "identity/authority": "NOT recovered: the writer binding and hook are absent in the clean clone"
+ }
+}

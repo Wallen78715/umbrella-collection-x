@@ -52,7 +52,18 @@ def build(kit, tag, tested, out, name):
     for rel in evidence_list(kit):
         with open(os.path.join(B, "builder-evidence", os.path.basename(rel)), "w") as fh:
             fh.write(git("show", "%s:%s" % (tag, rel)))
+    for rel in post_list(kit):                                        # evidence made AFTER the tag, verbatim from HEAD
+        with open(os.path.join(B, "builder-evidence", "post-candidate-" + os.path.basename(rel)), "w") as fh:
+            fh.write(git("show", "HEAD:%s" % rel))
     return A, B, ident
+
+
+def post_list(kit):
+    p = os.path.join(kit, "EVIDENCE-POST.txt")
+    if not os.path.exists(p):
+        return []
+    with open(p) as f:
+        return [l.strip() for l in f if l.strip()]
 
 
 def check(A, B, kit, tag):
@@ -80,6 +91,9 @@ def check(A, B, kit, tag):
     for rel in evidence_list(kit):
         if texts.get((B, "builder-evidence/" + os.path.basename(rel))) != git("show", "%s:%s" % (tag, rel)):
             v.append("B's %s differs from the candidate tag" % os.path.basename(rel))
+    for rel in post_list(kit):
+        if texts.get((B, "builder-evidence/post-candidate-" + os.path.basename(rel))) != git("show", "HEAD:%s" % rel):
+            v.append("B's post-candidate %s differs from HEAD" % os.path.basename(rel))
     return v, markers
 
 
