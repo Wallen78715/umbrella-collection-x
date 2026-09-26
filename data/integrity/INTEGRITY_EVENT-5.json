@@ -1,0 +1,17 @@
+{
+ "event": "INTEGRITY_EVENT-5 (the canonical line): a second branch of this conversation wrote to the Empire line",
+ "facts": {
+  "lastObservedCommit": "6b5e8f1 (this branch, 2026-09-26)",
+  "foreignCommit": "ea442f5 at 14:55:11Z by 'umbrella-empire-builder (Claude Opus 5.5)', message tagged [canonical session-8fe5278e] -- the SAME session marker, because the other branch forked from this conversation after the marker existed",
+  "foreignActivity": "campaign chunks 7-23 run into the shared /tmp campaign files (finished 14:46:55Z); a clean-room campaign (/tmp/cleanroom, /tmp/cr-mutation.out, /tmp/cr-reach-0..15) last written 15:06:48Z; nothing since",
+  "detectedAt": "15:07:06Z, at the start of this branch's next turn",
+  "founder": "asked which conversation continues; answered 'Continue' here twice"
+ },
+ "response": {
+  "binding": "a pre-commit hook refuses any commit without a token created AFTER the fork (only this branch knows it); the hook is not versioned; its rule is recorded here",
+  "foreignCommitReview": "ea442f5 reviewed line by line: a SENTINEL fallback for mutants whose carrier is code inside a string run in a scrubbed child process (the line trace cannot load there); it rewrites only single-line dict entries to an equal value that leaves a marker, and requires the marker AND a green owner -- sound; ADOPTED",
+  "foreignResults": "NOT counted: the other branch's campaign and clean-room outputs in /tmp were not observed by this branch; the whole campaign is re-run here",
+  "preserved": "nothing was deleted or rewritten; the /tmp files stay as they are"
+ },
+ "lesson": "a session marker in shared conversation history cannot separate branches that fork after it; bind writing to a token minted after the fork"
+}
