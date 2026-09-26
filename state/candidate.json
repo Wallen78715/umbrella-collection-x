@@ -1,7 +1,7 @@
 {
  "capabilityGraph": {
   "capabilities": 92,
-  "edges": 239,
+  "edges": 247,
   "nodes": 104
  },
  "endgameChecklist": [
@@ -140,7 +140,7 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
-   "HEALTHKIDZ": "NOT_ADMITTED",
+   "HEALTHKIDZ": "NOT_TESTED",
    "LION_BEAT": "NOT_ADMITTED",
    "LION_LAND": "HELD",
    "MIND": "HELD",
@@ -169,6 +169,7 @@
  ],
  "onboardedSystems": [
   "CAPTAIN_MIND",
+  "HEALTHKIDZ",
   "LION_LAND",
   "MIND"
  ],
@@ -185,7 +186,7 @@
    "recovery": "ARTIFACT_MISSING"
   },
   "HEALTHKIDZ": {
-   "admitted": null,
+   "admitted": "healthkidz-master-beauty-final-candidate-v5.6.0",
    "pendingSuccessor": null,
    "recovery": "RESTORABLE_FROM_BUNDLE"
   },
@@ -265,6 +266,46 @@
   {
    "deliverable": false,
    "from": "CAPTAIN_MIND",
+   "to": "mind.validate_hz_output"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "captain_mind.status"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.doctor"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.report"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.resolve_evidence"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.to_json"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.validate_bridge_request"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
+   "to": "mind.validate_bridge_response"
+  },
+  {
+   "deliverable": false,
+   "from": "HEALTHKIDZ",
    "to": "mind.validate_hz_output"
   },
   {

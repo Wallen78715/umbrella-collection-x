@@ -387,7 +387,7 @@
   "dependencies": [],
   "description": "Captain reports audit: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: hash-chained append-only ledger verified by test battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: audit behaved as declared (capability probe; quality not judged)"
@@ -417,7 +417,7 @@
   "dependencies": [],
   "description": "Captain reports captain_body_3d: NOT CONNECTED (approved body/rig not connected in CM-01A)",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -439,7 +439,7 @@
   "dependencies": [],
   "description": "Captain reports captain_vault: NOT CONNECTED",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -461,7 +461,7 @@
   "dependencies": [],
   "description": "Captain reports captain_voice: NOT CONNECTED (approved voice identity not connected in CM-01A)",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -483,7 +483,7 @@
   "dependencies": [],
   "description": "Captain reports creator_model: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: scoped explainable creator model; exercised by CM-01C battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -505,7 +505,7 @@
   "dependencies": [],
   "description": "Captain reports executive_planning: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: bounded deterministic executive planning; exercised by CM-01D battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -527,7 +527,7 @@
   "dependencies": [],
   "description": "Captain reports external_network: BLOCKED EXTERNAL (build environment has no egress)",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -549,7 +549,7 @@
   "dependencies": [],
   "description": "Captain reports hollywood_zero.production: NOT CONNECTED (controlled future contract only; see hz_boundary)",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -571,7 +571,7 @@
   "dependencies": [],
   "description": "Captain reports identity_persistence: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: identity survives restart; exercised by test battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: identity_persistence behaved as declared (capability probe; quality not judged)"
@@ -601,7 +601,7 @@
   "dependencies": [],
   "description": "Captain reports memory_core: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: typed/scoped/versioned persistent memory; exercised by CM-01B battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: memory_core behaved as declared (capability probe; quality not judged)"
@@ -631,7 +631,7 @@
   "dependencies": [],
   "description": "Captain reports memory_learning: NOT BUILT (explicitly out of scope for CM-01A)",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -653,7 +653,7 @@
   "dependencies": [],
   "description": "Captain reports model_brain: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: provider-neutral registry/router/arena; exercised by CM-01E battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -675,7 +675,7 @@
   "dependencies": [],
   "description": "Captain reports planning: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: local deterministic planner executes offline; exercised by test battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: planning behaved as declared (capability probe; quality not judged)"
@@ -705,7 +705,7 @@
   "dependencies": [],
   "description": "Captain reports self_evaluation: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: append-only evaluation/lesson/proposal engine; exercised by CM-01G battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -727,7 +727,7 @@
   "dependencies": [],
   "description": "Captain reports self_improvement: NOT BUILT (explicitly out of scope for CM-01A)",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -749,7 +749,7 @@
   "dependencies": [],
   "description": "Captain reports skill_engine: LOCAL REAL",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: bounded versioned skill engine; exercised by CM-01F battery",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],
@@ -771,7 +771,7 @@
   "dependencies": [],
   "description": "Captain reports video_generation: NOT BUILT",
   "evidence": [
-   "Captain status() self-report under a VERIFIED probe at 2026-09-25T23:29:45Z",
+   "Captain status() self-report under a VERIFIED probe at 2026-09-26T00:27:19Z",
    "Captain's own evidence note: none",
    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
   ],

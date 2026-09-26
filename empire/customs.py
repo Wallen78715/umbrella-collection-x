@@ -59,7 +59,10 @@ def report(state, sid):
         rec, why = "TRACK2_LANE", "Track-2 line (FR-T1-013): verified as a package, adopted only through convergence"
     elif adm:
         rec = "ADMITTED_CONTRACT_ONLY"
-        why = "admitted candidate %s is checksum-anchored, battery green and passport VERIFIED; exports by contract only" % adm["candidateId"]
+        battery = ("battery proven through its PORTABLE VERIFICATION CARRIER against frozen-product-equivalent bytes (FR-T1-039; "
+                   "the portable tooling exists at the carrier commit, not at the frozen commit)"
+                   if adm["reproduced"] == "PORTABLE_VERIFICATION_CARRIER" else "battery green")
+        why = "admitted candidate %s is checksum-anchored, %s and passport VERIFIED; exports by contract only" % (adm["candidateId"], battery)
         if newest and newest is not adm and not admissible(newest):
             why += "; newer %s held (%s)" % (newest["candidateId"], newest["hashAnchor"])
     else:

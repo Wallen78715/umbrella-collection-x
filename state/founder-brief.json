@@ -63,42 +63,42 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — LION_BEAT: LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — LION_LAND: LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: healthkidz-recovery-983dca2: GREEN (1 tests)"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-25 — MIND: healthkidz-master-983dca2: NOT_GREEN (30 tests)"
    },
    {
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-26 — MIND: healthkidz-carrier-proof-983dca2: GREEN (30 tests)"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — LION_BEAT: LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — LION_LAND: LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — HEALTHKIDZ: HEALTHKIDZ at healthkidz-master-beauty-final-can: VERIFIED"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -302,22 +302,27 @@
    {
     "source": "data/probes",
     "state": "OBSERVED",
-    "text": "Captain Commander / Captain Mind captain-mind@3018537 answered a live read-only probe on 2026-09-25: identity, platform API and 9 of its own laws held. A probe is a moment, not a standing connection."
+    "text": "Captain Commander / Captain Mind captain-mind@3018537 answered a live read-only probe on 2026-09-26: identity, platform API and 9 of its own laws held. A probe is a moment, not a standing connection."
    },
    {
     "source": "data/probes",
     "state": "OBSERVED",
-    "text": "Lion Land lionland-superbuild-w7-v11.5.0-learning-provenance answered a live read-only probe on 2026-09-25: identity, platform API and 8 of its own laws held. A probe is a moment, not a standing connection."
+    "text": "HealthKidz healthkidz-master-beauty-final-candidate-v5.6.0 answered a live read-only probe on 2026-09-26: identity, platform API and 11 of its own laws held. A probe is a moment, not a standing connection."
    },
    {
     "source": "data/probes",
     "state": "OBSERVED",
-    "text": "MIND mind-v31-closure-candidate-2 answered a live read-only probe on 2026-09-25: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
+    "text": "Lion Land lionland-superbuild-w7-v11.5.0-learning-provenance answered a live read-only probe on 2026-09-26: identity, platform API and 8 of its own laws held. A probe is a moment, not a standing connection."
    },
    {
     "source": "data/probes",
     "state": "OBSERVED",
-    "text": "MIND mind-d54de94-review-candidate answered a live read-only probe on 2026-09-25: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
+    "text": "MIND mind-v31-closure-candidate-2 answered a live read-only probe on 2026-09-26: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
+   },
+   {
+    "source": "data/probes",
+    "state": "OBSERVED",
+    "text": "MIND mind-d54de94-review-candidate answered a live read-only probe on 2026-09-26: identity, platform API and 10 of its own laws held. A probe is a moment, not a standing connection."
    },
    {
     "source": "data/capabilities",
@@ -354,7 +359,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "HealthKidz: newest healthkidz-master-beauty-final-candidate-v5.6.0 at bfa1e74 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery PORTABLE_VERIFICATION_CARRIER. Not admitted to the Empire."
+    "text": "HealthKidz: newest healthkidz-master-beauty-final-candidate-v5.6.0 at bfa1e74 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery PORTABLE_VERIFICATION_CARRIER. Admitted to the Empire: healthkidz-master-beauty-final-candidate-v5.6.0."
    },
    {
     "source": "intake",
@@ -398,7 +403,7 @@
  "snapshot": {
   "evidenceDigest": "e2eb68715660de5f9f6e3e2ca4c36650ad704d6fa43732ee758c4d72be1a384b",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-26T00:05:54Z",
+  "latestEvent": "2026-09-26T00:28:08Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

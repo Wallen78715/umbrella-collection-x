@@ -76,7 +76,7 @@
   "verificationState": "ARTIFACT_MISSING"
  },
  {
-  "admittedCandidate": null,
+  "admittedCandidate": "healthkidz-master-beauty-final-candidate-v5.6.0",
   "bundle": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
   "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
   "currentCandidate": "healthkidz-master-beauty-final-candidate-v5.6.0",

@@ -1,0 +1,62 @@
+{
+ "_about": "Dated live-probe observations of HEALTHKIDZ. A probe is a moment, not a connection.",
+ "probes": [
+  {
+   "at": "2026-09-26T00:28:08Z",
+   "bundleSha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+   "candidateLabel": "current",
+   "capabilities": {
+    "APP_SIGNALS": "UNAVAILABLE",
+    "BROWSER_SIGNALS": "UNAVAILABLE",
+    "CAPTAIN_CHAT": "UNAVAILABLE",
+    "CAPTAIN_MEMORY": "AVAILABLE",
+    "CAPTAIN_SHIELD": "AVAILABLE",
+    "CYBERKIDZ_BRIDGE": "UNAVAILABLE",
+    "DETERMINISTIC_FLOORS": "AVAILABLE",
+    "DEVICE_SIGNALS": "UNAVAILABLE",
+    "HUMAN_REVIEW": "UNAVAILABLE",
+    "MEAL_VISION": "UNAVAILABLE",
+    "MESSAGE_SIGNALS": "UNAVAILABLE",
+    "REPUTATION": "UNAVAILABLE",
+    "SAFE_FETCH": "UNAVAILABLE",
+    "SCREEN_COMPANION": "AVAILABLE",
+    "SECURITY_GRAPH": "AVAILABLE",
+    "SEMANTIC_SAFETY": "UNAVAILABLE",
+    "SOCIAL_SIGNALS": "UNAVAILABLE",
+    "THREAT_INTELLIGENCE": "UNAVAILABLE"
+   },
+   "captainAsset": "UNAVAILABLE",
+   "kind": "PASSPORT_PROBE",
+   "laws": {
+    "authenticationFirst": true,
+    "bridgeNotFaked": true,
+    "capabilityVocabulary": true,
+    "captainNotFaked": true,
+    "identity": true,
+    "malformedInputRefused": true,
+    "neverActsOutward": true,
+    "noProviderNoFabrication": true,
+    "readinessHonest": true,
+    "securityHeaders": true,
+    "serverAuthority": true
+   },
+   "meaning": "VERIFIED at 2026-09-26T00:28:08Z: a dated observation of the frozen product's own server with no AI provider and a scratch database, not a live connection (FR-T1-019)",
+   "method": "restore bundle at pin -> child process -> disposable runtime root -> read-only calls",
+   "observedIdentity": {
+    "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+    "tree": "af75072b196179c38cfbf6c063870acc817e12f0"
+   },
+   "pin": {
+    "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+    "ref": "healthkidz-master-beauty-final-candidate-v5.6.0",
+    "tree": "af75072b196179c38cfbf6c063870acc817e12f0"
+   },
+   "readiness": "DEGRADED",
+   "selfReportedVersion": "5.2.0-rc1",
+   "service": "HEALTHKIDZ",
+   "state": "VERIFIED",
+   "surface": "v51src/server.py's own surfaces: /version /ready /ai/capabilities /shield/capabilities /captain/asset",
+   "system": "HEALTHKIDZ"
+  }
+ ]
+}

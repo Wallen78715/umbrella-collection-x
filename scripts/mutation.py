@@ -265,6 +265,10 @@ MUTANTS = [
     ("M117", "empire/drivers/healthkidz_master.py", '    identity_ok = all(r["byteIdentityBefore"] and r["byteIdentityAfter"] and r["carrierStable"] for r in runs)',
      '    identity_ok = all(r["byteIdentityBefore"] for r in runs)', "tests.test_healthkidz_driver",
      "a product substituted during a run, or a moved carrier, goes unnoticed (FR-T1-039)"),
+    ("M118", "empire/healthkidz_live.py", '"neverActsOutward": bool(entries) and not any(v.get(f) is True for v in entries.values() for f in OUTWARD),',
+     '"neverActsOutward": bool(entries),', "tests.test_healthkidz_live", "a children's product claiming it can notify, report or block passes"),
+    ("M119", "empire/healthkidz_live.py", '"authenticationFirst": bool(o.get("anon")) and all(c in (401, 403) for c in o["anon"].values()) and o.get("forged") == 401,',
+     '"authenticationFirst": bool(o.get("anon")),', "tests.test_healthkidz_live", "registries answering without a session, or to a forged token, pass"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

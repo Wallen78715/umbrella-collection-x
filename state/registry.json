@@ -14,7 +14,7 @@
     "identityState": "CONFIRMED_BY_PIN",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T23:29:45Z",
+     "at": "2026-09-26T00:27:19Z",
      "laws": {
       "auditChainVerifies": true,
       "bodyNotConnected": true,
@@ -145,8 +145,8 @@
   "trustDomain": "CHILD_SAFETY"
  },
  "HEALTHKIDZ": {
-  "admitted": null,
-  "admittedCandidate": null,
+  "admitted": "31f5b90898ab0b1badfbdcac",
+  "admittedCandidate": "healthkidz-master-beauty-final-candidate-v5.6.0",
   "candidates": [
    {
     "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
@@ -157,6 +157,24 @@
     "identityKey": "31f5b90898ab0b1badfbdcac",
     "identityState": "CONFIRMED",
     "label": "current",
+    "lastProbe": {
+     "at": "2026-09-26T00:28:08Z",
+     "laws": {
+      "authenticationFirst": true,
+      "bridgeNotFaked": true,
+      "capabilityVocabulary": true,
+      "captainNotFaked": true,
+      "identity": true,
+      "malformedInputRefused": true,
+      "neverActsOutward": true,
+      "noProviderNoFabrication": true,
+      "readinessHonest": true,
+      "securityHeaders": true,
+      "serverAuthority": true
+     },
+     "note": "a dated read-only probe, not a standing connection",
+     "state": "VERIFIED"
+    },
     "repositoryId": "healthkidz",
     "reproduced": "PORTABLE_VERIFICATION_CARRIER",
     "systemId": "HEALTHKIDZ",
@@ -179,7 +197,7 @@
    "COMMERCIAL": "NOT_ASSESSED",
    "CONTENT": "NOT_ASSESSED",
    "EXTERNAL_PARTNERS": "NOT_ASSESSED",
-   "FEDERATION": "NONE",
+   "FEDERATION": "PARTIAL",
    "HARDWARE": "NOT_ASSESSED",
    "INDEPENDENT_ASSURANCE": "NONE",
    "LEGAL_IP": "NOT_ASSESSED",
@@ -286,7 +304,7 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T23:30:30Z",
+     "at": "2026-09-26T00:28:06Z",
      "laws": {
       "captainNotFaked": true,
       "freshHasNoPersonalData": true,
@@ -428,7 +446,7 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T23:30:32Z",
+     "at": "2026-09-26T00:28:07Z",
      "laws": {
       "adaptersHonest": true,
       "bridgesNotFaked": true,
@@ -554,7 +572,7 @@
     "identityState": "OBSERVED",
     "label": "current",
     "lastProbe": {
-     "at": "2026-09-25T23:29:44Z",
+     "at": "2026-09-26T00:27:18Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,
@@ -587,7 +605,7 @@
     "identityState": "CONFIRMED",
     "label": "reviewed",
     "lastProbe": {
-     "at": "2026-09-25T23:29:45Z",
+     "at": "2026-09-26T00:27:18Z",
      "laws": {
       "auditChainOk": true,
       "bridge.authoritativeResponseRefused": true,

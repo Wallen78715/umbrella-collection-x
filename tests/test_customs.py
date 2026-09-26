@@ -26,7 +26,9 @@ class CustomsTests(unittest.TestCase):
         self.assertEqual(rec["LION_BEAT"], "HOLD_PASSPORT_FAILED")           # gate GREEN 655/655; probe: one law failed
         self.assertIn("statesInVocabulary", R["LION_BEAT"]["why"])          # the hold names exactly what to fix
         self.assertEqual(rec["WHITEBOXX"], "HOLD_BATTERY_NOT_GREEN")          # ran: 65/67 (the /tmp/dispose finding)
-        self.assertEqual(rec["HEALTHKIDZ"], "HOLD_AWAITING_PASSPORT_PROBE")    # FR-T1-039 carrier proof accepted; probe next
+        self.assertEqual(rec["HEALTHKIDZ"], "ADMITTED_CONTRACT_ONLY")          # FR-T1-039 carrier proof + passport 11/11
+        self.assertIn("PORTABLE VERIFICATION CARRIER", R["HEALTHKIDZ"]["why"])   # never plain 'battery green'
+        self.assertIn("not at the frozen commit", R["HEALTHKIDZ"]["why"])
         hk = next(c for c in S["systems"]["HEALTHKIDZ"]["candidates"])
         self.assertEqual((hk["commit"][:7], hk["reproduced"]), ("bfa1e74", "PORTABLE_VERIFICATION_CARRIER"))
         self.assertEqual(rec["LION_LAND"], "ADMITTED_CONTRACT_ONLY")          # gate GREEN 673 tests; passport 8/8 laws

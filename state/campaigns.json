@@ -5,7 +5,7 @@
    "disconnected": "MIND",
    "disconnectedShownAs": "MIND: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 15,
+   "lostContractEdges": 22,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -14,7 +14,7 @@
    "disconnected": "CAPTAIN_MIND",
    "disconnectedShownAs": "Captain Commander / Captain Mind: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 9,
+   "lostContractEdges": 10,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -41,7 +41,7 @@
    "disconnected": "HEALTHKIDZ",
    "disconnectedShownAs": "HealthKidz: no artifact supplied yet.",
    "label": "SIMULATION",
-   "lostContractEdges": 0,
+   "lostContractEdges": 8,
    "othersUnchanged": true,
    "outcome": "HELD"
   },
@@ -223,9 +223,9 @@
    "system": "WHITEBOXX"
   },
   {
-   "note": "not admitted (Track-2 lane or not yet admissible)",
-   "outcome": "NOT_ADMITTED",
-   "reproduced": null,
+   "note": "",
+   "outcome": "NOT_TESTED",
+   "reproduced": "PORTABLE_VERIFICATION_CARRIER",
    "sharesRecoveryArtifactWith": [],
    "system": "HEALTHKIDZ"
   },
@@ -257,7 +257,7 @@
   "hostileRefused": "16/16",
   "sovereignty": {
    "CAPTAIN_MIND": "FINDING",
-   "HEALTHKIDZ": "NOT_ADMITTED",
+   "HEALTHKIDZ": "NOT_TESTED",
    "LION_BEAT": "NOT_ADMITTED",
    "LION_LAND": "HELD",
    "MIND": "HELD",

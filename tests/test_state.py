@@ -152,7 +152,12 @@ class DerivationTests(unittest.TestCase):
         for sid, s in S["systems"].items():
             for c in s["candidates"]:
                 if c["identityKey"] == s.get("admitted"):
-                    self.assertEqual(c["reproduced"], "GREEN", sid)                   # admission needs a green battery
+                    self.assertIn(c["reproduced"], ("GREEN", "PORTABLE_VERIFICATION_CARRIER"), sid)   # an accepted battery
+                    if c["reproduced"] == "PORTABLE_VERIFICATION_CARRIER":                          # FR-T1-039: full proof
+                        rk = next(k for k, v in S["reproductions"].items() if v.get("commit") != c["commit"]
+                                  and (v.get("carrier") or {}).get("frozenProductCommit") == c["commit"])
+                        car = S["reproductions"][rk]["carrier"]
+                        self.assertTrue(car["byteIdentity"] and car["sourceStability"] and car["recoveryVerify"], sid)
                 if c["reproduced"] == "NOT_GREEN":
                     self.assertNotEqual(c["identityKey"], s.get("admitted"), sid)     # a red battery never admits
         w = S["reproductions"]["whiteboxx-pre-external-01"]

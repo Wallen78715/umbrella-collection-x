@@ -18,6 +18,7 @@
     "CAPTAIN_MIND -> mind.validate_bridge_request",
     "CAPTAIN_MIND -> mind.validate_bridge_response",
     "CAPTAIN_MIND -> mind.validate_hz_output",
+    "HEALTHKIDZ -> captain_mind.status",
     "LION_LAND -> captain_mind.status",
     "MIND -> captain_mind.status"
    ],
@@ -42,7 +43,16 @@
     "EXP-WP-01"
    ],
    "label": "SIMULATION",
-   "lostContractEdges": [],
+   "lostContractEdges": [
+    "HEALTHKIDZ -> captain_mind.status",
+    "HEALTHKIDZ -> mind.doctor",
+    "HEALTHKIDZ -> mind.report",
+    "HEALTHKIDZ -> mind.resolve_evidence",
+    "HEALTHKIDZ -> mind.to_json",
+    "HEALTHKIDZ -> mind.validate_bridge_request",
+    "HEALTHKIDZ -> mind.validate_bridge_response",
+    "HEALTHKIDZ -> mind.validate_hz_output"
+   ],
    "mindSynthesis": "BLOCKED_CAPABILITY_ABSENT",
    "otherSystemsRecordsUnchanged": true,
    "whatIf": "HEALTHKIDZ is disconnected"
@@ -134,6 +144,13 @@
     "CAPTAIN_MIND -> mind.validate_bridge_request",
     "CAPTAIN_MIND -> mind.validate_bridge_response",
     "CAPTAIN_MIND -> mind.validate_hz_output",
+    "HEALTHKIDZ -> mind.doctor",
+    "HEALTHKIDZ -> mind.report",
+    "HEALTHKIDZ -> mind.resolve_evidence",
+    "HEALTHKIDZ -> mind.to_json",
+    "HEALTHKIDZ -> mind.validate_bridge_request",
+    "HEALTHKIDZ -> mind.validate_bridge_response",
+    "HEALTHKIDZ -> mind.validate_hz_output",
     "LION_LAND -> mind.doctor",
     "LION_LAND -> mind.report",
     "LION_LAND -> mind.resolve_evidence",

@@ -19,7 +19,7 @@
    "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
   },
   "notAdmitted": [],
-  "passport": "VERIFIED_AT_PROBE 2026-09-25T23:29:45Z",
+  "passport": "VERIFIED_AT_PROBE 2026-09-26T00:27:19Z",
   "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": false,
@@ -59,11 +59,14 @@
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
-  "identity": null,
-  "notAdmitted": [
-   "31f5b90898ab0b1badfbdcac"
-  ],
-  "passport": "NO_VERIFIED_PASSPORT_PROBE",
+  "identity": {
+   "candidateId": "healthkidz-master-beauty-final-candidate-v5.6.0",
+   "commit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+   "identityKey": "31f5b90898ab0b1badfbdcac",
+   "tree": "af75072b196179c38cfbf6c063870acc817e12f0"
+  },
+  "notAdmitted": [],
+  "passport": "VERIFIED_AT_PROBE 2026-09-26T00:28:08Z",
   "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
@@ -154,7 +157,7 @@
    "tree": "ba3c09d64e3ae385204cefa2626d0891ed6dc7a2"
   },
   "notAdmitted": [],
-  "passport": "VERIFIED_AT_PROBE 2026-09-25T23:30:32Z",
+  "passport": "VERIFIED_AT_PROBE 2026-09-26T00:28:07Z",
   "pendingSuccessor": null,
   "privacy": {
    "acceptsChildData": true,
@@ -276,7 +279,7 @@
   "notAdmitted": [
    "e0fbc1e682986d2e56b03d4d"
   ],
-  "passport": "VERIFIED_AT_PROBE 2026-09-25T23:29:45Z",
+  "passport": "VERIFIED_AT_PROBE 2026-09-26T00:27:18Z",
   "pendingSuccessor": "mind-v31-closure-candidate-2",
   "privacy": {
    "acceptsChildData": false,
