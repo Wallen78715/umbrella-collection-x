@@ -456,6 +456,10 @@ MUTANTS = [
     ("PR2", "empire/present.py", "        for word in FORBIDDEN.get(ep, ()):", "        for word in ():", "tests.test_present", "a surface may say more than the knowledge layer knows (overclaim)"),
     ("PR3", "empire/command_center.py", '        f, w = c["facts"], knowledge.WINDOW.get({"connection": "connection", "admission": "passportProbe"}.get(c["kind"]))',
      '        f, w = c["facts"], knowledge.WINDOW["passportProbe"]', "tests.test_present", "expiry computed with the wrong window (a connection given 30 days)"),
+    ('CK1', 'empire/cockpit.py', 'len(c["unknowns"]), e(", ".join(c["unknowns"]) or "none")', '0, "none"',
+     'tests.test_cockpit2', "the cockpit hides a card's unknowns (every card says UNKNOWN (0): none)"),
+    ("CK2", "empire/cockpit.py", '                  ("Connected (recorded, read-only): %s." % ", ".join(connected)) if connected else "No two systems are connected yet."))', '                  "No two systems are connected yet."))',
+     "tests.test_cockpit2", "the cockpit keeps stale prose regardless of the state"),
 ]
 
 

@@ -29,8 +29,9 @@ class RecoveryDrills(unittest.TestCase):
         r = RD.repository_loss(bundle)
         self.assertIn("code", r["restored"])
         self.assertIn("writer authority (binding absent: True)", r["notRestored"])
-        with open(bundle, "r+b") as f:
-            f.seek(200); f.write(b"\x00")
+        with open(bundle, "r+b") as f:                                       # flip a byte inside the pack: always a real corruption
+            data = f.read(); at = data.index(b"PACK") + 16
+            f.seek(at); f.write(bytes([data[at] ^ 0xFF]))
         self.assertEqual(RD.repository_loss(bundle)["restored"], [])              # a corrupt archive restores nothing
 
     def test_rc02_lost_evidence_is_absent_not_reinvented(self):

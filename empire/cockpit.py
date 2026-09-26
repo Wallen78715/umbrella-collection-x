@@ -37,7 +37,8 @@ def _sentence(q):
     return q[0].upper() + q[1:]
 
 
-CSS = """
+CSS = """.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.8rem}.card{border:1px solid #ccc;border-radius:8px;padding:.7rem}.unk{color:#8a4b00}
+
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 --paper:#F5F6F3;--ink:#1B2A41;--muted:#5E6878;--rule:#D5D9D0;--gold:#B7862A;--gold-soft:#F3E7C9;--brick:#A4442F;
 --card:#FFFFFF;--chip:#E8EBE4;--missing:#EDEFEA}
@@ -132,6 +133,36 @@ SEARCH_JS = r"""
 """
 
 
+def collection_section(state):
+    """COLLECTION-X §030: product cards with their unknowns, the decision inbox, radar findings, the market ladder, what
+    expires next, and headline sentences that carry their claim tags -- nothing simplified hides what is UNKNOWN."""
+    from . import command_center, present
+    m = state["collectionMap"]["products"]
+    o = ['<section class="block"><h2>The Collection</h2><p>One card per product. Every field is a value with its source or UNKNOWN with its reason; '
+         'the unknowns are listed on the card, never hidden.</p><div class="cards">']
+    for sid, c in m.items():
+        idv = c["identity"].get("value") or {}
+        o.append('<div class="card"><h3>%s</h3><p>%s</p><p>admission: <b>%s</b> · connection: <b>%s</b> · identity: <code>%s</code></p>'
+                 '<p class="unk">UNKNOWN (%d): %s</p></div>' % (e(sid), e((c["role"].get("value") or {}).get("role") or c["role"].get("why", "")),
+                 e(str(c["admission"].get("value"))), e(str((c["interfaces"].get("value") or {}).get("connectionState") or c["interfaces"].get("why"))),
+                 e(str(idv.get("commit") or "UNKNOWN")[:12]), len(c["unknowns"]), e(", ".join(c["unknowns"]) or "none")))
+    o.append('</div><h3>Undeclared</h3><ul>%s</ul>' % "".join("<li>%s: %s -- %s</li>" % (e(k), e(v["state"]), e(v["why"])) for k, v in state["collectionMap"]["undeclared"].items()))
+    o.append('<h3>Decision inbox</h3><ul>%s</ul>' % "".join("<li>%s (%s)</li>" % (e(q["question"]), e(str(q.get("status") or q.get("state") or q.get("category") or "OPEN"))) for q in state.get("openQuestions") or []) or "<li>nothing waits on the Founder</li>")
+    r = state["radar"]
+    o.append('<h3>Radar (%d findings; changes nothing)</h3><ul>%s</ul>' % (len(r["findings"]), "".join("<li><b>%s</b> %s -- %s</li>" % (e(f["kind"]), e(f["subject"][:60]), e(f["evidence"][:90])) for f in r["findings"][:12])))
+    mk = state["market"]["capabilities"]
+    counts = {}
+    for v in mk.values():
+        counts[v["top"]] = counts.get(v["top"], 0) + 1
+    o.append('<h3>Capability market</h3><p>%s. PROVEN needs independent verification: %d capabilities have it.</p>'
+             % (e(", ".join("%s %d" % (k, n) for k, n in sorted(counts.items()))), sum(1 for v in mk.values() if v["top"] == "PROVEN")))
+    ex = command_center.expires_next(state)["next"][:5]
+    o.append('<h3>What expires next</h3><ul>%s</ul>' % "".join("<li>%s: %s</li>" % (e(x["claim"]), e(x["expiresAt"])) for x in ex))   # dates only: deterministic
+    heads = [c["id"] for c in state["claims"] if c["kind"] in ("connection", "review") and (c["facts"].get("connectionState") == "CONNECTED" or c["id"] == "review:MIND")]
+    o.append('<h3>Headlines, with their tags</h3><ul>%s</ul></section>' % "".join("<li>%s</li>" % e(s["text"]) for s in present.compose(state, heads)["sentences"]))
+    return "".join(o)
+
+
 def render(state):
     brief = founder_brief(state)
     decisions = founder_decisions(state)
@@ -145,9 +176,12 @@ def render(state):
     out.append('<div class="notice">Offline snapshot. Latest recorded event %s. This page shows what Track 1 verified; '
                'it cannot tell you what is live right now. Evidence digest <code>%s</code>.</div>'
                % (e(str(snap["latestEvent"])[:10]), e(snap["evidenceDigest"][:16])))
-    out.append('<header><h1>Where the Empire stands</h1><p>%d systems on the roster, %d with a verified artifact. '
-               'No two systems are connected yet. Every line below says how it is known.</p></header>'
-               % (len(state["systems"]), sum(1 for s in state["systems"].values() if s["candidates"])))
+    connected = sorted(sid for sid, g in state["gates"].items() if g.get("connectionState") == "CONNECTED")
+    out.append('<header><h1>Where the Empire stands</h1><p>%d systems on the roster, %d with a verified artifact. %s '
+               'Every line below says how it is known.</p></header>'
+               % (len(state["systems"]), sum(1 for s in state["systems"].values() if s["candidates"]),
+                  ("Connected (recorded, read-only): %s." % ", ".join(connected)) if connected else "No two systems are connected yet."))
+    out.append(collection_section(state))
     out.append('<section class="block" style="margin-top:28px" aria-labelledby="search-h"><h2 id="search-h">Search the '
                'portfolio</h2><p>Systems, capabilities, incidents, rulings, what is still needed and experiments, as recorded '
                'in this snapshot.</p><label for="q" style="display:block;margin-bottom:6px">Search</label>'

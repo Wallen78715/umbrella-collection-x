@@ -85,7 +85,8 @@ class DerivationTests(unittest.TestCase):
         with open(os.path.join(ROOT, "cockpit", "index.html"), encoding="utf-8") as f:
             html = f.read()
         self.assertIn("Offline snapshot", html)
-        self.assertIn("No two systems are connected yet", html)
+        connected = sorted(sid for sid, g in S["gates"].items() if g.get("connectionState") == "CONNECTED")   # derived, never stale prose
+        self.assertIn(("Connected (recorded, read-only): %s." % ", ".join(connected)) if connected else "No two systems are connected yet", html)
         self.assertNotRegex(html, r'class="chip[^"]*">(Connected|Live|Online|Verified|Ready)<')
         # §066: exactly one inline data block and one inline script; nothing loaded, nothing sent, nothing stored
         self.assertEqual(html.count("<script"), 2)
