@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from empire import census, transport as T  # noqa: E402
 from empire.state import build_state  # noqa: E402
-from tests.test_transport import keys, registry, state  # noqa: E402
+from tests.test_transport import connect, fresh, keys, registry, state  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, "vendor", "umbrella_track2"))
 from umbrella.core import peers as P  # noqa: E402
 
@@ -51,23 +51,24 @@ class Attacks(unittest.TestCase):
         gates = gates if isinstance(gates, list) else list(gates.values())
         g = copy.deepcopy(next(x for x in gates if any(v["kind"] == "READ" for v in x["exported"].values())))
         cap = sorted(c for c, v in g["exported"].items() if v["kind"] == "READ")[0]
-        g["connectionState"] = "CONNECTED"                                                  # SIMULATION
+        connect(g, cap)                                                                     # SIMULATION
         d, ks = keys("FOUNDER")
         self.addCleanup(shutil.rmtree, d, True)
         trust, reg = {"FOUNDER": ks["FOUNDER"][0]}, registry()
         k = T.build_kernel([g])
         k.register(P.Peer(g["systemId"], "PRODUCT", cap))
-        same = T.sign_request({"requester": {"systemId": "FOUNDER"}, "capability": cap, "nonce": "SAME", "apiVersion": "1.0.0"},
+        log = os.path.join(d, "replay.log")
+        same = T.sign_request(fresh({"requester": {"systemId": "FOUNDER"}, "capability": cap, "nonce": "SAME", "apiVersion": "1.0.0"}),
                               "FOUNDER", ks["FOUNDER"][1])
         out, barrier = [], threading.Barrier(16)
 
         def fire(w):
             barrier.wait()
-            out.append(T.deliver_signed(g, copy.deepcopy(w), reg, k, trust))
+            out.append(T.deliver_signed(g, copy.deepcopy(w), reg, k, trust, replay_log=log))
         th = [threading.Thread(target=fire, args=(same,)) for _ in range(16)]
         [t.start() for t in th]; [t.join() for t in th]
         self.assertEqual(sum(1 for r in out if r["delivered"]), 1)                          # one signed request, one delivery
-        distinct = [T.sign_request({"requester": {"systemId": "FOUNDER"}, "capability": cap, "nonce": "D%d" % i, "apiVersion": "1.0.0"},
+        distinct = [T.sign_request(fresh({"requester": {"systemId": "FOUNDER"}, "capability": cap, "nonce": "D%d" % i, "apiVersion": "1.0.0"}),
                                    "FOUNDER", ks["FOUNDER"][1]) for i in range(16)]
         out.clear(); barrier = threading.Barrier(16)
         th = [threading.Thread(target=fire, args=(w,)) for w in distinct]

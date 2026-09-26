@@ -11,4 +11,7 @@
 | slots | a DEV key never fills the production-key slot; the builder is never its own independent reviewer; a port needs artifact bytes and identity | tests/test_slots.py; S01-S05 |
 | Founder-facing words | connected is not adapter-present; decided is not complete; review-ready is not reviewed | tests/test_twins.py; W01-W04 |
 | the writer | one session token minted after a fork; commits without it are refused | data/integrity/INTEGRITY_EVENT-5.json |
-Out of scope and stated as such: data classes are declared by the requester; only Linux was executed.
+| data classes (H1) | every request declares its data classes; absence is refused, never read as 'no child data' | tests/test_hardening.py hd01; H01 |
+| signed lifetime and replay across restarts (H2) | signed issuedAt/expiresAt; a durable, file-locked replay log; no log, no delivery; one clock per delivery | hd02, hd03, hd05; H02, H03, H06 |
+| connection freshness (H3) | a connection older than 24 h or without a verified time delivers nothing until re-verified | hd04; H04, H05 |
+Out of scope and stated as such: a signer can still DECLARE data classes falsely (it is then accountable for a signed statement); only Linux was executed.

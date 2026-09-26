@@ -46,12 +46,13 @@ class Connections(unittest.TestCase):
         g = next(x for x in gates if x["systemId"] == "CAPTAIN_MIND")
         self.assertEqual(g["connectionState"], "CONNECTED")
         k = T.build_kernel([g])                                                        # no peer registered in this run
-        from tests.test_transport import keys
+        from tests.test_transport import fresh, keys
         d, ks = keys("FOUNDER")
         self.addCleanup(__import__("shutil").rmtree, d, True)
-        w = T.sign_request({"requester": {"systemId": "FOUNDER"}, "capability": "captain_mind.status", "nonce": "cn03",
-                            "apiVersion": "1.0.0"}, "FOUNDER", ks["FOUNDER"][1])
-        r = T.deliver_signed(g, w, {}, k, {"FOUNDER": ks["FOUNDER"][0]})
+        now = T._parse_at(g["connection"]["at"]) + 3600                                   # a PINNED clock: no time bomb
+        w = T.sign_request(fresh({"requester": {"systemId": "FOUNDER"}, "capability": "captain_mind.status", "nonce": "cn03",
+                                  "apiVersion": "1.0.0"}, now), "FOUNDER", ks["FOUNDER"][1])
+        r = T.deliver_signed(g, w, {}, k, {"FOUNDER": ks["FOUNDER"][0]}, replay_log=os.path.join(d, "r.log"), now=now)
         self.assertEqual((r["state"], r["delivered"]), ("UNAVAILABLE", False))
         self.assertIn("PEER_NOT_CONNECTED", " ".join(r["reasons"]))
 

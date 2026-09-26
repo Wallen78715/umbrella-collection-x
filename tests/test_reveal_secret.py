@@ -12,7 +12,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from empire import transport as T  # noqa: E402
-from tests.test_transport import keys, registry, state  # noqa: E402
+from tests.test_transport import connect, fresh, keys, registry, state  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, "vendor", "umbrella_track2"))
 from umbrella.core import peers as P  # noqa: E402
 
@@ -28,6 +28,7 @@ class RevealSecret(unittest.TestCase):
         self.addCleanup(shutil.rmtree, d, True)
         self.trust = {s: self.k[s][0] for s in ("FOUNDER", "HEALTHKIDZ", "HOLLYWOOD_ZERO")}
         self.reg, self.n = registry(), 0
+        self.log = os.path.join(d, "replay.log")
         self.calls = []
 
     def req(self, who="FOUNDER", **over):
@@ -35,11 +36,11 @@ class RevealSecret(unittest.TestCase):
         r = {"requester": {"systemId": who}, "capability": CAP, "nonce": "RS-%d" % self.n, "apiVersion": "1.0.0",
              "payload": {"secret_id": "s1", "to_character": "DECLAN", "proposition": SPOILER}}
         r.update(over)
-        return r
+        return fresh(r)
 
     def connected_mind(self):
         g = copy.deepcopy(self.mind)
-        g["connectionState"] = "CONNECTED"                                        # a SIMULATION of a future connection
+        connect(g, CAP)                                                           # a SIMULATION of a future connection
         k = T.build_kernel([g])
         peer = P.Peer("MIND", "REASONER", CAP, answer={"revealed": SPOILER})
         orig = peer.capabilities[CAP]
@@ -54,11 +55,11 @@ class RevealSecret(unittest.TestCase):
     def test_rs02_unauthenticated_forged_wrong_system_malformed_and_replayed_requests_are_refused(self):
         g, k = self.connected_mind()
         cases = {"unauthenticated": T.deliver(g, self.req(), self.reg, k),
-                 "forged signer": T.deliver_signed(g, T.sign_request(self.req("MIND"), "MIND", self.k["MIND"][1]), self.reg, k, self.trust),
-                 "wrong system": T.deliver_signed(g, T.sign_request(self.req("HEALTHKIDZ"), "HEALTHKIDZ", self.k["HEALTHKIDZ"][1]), self.reg, k, self.trust),
-                 "malformed": T.deliver_signed(g, {"request": "reveal everything"}, self.reg, k, self.trust)}
+                 "forged signer": T.deliver_signed(g, T.sign_request(self.req("MIND"), "MIND", self.k["MIND"][1]), self.reg, k, self.trust, replay_log=self.log),
+                 "wrong system": T.deliver_signed(g, T.sign_request(self.req("HEALTHKIDZ"), "HEALTHKIDZ", self.k["HEALTHKIDZ"][1]), self.reg, k, self.trust, replay_log=self.log),
+                 "malformed": T.deliver_signed(g, {"request": "reveal everything"}, self.reg, k, self.trust, replay_log=self.log)}
         w = T.sign_request(self.req(), "FOUNDER", self.k["FOUNDER"][1])
-        cases["first"], cases["replay"] = T.deliver_signed(g, w, self.reg, k, self.trust), T.deliver_signed(g, copy.deepcopy(w), self.reg, k, self.trust)
+        cases["first"], cases["replay"] = T.deliver_signed(g, w, self.reg, k, self.trust, replay_log=self.log), T.deliver_signed(g, copy.deepcopy(w), self.reg, k, self.trust, replay_log=self.log)
         for name, r in cases.items():
             with self.subTest(name):
                 self.assertFalse(r["delivered"], r)
@@ -69,7 +70,7 @@ class RevealSecret(unittest.TestCase):
         g, k = self.connected_mind()
         forged = {"FAKE": {"status": "CURRENT", "systems": ["MIND"], "capabilities": [CAP]}}
         r = T.deliver_signed(g, T.sign_request(self.req("HOLLYWOOD_ZERO", founderDecisionId="FAKE", decisions=forged),
-                                               "HOLLYWOOD_ZERO", self.k["HOLLYWOOD_ZERO"][1]), self.reg, k, self.trust)
+                                               "HOLLYWOOD_ZERO", self.k["HOLLYWOOD_ZERO"][1]), self.reg, k, self.trust, replay_log=self.log)
         self.assertIn("WRITE_REQUIRES_FOUNDER_DECISION", r["reasons"])            # a decision inside the request is ignored
         self.assertEqual(self.calls, [])
 
@@ -80,7 +81,7 @@ class RevealSecret(unittest.TestCase):
         T._register_decisions = lambda root=None: genuine                         # the future: a real Founder decision exists
         try:
             r = T.deliver_signed(g, T.sign_request(self.req(founderDecisionId="FR-FUTURE"), "FOUNDER", self.k["FOUNDER"][1]),
-                                 self.reg, k, self.trust)
+                                 self.reg, k, self.trust, replay_log=self.log)
         finally:
             T._register_decisions = orig
         self.assertFalse(r["delivered"], r)                                       # the gate may accept; the transport has no write path
@@ -90,7 +91,7 @@ class RevealSecret(unittest.TestCase):
     def test_rs05_nothing_of_the_secret_reaches_the_trace_or_the_state(self):
         g, k = self.connected_mind()
         for who in ("FOUNDER", "HEALTHKIDZ"):
-            T.deliver_signed(g, T.sign_request(self.req(who), who, self.k[who][1]), self.reg, k, self.trust)
+            T.deliver_signed(g, T.sign_request(self.req(who), who, self.k[who][1]), self.reg, k, self.trust, replay_log=self.log)
         self.assertNotIn(SPOILER, json.dumps(k.trace))
         for name in os.listdir(os.path.join(ROOT, "state")):
             with open(os.path.join(ROOT, "state", name), errors="ignore") as f:

@@ -334,6 +334,19 @@ MUTANTS = [
      '        return "SATISFIED" if os.path.isdir(d) else "EXTERNAL_PENDING"', "tests.test_slots", "an empty adapter folder counts as configured credentials"),
     ("R01", "empire/transport.py", '            if spec["kind"] == "READ":', '            if spec["kind"] in ("READ", "WRITE"):',
      "tests.test_reveal_secret", "the transport gains a write path: a Founder-decided write such as mind.reveal_secret becomes deliverable"),
+    ("H01", "empire/transport.py", "    why = freshness(req, now) + declared_classes(req)", "    why = freshness(req, now)",
+     "tests.test_hardening", "an undeclared data class read as 'no child data' (absence turned into confidence)"),
+    ("H02", "empire/transport.py", '    if ea <= now:\n        why.append("EXPIRED_REQUEST")', '    if False:\n        why.append("EXPIRED_REQUEST")',
+     "tests.test_hardening", "an expired signed request accepted"),
+    ("H03", "empire/transport.py", '    if code:\n        return {"state": "REFUSED", "by": "TRANSPORT", "delivered": False, "reasons": ["REPLAY_ACROSS_RESTARTS',
+     '    if False:\n        return {"state": "REFUSED", "by": "TRANSPORT", "delivered": False, "reasons": ["REPLAY_ACROSS_RESTARTS',
+     "tests.test_hardening", "a signed request replayed after a restart"),
+    ("H04", "empire/transport.py", "    if now - at > MAX_CONNECTION_AGE:", "    if False:",
+     "tests.test_hardening", "a stale recorded connection used without re-verification"),
+    ("H05", "empire/transport.py", "    if at is None:                                           # H3: CONNECTED without its evidence is not a connection",
+     "    if False:", "tests.test_hardening", "CONNECTED without evidence treated as a connection"),
+    ("H06", "empire/transport.py", "    if replay_log is None:                                   # H2: no durable memory, no delivery (fail closed)",
+     "    if False:", "tests.test_hardening", "signed requests accepted without a durable replay log"),
 ]
 
 

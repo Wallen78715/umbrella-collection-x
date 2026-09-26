@@ -1,0 +1,35 @@
+{
+ "record": "HARDENING AFTER CANDIDATE 2 (Founder: 'Harden more') -- three places where absence had been turned into confidence",
+ "findings": {
+  "H1": {
+   "weakness": "a request without dataClasses was treated as carrying no child data: a missing field became a statement that the content is harmless",
+   "repair": "every signed request declares its data classes as a list of strings; an empty list is a declaration; anything else is refused DATA_CLASSES_UNDECLARED -- a false declaration is now a SIGNED statement its sender is accountable for",
+   "tests": "tests/test_hardening.py hd01",
+   "plantedFault": "H01"
+  },
+  "H2": {
+   "weakness": "a signed request carried no signed time and replay protection lived only in the kernel's memory: a captured request could be replayed after a restart",
+   "repair": "a signed request carries its own signed issuedAt and expiresAt (skew 30 s, lifetime up to 300 s; missing, boolean, future, expired or over-long is refused); every (signer, nonce) is recorded in a DURABLE log before delivery, under an exclusive file lock when shared by path; no log means no delivery; the envelope takes the signed times; one clock governs the whole delivery",
+   "tests": "tests/test_hardening.py hd02, hd03, hd05",
+   "plantedFaults": [
+    "H02",
+    "H03",
+    "H06"
+   ]
+  },
+  "H3": {
+   "weakness": "a recorded connection was used for ever: CONNECTED said when it had answered, not that it answers now",
+   "repair": "at delivery time a gate's connection evidence older than 24 h is refused CONNECTION_STALE (re-verify with scripts/connect_live.py) and CONNECTED without a verified time is refused CONNECTION_UNEVIDENCED; the derived state stays clock-free and deterministic",
+   "tests": "tests/test_hardening.py hd04; tests/test_connections.py cn03 now runs on a PINNED clock so it cannot become a time bomb",
+   "plantedFaults": [
+    "H04",
+    "H05"
+   ]
+  }
+ },
+ "foundOnTheWay": [
+  "a path-based replay log opened per call would let two threads or processes both pass: now one exclusive file lock around load, check and record",
+  "the transport and the kernel used two clocks: the transport's clock is now passed to the kernel"
+ ],
+ "candidate": "the resulting code becomes umbrella-canonical-integration-candidate-3; candidates 1 and 2 and their packages stay unchanged"
+}
