@@ -1,0 +1,100 @@
+{
+ "cannotDetect": [
+  "undocumented assumptions (no mechanical signature)",
+  "hidden coupling inside a product's own code (products are sovereign; only their declared contracts are read)"
+ ],
+ "counts": {
+  "DEAD_INTERFACE": 1,
+  "ORPHANED_CAPABILITY": 14,
+  "POSSIBLE_DUPLICATION": 1,
+  "STALE_COMPATIBILITY_EVIDENCE": 1
+ },
+ "findings": [
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.audit"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.creator_model"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.executive_planning"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.identity_persistence"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.memory_core"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.model_brain"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.planning"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.self_evaluation"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "captain_mind.self.skill_engine"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "mind.anchor"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "mind.ingest"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "mind.register_ingestor"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "mind.register_source"
+  },
+  {
+   "evidence": "market ADMITTED; no MAY_REQUEST edge reaches it (state/graph.json)",
+   "kind": "ORPHANED_CAPABILITY",
+   "subject": "mind.reveal_secret"
+  },
+  {
+   "evidence": "exports capabilities but records no schema version (state/gates.json)",
+   "kind": "STALE_COMPATIBILITY_EVIDENCE",
+   "subject": "CAPTAIN_MIND"
+  },
+  {
+   "evidence": "12 exported capabilities never exercised: no connection (state/gates.json)",
+   "kind": "DEAD_INTERFACE",
+   "subject": "MIND"
+  },
+  {
+   "evidence": "identical description across owners: 'my lion' (state/capabilities.json)",
+   "kind": "POSSIBLE_DUPLICATION",
+   "subject": "lion_beat.stated.03, lion_land.stated.01"
+  }
+ ],
+ "note": "findings only; the radar changes nothing"
+}

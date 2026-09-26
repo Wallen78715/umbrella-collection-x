@@ -96,6 +96,8 @@ def build_state(root=None):
     from .passport import build as _passport                              # COLLECTION-X §006: one standard document each
     out["market"] = _market(out)
     out["passports"] = {sid: _passport(out, sid) for sid in sorted(out["systems"])}
+    from .radar import scan as _radar                                     # COLLECTION-X §004: findings, never changes
+    out["radar"] = _radar(out)
     return out
 
 

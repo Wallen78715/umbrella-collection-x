@@ -425,6 +425,9 @@ MUTANTS = [
      "tests.test_market_passport", "a passport claiming beyond the market is accepted"),
     ("PP2", "empire/passport.py", "        if a not in allowed:\n            v.append(\"CLAIMS_UNALLOWED_AUDIENCE", "        if False:\n            v.append(\"CLAIMS_UNALLOWED_AUDIENCE",
      "tests.test_market_passport", "a passport claiming an unallowed audience is accepted"),
+    ("RD1", "empire/radar.py", "    for cyc in _cycles(edges):", "    for cyc in []:", "tests.test_radar", "dependency cycles go unreported"),
+    ("RD2", "empire/radar.py", '        if m["top"] in ("ADMITTED", "AVAILABLE") and not asked.get(cid):', "        if False:", "tests.test_radar", "orphaned capabilities go unreported"),
+    ("RD3", "empire/radar.py", '        if e["type"] == "MAY_REQUEST" and market.get(e["to"], {}).get("top") == "BLOCKED":', "        if False:", "tests.test_radar", "a request path to a blocked capability goes unreported"),
 ]
 
 
