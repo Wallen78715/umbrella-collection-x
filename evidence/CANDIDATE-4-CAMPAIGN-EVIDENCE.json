@@ -1,0 +1,965 @@
+{
+ "ceiling": "builder-run; not independent",
+ "counts": {
+  "INVALID": 0,
+  "KILLED": 156,
+  "MISSED": 0,
+  "NOT_APPLICABLE": 0,
+  "REACHED": 156,
+  "TOTAL": 156
+ },
+ "identity": {
+  "commit": "fae109e16f9a5e02ac84425ea2b19684eb402aa1",
+  "tree": "d4e5156752bf74d0abed94f6f2cef609040a1fec"
+ },
+ "mutants": {
+  "A01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED"
+  },
+  "A02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED"
+  },
+  "A03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED"
+  },
+  "A04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_attacks",
+   "reachability": "REACHED"
+  },
+  "A05": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_attacks",
+   "reachability": "REACHED"
+  },
+  "C01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_connections",
+   "reachability": "REACHED"
+  },
+  "C02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_connections",
+   "reachability": "REACHED"
+  },
+  "C03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_connections",
+   "reachability": "REACHED"
+  },
+  "H01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening",
+   "reachability": "REACHED"
+  },
+  "H02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening",
+   "reachability": "REACHED"
+  },
+  "H03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening",
+   "reachability": "REACHED"
+  },
+  "H04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening",
+   "reachability": "REACHED"
+  },
+  "H05": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening",
+   "reachability": "REACHED"
+  },
+  "H06": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening",
+   "reachability": "REACHED"
+  },
+  "I01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED"
+  },
+  "M01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED"
+  },
+  "M02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED"
+  },
+  "M03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M05": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M06": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M07": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M08": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M09": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M10": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M100": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_atomic",
+   "reachability": "REACHED"
+  },
+  "M101": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED"
+  },
+  "M102": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED"
+  },
+  "M103": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED"
+  },
+  "M104": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED"
+  },
+  "M105": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census_units",
+   "reachability": "REACHED"
+  },
+  "M106": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED"
+  },
+  "M107": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED"
+  },
+  "M108": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_customs",
+   "reachability": "REACHED"
+  },
+  "M109": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_declared_writes",
+   "reachability": "REACHED"
+  },
+  "M11": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M110": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_declared_writes",
+   "reachability": "REACHED"
+  },
+  "M111": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionbeat_live",
+   "reachability": "REACHED"
+  },
+  "M112": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionbeat_live",
+   "reachability": "REACHED"
+  },
+  "M113": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionland_live",
+   "reachability": "REACHED"
+  },
+  "M114": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionland_live",
+   "reachability": "REACHED"
+  },
+  "M115": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census_units",
+   "reachability": "REACHED"
+  },
+  "M116": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census_units",
+   "reachability": "REACHED"
+  },
+  "M117": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_healthkidz_driver",
+   "reachability": "REACHED"
+  },
+  "M118": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_healthkidz_live",
+   "reachability": "REACHED"
+  },
+  "M119": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_healthkidz_live",
+   "reachability": "REACHED"
+  },
+  "M12": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M120": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_declared_writes",
+   "reachability": "REACHED"
+  },
+  "M121": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hollywoodzero_live",
+   "reachability": "REACHED"
+  },
+  "M122": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hollywoodzero_live",
+   "reachability": "REACHED"
+  },
+  "M123": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_rawgit",
+   "reachability": "REACHED"
+  },
+  "M124": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_rawgit",
+   "reachability": "REACHED"
+  },
+  "M125": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_rawgit",
+   "reachability": "REACHED"
+  },
+  "M13": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M14": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M15": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED"
+  },
+  "M16": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED"
+  },
+  "M17": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED"
+  },
+  "M18": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED"
+  },
+  "M19": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED"
+  },
+  "M20": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED"
+  },
+  "M21": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED"
+  },
+  "M22": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED"
+  },
+  "M23": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED"
+  },
+  "M24": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED"
+  },
+  "M25": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED"
+  },
+  "M26": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED"
+  },
+  "M27": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED"
+  },
+  "M28": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED"
+  },
+  "M29": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED"
+  },
+  "M30": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED"
+  },
+  "M31": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED"
+  },
+  "M32": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED"
+  },
+  "M33": {
+   "method": "SENTINEL: string-embedded code executed in a child process",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED"
+  },
+  "M34": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED"
+  },
+  "M35": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED"
+  },
+  "M36": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED"
+  },
+  "M37": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED"
+  },
+  "M38": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED"
+  },
+  "M39": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED"
+  },
+  "M40": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_captain_live",
+   "reachability": "REACHED"
+  },
+  "M41": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_captain_live",
+   "reachability": "REACHED"
+  },
+  "M42": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_captain_live",
+   "reachability": "REACHED"
+  },
+  "M43": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M44": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED"
+  },
+  "M45": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED"
+  },
+  "M46": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED"
+  },
+  "M47": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED"
+  },
+  "M48": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED"
+  },
+  "M49": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED"
+  },
+  "M50": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED"
+  },
+  "M51": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED"
+  },
+  "M52": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M53": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED"
+  },
+  "M54": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M55": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M56": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED"
+  },
+  "M57": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED"
+  },
+  "M58": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M59": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_track2",
+   "reachability": "REACHED"
+  },
+  "M60": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_track2",
+   "reachability": "REACHED"
+  },
+  "M61": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED"
+  },
+  "M62": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED"
+  },
+  "M63": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_cost",
+   "reachability": "REACHED"
+  },
+  "M64": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED"
+  },
+  "M65": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_harness",
+   "reachability": "REACHED"
+  },
+  "M66": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED"
+  },
+  "M67": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED"
+  },
+  "M68": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED"
+  },
+  "M69": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED"
+  },
+  "M70": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED"
+  },
+  "M71": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_resume",
+   "reachability": "REACHED"
+  },
+  "M72": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_resume",
+   "reachability": "REACHED"
+  },
+  "M73": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_upload_kit",
+   "reachability": "REACHED"
+  },
+  "M74": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_upload_kit",
+   "reachability": "REACHED"
+  },
+  "M75": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED"
+  },
+  "M76": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED"
+  },
+  "M77": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M78": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED"
+  },
+  "M79": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED"
+  },
+  "M80": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M81": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED"
+  },
+  "M82": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED"
+  },
+  "M83": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED"
+  },
+  "M84": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED"
+  },
+  "M85": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED"
+  },
+  "M86": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_fuzz",
+   "reachability": "REACHED"
+  },
+  "M87": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_fuzz",
+   "reachability": "REACHED"
+  },
+  "M89": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_fuzz",
+   "reachability": "REACHED"
+  },
+  "M90": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED"
+  },
+  "M91": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED"
+  },
+  "M92": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED"
+  },
+  "M93": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED"
+  },
+  "M94": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED"
+  },
+  "M95": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED"
+  },
+  "M96": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_env",
+   "reachability": "REACHED"
+  },
+  "M97": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_env",
+   "reachability": "REACHED"
+  },
+  "M98": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_env",
+   "reachability": "REACHED"
+  },
+  "M99": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_atomic",
+   "reachability": "REACHED"
+  },
+  "R01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_reveal_secret",
+   "reachability": "REACHED"
+  },
+  "S01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED"
+  },
+  "S02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED"
+  },
+  "S03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED"
+  },
+  "S04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED"
+  },
+  "S05": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED"
+  },
+  "T01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED"
+  },
+  "T02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED"
+  },
+  "T03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED"
+  },
+  "W01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED"
+  },
+  "W02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED"
+  },
+  "W03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED"
+  },
+  "W04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED"
+  },
+  "X01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening2",
+   "reachability": "REACHED"
+  },
+  "X02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening2",
+   "reachability": "REACHED"
+  },
+  "X03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening2",
+   "reachability": "REACHED"
+  },
+  "X04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hardening2",
+   "reachability": "REACHED"
+  }
+ },
+ "newSinceCandidate3": {
+  "X01": "malformed request crashes",
+  "X02": "misspelled data class",
+  "X03": "oversized request",
+  "X04": "unbounded replay log"
+ },
+ "reachedBy": {
+  "LINE_TRACE": 155,
+  "SENTINEL: string-embedded code executed in a child process": 1
+ },
+ "record": "CANDIDATE 4 PLANTED-FAULT CAMPAIGN -- run and observed by this branch only; candidates 1-3 keep their own evidence",
+ "sourceStability": "STABLE: the source snapshot before the campaign equals the snapshot after it"
+}
