@@ -1,0 +1,31 @@
+{
+ "record": "FINAL PACKAGES (\u00a7030, \u00a7031) -- identities recorded after building; a package cannot contain its own record",
+ "candidate": {
+  "tag": "umbrella-canonical-integration-candidate-1",
+  "commit": "a9a7d2e228ffc700647a5e3062c6467d45488165",
+  "tree": "bb323a1754f4b388fa4ecb922a73dd27de1053a7"
+ },
+ "handoff": {
+  "file": "UMBRELLA-CANONICAL-HANDOFF.zip",
+  "sha256": "765cc4decfa0db7326ecf557ec5dc2f6a7533db503762ca6a900766c203229ed",
+  "files": 352,
+  "verified": "fresh unzip: every checksum; the bundle rebuilds the identity; battery GREEN"
+ },
+ "complete": {
+  "file": "UMBRELLA-CANONICAL-COMPLETE.zip",
+  "sha256": "3f6c7e784541e33be940fc610f57acea46cc389fdbd113104751f97d12a385c0",
+  "bytes": 33225310,
+  "entries": 16,
+  "files": 11,
+  "verified": "fresh unzip: every checksum, and the handoff inside it"
+ },
+ "reviewA": {
+  "file": "UMBRELLA-CANONICAL-REVIEW-PACKAGE-A.zip",
+  "sha256": "312caf7dbae9072f7aef0aafdde1ae8be50da9aaff61573ce21141fbc0a5a5a1"
+ },
+ "reviewB": {
+  "file": "UMBRELLA-CANONICAL-REVIEW-PACKAGE-B.zip",
+  "sha256": "4a772835ab1c0f187d1f0c0dc540f2ac14404d88e20c36427c800f0431fd9182",
+  "state": "SEALED"
+ }
+}
