@@ -371,6 +371,16 @@ MUTANTS = [
      "tests.test_blackbox", "a self-consistent forged record accepted (the chain link unchecked)"),
     ("B04", "empire/blackbox.py", '    if anchor and (n < anchor["count"]', '    if False and (n < anchor["count"]',
      "tests.test_blackbox", "records cut off the end go unnoticed even against an anchor"),
+    ("SM1", "empire/transport.py", "        sm = safemode.state(base)\n        if sm:", "        sm = safemode.state(base)\n        if False:",
+     "tests.test_safe_shadow", "safe mode does not stop deliveries"),
+    ("SM2", "empire/safemode.py", '    if not (d.get("status") == "CURRENT" and d.get("action") == "EXIT_SAFE_MODE"):', "    if False:",
+     "tests.test_safe_shadow", "safe mode left without a Founder decision"),
+    ("SM3", "empire/transport.py", '        if not blackbox.tail_ok(base + ".blackbox"):                    # what cannot be recorded is not delivered', "        if False:",
+     "tests.test_safe_shadow", "a delivery made while the black box cannot record it"),
+    ("SH1", "empire/transport.py", '    if gate.get("connectionState") == "SHADOW":                 # §017: observed, never delivered -- the kernel is never called', "    if False:",
+     "tests.test_safe_shadow", "a shadow gate is not honoured as observe-only"),
+    ("SH2", "empire/census.py", '            s["connectionState"] = "SHADOW" if rec.get("mode") == "SHADOW" else "CONNECTED"   # §017: shadow observes only',
+     '            s["connectionState"] = "CONNECTED"', "tests.test_safe_shadow", "shadow evidence derives a real connection"),
 ]
 
 

@@ -181,6 +181,19 @@ def deliver_signed(gate, wrapper, registry, kernel, trust, replay_log=None, repl
     """Every attempt -- delivered, refused or unavailable -- leaves one record in the black box that lives beside the
     replay log (COLLECTION-X §009): wherever there is replay memory there is a black box."""
     now = time.time() if now is None else now
+    if replay_log is not None:                                          # COLLECTION-X §014: SAFE MODE comes first
+        from . import blackbox, safemode
+        base = replay_log.path if hasattr(replay_log, "path") else replay_log
+        if not blackbox.tail_ok(base + ".blackbox"):                    # what cannot be recorded is not delivered
+            safemode.enter(base, "BLACK_BOX_UNREADABLE: the forensic record cannot be extended", "TRANSPORT", now)
+        sm = safemode.state(base)
+        if sm:
+            result = {"state": "REFUSED", "by": "TRANSPORT", "delivered": False, "reasons": ["SAFE_MODE: %s" % sm.get("reason")]}
+            try:
+                blackbox.record_delivery(base + ".blackbox", wrapper, result, now)
+            except Exception:                                           # noqa: BLE001
+                pass
+            return result
     result = _decide(gate, wrapper, registry, kernel, trust, replay_log, replay, grants, now)
     if replay_log is not None:
         from . import blackbox
@@ -242,6 +255,9 @@ def _deliver(gate, request, registry, kernel, replay=None, grants=None, now=None
     verdict = edgegate.evaluate(gate, request, registry, _register_decisions(), replay, grants)
     if verdict["verdict"] != "ACCEPT_BY_CONTRACT":
         return {"state": "REFUSED", "by": "EDGE_GATE", "reasons": verdict["reasons"], "delivered": False}
+    if gate.get("connectionState") == "SHADOW":                 # §017: observed, never delivered -- the kernel is never called
+        return {"state": "SHADOWED", "by": "TRANSPORT", "delivered": False, "wouldBe": verdict["verdict"],
+                "reasons": ["SHADOW_MODE: accepted by contract and observed; a shadow gate never delivers"]}
     if not verdict["deliverable"]:
         return {"state": "UNAVAILABLE", "by": "EDGE_GATE", "reasons": ["NOT_CONNECTED: accepted by contract, but %s is %s"
                                                                           % (gate["systemId"], gate["connectionState"])], "delivered": False}
@@ -255,6 +271,17 @@ def _deliver(gate, request, registry, kernel, replay=None, grants=None, now=None
     out = kernel.route(_envelope(request, gate), now=now)          # ONE clock for the whole delivery
     return {"state": out["state"], "by": out["responder"], "reasons": [out["refusalReason"]] if out.get("refusalReason") else [],
             "result": out.get("result"), "truthState": out.get("truthState"), "delivered": out["state"] == "RESULT", "response": out}
+
+
+def enter_safe_mode(replay_log, reason, by):
+    from . import safemode
+    return safemode.enter(replay_log, reason, by)
+
+
+def leave_safe_mode(replay_log, decision_id):
+    """Only a CURRENT Founder decision from the COMMITTED register (action EXIT_SAFE_MODE) ends safe mode."""
+    from . import safemode
+    return safemode.leave(replay_log, decision_id, _register_decisions())
 
 
 def verify_connection(gate, peer, capability, nonce):

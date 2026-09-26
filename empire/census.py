@@ -227,7 +227,7 @@ def _attach_connections(inp, systems):
         ok = (adm is not None and rec.get("gateVerdict") == "ACCEPT_BY_CONTRACT" and rec.get("kernelState") == "RESULT"
               and rec.get("probeState") == "VERIFIED" and ident.get("commit") == adm["commit"] and ident.get("tree") == adm["tree"])
         if ok:
-            s["connectionState"] = "CONNECTED"
+            s["connectionState"] = "SHADOW" if rec.get("mode") == "SHADOW" else "CONNECTED"   # §017: shadow observes only
             s["connection"] = {k: rec[k] for k in ("scope", "artifact", "capability", "at")}
             s["connection"]["evidence"] = "data/connections/%s.json" % rec["system"]
         else:

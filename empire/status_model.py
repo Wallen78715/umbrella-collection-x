@@ -32,7 +32,7 @@ def systems(state):
         adm = next((c for c in s["candidates"] if c["identityKey"] == s.get("admitted")), None)
         connected = g.get("connectionState") == "CONNECTED"
         proven = bool(adm and adm.get("reproduced") in ACCEPTED and (adm.get("lastProbe") or {}).get("state") == "VERIFIED")
-        out[sid] = {"tier": TIER, "connection": "CONNECTED" if connected else "NOT CONNECTED",
+        out[sid] = {"tier": TIER, "connection": "CONNECTED" if connected else ("SHADOW (observes, never delivers)" if g.get("connectionState") == "SHADOW" else "NOT CONNECTED"),
                     "configuration": "CONFIGURED" if connected else "NOT CONFIGURED",
                     "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
                     "adapter": "PRESENT" if _adapter_present(sid) else "ABSENT",

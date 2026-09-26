@@ -33,6 +33,15 @@ def _tail(path):
     return last["seq"], last["hash"]
 
 
+def tail_ok(path):
+    """Can the chain be extended? An unreadable last record means the forensic record is broken."""
+    try:
+        _tail(path)
+        return True
+    except (ValueError, KeyError, IndexError):
+        return False
+
+
 def append(path, event):
     with open(path + ".lock", "a") as lk:
         fcntl.flock(lk, fcntl.LOCK_EX)                     # one writer at a time, across threads and processes
