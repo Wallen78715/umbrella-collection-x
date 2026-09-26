@@ -381,6 +381,19 @@ MUTANTS = [
      "tests.test_safe_shadow", "a shadow gate is not honoured as observe-only"),
     ("SH2", "empire/census.py", '            s["connectionState"] = "SHADOW" if rec.get("mode") == "SHADOW" else "CONNECTED"   # §017: shadow observes only',
      '            s["connectionState"] = "CONNECTED"', "tests.test_safe_shadow", "shadow evidence derives a real connection"),
+    ("K01", "empire/knowledge.py", '        return {"claim": claim_id, "epistemic": "UNVERIFIED", "freshness": "UNKNOWN", "why": "no path from this claim to any evidence", "path": []}',
+     '        return {"claim": claim_id, "epistemic": "BUILDER_VERIFIED", "freshness": "CURRENT", "why": "assumed", "path": []}', "tests.test_knowledge", "UNKNOWN becomes YES: a claim with no evidence is believed"),
+    ("K02", "empire/knowledge.py", '            e, why = "DECLARED_NOT_PROVEN", "implemented according to the census; maturity UNKNOWN -- a declaration is not proof"',
+     '            e, why = "BUILDER_VERIFIED", "declared"', "tests.test_knowledge", "DECLARED becomes PROVEN"),
+    ("K03", "empire/knowledge.py", '        e = "WAS_TRUE_NOW_STALE" if fr == "STALE" else ("UNKNOWN" if fr == "UNKNOWN" else "BUILDER_VERIFIED")',
+     '        e = "BUILDER_VERIFIED"', "tests.test_knowledge", "STALE becomes CURRENT"),
+    ("K04", "empire/knowledge.py", '        return {"claim": claim["id"], "epistemic": "SIMULATED_ONLY", "freshness": "UNKNOWN", "why": "exercised only at %s" % f["maturity"], "path": path}',
+     '        return {"claim": claim["id"], "epistemic": "BUILDER_VERIFIED", "freshness": "UNKNOWN", "why": "exercised", "path": path}', "tests.test_knowledge", "SIMULATED becomes REAL"),
+    ("K05", "empire/knowledge.py", '        e = "PARTIALLY_INDEPENDENTLY_ASSURED" if ia == "PARTIAL" else "NOT_INDEPENDENTLY_VERIFIED"',
+     '        e = "KNOWN_WITH_EVIDENCE" if ia == "PARTIAL" else "NOT_INDEPENDENTLY_VERIFIED"', "tests.test_knowledge", "PARTIAL becomes COMPLETE"),
+    ("K06", "empire/knowledge.py", '        elif f["truthState"] == "REPORTED":', '        elif False:', "tests.test_knowledge", "a REPORTED claim treated as verified here"),
+    ("K07", "empire/knowledge.py", '        if ia not in (None, "NONE") and says_none:                          # §020: two records disagree -- show both, pick neither',
+     "        if False:", "tests.test_knowledge", "disagreeing records resolved by picking the stronger"),
 ]
 
 

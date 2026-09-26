@@ -90,6 +90,8 @@ def build_state(root=None):
     out["statusModel"] = _status(out)
     from .collection_map import build as _map                            # COLLECTION-X §001: one card per product
     out["collectionMap"] = _map(out)
+    from .knowledge import catalogue as _claims                           # COLLECTION-X §011: the claims, clock-free
+    out["claims"] = _claims(out)
     return out
 
 

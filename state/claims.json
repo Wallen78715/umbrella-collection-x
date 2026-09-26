@@ -1,0 +1,1740 @@
+[
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.anchor",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.anchor"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.doctor",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.doctor"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.ingest",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.ingest"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.register_ingestor",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.register_ingestor"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.register_source",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.register_source"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.report",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.report"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.resolve_evidence",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.resolve_evidence"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.reveal_secret",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.reveal_secret"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.to_json",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.to_json"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.validate_bridge_request",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.validate_bridge_request"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.validate_bridge_response",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.validate_bridge_response"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "MIND passport @ mind-v31-closure-candidate-2",
+    "own battery reproduced by Track-1 intake: GREEN, 1753 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: ingest behaved as declared (capability probe; quality not judged)",
+    "exercised by Track 1 at 2026-09-25T20:04:12Z in a disposable workspace on synthetic input: report.clock, report.continuity, report.epistemic-audit, report.evidence-audit, report.scenes, report.scorecard behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.validate_hz_output",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.validate_hz_output"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "passport external_state.hollywood_zero = NOT CONNECTED"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "BLOCKED_EXTERNAL",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:mind.hz_exchange",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.hz_exchange"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "passport identity.brain: MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
+    "passport external_state.model_provider = NOT_CONFIGURED"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "NOT_IMPLEMENTED",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:mind.general_reasoning",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.general_reasoning"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "contract ready and enforced: empire/synthesis.py, tests/test_synthesis.py",
+    "MIND passport identity.brain: MIND — cinematic reasoning (story, character knowledge, continuity, setup/payoff, what-if)",
+    "no such operation in MIND's platform_operations"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "NOT_IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:mind.portfolio_synthesis",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "MIND can mind.portfolio_synthesis"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Track-2 manifest (REPORTED)",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.status",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.status"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: hash-chained append-only ledger verified by test battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: audit behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.audit",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.audit"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "BLOCKED_EXTERNAL",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.captain_body_3d",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.captain_body_3d"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "BLOCKED_EXTERNAL",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.captain_vault",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.captain_vault"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "BLOCKED_EXTERNAL",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.captain_voice",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.captain_voice"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: scoped explainable creator model; exercised by CM-01C battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.creator_model",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.creator_model"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: bounded deterministic executive planning; exercised by CM-01D battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.executive_planning",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.executive_planning"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "BLOCKED_EXTERNAL",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.external_network",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.external_network"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "BLOCKED_EXTERNAL",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.hollywood_zero.production",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.hollywood_zero.production"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: identity survives restart; exercised by test battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: identity_persistence behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.identity_persistence",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.identity_persistence"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: typed/scoped/versioned persistent memory; exercised by CM-01B battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: memory_core behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.memory_core",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.memory_core"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "NOT_IMPLEMENTED",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.memory_learning",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.memory_learning"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: provider-neutral registry/router/arena; exercised by CM-01E battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.model_brain",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.model_brain"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: local deterministic planner executes offline; exercised by test battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests",
+    "exercised by Track 1 at 2026-09-25T20:04:13Z in a disposable workspace on synthetic input: planning behaved as declared (capability probe; quality not judged)"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.planning",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.planning"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: append-only evaluation/lesson/proposal engine; exercised by CM-01G battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.self_evaluation",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.self_evaluation"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "NOT_IMPLEMENTED",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.self_improvement",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.self_improvement"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: bounded versioned skill engine; exercised by CM-01F battery",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "BUILDER_TESTED",
+   "state": "IMPLEMENTED",
+   "truthState": "MODEL_OUTPUT"
+  },
+  "id": "capability:captain_mind.self.skill_engine",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.skill_engine"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Captain status() self-report under a VERIFIED probe at 2026-09-26T01:10:31Z",
+    "Captain's own evidence note: none",
+    "own battery at 3018537 reproduced by Track 1: GREEN, 707 tests"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "NOT_IMPLEMENTED",
+   "truthState": "REPORTED"
+  },
+  "id": "capability:captain_mind.self.video_generation",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CAPTAIN_MIND can captain_mind.self.video_generation"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:whiteboxx.claim_verdict",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "WHITEBOXX can whiteboxx.claim_verdict"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:whiteboxx.protected_gate",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "WHITEBOXX can whiteboxx.protected_gate"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:whiteboxx.read_gate",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "WHITEBOXX can whiteboxx.read_gate"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Track-2 manifest (REPORTED); artifact not supplied to Track 1"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:whiteboxx.session",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "WHITEBOXX can whiteboxx.session"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.01",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.01"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.02",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.02"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.03",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.03"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.04",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.04"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.05",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.05"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.06",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.06"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.07",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.07"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §016 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:cyberkidz.stated.08",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "CYBERKIDZ can cyberkidz.stated.08"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §017 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:healthkidz.stated.01",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HEALTHKIDZ can healthkidz.stated.01"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §017 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:healthkidz.stated.02",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HEALTHKIDZ can healthkidz.stated.02"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §017 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:healthkidz.stated.03",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HEALTHKIDZ can healthkidz.stated.03"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §017 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:healthkidz.stated.04",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HEALTHKIDZ can healthkidz.stated.04"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §017 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:healthkidz.stated.05",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HEALTHKIDZ can healthkidz.stated.05"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §017 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:healthkidz.stated.06",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HEALTHKIDZ can healthkidz.stated.06"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.01",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.01"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.02",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.02"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.03",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.03"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.04",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.04"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.05",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.05"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.06",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.06"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.07",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.07"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.08",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.08"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.09",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.09"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §018 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_beat.stated.10",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_BEAT can lion_beat.stated.10"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §019 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_land.stated.01",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_LAND can lion_land.stated.01"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §019 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_land.stated.02",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_LAND can lion_land.stated.02"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §019 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_land.stated.03",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_LAND can lion_land.stated.03"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §019 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_land.stated.04",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_LAND can lion_land.stated.04"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §019 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_land.stated.05",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_LAND can lion_land.stated.05"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §019 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_land.stated.06",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_LAND can lion_land.stated.06"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.01",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.01"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.02",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.02"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.03",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.03"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.04",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.04"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.05",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.05"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.06",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.06"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.07",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.07"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §020 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:hollywood_zero.stated.08",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "HOLLYWOOD_ZERO can hollywood_zero.stated.08"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.01",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.01"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.02",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.02"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.03",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.03"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.04",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.04"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.05",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.05"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.06",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.06"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.07",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.07"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §021 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_empire_hq.stated.08",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_EMPIRE_HQ can lion_empire_hq.stated.08"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.01",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.01"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.02",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.02"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.03",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.03"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.04",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.04"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.05",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.05"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.06",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.06"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.07",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.07"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.08",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.08"
+ },
+ {
+  "facts": {
+   "evidence": [
+    "Founder directive §029 ('may include'): stated, not observed"
+   ],
+   "maturity": "UNKNOWN",
+   "state": "ARTIFACT_MISSING",
+   "truthState": "UNKNOWN"
+  },
+  "id": "capability:lion_paws.stated.09",
+  "kind": "capability",
+  "source": "state/capabilities.json",
+  "statement": "LION_PAWS can lion_paws.stated.09"
+ },
+ {
+  "facts": {
+   "admitted": "captain-mind@3018537",
+   "at": "2026-09-26T01:10:31Z",
+   "passportProbe": "VERIFIED",
+   "reproduced": "GREEN",
+   "successorPending": false
+  },
+  "id": "admission:CAPTAIN_MIND",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "CAPTAIN_MIND is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": "2026-09-26T12:39:34Z",
+   "connectionState": "CONNECTED"
+  },
+  "id": "connection:CAPTAIN_MIND",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/CAPTAIN_MIND.json",
+  "statement": "CAPTAIN_MIND answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "No review record in any supplied artifact"
+  },
+  "id": "review:CAPTAIN_MIND",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "CAPTAIN_MIND is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": null,
+   "at": null,
+   "passportProbe": null,
+   "reproduced": null,
+   "successorPending": false
+  },
+  "id": "admission:CYBERKIDZ",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "CYBERKIDZ is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:CYBERKIDZ",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/CYBERKIDZ.json",
+  "statement": "CYBERKIDZ answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:CYBERKIDZ",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "CYBERKIDZ is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": "healthkidz-master-beauty-final-candidate-v5.6.0",
+   "at": "2026-09-26T01:11:09Z",
+   "passportProbe": "VERIFIED",
+   "reproduced": "PORTABLE_VERIFICATION_CARRIER",
+   "successorPending": false
+  },
+  "id": "admission:HEALTHKIDZ",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "HEALTHKIDZ is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:HEALTHKIDZ",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/HEALTHKIDZ.json",
+  "statement": "HEALTHKIDZ answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:HEALTHKIDZ",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "HEALTHKIDZ is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": "build/hz-frontier-001-s2",
+   "at": "2026-09-26T01:11:10Z",
+   "passportProbe": "VERIFIED",
+   "reproduced": "GREEN",
+   "successorPending": false
+  },
+  "id": "admission:HOLLYWOOD_ZERO",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "HOLLYWOOD_ZERO is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:HOLLYWOOD_ZERO",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/HOLLYWOOD_ZERO.json",
+  "statement": "HOLLYWOOD_ZERO answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:HOLLYWOOD_ZERO",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "HOLLYWOOD_ZERO is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": null,
+   "at": null,
+   "passportProbe": null,
+   "reproduced": null,
+   "successorPending": false
+  },
+  "id": "admission:LION_BEAT",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "LION_BEAT is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:LION_BEAT",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/LION_BEAT.json",
+  "statement": "LION_BEAT answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:LION_BEAT",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "LION_BEAT is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": null,
+   "at": null,
+   "passportProbe": null,
+   "reproduced": null,
+   "successorPending": false
+  },
+  "id": "admission:LION_EMPIRE_HQ",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "LION_EMPIRE_HQ is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:LION_EMPIRE_HQ",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/LION_EMPIRE_HQ.json",
+  "statement": "LION_EMPIRE_HQ answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:LION_EMPIRE_HQ",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "LION_EMPIRE_HQ is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": "lionland-superbuild-w7-v11.5.0-learning-provenance",
+   "at": "2026-09-26T01:11:08Z",
+   "passportProbe": "VERIFIED",
+   "reproduced": "GREEN",
+   "successorPending": false
+  },
+  "id": "admission:LION_LAND",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "LION_LAND is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:LION_LAND",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/LION_LAND.json",
+  "statement": "LION_LAND answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:LION_LAND",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "LION_LAND is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": null,
+   "at": null,
+   "passportProbe": null,
+   "reproduced": null,
+   "successorPending": false
+  },
+  "id": "admission:LION_PAWS",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "LION_PAWS is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:LION_PAWS",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/LION_PAWS.json",
+  "statement": "LION_PAWS answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:LION_PAWS",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "LION_PAWS is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": "mind-d54de94-review-candidate",
+   "at": "2026-09-26T01:10:31Z",
+   "passportProbe": "VERIFIED",
+   "reproduced": "GREEN",
+   "successorPending": true
+  },
+  "id": "admission:MIND",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "MIND is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:MIND",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/MIND.json",
+  "statement": "MIND answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "PARTIAL",
+   "reviewStatus": "Review 01 attacked d54de94; V3.1 repairs it. 43, builder-verified 43; Review 02 PENDING for every finding. Independent assurance: NONE (builder self-verification only)"
+  },
+  "id": "review:MIND",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "MIND is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": null,
+   "at": null,
+   "passportProbe": null,
+   "reproduced": null,
+   "successorPending": false
+  },
+  "id": "admission:UMBRELLA_TRACK2",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "UMBRELLA_TRACK2 is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:UMBRELLA_TRACK2",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/UMBRELLA_TRACK2.json",
+  "statement": "UMBRELLA_TRACK2 answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "Builder-tested only; not independently reviewed (RESTORE.txt)"
+  },
+  "id": "review:UMBRELLA_TRACK2",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "UMBRELLA_TRACK2 is independently reviewed"
+ },
+ {
+  "facts": {
+   "admitted": null,
+   "at": null,
+   "passportProbe": null,
+   "reproduced": null,
+   "successorPending": false
+  },
+  "id": "admission:WHITEBOXX",
+  "kind": "admission",
+  "source": "state/registry.json",
+  "statement": "WHITEBOXX is admitted at a verified identity"
+ },
+ {
+  "facts": {
+   "at": null,
+   "connectionState": "NOT_CONFIGURED"
+  },
+  "id": "connection:WHITEBOXX",
+  "kind": "connection",
+  "source": "state/gates.json, data/connections/WHITEBOXX.json",
+  "statement": "WHITEBOXX answers through a verified connection"
+ },
+ {
+  "facts": {
+   "independentAssurance": "NONE",
+   "reviewStatus": "UNKNOWN"
+  },
+  "id": "review:WHITEBOXX",
+  "kind": "review",
+  "source": "state/registry.json readiness.INDEPENDENT_ASSURANCE",
+  "statement": "WHITEBOXX is independently reviewed"
+ },
+ {
+  "facts": {
+   "maturity": "X2_SIMULATED"
+  },
+  "id": "bridge:LION_BEAT->LION_LAND",
+  "kind": "simulation",
+  "source": "empire/universe.py (X1_CONTRACT exercised at X2_SIMULATED)",
+  "statement": "Lion Beat and Lion Land exchange collectibles"
+ }
+]
