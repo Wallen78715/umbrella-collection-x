@@ -1,0 +1,13 @@
+# The builder's own suspected weaknesses (PACKAGE B — open only after your first report)
+
+1. **No system holds a registered signing key yet**: requester authentication exists, but in practice only the builder's local connection check uses the transport.
+2. **The Captain connection used a substitute bundle**: same commit and tree as the admitted candidate, different bytes than the anchored artefact.
+3. **The writer-session binding is an unversioned git hook**: someone with shell access can remove it; collisions are loud, not impossible.
+4. **Built on candidate-19, not the newer Empire line**: later Empire slices (authority protection among them) are absent and may matter.
+5. **Every Foundation/Frontier tier is UNKNOWN**: the definitions live in the missing newer line.
+6. **Data classes are declared by the requester**: leaving CHILD_DATA undeclared is not detectable by the gate.
+7. **The reachability sentinel covers only single-line dictionary entries**: other string-embedded code would stay UNREACHED.
+8. **The planted faults and their owning tests share one author**: a shared blind spot survives both.
+9. **The intake is still not additive**: it now fails closed on a partial upload set, but new artefacts need the complete set.
+10. **Only Linux was executed**: macOS and Windows are unverified.
+11. **CONNECTED is historical**: a recorded connection says when it answered, not that it answers now.

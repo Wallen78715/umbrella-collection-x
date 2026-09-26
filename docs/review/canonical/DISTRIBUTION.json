@@ -1,0 +1,32 @@
+{
+ "record": "CANONICAL REVIEW PACKAGE DISTRIBUTION (\u00a7028, \u00a7029) -- the bytes to send, identified at build time",
+ "candidate": {
+  "tag": "umbrella-canonical-integration-candidate-1",
+  "commit": "a9a7d2e",
+  "tree": "bb323a1",
+  "testedCode": "d4fce40"
+ },
+ "packageA": {
+  "file": "UMBRELLA-CANONICAL-REVIEW-PACKAGE-A.zip",
+  "sha256": "312caf7dbae9072f7aef0aafdde1ae8be50da9aaff61573ce21141fbc0a5a5a1",
+  "role": "the ONLY package to send to an independent reviewer",
+  "proofs": {
+   "splitCheck": "no builder material, no suspected weakness (case-insensitive) and no finding id in A; negative controls fire",
+   "reproducesFromFreshUnzip": "minimal environment: checksum OK; identity a9a7d2e / bb323a1 / tested d4fce40 matches; battery GREEN x3 (182 s)",
+   "tamperRefused": "a one-byte bundle change stops at the checksum; an identity file naming another commit stops with IDENTITY MISMATCH"
+  },
+  "sent": false,
+  "sender": "the Founder"
+ },
+ "packageB": {
+  "file": "UMBRELLA-CANONICAL-REVIEW-PACKAGE-B.zip",
+  "sha256": "4a772835ab1c0f187d1f0c0dc540f2ac14404d88e20c36427c800f0431fd9182",
+  "state": "SEALED until the reviewer's first report",
+  "contents": "11 suspected weaknesses, the reconciliation guide, 7 builder evidence files verbatim from the tag"
+ },
+ "independentReview": "PENDING -- not performed; no persona of the builder may perform it (\u00a7029)",
+ "historicalPackagesPreserved": [
+  "UMBRELLA-REVIEW-PACKAGE-A/B.zip (Candidate 1)",
+  "UMBRELLA-TRACK2-REVIEW-PACKAGE-A/B.zip (Track 2 candidate 1)"
+ ]
+}

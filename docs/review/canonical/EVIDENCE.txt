@@ -1,0 +1,7 @@
+evidence/FINAL-CAMPAIGN-EVIDENCE.json
+evidence/CLEANROOM-EVIDENCE.json
+evidence/ADVERSARIAL-PASS.json
+data/integrity/INTEGRITY_EVENT-5.json
+data/intake/track2-package-2026-09-26.json
+data/intake/track2-reconciliation.json
+data/intake/WHITEBOXX-REPRODUCTION-FINDING.json
