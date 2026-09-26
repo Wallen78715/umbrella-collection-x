@@ -92,6 +92,10 @@ def build_state(root=None):
     out["collectionMap"] = _map(out)
     from .knowledge import catalogue as _claims                           # COLLECTION-X §011: the claims, clock-free
     out["claims"] = _claims(out)
+    from .market import build as _market                                  # COLLECTION-X §005: the ladder, clock-free
+    from .passport import build as _passport                              # COLLECTION-X §006: one standard document each
+    out["market"] = _market(out)
+    out["passports"] = {sid: _passport(out, sid) for sid in sorted(out["systems"])}
     return out
 
 

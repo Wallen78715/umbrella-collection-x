@@ -1,0 +1,1385 @@
+{
+ "capabilities": {
+  "captain_mind.self.audit": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.captain_body_3d": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "BLOCKED_EXTERNAL"
+  },
+  "captain_mind.self.captain_vault": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "BLOCKED_EXTERNAL"
+  },
+  "captain_mind.self.captain_voice": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "BLOCKED_EXTERNAL"
+  },
+  "captain_mind.self.creator_model": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.executive_planning": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.external_network": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "BLOCKED_EXTERNAL"
+  },
+  "captain_mind.self.hollywood_zero.production": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "BLOCKED_EXTERNAL"
+  },
+  "captain_mind.self.identity_persistence": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.memory_core": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.memory_learning": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "NOT_IMPLEMENTED"
+  },
+  "captain_mind.self.model_brain": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.planning": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.self_evaluation": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.self_improvement": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "NOT_IMPLEMENTED"
+  },
+  "captain_mind.self.skill_engine": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "captain_mind.self.video_generation": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "NOT_IMPLEMENTED"
+  },
+  "captain_mind.status": {
+   "kind": "READ",
+   "owner": "CAPTAIN_MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    },
+    {
+     "basis": "exported by the owner's gate, whose connection is recorded (freshness judged at question time)",
+     "rung": "AVAILABLE"
+    }
+   ],
+   "top": "AVAILABLE"
+  },
+  "cyberkidz.stated.01": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "cyberkidz.stated.02": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "cyberkidz.stated.03": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "cyberkidz.stated.04": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "cyberkidz.stated.05": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "cyberkidz.stated.06": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "cyberkidz.stated.07": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "cyberkidz.stated.08": {
+   "kind": "READ",
+   "owner": "CYBERKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "healthkidz.stated.01": {
+   "kind": "READ",
+   "owner": "HEALTHKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "healthkidz.stated.02": {
+   "kind": "READ",
+   "owner": "HEALTHKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "healthkidz.stated.03": {
+   "kind": "READ",
+   "owner": "HEALTHKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "healthkidz.stated.04": {
+   "kind": "READ",
+   "owner": "HEALTHKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "healthkidz.stated.05": {
+   "kind": "READ",
+   "owner": "HEALTHKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "healthkidz.stated.06": {
+   "kind": "READ",
+   "owner": "HEALTHKIDZ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.01": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.02": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.03": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.04": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.05": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.06": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.07": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "hollywood_zero.stated.08": {
+   "kind": "READ",
+   "owner": "HOLLYWOOD_ZERO",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.01": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.02": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.03": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.04": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.05": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.06": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.07": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.08": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.09": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_beat.stated.10": {
+   "kind": "READ",
+   "owner": "LION_BEAT",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.01": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.02": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.03": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.04": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.05": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.06": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.07": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_empire_hq.stated.08": {
+   "kind": "READ",
+   "owner": "LION_EMPIRE_HQ",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_land.stated.01": {
+   "kind": "READ",
+   "owner": "LION_LAND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_land.stated.02": {
+   "kind": "READ",
+   "owner": "LION_LAND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_land.stated.03": {
+   "kind": "READ",
+   "owner": "LION_LAND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_land.stated.04": {
+   "kind": "READ",
+   "owner": "LION_LAND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_land.stated.05": {
+   "kind": "READ",
+   "owner": "LION_LAND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_land.stated.06": {
+   "kind": "READ",
+   "owner": "LION_LAND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.01": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.02": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.03": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.04": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.05": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.06": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.07": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.08": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "lion_paws.stated.09": {
+   "kind": "READ",
+   "owner": "LION_PAWS",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "mind.anchor": {
+   "kind": "WRITE",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.doctor": {
+   "kind": "READ",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.general_reasoning": {
+   "kind": "READ",
+   "owner": "MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "NOT_IMPLEMENTED"
+  },
+  "mind.hz_exchange": {
+   "kind": "READ",
+   "owner": "MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "BLOCKED_EXTERNAL"
+  },
+  "mind.ingest": {
+   "kind": "WRITE",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.portfolio_synthesis": {
+   "kind": "READ",
+   "owner": "MIND",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "NOT_IMPLEMENTED"
+  },
+  "mind.register_ingestor": {
+   "kind": "WRITE",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.register_source": {
+   "kind": "WRITE",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.report": {
+   "kind": "READ",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.resolve_evidence": {
+   "kind": "READ",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.reveal_secret": {
+   "kind": "WRITE",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.to_json": {
+   "kind": "READ",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.validate_bridge_request": {
+   "kind": "READ",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.validate_bridge_response": {
+   "kind": "READ",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "mind.validate_hz_output": {
+   "kind": "READ",
+   "owner": "MIND",
+   "provenBy": "NOBODY -- independent verification is pending",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    },
+    {
+     "basis": "census state IMPLEMENTED",
+     "rung": "IMPLEMENTED"
+    },
+    {
+     "basis": "maturity BUILDER_TESTED (builder, not independent)",
+     "rung": "TESTED"
+    },
+    {
+     "basis": "owner admitted at a verified identity",
+     "rung": "ADMITTED"
+    }
+   ],
+   "top": "ADMITTED"
+  },
+  "whiteboxx.claim_verdict": {
+   "kind": "READ",
+   "owner": "WHITEBOXX",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "whiteboxx.protected_gate": {
+   "kind": "READ",
+   "owner": "WHITEBOXX",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "whiteboxx.read_gate": {
+   "kind": "READ",
+   "owner": "WHITEBOXX",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  },
+  "whiteboxx.session": {
+   "kind": "READ",
+   "owner": "WHITEBOXX",
+   "rungs": [
+    {
+     "basis": "state/capabilities.json row",
+     "rung": "DECLARED"
+    }
+   ],
+   "top": "BLOCKED",
+   "why": "ARTIFACT_MISSING"
+  }
+ },
+ "ladder": [
+  "DECLARED",
+  "IMPLEMENTED",
+  "TESTED",
+  "PROVEN",
+  "ADMITTED",
+  "AVAILABLE"
+ ],
+ "note": "advertising is not proof; discovery is not permission"
+}

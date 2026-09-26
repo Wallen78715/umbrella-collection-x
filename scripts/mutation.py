@@ -418,6 +418,13 @@ MUTANTS = [
      "tests.test_command_center", "a what-if reports refused writes as accepted"),
     ("CC4", "empire/command_center.py", '    return {"state": "UNKNOWN", "why": "no evidence-derived answer exists for this question; the standing questions are in state/status-model.json"}',
      "    return biggest_risk(state, now)", "tests.test_command_center", "an unknown question answered with a guess"),
+    ("MK1", "empire/market.py", "    if admitted:\n        rungs.append", "    if True:\n        rungs.append", "tests.test_market_passport", "AVAILABLE reached without the owner being admitted"),
+    ("MK2", "empire/market.py", '        rungs.append({"rung": "TESTED", "basis": "maturity BUILDER_TESTED (builder, not independent)"})', '        rungs.append({"rung": "PROVEN", "basis": "tested"})',
+     "tests.test_market_passport", "builder testing promoted to PROVEN"),
+    ("PP1", "empire/passport.py", '        elif top == "PROVEN" or (top == "AVAILABLE" and mk[cap]["top"] != "AVAILABLE"):', "        elif False:",
+     "tests.test_market_passport", "a passport claiming beyond the market is accepted"),
+    ("PP2", "empire/passport.py", "        if a not in allowed:\n            v.append(\"CLAIMS_UNALLOWED_AUDIENCE", "        if False:\n            v.append(\"CLAIMS_UNALLOWED_AUDIENCE",
+     "tests.test_market_passport", "a passport claiming an unallowed audience is accepted"),
 ]
 
 
