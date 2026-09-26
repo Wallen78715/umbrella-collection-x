@@ -1,0 +1,30 @@
+{
+ "record": "CANDIDATE 3 REVIEW PACKAGE DISTRIBUTION -- the bytes to send, identified at build time",
+ "candidate": {
+  "tag": "umbrella-canonical-integration-candidate-3",
+  "tagObject": "c6885a3",
+  "commit": "e813fa7",
+  "tree": "8681efd",
+  "testedCode": "87b7761"
+ },
+ "packageA": {
+  "file": "UMBRELLA-CANONICAL-3-REVIEW-PACKAGE-A.zip",
+  "sha256": "25e310298172306b3da70539ce9c4609a174da67c4faf65a9a903e35a4227398",
+  "role": "the ONLY package to send to an independent reviewer",
+  "proofs": {
+   "splitCheck": "no builder material, no suspected weakness (case-insensitive), no finding id; negative controls fire",
+   "freshUnzip": "minimal environment: checksum OK; identity e813fa7 / 8681efd / tested 87b7761; battery GREEN x3 (207 s)",
+   "tamper": "a one-byte bundle change stops at the checksum; an identity file naming candidate 2's commit stops with IDENTITY MISMATCH"
+  },
+  "sent": false,
+  "sender": "the Founder"
+ },
+ "packageB": {
+  "file": "UMBRELLA-CANONICAL-3-REVIEW-PACKAGE-B.zip",
+  "sha256": "8851f630e3e7aea757550b33d8aa4be4843963a168be6dc73c562e647601cbcf",
+  "state": "SEALED until the reviewer's first report",
+  "contents": "15 suspected weaknesses, the reconciliation guide, 12 evidence files verbatim from the candidate-3 tag and 1 post-candidate file verbatim from HEAD"
+ },
+ "independentReview": "PENDING",
+ "earlierCandidates": "candidates 1 and 2 and their packages unchanged"
+}

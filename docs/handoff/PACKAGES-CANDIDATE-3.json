@@ -1,0 +1,23 @@
+{
+ "record": "CANDIDATE 3 FINAL PACKAGES -- identities recorded after building",
+ "candidate": {
+  "tag": "umbrella-canonical-integration-candidate-3",
+  "commit": "e813fa7",
+  "tree": "8681efd"
+ },
+ "handoff": {
+  "file": "UMBRELLA-CANONICAL-3-HANDOFF.zip",
+  "sha256": "ce9007e795e7df5c3fd8b5dcb172133abe61d907ff13a0e1586c7b4343ab0357",
+  "bytes": 27053208,
+  "files": 394,
+  "verified": "fresh unzip: every checksum; the bundle rebuilds the identity; battery GREEN"
+ },
+ "complete": {
+  "file": "UMBRELLA-CANONICAL-3-COMPLETE.zip",
+  "sha256": "609d78d71153f321ed6971aa6969ec95bcdc48591bcdd264a5d6a7594c381a87",
+  "bytes": 43503850,
+  "entries": 28,
+  "files": 21,
+  "verified": "fresh unzip: every checksum, and the handoff inside it (394 files)"
+ }
+}
