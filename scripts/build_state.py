@@ -72,7 +72,7 @@ def outputs():
         "state/registry.json": j(s["systems"]), "state/capabilities.json": j(s["capabilities"]),
         "state/gates.json": j(s["gates"]), "state/graph.json": j(s["graph"]), "state/incidents.json": j(s["incidents"]),
         "state/timeline.json": j(s["timeline"]), "state/truth-table.json": j(s["truthTable"]),
-        "state/missing-queue.json": j(s["missingQueue"]), "state/slots.json": j(s["slots"]), "state/feed-queue.json": j(s["feedQueue"]), "state/track2-intake.json": j(s["track2Intake"]),
+        "state/missing-queue.json": j(s["missingQueue"]), "state/slots.json": j(s["slots"]), "state/status-model.json": j(s["statusModel"]), "state/feed-queue.json": j(s["feedQueue"]), "state/track2-intake.json": j(s["track2Intake"]),
         "state/founder-brief.json": j(brief), "state/founder-decisions.json": j(founder_decisions(s)),
         "state/snapshot.json": j(s["snapshot"]), "docs/PORTFOLIO-TRUTH-TABLE.md": truth_table_md(s),
         "docs/EMPIRE-GRAPH.mermaid": s["mermaid"], "docs/TRACK2-HANDBACK.md": handback_md(s),

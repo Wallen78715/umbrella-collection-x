@@ -46,7 +46,8 @@ def load_inputs(root=None):
             artifacts[record_key(r, n)] = r
     cdir = os.path.join(base, "data", "connections")
     connections = [rd("data", "connections", n) for n in sorted(os.listdir(cdir)) if n.endswith(".json")] if os.path.isdir(cdir) else []
-    return {"connections": connections, "seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
+    oq = rd("data", "founder", "open-questions.json")["questions"] if os.path.exists(os.path.join(base, "data", "founder", "open-questions.json")) else []
+    return {"openQuestions": oq, "connections": connections, "seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
             "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),

@@ -68,9 +68,12 @@ def founder_brief(state, available=None):
             answers["WHAT WORKS?"].append(_line(cp.get("summary") or "%s exercised %s." % (sid, cp.get("exercised")),
                                                 "OBSERVED", "data/capabilities"))
     sim = [c for c in caps if c["state"] == "SIMULATED"]
+    conn = sorted(sid for sid, g in state["gates"].items() if g["connectionState"] == "CONNECTED")
     answers["WHAT IS STILL FAKE / SIMULATED?"] = [
         _line("No live connection exists between any two systems. Every Edge Gate is a contract only; requests it would "
-              "accept are still not delivered.", "OBSERVED", "gates")] + [
+              "accept are still not delivered.", "OBSERVED", "gates") if not conn else
+        _line("The only standing connections are the Empire transport's local, read-only connections to %s. Every other Edge "
+              "Gate is a contract only; requests it would accept are still not delivered." % ", ".join(conn), "OBSERVED", "gates")] + [
         _line("%s is simulated." % c["capabilityId"], "OBSERVED") for c in sim] + [
         _line("%d capabilities are stated by the directive but have no artifact behind them."
               % sum(1 for c in caps if c["state"] == "ARTIFACT_MISSING"), "OBSERVED", "census")]
@@ -103,7 +106,8 @@ def founder_brief(state, available=None):
                                          [_line("%s is READY on %s" % r, "OBSERVED") for r in ready])
     answers["WHAT CAN'T WE CLAIM YET?"] = [_line(c, "OBSERVED", "MIND claim ceiling")
                                            for c in state["systems"]["MIND"].get("claimCeiling") or []] + [
-        _line("That any Lion Brand Studios systems are connected to each other.", "OBSERVED", "gates"),
+        _line("That any two Lion Brand Studios systems talk to each other: the only connections run from the Empire transport, "
+              "locally and read-only, to %s." % (", ".join(conn) or "no system"), "OBSERVED", "gates"),
         _line("That MIND synthesises the portfolio: the advisory contract (FR-T1-011) is built and enforced, but MIND "
               "ships no synthesis surface yet.", "OBSERVED", "capability mind.portfolio_synthesis")]
     return {"journey": "J-001", "question": "What changed across Lion Brand Studios?", "answers": answers,
@@ -156,6 +160,11 @@ def founder_decisions(state):
         if not i["needsFounder"]:
             continue
         out.append(dict(_decision_for(i), id="D-" + i["id"]))
+    resolved = {r.get("resolves") for r in state["rulings"] if r.get("status") == "CURRENT" and r.get("resolves")}
+    for q in state.get("openQuestions") or []:                   # §011: a question stays open until a ruling resolves it
+        if q["id"] not in resolved:
+            out.append({"id": "D-" + q["id"], "category": q["category"], "question": q["question"], "meanwhile": q["meanwhile"],
+                        "blocking": q.get("blocking", False)})
     for r in state["rulings"]:
         # only an interpretation that explicitly asks for confirmation becomes a decision, with ITS OWN question
         if r.get("confirmationQuestion") and not r.get("resolvedBy"):

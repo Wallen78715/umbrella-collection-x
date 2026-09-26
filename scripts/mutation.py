@@ -308,6 +308,15 @@ MUTANTS = [
      "tests.test_slots", "a red product gate reported as a filled slot"),
     ("I01", "scripts/intake_uploads.py", "            if absent:\n                raise PartialUploadSet(", "            if False:\n                raise PartialUploadSet(",
      "tests.test_intake_script", "an intake over a partial upload set silently drops indexed evidence"),
+    ("W01", "empire/journeys.py", '    resolved = {r.get("resolves") for r in state["rulings"] if r.get("status") == "CURRENT" and r.get("resolves")}',
+     "    resolved = set()", "tests.test_twins", "a question a CURRENT ruling resolved keeps asking the Founder"),
+    ("W02", "empire/status_model.py", '        connected = g.get("connectionState") == "CONNECTED"',
+     '        connected = g.get("connectionState") == "CONNECTED" or _adapter_present(sid)', "tests.test_twins", "an adapter's existence reported as a connection"),
+    ("W03", "empire/journeys.py", '              "accept are still not delivered.", "OBSERVED", "gates") if not conn else',
+     '              "accept are still not delivered.", "OBSERVED", "gates") if True else', "tests.test_twins",
+     "the brief says every gate is contract-only while a gate is connected"),
+    ("W04", "empire/status_model.py", '"No. Independent review is %s; only builder verification exists."', '"Yes. Independent review is %s."',
+     "tests.test_twins", "independent review claimed while it is pending"),
 ]
 
 

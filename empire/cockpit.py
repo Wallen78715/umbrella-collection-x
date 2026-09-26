@@ -166,6 +166,15 @@ def render(state):
         out.append('<article class="decision"><div class="cat">%s</div><h3>%s</h3><p class="meanwhile">Until then: %s</p></article>'
                    % (e(d["category"].capitalize()), e(d["question"]), e(d["meanwhile"])))
     out.append('</div></section>')
+    acts = ((state.get("statusModel") or {}).get("questions") or {}).get("WHAT NEEDS MY ACTION?", [])
+    out.append('<section class="needs" aria-labelledby="acts"><h2 id="acts">Needs your action</h2><p>Things only you can supply '
+               'or do. They are not decisions: nothing here waits for an answer, only for the thing itself.</p><div class="decisions">')
+    for a in acts:
+        out.append('<article class="decision"><div class="cat">Your action</div><h3>%s</h3><p class="meanwhile">Unblocks: %s</p></article>'
+                   % (e(a["item"]), e("; ".join(a["unblocks"]))))
+    if not acts:
+        out.append('<article class="decision"><div class="cat">Nothing waiting</div><h3>Nothing needs your action.</h3></article>')
+    out.append('</div></section>')
     for q, lines in brief["answers"].items():
         if q == "WHAT NEEDS MY DECISION?":
             continue

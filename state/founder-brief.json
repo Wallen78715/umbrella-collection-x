@@ -51,7 +51,7 @@
    {
     "source": "gates",
     "state": "OBSERVED",
-    "text": "That any Lion Brand Studios systems are connected to each other."
+    "text": "That any two Lion Brand Studios systems talk to each other: the only connections run from the Empire transport, locally and read-only, to CAPTAIN_MIND."
    },
    {
     "source": "capability mind.portfolio_synthesis",
@@ -182,7 +182,7 @@
    {
     "source": "gates",
     "state": "OBSERVED",
-    "text": "No live connection exists between any two systems. Every Edge Gate is a contract only; requests it would accept are still not delivered."
+    "text": "The only standing connections are the Empire transport's local, read-only connections to CAPTAIN_MIND. Every other Edge Gate is a contract only; requests it would accept are still not delivered."
    },
    {
     "source": "census",
@@ -283,9 +283,9 @@
   ],
   "WHAT NEEDS MY DECISION?": [
    {
-    "source": "ruling register",
+    "source": "D-Q-CV-ROLE",
     "state": "OBSERVED",
-    "text": "Nothing right now: every open question has a current Founder ruling."
+    "text": "What role should Commander Vault have in the Empire? (Roles in the registry are Founder-stated; Commander Vault is not a declared system.)"
    }
   ],
   "WHAT WORKS?": [

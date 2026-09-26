@@ -1,0 +1,12 @@
+{
+ "record": "OPEN QUESTIONS ONLY THE FOUNDER CAN ANSWER (\u00a7011, \u00a7027). A question leaves 'What needs my decision?' only when a CURRENT ruling says it `resolves` it; technical incompleteness never puts a decided item back.",
+ "questions": [
+  {
+   "id": "Q-CV-ROLE",
+   "question": "What role should Commander Vault have in the Empire? (Roles in the registry are Founder-stated; Commander Vault is not a declared system.)",
+   "category": "product meaning",
+   "blocking": false,
+   "meanwhile": "Commander Vault stays outside the registry; the copies that arrived on 2026-09-26 stay preserved, not taken in; nothing else waits on this"
+  }
+ ]
+}

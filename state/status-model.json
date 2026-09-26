@@ -1,0 +1,502 @@
+{
+ "decisions": {
+  "decided": [
+   "FR-T1-001",
+   "FR-T1-002",
+   "FR-T1-003",
+   "FR-T1-004",
+   "FR-T1-005",
+   "FR-T1-006",
+   "FR-T1-007",
+   "FR-T1-008",
+   "FR-T1-009",
+   "FR-T1-010",
+   "FR-T1-011",
+   "FR-T1-012",
+   "FR-T1-013",
+   "FR-T1-014",
+   "FR-T1-015",
+   "FR-T1-016",
+   "FR-T1-017",
+   "FR-T1-018",
+   "FR-T1-019",
+   "FR-T1-020",
+   "FR-T1-021",
+   "FR-T1-022",
+   "FR-T1-023",
+   "FR-T1-024",
+   "FR-T1-025",
+   "FR-T1-026",
+   "FR-T1-027",
+   "FR-T1-028",
+   "FR-T1-029",
+   "FR-T1-030",
+   "FR-T1-031",
+   "FR-T1-032",
+   "FR-T1-033",
+   "FR-T1-034",
+   "FR-T1-035",
+   "FR-T1-036",
+   "FR-T1-037",
+   "FR-T1-038",
+   "FR-T1-039",
+   "FR-T1-040",
+   "FR-T1-041"
+  ],
+  "undecided": [
+   "D-Q-CV-ROLE"
+  ]
+ },
+ "note": "derived from the state; an offline snapshot -- nothing here is live",
+ "questions": {
+  "IS IT INDEPENDENTLY REVIEWED?": [
+   {
+    "item": "No. Independent review is WAITING ON EXTERNAL PARTY; only builder verification exists."
+   }
+  ],
+  "WHAT CHANGED?": [
+   {
+    "at": "2026-09-26T01:10:31Z",
+    "item": "CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
+   },
+   {
+    "at": "2026-09-26T01:10:31Z",
+    "item": "MIND at mind-d54de94-review-candidate: VERIFIED"
+   },
+   {
+    "at": "2026-09-26T01:11:07Z",
+    "item": "LION_BEAT at lion-beat-candidate-18: CONTRACT_VIOLATION"
+   },
+   {
+    "at": "2026-09-26T01:11:08Z",
+    "item": "LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED"
+   },
+   {
+    "at": "2026-09-26T01:11:09Z",
+    "item": "HEALTHKIDZ at healthkidz-master-beauty-final-can: VERIFIED"
+   },
+   {
+    "at": "2026-09-26T01:11:10Z",
+    "item": "HOLLYWOOD_ZERO at build/hz-frontier-001-s2: VERIFIED"
+   },
+   {
+    "at": "2026-09-26T01:53:04Z",
+    "item": "52 uploads, 5 checksum files, 11 duplicates collapsed by content"
+   },
+   {
+    "at": "2026-09-26T02:00:38Z",
+    "item": "cyberkidz-e0803da: NOT_GREEN (0 tests)"
+   }
+  ],
+  "WHAT HAS ACTUALLY BEEN PROVEN?": [
+   {
+    "how": "PROVEN BY THE BUILDER (not independently reviewed)",
+    "item": "CAPTAIN_MIND"
+   },
+   {
+    "how": "PROVEN BY THE BUILDER (not independently reviewed)",
+    "item": "HOLLYWOOD_ZERO"
+   },
+   {
+    "how": "PROVEN BY THE BUILDER (not independently reviewed)",
+    "item": "LION_LAND"
+   },
+   {
+    "how": "PROVEN BY THE BUILDER (not independently reviewed)",
+    "item": "MIND"
+   },
+   {
+    "how": "an answered request at the admitted identity, verified 2026-09-26T12:39:34Z by the builder",
+    "item": "CAPTAIN_MIND connection"
+   }
+  ],
+  "WHAT IS CONNECTED?": [
+   {
+    "artifact": "SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present)",
+    "item": "CAPTAIN_MIND",
+    "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network",
+    "verifiedAt": "2026-09-26T12:39:34Z"
+   }
+  ],
+  "WHAT IS MISSING?": [
+   {
+    "id": "SLOT-PRODUCTION-FOUNDER-KEY",
+    "item": "the Founder's PRODUCTION signing key (public half only)",
+    "who": "FOUNDER"
+   },
+   {
+    "id": "SLOT-INDEPENDENT-REVIEW",
+    "item": "an independent review result for the candidate",
+    "who": "FOUNDER"
+   },
+   {
+    "id": "SLOT-MIND-ADMITTED-ARTIFACT",
+    "item": "the bundle of the admitted MIND candidate (mind-d54de94-review-candidate, anchored 94c8ab6f...)",
+    "who": "FOUNDER"
+   },
+   {
+    "id": "SLOT-WHITEBOXX-REPRODUCIBLE-GATE",
+    "item": "a WHITEBOXX build whose own gate reproduces from its bundle alone",
+    "who": "PRODUCT_WRITER"
+   },
+   {
+    "id": "SLOT-COMMANDER-VAULT",
+    "item": "a Commander Vault bundle",
+    "who": "FOUNDER"
+   },
+   {
+    "id": "SLOT-CAPTAIN-MIND-OWN-BUNDLE",
+    "item": "Captain Mind as its own bundle (CM-05x)",
+    "who": "FOUNDER"
+   },
+   {
+    "id": "SLOT-LION-BEAT-PLAYER-PORT",
+    "item": "Lion Beat's product-side player reference / port for the collectible bridge",
+    "who": "PRODUCT_WRITER"
+   },
+   {
+    "id": "SLOT-LION-LAND-RECEIVING-PORT",
+    "item": "Lion Land's product-side receiving port for the collectible bridge",
+    "who": "PRODUCT_WRITER"
+   },
+   {
+    "id": "SLOT-EXTERNAL-CREDENTIALS",
+    "item": "credentials for external services and their adapters",
+    "who": "FOUNDER"
+   },
+   {
+    "id": "SLOT-NEWER-EMPIRE-LINE",
+    "item": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns)",
+    "who": "FOUNDER"
+   }
+  ],
+  "WHAT ISN'T READY?": [
+   {
+    "id": "SLOT-PRODUCTION-FOUNDER-KEY",
+    "item": "the Founder's PRODUCTION signing key (public half only)",
+    "state": "WAITING ON FOUNDER ACTION"
+   },
+   {
+    "id": "SLOT-INDEPENDENT-REVIEW",
+    "item": "an independent review result for the candidate",
+    "state": "WAITING ON EXTERNAL PARTY"
+   },
+   {
+    "id": "SLOT-MIND-ADMITTED-ARTIFACT",
+    "item": "the bundle of the admitted MIND candidate (mind-d54de94-review-candidate, anchored 94c8ab6f...)",
+    "state": "WAITING ON EXTERNAL ARTIFACT"
+   },
+   {
+    "id": "SLOT-WHITEBOXX-REPRODUCIBLE-GATE",
+    "item": "a WHITEBOXX build whose own gate reproduces from its bundle alone",
+    "state": "WAITING ON PRODUCT WRITER"
+   },
+   {
+    "id": "SLOT-COMMANDER-VAULT",
+    "item": "a Commander Vault bundle",
+    "state": "WAITING ON EXTERNAL ARTIFACT"
+   },
+   {
+    "id": "SLOT-CAPTAIN-MIND-OWN-BUNDLE",
+    "item": "Captain Mind as its own bundle (CM-05x)",
+    "state": "WAITING ON EXTERNAL ARTIFACT"
+   },
+   {
+    "id": "SLOT-LION-BEAT-PLAYER-PORT",
+    "item": "Lion Beat's product-side player reference / port for the collectible bridge",
+    "state": "WAITING ON PRODUCT WRITER"
+   },
+   {
+    "id": "SLOT-LION-LAND-RECEIVING-PORT",
+    "item": "Lion Land's product-side receiving port for the collectible bridge",
+    "state": "WAITING ON PRODUCT WRITER"
+   },
+   {
+    "id": "SLOT-NON-LINUX-PROOF",
+    "item": "execution evidence on macOS and Windows",
+    "state": "UNPROVEN"
+   },
+   {
+    "id": "SLOT-EXTERNAL-CREDENTIALS",
+    "item": "credentials for external services and their adapters",
+    "state": "WAITING ON EXTERNAL PARTY"
+   },
+   {
+    "id": "SLOT-NEWER-EMPIRE-LINE",
+    "item": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns)",
+    "state": "WAITING ON EXTERNAL ARTIFACT"
+   },
+   {
+    "id": "CYBERKIDZ",
+    "item": "CYBERKIDZ",
+    "state": "NOT CONNECTED (NOT ADMITTED)"
+   },
+   {
+    "id": "HEALTHKIDZ",
+    "item": "HEALTHKIDZ",
+    "state": "NOT CONNECTED (ADMITTED)"
+   },
+   {
+    "id": "HOLLYWOOD_ZERO",
+    "item": "HOLLYWOOD_ZERO",
+    "state": "NOT CONNECTED (ADMITTED)"
+   },
+   {
+    "id": "LION_BEAT",
+    "item": "LION_BEAT",
+    "state": "NOT CONNECTED (NOT ADMITTED)"
+   },
+   {
+    "id": "LION_EMPIRE_HQ",
+    "item": "LION_EMPIRE_HQ",
+    "state": "NOT CONNECTED (ARTIFACT MISSING)"
+   },
+   {
+    "id": "LION_LAND",
+    "item": "LION_LAND",
+    "state": "NOT CONNECTED (ADMITTED)"
+   },
+   {
+    "id": "LION_PAWS",
+    "item": "LION_PAWS",
+    "state": "NOT CONNECTED (ARTIFACT MISSING)"
+   },
+   {
+    "id": "MIND",
+    "item": "MIND",
+    "state": "NOT CONNECTED (ADMITTED)"
+   },
+   {
+    "id": "UMBRELLA_TRACK2",
+    "item": "UMBRELLA_TRACK2",
+    "state": "NOT CONNECTED (NOT ADMITTED)"
+   },
+   {
+    "id": "WHITEBOXX",
+    "item": "WHITEBOXX",
+    "state": "NOT CONNECTED (NOT ADMITTED)"
+   }
+  ],
+  "WHAT NEEDS MY ACTION?": [
+   {
+    "how": "the Founder runs the key ceremony and supplies data/founder/production-key.json (public key only)",
+    "id": "SLOT-PRODUCTION-FOUNDER-KEY",
+    "item": "the Founder's PRODUCTION signing key (public half only)",
+    "unblocks": [
+     "every act that needs the Founder's signature (cross-system writes, irreversible commands)"
+    ]
+   },
+   {
+    "how": "the Founder sends Package A and records the returned report in data/review/independent-review.json",
+    "id": "SLOT-INDEPENDENT-REVIEW",
+    "item": "an independent review result for the candidate",
+    "unblocks": [
+     "any claim of INDEPENDENTLY_REVIEWED"
+    ]
+   },
+   {
+    "how": "upload the bundle; run the Empire intake, then scripts/connect_live.py",
+    "id": "SLOT-MIND-ADMITTED-ARTIFACT",
+    "item": "the bundle of the admitted MIND candidate (mind-d54de94-review-candidate, anchored 94c8ab6f...)",
+    "unblocks": [
+     "a live MIND connection",
+     "Captain's ANCHORED artifact"
+    ]
+   },
+   {
+    "how": "a Founder-stated role for Commander Vault (it is not a declared system), a seed entry saying whose evidence the bytes are, then the Empire intake over the COMPLETE upload set (a partial set is refused). Rehearsal 2026-09-26 on the copies that arrived in the Captain Mind V1 package: git reconstructed from both archives, HELD at CLASSIFIED (no classification supplied)",
+    "id": "SLOT-COMMANDER-VAULT",
+    "item": "a Commander Vault bundle",
+    "unblocks": [
+     "Commander Vault in the registry and the portfolio"
+    ]
+   },
+   {
+    "how": "a seed entry assigning the CM-05C/CM-05D bytes to CAPTAIN_MIND, then the Empire intake over the COMPLETE upload set (a partial set is refused). Rehearsal 2026-09-26: git reconstructed from both archives, HELD at CLASSIFIED (no classification supplied)",
+    "id": "SLOT-CAPTAIN-MIND-OWN-BUNDLE",
+    "item": "Captain Mind as its own bundle (CM-05x)",
+    "unblocks": [
+     "Captain Mind's newer lineage in the registry"
+    ]
+   },
+   {
+    "how": "configure outside the repository; record only the adapter's existence and scope",
+    "id": "SLOT-EXTERNAL-CREDENTIALS",
+    "item": "credentials for external services and their adapters",
+    "unblocks": [
+     "any live external service"
+    ]
+   },
+   {
+    "how": "upload the newer Empire bundle; reconcile it into this line",
+    "id": "SLOT-NEWER-EMPIRE-LINE",
+    "item": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns)",
+    "unblocks": [
+     "preservation of that later Empire work"
+    ]
+   }
+  ],
+  "WHAT NEEDS MY DECISION?": [
+   {
+    "blocking": false,
+    "id": "D-Q-CV-ROLE",
+    "item": "What role should Commander Vault have in the Empire? (Roles in the registry are Founder-stated; Commander Vault is not a declared system.)",
+    "meanwhile": "Commander Vault stays outside the registry; the copies that arrived on 2026-09-26 stay preserved, not taken in; nothing else waits on this"
+   }
+  ],
+  "WHICH ADAPTERS EXIST BUT ARE NOT CONNECTED?": [
+   {
+    "item": "HEALTHKIDZ",
+    "why": "ADMITTED"
+   },
+   {
+    "item": "HOLLYWOOD_ZERO",
+    "why": "ADMITTED"
+   },
+   {
+    "item": "LION_BEAT",
+    "why": "NOT ADMITTED"
+   },
+   {
+    "item": "LION_LAND",
+    "why": "ADMITTED"
+   },
+   {
+    "item": "MIND",
+    "why": "ADMITTED"
+   }
+  ]
+ },
+ "slots": {
+  "SLOT-CAPTAIN-MIND-OWN-BUNDLE": "WAITING ON EXTERNAL ARTIFACT",
+  "SLOT-COMMANDER-VAULT": "WAITING ON EXTERNAL ARTIFACT",
+  "SLOT-EXTERNAL-CREDENTIALS": "WAITING ON EXTERNAL PARTY",
+  "SLOT-INDEPENDENT-REVIEW": "WAITING ON EXTERNAL PARTY",
+  "SLOT-LION-BEAT-PLAYER-PORT": "WAITING ON PRODUCT WRITER",
+  "SLOT-LION-LAND-RECEIVING-PORT": "WAITING ON PRODUCT WRITER",
+  "SLOT-MIND-ADMITTED-ARTIFACT": "WAITING ON EXTERNAL ARTIFACT",
+  "SLOT-NEWER-EMPIRE-LINE": "WAITING ON EXTERNAL ARTIFACT",
+  "SLOT-NON-LINUX-PROOF": "UNPROVEN",
+  "SLOT-PRODUCTION-FOUNDER-KEY": "WAITING ON FOUNDER ACTION",
+  "SLOT-WHITEBOXX-REPRODUCIBLE-GATE": "WAITING ON PRODUCT WRITER"
+ },
+ "systems": {
+  "CAPTAIN_MIND": {
+   "adapter": "PRESENT",
+   "admission": "ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "CONFIGURED",
+   "connection": "CONNECTED",
+   "connectionDetail": {
+    "artifact": "SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present)",
+    "at": "2026-09-26T12:39:34Z",
+    "capability": "captain_mind.status",
+    "evidence": "data/connections/CAPTAIN_MIND.json",
+    "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network"
+   },
+   "proof": "PROVEN BY THE BUILDER (not independently reviewed)",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "CYBERKIDZ": {
+   "adapter": "ABSENT",
+   "admission": "NOT ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "UNPROVEN",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "HEALTHKIDZ": {
+   "adapter": "PRESENT",
+   "admission": "ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "UNPROVEN",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "HOLLYWOOD_ZERO": {
+   "adapter": "PRESENT",
+   "admission": "ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "PROVEN BY THE BUILDER (not independently reviewed)",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "LION_BEAT": {
+   "adapter": "PRESENT",
+   "admission": "NOT ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "UNPROVEN",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "LION_EMPIRE_HQ": {
+   "adapter": "ABSENT",
+   "admission": "ARTIFACT MISSING",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "UNPROVEN",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "LION_LAND": {
+   "adapter": "PRESENT",
+   "admission": "ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "PROVEN BY THE BUILDER (not independently reviewed)",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "LION_PAWS": {
+   "adapter": "ABSENT",
+   "admission": "ARTIFACT MISSING",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "UNPROVEN",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "MIND": {
+   "adapter": "PRESENT",
+   "admission": "ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "PROVEN BY THE BUILDER (not independently reviewed)",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "UMBRELLA_TRACK2": {
+   "adapter": "ABSENT",
+   "admission": "NOT ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "UNPROVEN",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  },
+  "WHITEBOXX": {
+   "adapter": "ABSENT",
+   "admission": "NOT ADMITTED",
+   "availability": "UNKNOWN (an offline snapshot cannot know what is live now)",
+   "configuration": "NOT CONFIGURED",
+   "connection": "NOT CONNECTED",
+   "connectionDetail": null,
+   "proof": "UNPROVEN",
+   "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+  }
+ },
+ "tier": "UNKNOWN (Foundation/Frontier is defined by the newer Empire line, which this line does not have)"
+}

@@ -17,7 +17,8 @@
    "evidence": {
     "kind": "production-key",
     "path": "data/founder/production-key.json"
-   }
+   },
+   "whoActs": "FOUNDER"
   },
   {
    "id": "SLOT-INDEPENDENT-REVIEW",
@@ -35,7 +36,8 @@
    "evidence": {
     "kind": "independent-review",
     "path": "data/review/independent-review.json"
-   }
+   },
+   "whoActs": "FOUNDER"
   },
   {
    "id": "SLOT-MIND-ADMITTED-ARTIFACT",
@@ -54,7 +56,8 @@
    "evidence": {
     "kind": "connection",
     "system": "MIND"
-   }
+   },
+   "whoActs": "FOUNDER"
   },
   {
    "id": "SLOT-WHITEBOXX-REPRODUCIBLE-GATE",
@@ -72,7 +75,8 @@
    "evidence": {
     "kind": "reproduction",
     "key": "whiteboxx-pre-external-01"
-   }
+   },
+   "whoActs": "PRODUCT_WRITER"
   },
   {
    "id": "SLOT-COMMANDER-VAULT",
@@ -90,7 +94,8 @@
    "evidence": {
     "kind": "missing-queue",
     "item": "2.8"
-   }
+   },
+   "whoActs": "FOUNDER"
   },
   {
    "id": "SLOT-CAPTAIN-MIND-OWN-BUNDLE",
@@ -108,7 +113,8 @@
    "evidence": {
     "kind": "missing-queue",
     "item": "2.7"
-   }
+   },
+   "whoActs": "FOUNDER"
   },
   {
    "id": "SLOT-LION-BEAT-PLAYER-PORT",
@@ -126,7 +132,8 @@
    "evidence": {
     "kind": "port",
     "path": "data/ports/LION_BEAT.json"
-   }
+   },
+   "whoActs": "PRODUCT_WRITER"
   },
   {
    "id": "SLOT-LION-LAND-RECEIVING-PORT",
@@ -144,7 +151,8 @@
    "evidence": {
     "kind": "port",
     "path": "data/ports/LION_LAND.json"
-   }
+   },
+   "whoActs": "PRODUCT_WRITER"
   },
   {
    "id": "SLOT-NON-LINUX-PROOF",
@@ -165,7 +173,8 @@
      "macos",
      "windows"
     ]
-   }
+   },
+   "whoActs": "EXTERNAL"
   },
   {
    "id": "SLOT-EXTERNAL-CREDENTIALS",
@@ -183,7 +192,8 @@
    "evidence": {
     "kind": "external",
     "path": "data/external"
-   }
+   },
+   "whoActs": "FOUNDER"
   },
   {
    "id": "SLOT-NEWER-EMPIRE-LINE",
@@ -207,7 +217,8 @@
      "97701a1",
      "c4cacbe"
     ]
-   }
+   },
+   "whoActs": "FOUNDER"
   }
  ]
 }

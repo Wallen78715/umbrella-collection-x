@@ -17,6 +17,7 @@
    "everything read-only; contract checks; the cockpit; tests with a clearly labelled development key"
   ],
   "validation": "founder_keys.load(path, mode='production') returns CONFIGURED; a DEV_INTEGRATION key never counts",
+  "whoActs": "FOUNDER",
   "wording": "the Founder's PRODUCTION signing key (public half only): only the Founder can supply this"
  },
  {
@@ -37,6 +38,7 @@
    "everything else; the candidate stays BUILDER_VERIFIED_ONLY"
   ],
   "validation": "reviewer present, independentOfBuilder true, report hash recorded, reviewer not a builder identity",
+  "whoActs": "FOUNDER",
   "wording": "an independent review result for the candidate: waiting on someone outside the programme"
  },
  {
@@ -58,6 +60,7 @@
    "MIND contract checks; the Captain connection through a labelled SUBSTITUTE bundle"
   ],
   "validation": "a live connection record at the admitted identity (data/connections/MIND.json)",
+  "whoActs": "FOUNDER",
   "wording": "the bundle of the admitted MIND candidate (mind-d54de94-review-candidate, anchored 94c8ab6f...): not supplied"
  },
  {
@@ -78,6 +81,7 @@
    "everything that does not need WHITEBOXX's verdicts"
   ],
   "validation": "the Empire's WHITEBOXX driver reports a green reproduction",
+  "whoActs": "PRODUCT_WRITER",
   "wording": "a WHITEBOXX build whose own gate reproduces from its bundle alone: waiting on the product's own writer"
  },
  {
@@ -98,6 +102,7 @@
    "everything else"
   ],
   "validation": "Empire intake stages up to REGISTERED",
+  "whoActs": "FOUNDER",
   "wording": "a Commander Vault bundle: not supplied"
  },
  {
@@ -118,6 +123,7 @@
    "the Captain connection at 3018537"
   ],
   "validation": "Empire intake stages up to REGISTERED",
+  "whoActs": "FOUNDER",
   "wording": "Captain Mind as its own bundle (CM-05x): not supplied"
  },
  {
@@ -138,6 +144,7 @@
    "the Empire-side conformance contract and receiving interface (SIMULATED)"
   ],
   "validation": "a port record data/ports/LION_BEAT.json with artifact identity",
+  "whoActs": "PRODUCT_WRITER",
   "wording": "Lion Beat's product-side player reference / port for the collectible bridge: waiting on the product's own writer"
  },
  {
@@ -158,6 +165,7 @@
    "the Empire-side conformance contract (SIMULATED)"
   ],
   "validation": "a port record data/ports/LION_LAND.json with artifact identity",
+  "whoActs": "PRODUCT_WRITER",
   "wording": "Lion Land's product-side receiving port for the collectible bridge: waiting on the product's own writer"
  },
  {
@@ -181,6 +189,7 @@
    "everything on Linux (verified)"
   ],
   "validation": "data/portability/<os>.json with ran > 0 and a green result",
+  "whoActs": "EXTERNAL",
   "wording": "execution evidence on macOS and Windows: not verified -- no execution evidence"
  },
  {
@@ -201,6 +210,7 @@
    "everything local; all offline answers"
   ],
   "validation": "a configured adapter record data/external/<service>.json; secrets never enter the repository",
+  "whoActs": "FOUNDER",
   "wording": "credentials for external services and their adapters: waiting on someone outside the programme"
  },
  {
@@ -227,6 +237,7 @@
    "this line, built on candidate-19 (FR-T1-040, FR-T1-041)"
   ],
   "validation": "the commits exist in a bundle taken in by this line",
+  "whoActs": "FOUNDER",
   "wording": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns): not supplied"
  }
 ]

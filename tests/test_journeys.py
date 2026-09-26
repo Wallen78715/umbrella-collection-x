@@ -50,7 +50,10 @@ class BriefTests(unittest.TestCase):
 
 class DecisionTests(unittest.TestCase):
     def test_answered_questions_leave_the_decision_list(self):
-        self.assertEqual(founder_decisions(S), [])
+        ds = founder_decisions(S)
+        self.assertEqual([d for d in ds if not d["id"].startswith("D-Q-")], [])        # incidents and interpretations: all answered
+        self.assertEqual([d["id"] for d in ds if d["id"].startswith("D-Q-")],             # open questions: exactly the unresolved ones
+                         ["D-" + q["id"] for q in S["openQuestions"]])
         answered = {i["key"]: i.get("answeredBy") for i in S["incidents"]}
         self.assertEqual(answered["PROSE_MACHINE_DISAGREEMENT:MIND"], "FR-T1-011")
         self.assertEqual(answered["STALE_METADATA:LION_BEAT"], "FR-T1-012")
@@ -59,6 +62,7 @@ class DecisionTests(unittest.TestCase):
 
     def test_an_interpretation_is_not_a_decision_unless_it_asks(self):
         s = copy.deepcopy(S)
+        s["openQuestions"] = []                                                     # isolate the interpretation channel
         s["rulings"].append({"id": "FR-X", "trackOneInterpretation": "some reading", "wording": "w", "status": "CURRENT"})
         self.assertEqual(founder_decisions(s), [])
         s["rulings"][-1]["confirmationQuestion"] = "Did you mean X?"

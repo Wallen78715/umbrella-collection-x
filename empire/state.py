@@ -85,6 +85,9 @@ def build_state(root=None):
     out = _assemble(inp, systems, caps, gates, graph, incidents, tl, fq, evidence_digest)
     from .slots import derive as _slots                                  # §013: derived from evidence, never hand-set
     out["slots"] = _slots(out, root or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    out["openQuestions"] = inp.get("openQuestions") or []
+    from .status_model import build as _status                          # §025: the one status model, derived last
+    out["statusModel"] = _status(out)
     return out
 
 
