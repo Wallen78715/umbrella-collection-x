@@ -6,8 +6,10 @@ mutant is REACHED only if a line inside its anchor's own span executed. Nothing 
 
     python3 scripts/reachability.py [ID ...]      # exit 0 only if every selected mutant is REACHED
 """
+import ast
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -44,6 +46,39 @@ if _T and _O:
             fh.write(" ".join(str(n) for n in sorted(_hit)))
     atexit.register(_dump)
 '''
+
+
+ENTRY = re.compile(r'^(\s*"[^"]+":\s*)(.+?)(,?)\s*$')
+
+
+def in_string(text, line):
+    """True when the line lies INSIDE a string constant -- code that runs elsewhere (a probe run in a child process)."""
+    for node in ast.walk(ast.parse(text)):
+        if isinstance(node, ast.Constant) and isinstance(node.value, str) and node.lineno < line <= (node.end_lineno or node.lineno):
+            return True
+    return False
+
+
+def sentinel(clean, base, mid, rel, anchor, mod, env):
+    """For string-embedded code run in a child process with a scrubbed environment (no tracer can load there): rewrite the
+    anchor's value to an equivalent that leaves a marker -- (Path(marker).touch() or (expr)) -- and require BOTH the marker
+    AND a green owner. Only single-line dict entries are rewritten; anything else stays UNREACHED."""
+    m = ENTRY.match(anchor)
+    if not m or "\n" in anchor or re.search(r'"\s*:', m.group(2)):   # exactly one dict entry, or no sentinel at all
+        return None
+    mark = os.path.join(base, "sentinel-" + mid)
+    work = os.path.join(base, "sent-" + mid)
+    shutil.copytree(clean, work)
+    path = os.path.join(work, rel)
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text.replace(anchor, '%s(__import__("pathlib").Path(%r).touch() or (%s))%s' % (m.group(1), mark, m.group(2), m.group(3))))
+    p = subprocess.run([sys.executable, "-m", "unittest", mod], cwd=work, env=env, capture_output=True, text=True, timeout=900)
+    green, hit = p.returncode == 0 and "\nOK" in p.stderr, os.path.exists(mark)
+    shutil.rmtree(work, ignore_errors=True)
+    return {"verdict": "REACHED" if hit and green else ("OWNER_NOT_GREEN" if not green else "UNREACHED"),
+            "method": "SENTINEL: string-embedded code executed in a child process", "marker": hit}
 
 
 def span(text, anchor):
@@ -83,7 +118,11 @@ def audit(ids=None):
                         hit |= {int(x) for x in f.read().split()}
             owner_green = p.returncode == 0 and "\nOK" in p.stderr
             results[mid] = {"verdict": "REACHED" if (lines & hit) and owner_green else ("OWNER_NOT_GREEN" if not owner_green else "UNREACHED"),
-                            "owner": mod, "file": rel, "anchorLines": sorted(lines), "executedInSpan": sorted(lines & hit)}
+                            "owner": mod, "file": rel, "anchorLines": sorted(lines), "executedInSpan": sorted(lines & hit), "method": "LINE_TRACE"}
+            if results[mid]["verdict"] == "UNREACHED" and in_string(text, min(lines)):
+                sv = sentinel(clean, base, mid, rel, anchor, mod, env)
+                if sv:
+                    results[mid].update(sv)
             print("%s %-10s %-26s %s" % (mid, results[mid]["verdict"], mod, what))
     finally:
         shutil.rmtree(base, ignore_errors=True)
