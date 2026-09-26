@@ -1,0 +1,31 @@
+{
+ "leavingAndReplacement": {
+  "attribution": "the serving version is captured at dispatch (kernel battery q102)",
+  "disconnect/replace/reconnect": "the kernel's onboarding battery (replace, disconnect, no stale reach) runs inside the canonical suite",
+  "provenance": "history and evidence files stay; nothing is imprisoned: a system leaves by losing its gate exports and admission, its past evidence remains readable",
+  "staleAuthority": "a connection record stops counting when the admitted identity changes (tests/test_connections cn02); kernel grants are compiled from the CURRENT gates; decisions only from the register",
+  "unavailable": "a gate without a live peer answers UNAVAILABLE (tests/test_connections cn03); the status model says availability UNKNOWN"
+ },
+ "reconstruction": {
+  "from": "a git bundle of the whole canonical repository, sha256 a8636f52bb0f6c62177604ecef2b2f2ce5d361e9016dad86f61a81e6cd97c8df",
+  "identity": {
+   "commit": "5a404c8",
+   "tree": "dcd95c0 (equal to the development repository's tree)"
+  },
+  "into": "an empty directory with a minimal environment (env -i: PATH, HOME, LANG only)",
+  "machineBoundPaths": "none in the verification path; five operator scripts default --uploads to /mnt/user-data/uploads (overridable)",
+  "verification": "scripts/battery.py --strict x3: GREEN every time, 430 tests, DERIVED STATE MATCHES the evidence; the clone stayed clean"
+ },
+ "record": "CLEAN-ROOM RECONSTRUCTION, RECOVERY AND REPLACEMENT (FINAL MASSIVE INTEGRATION \u00a7022, \u00a7023, \u00a7024) -- builder-run, not independent",
+ "recovery": {
+  "CODE": "RECOVERED from the bundle at the exact commit and tree",
+  "CONFIGURATION": "RECOVERED as committed records (data/seed, data/founder, data/slots, data/keys); secrets and credentials are never in the archive and cannot be recovered from it",
+  "DATA": "Umbrella holds evidence and derived state, not product data; the state is re-derived and checked against the evidence on every battery run",
+  "EVIDENCE": "RECOVERED; tampering is detected (above), and every package carries per-file checksums",
+  "IDENTITY_AUTHORITY": "NOT RECOVERED, by design: the writer-session binding and hook do not travel with the archive (verified absent in the clone); a new writer needs a Founder ruling; the production key is never in the archive; a recorded connection is HISTORICAL (verifiedAt), availability stays UNKNOWN until re-verified; the kernel's restore never authorizes (its own recovery battery)"
+ },
+ "tamperProofs": {
+  "committedConnectionEvidenceTampering": "the clean-room battery turns NOT GREEN; caught by: DRIFT: ['state/registry.json', 'state/gates.json', 'state/graph.json', 'state/truth-table.json', 'state/status-model.json', 'state/founder-brief.json', 'docs/PORTFOLIO-TRUTH-TABLE.md', 'state/candidate.json', 'docs/TRACK1-CANDIDATE.md', 'cockpit/index.html']",
+  "oneByteBundleChange": "REFUSED by the recorded checksum, by git bundle verify, and by clone"
+ }
+}
