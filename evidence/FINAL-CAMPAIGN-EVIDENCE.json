@@ -1,0 +1,1031 @@
+{
+ "ceiling": "builder-run; not independent",
+ "counts": {
+  "INVALID": 0,
+  "KILLED": 143,
+  "MISSED": 0,
+  "NOT_APPLICABLE": 0,
+  "REACHED": 143,
+  "TOTAL": 143
+ },
+ "identity": {
+  "commit": "82daa208b8eeb3fa789b566424ddd1ffdd3c251f",
+  "tree": "afb838ce3facbdf847455d4fcefd1a82811dadc7"
+ },
+ "inheritedDefects": "M25, M32, M52, M97 no longer applied at candidate-19 (anchors on rewritten code while its evidence claimed 103/103 from an older campaign); retargeted to the current code of the same guards; each verified",
+ "method": {
+  "chunks": "24 chunks of at most 6 mutants (a single command is limited to 300 seconds here; background jobs do not survive)",
+  "mutation": "the Empire's own harness (scripts/mutation.py): per chunk a clean-copy baseline of every owning module, then one copy per mutant; NOT_APPLIED and INVALID_SYNTAX never count as killed",
+  "reachability": "scripts/reachability.py: owning module in a clean copy with a line tracer in every Python process; REACHED only if a line of the anchor's own span executed with the owner green; code inside a string run in a scrubbed child process needs a SENTINEL marker AND a green owner",
+  "reachedBy": {
+   "LINE_TRACE": 142,
+   "SENTINEL: string-embedded code executed in a child process": 1
+  }
+ },
+ "mutants": {
+  "A01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED",
+   "what": "an unsigned request (only a claim about its sender) is delivered"
+  },
+  "A02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED",
+   "what": "a registered key signs a request claiming to come from someone else"
+  },
+  "A03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED",
+   "what": "Founder decisions taken from the request instead of the committed register"
+  },
+  "A04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_attacks",
+   "reachability": "REACHED",
+   "what": "connection evidence filed under another system's name is accepted"
+  },
+  "A05": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_attacks",
+   "reachability": "REACHED",
+   "what": "unreadable connection evidence disappears silently"
+  },
+  "C01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_connections",
+   "reachability": "REACHED",
+   "what": "a connection proven at another identity counts as connected"
+  },
+  "C02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_connections",
+   "reachability": "REACHED",
+   "what": "a connection that was never answered counts as connected"
+  },
+  "C03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_connections",
+   "reachability": "REACHED",
+   "what": "rejected connection evidence dropped silently"
+  },
+  "I01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED",
+   "what": "an intake over a partial upload set silently drops indexed evidence"
+  },
+  "M01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED",
+   "what": "relays may strengthen claims"
+  },
+  "M02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED",
+   "what": "MIND may originate decisions"
+  },
+  "M03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "sidecar mismatch ignored"
+  },
+  "M04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "unanchored artifacts become eligible"
+  },
+  "M05": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "path traversal accepted"
+  },
+  "M06": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "duplicate claims believed without hash"
+  },
+  "M07": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "Track-2 material onboarded as a product"
+  },
+  "M08": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "spoofed or stale identity accepted"
+  },
+  "M09": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "a decision for one capability authorises another"
+  },
+  "M10": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "newer-minor callers accepted"
+  },
+  "M100": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_atomic",
+   "reachability": "REACHED",
+   "what": "a stray temporary file is read as a fact (H16)"
+  },
+  "M101": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED",
+   "what": "a product's whole output is read back into the builder (H18)"
+  },
+  "M102": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED",
+   "what": "product code runs without memory or file-size limits (H18)"
+  },
+  "M103": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED",
+   "what": "processes a product started outlive a normal run (H19)"
+  },
+  "M104": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_run",
+   "reachability": "REACHED",
+   "what": "a timed-out product keeps running until it finishes (H19)"
+  },
+  "M105": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census_units",
+   "reachability": "REACHED",
+   "what": "a container-only external checksum makes a bundle admissible (FR-T1-038 violated)"
+  },
+  "M106": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED",
+   "what": "a registered but unadmitted system originates evidence (H20: passport before trust)"
+  },
+  "M107": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED",
+   "what": "a registered but unadmitted system can be presented READY (H21)"
+  },
+  "M108": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_customs",
+   "reachability": "REACHED",
+   "what": "customs keeps its own out-of-date list of anchor states"
+  },
+  "M109": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_declared_writes",
+   "reachability": "REACHED",
+   "what": "declaring one writable file lets every OTHER write through"
+  },
+  "M11": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "MIND can be asked for evidence"
+  },
+  "M110": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_declared_writes",
+   "reachability": "REACHED",
+   "what": "a gate with failing tests counts as green"
+  },
+  "M111": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionbeat_live",
+   "reachability": "REACHED",
+   "what": "Lion Beat's undeclared capability states pass unnoticed"
+  },
+  "M112": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionbeat_live",
+   "reachability": "REACHED",
+   "what": "a children's game with its camera or biometrics enabled passes"
+  },
+  "M113": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionland_live",
+   "reachability": "REACHED",
+   "what": "a world claiming live bridges to other Lion products passes"
+  },
+  "M114": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lionland_live",
+   "reachability": "REACHED",
+   "what": "diagnostics revealing a secret's value pass"
+  },
+  "M115": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census_units",
+   "reachability": "REACHED",
+   "what": "a reproduction at another commit is credited to the candidate (H23)"
+  },
+  "M116": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census_units",
+   "reachability": "REACHED",
+   "what": "a verification carrier counts without proving the product bytes identical (FR-T1-039)"
+  },
+  "M117": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_healthkidz_driver",
+   "reachability": "REACHED",
+   "what": "a product substituted during a run, or a moved carrier, goes unnoticed (FR-T1-039)"
+  },
+  "M118": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_healthkidz_live",
+   "reachability": "REACHED",
+   "what": "a children's product claiming it can notify, report or block passes"
+  },
+  "M119": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_healthkidz_live",
+   "reachability": "REACHED",
+   "what": "registries answering without a session, or to a forged token, pass"
+  },
+  "M12": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "child data to non-child-facing systems"
+  },
+  "M120": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_declared_writes",
+   "reachability": "REACHED",
+   "what": "a branch-named candidate cannot be reproduced from a fresh clone (the Hollywood Zero failure)"
+  },
+  "M121": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hollywoodzero_live",
+   "reachability": "REACHED",
+   "what": "a studio that can write the Universe passes"
+  },
+  "M122": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_hollywoodzero_live",
+   "reachability": "REACHED",
+   "what": "a studio whose own isolation self-test fails passes"
+  },
+  "M123": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_rawgit",
+   "reachability": "REACHED",
+   "what": "an archive's .git config and hooks are taken into the reconstruction (hostile input)"
+  },
+  "M124": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_rawgit",
+   "reachability": "REACHED",
+   "what": "a corrupt carried repository is trusted without fsck"
+  },
+  "M125": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_rawgit",
+   "reachability": "REACHED",
+   "what": "a repository rebuilt from raw files is anchored as if it had its own hash (FR-T1-038)"
+  },
+  "M13": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "Track-2 line acts inside the Empire"
+  },
+  "M14": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "contract acceptance reported as delivery"
+  },
+  "M15": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED",
+   "what": "passing tests become launch readiness"
+  },
+  "M16": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED",
+   "what": "MIND claimed as a general reasoner"
+  },
+  "M17": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED",
+   "what": "observed identity promoted to confirmed"
+  },
+  "M18": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED",
+   "what": "brief fakes MIND synthesis"
+  },
+  "M19": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED",
+   "what": "one broken record breaks the whole brief"
+  },
+  "M20": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED",
+   "what": "Captain relays without provenance"
+  },
+  "M21": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED",
+   "what": "forged progression claims accepted"
+  },
+  "M22": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED",
+   "what": "replayed claims accepted"
+  },
+  "M23": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED",
+   "what": "raw progress data crosses products"
+  },
+  "M24": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_universe",
+   "reachability": "REACHED",
+   "what": "counterfeit Captain as My Lion"
+  },
+  "M25": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED",
+   "what": "evidence credited against moving source [anchor retargeted 2026-09-26: stale since before candidate-19]"
+  },
+  "M26": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED",
+   "what": "corrupt locks broken as stale"
+  },
+  "M27": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED",
+   "what": "exit status 0 counted as green"
+  },
+  "M28": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED",
+   "what": "unanchored artifacts raise no incident"
+  },
+  "M29": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED",
+   "what": "WHITEBOXX evidence widened beyond its scope"
+  },
+  "M30": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED",
+   "what": "evidence accepted from a system with no artifact"
+  },
+  "M31": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED",
+   "what": "superseded ruling revived"
+  },
+  "M32": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED",
+   "what": "missing asset shown ready [anchor retargeted 2026-09-26: stale since before candidate-19]"
+  },
+  "M33": {
+   "method": "SENTINEL: string-embedded code executed in a child process",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED",
+   "what": "a MIND that accepts FACT demands is verified"
+  },
+  "M34": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED",
+   "what": "broken self-laws still VERIFIED"
+  },
+  "M35": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED",
+   "what": "probe runs an unpinned MIND"
+  },
+  "M36": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_mind_live",
+   "reachability": "REACHED",
+   "what": "incompatible MIND API verified"
+  },
+  "M37": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_query",
+   "reachability": "REACHED",
+   "what": "what-if mutates the twin"
+  },
+  "M38": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED",
+   "what": "federation readiness without a verified probe"
+  },
+  "M39": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED",
+   "what": "state derivation leaks file handles (FAIL-003)"
+  },
+  "M40": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_captain_live",
+   "reachability": "REACHED",
+   "what": "Captain may fabricate body sensing"
+  },
+  "M41": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_captain_live",
+   "reachability": "REACHED",
+   "what": "hidden model brain passes"
+  },
+  "M42": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_captain_live",
+   "reachability": "REACHED",
+   "what": "Captain internals exported through its gate"
+  },
+  "M43": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "trust without a passport probe (FR-T1-017)"
+  },
+  "M44": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED",
+   "what": "answered questions keep nagging the Founder"
+  },
+  "M45": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_journeys",
+   "reachability": "REACHED",
+   "what": "harness relay passed off as Captain (FR-T1-015)"
+  },
+  "M46": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED",
+   "what": "uncited synthesis accepted (manufactured evidence)"
+  },
+  "M47": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED",
+   "what": "citations to sources never supplied accepted"
+  },
+  "M48": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED",
+   "what": "conflict resolved as fact"
+  },
+  "M49": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED",
+   "what": "source truth silently altered"
+  },
+  "M50": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED",
+   "what": "synthesis not labelled advisory"
+  },
+  "M51": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_synthesis",
+   "reachability": "REACHED",
+   "what": "synthesis claims evidence strength"
+  },
+  "M52": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "checksum-pending candidate admitted (FR-T1-014) [anchor retargeted 2026-09-26: stale since before candidate-19]"
+  },
+  "M53": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_gates",
+   "reachability": "REACHED",
+   "what": "unadmitted system acts in the Empire"
+  },
+  "M54": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "an estate that CONTAINS a package collapsed as its duplicate"
+  },
+  "M55": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "a checksum keyed by NAME anchors bytes (FR-T1-020)"
+  },
+  "M56": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_census",
+   "reachability": "REACHED",
+   "what": "labels, not lineage, decide which candidate is newest"
+  },
+  "M57": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED",
+   "what": "prose-only governance counted as a present file"
+  },
+  "M58": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "archive-bomb member limit ignored"
+  },
+  "M59": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_track2",
+   "reachability": "REACHED",
+   "what": "a real Track-2 failure excused as a missing dependency"
+  },
+  "M60": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_track2",
+   "reachability": "REACHED",
+   "what": "setup-level records counted as tests (FR-T1-023)"
+  },
+  "M61": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED",
+   "what": "state written without holding the writer lock (FAIL-006)"
+  },
+  "M62": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_lock",
+   "reachability": "REACHED",
+   "what": "battery credits evidence under a foreign writer lock"
+  },
+  "M63": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_cost",
+   "reachability": "REACHED",
+   "what": "no evidence reported as no cost (\u00a7078)"
+  },
+  "M64": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED",
+   "what": "undated evidence given a date on the timeline (\u00a7067)"
+  },
+  "M65": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_harness",
+   "reachability": "REACHED",
+   "what": "a mutation run naming unknown mutants reports success"
+  },
+  "M66": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED",
+   "what": "a file name makes an asset canon (\u00a7073)"
+  },
+  "M67": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED",
+   "what": "an invented or superseded decision approves an asset (\u00a7073/\u00a7074)"
+  },
+  "M68": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED",
+   "what": "a machine creates a right (\u00a7075)"
+  },
+  "M69": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_assets",
+   "reachability": "REACHED",
+   "what": "translation alters a canon name (\u00a7076)"
+  },
+  "M70": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_state",
+   "reachability": "REACHED",
+   "what": "search box suggests a term the index cannot find (\u00a7066)"
+  },
+  "M71": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_resume",
+   "reachability": "REACHED",
+   "what": "diverged Track-1 bundles resumed as if linear (fork missed)"
+  },
+  "M72": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_resume",
+   "reachability": "REACHED",
+   "what": "Track 1's own bundle left unclassified at intake"
+  },
+  "M73": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_upload_kit",
+   "reachability": "REACHED",
+   "what": "a rebuilt upload accepted without matching its whole checksum"
+  },
+  "M74": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_upload_kit",
+   "reachability": "REACHED",
+   "what": "a part that is not what the manifest says is accepted"
+  },
+  "M75": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED",
+   "what": "an estate archive is never opened; its packages are never taken in (R2)"
+  },
+  "M76": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED",
+   "what": "a member named in the estate's checksum list is not credited with its own hash (FR-T1-038)"
+  },
+  "M77": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "a container's checksum authenticates the bundles inside it (FR-T1-038 violated)"
+  },
+  "M78": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED",
+   "what": "a bare bundle upload crashes intake (R1)"
+  },
+  "M79": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake_script",
+   "reachability": "REACHED",
+   "what": "member evidence written into subfolders the census never reads (R3)"
+  },
+  "M80": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "a PowerShell checksum file is silently ignored"
+  },
+  "M81": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_intake",
+   "reachability": "REACHED",
+   "what": "a UTF-16 (PowerShell 5) checksum file is silently ignored"
+  },
+  "M82": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED",
+   "what": "a package claiming no limitations is admitted"
+  },
+  "M83": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED",
+   "what": "a builder certifies its own independent review (\u00a7106)"
+  },
+  "M84": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED",
+   "what": "mutation survivors hidden in a package"
+  },
+  "M85": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_package",
+   "reachability": "REACHED",
+   "what": "an endgame item claimed without its evidence (\u00a7100)"
+  },
+  "M86": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_fuzz",
+   "reachability": "REACHED",
+   "what": "duplicate member names let one member hide another (H3)"
+  },
+  "M87": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_fuzz",
+   "reachability": "REACHED",
+   "what": "an archive with no bundle and no checksum passes as verified (H4)"
+  },
+  "M89": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_fuzz",
+   "reachability": "REACHED",
+   "what": "a malformed progression claim crashes the verifier (H8)"
+  },
+  "M90": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED",
+   "what": "a MIND that accepts unknown formats passes the capability probe"
+  },
+  "M91": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED",
+   "what": "an operation that answers without a truth label counts as exercised"
+  },
+  "M92": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED",
+   "what": "a failed capability probe still adds 'exercised' evidence"
+  },
+  "M93": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED",
+   "what": "Captain passes although a refusal (tamper, fact, promotion) did not hold"
+  },
+  "M94": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED",
+   "what": "an unrelated crash counts as Captain refusing"
+  },
+  "M95": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_capability_probe",
+   "reachability": "REACHED",
+   "what": "an unrelated crash counts as MIND refusing a format"
+  },
+  "M96": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_env",
+   "reachability": "REACHED",
+   "what": "probe children inherit the builder's environment (H15)"
+  },
+  "M97": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_env",
+   "reachability": "REACHED",
+   "what": "reproduced batteries inherit the builder's environment (H15) [anchor retargeted 2026-09-26: stale since before candidate-19]"
+  },
+  "M98": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_child_env",
+   "reachability": "REACHED",
+   "what": "Track-2 code inherits the builder's environment (H15)"
+  },
+  "M99": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_atomic",
+   "reachability": "REACHED",
+   "what": "a failed write leaves a temporary file behind (H16)"
+  },
+  "S01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED",
+   "what": "a development key fills the production Founder-key slot"
+  },
+  "S02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED",
+   "what": "the builder's own review counts as independent"
+  },
+  "S03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_slots",
+   "reachability": "REACHED",
+   "what": "a red product gate reported as a filled slot"
+  },
+  "T01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED",
+   "what": "a request the Edge Gate refused is routed anyway"
+  },
+  "T02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED",
+   "what": "a contract-only acceptance reported as a delivery"
+  },
+  "T03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_transport",
+   "reachability": "REACHED",
+   "what": "kernel grants diverge from the gates (gate and kernel answer the same question differently)"
+  },
+  "W01": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED",
+   "what": "a question a CURRENT ruling resolved keeps asking the Founder"
+  },
+  "W02": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED",
+   "what": "an adapter's existence reported as a connection"
+  },
+  "W03": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED",
+   "what": "the brief says every gate is contract-only while a gate is connected"
+  },
+  "W04": {
+   "method": "LINE_TRACE",
+   "mutation": "KILLED",
+   "owner": "tests.test_twins",
+   "reachability": "REACHED",
+   "what": "independent review claimed while it is pending"
+  }
+ },
+ "notCounted": "the other branch's campaign and clean-room outputs (INTEGRITY_EVENT-5)",
+ "record": "FINAL PLANTED-FAULT CAMPAIGN (FINAL MASSIVE INTEGRATION \u00a7019, \u00a7021) -- run and observed by this branch only",
+ "sourceStability": "STABLE: the source snapshot before the campaign equals the snapshot after it"
+}
