@@ -26,7 +26,8 @@
   "Package A reproduces the candidate": "VERIFIED (same builder) earlier on 2026-09-26: quick and full modes from the delivered zip",
   "Package B sealed": "VERIFIED as a file; its contents are for the reviewer after the first report",
   "independent review": "NOT APPLICABLE -- not claimed; PENDING",
-  "real products routed through the kernel": "MISSING -- only reference simulations and the read-only triad (Captain status only)"
+  "real products routed through the kernel": "MISSING -- only reference simulations and the read-only triad (Captain status only)",
+  "EMPIRE-PACKAGE/1 conformance": "CONFLICTING as delivered: the package carries no EMPIRE-PACKAGE/1 manifest, although the Empire spec binds both tracks; RESOLVED by the canonical writer: a conformant manifest derived only from the verified package contents (data/intake/track2-package-2026-09-26.manifest.json, validator: 0 violations)"
  },
  "authority": "Track 2 receives no authority from its package; adoption decisions are made capability by capability in the reconciliation (\u00a7003)"
 }

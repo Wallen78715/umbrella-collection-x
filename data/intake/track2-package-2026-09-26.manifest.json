@@ -1,0 +1,148 @@
+{
+ "spec": "EMPIRE-PACKAGE/1",
+ "track": "TRACK2",
+ "builder": "umbrella-builder (Claude Opus 5.5), Track 2",
+ "candidate": {
+  "tag": "umbrella-track2-candidate-1",
+  "branch": "umbrella-track2-core",
+  "commit": "2d32ad971f1a01f7c24c2ca24ff9a74df44f45e0",
+  "tree": "d651aa542360e557141a16e06ff26d19069370c8",
+  "bundleSha256": "9a0d439ccd009f768156cd5d97b7cf999b4bd3d29db5de70ddc87d1b1a58914b"
+ },
+ "tests": {
+  "command": "python3 scripts/gate.py 3",
+  "result": "GREEN",
+  "count": 277,
+  "evidence": "evidence/gate-results.json at the tag; reproduced in isolation by the Empire intake 2026-09-26"
+ },
+ "mutation": {
+  "command": "python3 tests/mutation.py",
+  "result": "358/358 KILLED",
+  "evidence": "evidence/mutation-results.json at the tag; reproduced from Package A of the identical candidate 2026-09-26"
+ },
+ "compatibilityContract": {
+  "name": "TRACK-2 FEDERATION KERNEL CONTRACT",
+  "version": "envelope 2.0",
+  "document": "contract/CONTRACT.md in TRACK2-EMPIRE-INTAKE-PACKAGE.zip"
+ },
+ "exportedApis": [
+  {
+   "surface": "umbrella/core/authority.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/compiler.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/console.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/control.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/envelope.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/evidence.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/kernel.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/mission.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/monitor.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/offline.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/onboarding.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/orchestra.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/order.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/peers.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/policy_compiler.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/presentation.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/recovery.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/replay.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/resilience.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/signing.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/core/triad.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/founder_keys.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/integrity/stability.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/lab/chaos.py",
+   "kind": "python-module"
+  },
+  {
+   "surface": "umbrella/portfolio/writer.py",
+   "kind": "python-module"
+  }
+ ],
+ "migrationNotes": "Additive: the Empire line has no module of these names and shares no history with Track 2; vendor umbrella/core (plus integrity/stability.py and founder_keys.py) pinned to the candidate commit and bring the owning batteries.",
+ "limitations": [
+  "reference peers are simulations; the real triad is read-only and Captain is status-only",
+  "the production Founder key is NOT_CONFIGURED",
+  "performance figures come from one developer machine",
+  "builder-tested only; not independently reviewed",
+  "Linux only verified"
+ ],
+ "externalBlockers": [
+  "production Founder key ceremony",
+  "independent review",
+  "real products have not been routed through the kernel"
+ ],
+ "reviewState": "BUILDER_VERIFIED_ONLY",
+ "recovery": {
+  "method": "git clone umbrella-track2.bundle; checkout the tag; scripts/materialize.py from the two input bundles; scripts/gate.py 3",
+  "verifiedBy": "data/intake/track2-package-2026-09-26.json (isolated reproduction, 2026-09-26)"
+ }
+}

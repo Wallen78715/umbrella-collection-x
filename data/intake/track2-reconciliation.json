@@ -1,0 +1,139 @@
+{
+ "record": "RECONCILIATION MATRIX (FINAL MASSIVE INTEGRATION \u00a7003) -- Empire base cca466a vs umbrella-track2-candidate-1",
+ "rows": [
+  {
+   "capability": "runtime routing / orchestration",
+   "empire": "none: Edge Gates are contracts evaluated before any transport exists",
+   "track2": "kernel.route, orchestra.combine",
+   "decision": "ADAPT",
+   "why": "the kernel becomes the transport UNDER the Edge Gates; a gate's contract compiles into the kernel's grants, so the gate stays the single source of permission"
+  },
+  {
+   "capability": "authority / permissions",
+   "empire": "edgegate contracts + guards (producer ceiling and scope)",
+   "track2": "authority engine (exact, non-transitive, human-only authorize), policy compiler",
+   "decision": "ADAPT",
+   "why": "keep Empire gates authoritative; use the Track-2 engine only as the enforcement form compiled FROM the gates"
+  },
+  {
+   "capability": "identity",
+   "empire": "identity.py: system + repository + commit + tree; names are labels",
+   "track2": "systemId + artifact + adapter",
+   "decision": "ALREADY SATISFIED",
+   "why": "Empire identity is stronger; kernel peer identities must carry Empire's commit+tree as their artefact"
+  },
+  {
+   "capability": "sensitivity ceilings",
+   "empire": "privacyScope per capability (contract field)",
+   "track2": "maxSensitivity refusal before the peer",
+   "decision": "ADAPT",
+   "why": "map privacyScope to the kernel ceiling at gate compilation"
+  },
+  {
+   "capability": "inter-process authentication / message integrity",
+   "empire": "none (no transport)",
+   "track2": "signed wrappers, signer must be the source",
+   "decision": "ADOPT",
+   "why": "no Empire equivalent; required once transport exists"
+  },
+  {
+   "capability": "provenance / evidence handling",
+   "empire": "guards.accept_evidence (present producer, ceiling, declared scope)",
+   "track2": "evidence objects: scope, freshness, consequential chain",
+   "decision": "ADAPT",
+   "why": "Empire guard stays the acceptance rule; Track-2 freshness and chain checks are added where the Empire has none"
+  },
+  {
+   "capability": "UNKNOWN / uncertainty",
+   "empire": "truth.py laws incl. forbid_strengthening",
+   "track2": "orchestra vocabulary, runtime monitor at the transport boundary",
+   "decision": "ADAPT",
+   "why": "Empire truth laws govern state; the monitor guards the new transport boundary"
+  },
+  {
+   "capability": "failure handling / dropout / replacement / version attribution",
+   "empire": "campaigns: degrade, sovereignty (on state)",
+   "track2": "resilience (breakers, bounded in-flight), onboarding replace/disconnect, servedBy",
+   "decision": "ADOPT",
+   "why": "runtime behaviour the Empire does not have"
+  },
+  {
+   "capability": "replay / replay refusal / restart / concurrency",
+   "empire": "lock (one writer), atomic writes",
+   "track2": "durable replay guard, atomic check, one live call per idempotency key",
+   "decision": "ADOPT",
+   "why": "transport-level protections the Empire does not have"
+  },
+  {
+   "capability": "missions / reconstruction / deterministic replay",
+   "empire": "journeys (question answering from state)",
+   "track2": "mission engine, trace, explain_route, recorder and replay kernel",
+   "decision": "ADOPT",
+   "why": "only once real consequential operations exist; until then exercised on reference peers"
+  },
+  {
+   "capability": "offline behaviour",
+   "empire": "cockpit is an offline snapshot and says so",
+   "track2": "OfflineView over kernel snapshots",
+   "decision": "ALREADY SATISFIED",
+   "why": "the Empire already answers offline truthfully at portfolio level; the kernel's view comes with the kernel"
+  },
+  {
+   "capability": "log compaction",
+   "empire": "not applicable (no replay log)",
+   "track2": "atomic compaction",
+   "decision": "ADOPT",
+   "why": "comes with the durable replay guard"
+  },
+  {
+   "capability": "recovery / archive restoration",
+   "empire": "reproduce.py, resume.py, package_spec (bundle-only)",
+   "track2": "sealed snapshots; restore neither authorizes nor forgets",
+   "decision": "ADAPT",
+   "why": "Empire archive restoration stays canonical; kernel snapshot semantics apply to kernel runtime state only"
+  },
+  {
+   "capability": "portability",
+   "empire": "child_env (no inherited credentials), bounded child runs",
+   "track2": "paths.py, machine-path scan",
+   "decision": "ADAPT",
+   "why": "both stay; Linux-only remains the verified limitation"
+  },
+  {
+   "capability": "handoff format",
+   "empire": "EMPIRE-PACKAGE/1 (binding on both tracks)",
+   "track2": "an intake package without that manifest",
+   "decision": "ALREADY SATISFIED",
+   "why": "EMPIRE-PACKAGE/1 is canonical; Track 2's manifest derived and validated in this intake"
+  },
+  {
+   "capability": "decision / bridge registers, twin questions, Founder visibility",
+   "empire": "journeys (No-Tech questions), data/founder decisions and rulings",
+   "track2": "approval packets, command confirmations, founder_keys DEV/production modes",
+   "decision": "ADAPT",
+   "why": "Empire registers stay canonical; the Track-2 key registry (production NOT_CONFIGURED) and approval primitives are candidates for the missing-key slot"
+  },
+  {
+   "capability": "reference peers / chaos / load tooling",
+   "empire": "campaigns on state",
+   "track2": "reference peers, seeded chaos, load script",
+   "decision": "ADOPT",
+   "why": "as test tooling only, labelled SIMULATION"
+  },
+  {
+   "capability": "Track-2 own portfolio registry, cockpit, jobs (Order-02 line)",
+   "empire": "census, cockpit, intake (canonical)",
+   "track2": "older portfolio plane",
+   "decision": "REJECT",
+   "why": "superseded by the Empire's evidence-derived portfolio; preserved in history only"
+  }
+ ],
+ "counts": {
+  "ADOPT": 6,
+  "ADAPT": 8,
+  "ALREADY SATISFIED": 3,
+  "REJECT": 1,
+  "DEFER": 0
+ },
+ "principle": "adopt nothing because it is more code; the Edge Gates stay the single source of permission"
+}
