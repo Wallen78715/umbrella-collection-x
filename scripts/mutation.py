@@ -328,6 +328,10 @@ MUTANTS = [
      "        if False:", "tests.test_attacks", "connection evidence filed under another system's name is accepted"),
     ("A05", "empire/census.py", '                filed["externalBlockers"].append("CONNECTION_EVIDENCE_UNREADABLE: %s" % rec["_unreadable"])',
      "                pass", "tests.test_attacks", "unreadable connection evidence disappears silently"),
+    ("S04", "empire/slots.py", '        return "SATISFIED" if r and r.get("artifactSha256") and r.get("identity") else "WAITING_ON_PRODUCT_WRITER"',
+     '        return "SATISFIED" if r else "WAITING_ON_PRODUCT_WRITER"', "tests.test_slots", "a bridge port claims READY without its artifact identity"),
+    ("S05", "empire/slots.py", '        return "SATISFIED" if os.path.isdir(d) and any(n.endswith(".json") for n in os.listdir(d)) else "EXTERNAL_PENDING"',
+     '        return "SATISFIED" if os.path.isdir(d) else "EXTERNAL_PENDING"', "tests.test_slots", "an empty adapter folder counts as configured credentials"),
 ]
 
 

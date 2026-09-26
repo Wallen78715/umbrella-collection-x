@@ -1,0 +1,80 @@
+{
+ "record": "FINAL ADVERSARIAL PASS (FINAL MASSIVE INTEGRATION \u00a7033): every question answered by a test that catches the failure, or turned into one",
+ "questions": [
+  {
+   "question": "Could the Founder be made to believe something false?",
+   "answeredBy": "tests/test_twins.py (tw01-tw05), tests/test_slots.py, the brief derived from the gates",
+   "guardedBy": "W01-W04, S01-S05"
+  },
+  {
+   "question": "Could an unavailable system look connected?",
+   "answeredBy": "tests/test_connections.py (cn01-cn03), tests/test_twins.py tw01",
+   "guardedBy": "C01-C03, W02, T02, M14"
+  },
+  {
+   "question": "Could an undecided item disappear?",
+   "answeredBy": "tests/test_twins.py tw03 (only a CURRENT resolving ruling removes a question), tests/test_journeys.py DecisionTests",
+   "guardedBy": "W01"
+  },
+  {
+   "question": "Could a decided item keep blocking?",
+   "answeredBy": "tests/test_twins.py tw02 (FR-T1-041 decided; its slot stays an ACTION, never a decision)",
+   "guardedBy": "W01"
+  },
+  {
+   "question": "Could UNKNOWN become confidence?",
+   "answeredBy": "the Empire's truth laws (forbid_strengthening) and the kernel's orchestra and monitor batteries; availability UNKNOWN in every snapshot (tw04)",
+   "guardedBy": "the Empire truth mutants; the kernel suite"
+  },
+  {
+   "question": "Could stale authority be restored?",
+   "answeredBy": "evidence/CLEANROOM-EVIDENCE.json (the writer binding does not travel), tests/test_connections.py cn02, the kernel's recovery battery",
+   "guardedBy": "C01"
+  },
+  {
+   "question": "Could the wrong component sign?",
+   "answeredBy": "tests/test_transport.py tr05 (impersonation, tampering), tests/test_slots.py sl02 (a DEV key never speaks for the Founder), the kernel's signing battery",
+   "guardedBy": "A01, A02, S01"
+  },
+  {
+   "question": "Could a replay look new?",
+   "answeredBy": "tests/test_transport.py tr04, tests/test_attacks.py at04 (16 simultaneous copies, one delivery), the kernel's replay batteries",
+   "guardedBy": "the kernel suite"
+  },
+  {
+   "question": "Could provenance be lost in a replacement?",
+   "answeredBy": "the kernel battery q102 (serving version captured at dispatch); connection records bound to the admitted identity",
+   "guardedBy": "C01"
+  },
+  {
+   "question": "Could a package rebuild something other than the claimed candidate?",
+   "answeredBy": "the reproduction procedure checks tag -> commit AND tree and refuses a mismatch; a tampered bundle is refused (CLEANROOM-EVIDENCE)",
+   "guardedBy": "checked in the packaging"
+  },
+  {
+   "question": "Could a campaign claim success without exercising its carrier?",
+   "answeredBy": "scripts/reachability.py (line trace in every process, sentinel for string code) with a proven negative control; inherited stale anchors retargeted",
+   "guardedBy": "every mutant REACHED"
+  },
+  {
+   "question": "Could Foundation mean more than the evidence proves?",
+   "answeredBy": "every tier is UNKNOWN because its definition belongs to the missing newer Empire line (tw04)",
+   "guardedBy": "tw04"
+  },
+  {
+   "question": "Could a bridge claim READY without its artifact?",
+   "answeredBy": "tests/test_slots.py sl05 (a port needs artifact bytes AND identity; an empty adapter folder is not a credential) -- ADDED BY THIS PASS",
+   "guardedBy": "S04, S05"
+  }
+ ],
+ "gapsFound": [
+  "a bridge port or external adapter could claim readiness without its artifact: no test and no planted fault guarded the slot logic -> tests/test_slots.py sl05, S04, S05"
+ ],
+ "remainingActionableFindingsWithinScope": 0,
+ "outsideScope": [
+  "independent review (external)",
+  "the production Founder key (Founder)",
+  "system signing keys and product ports (product writers)",
+  "macOS/Windows execution (not available here)"
+ ]
+}

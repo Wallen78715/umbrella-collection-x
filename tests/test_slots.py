@@ -61,6 +61,17 @@ class Slots(unittest.TestCase):
                                                                          "independentOfBuilder": True, "reportSha256": "ab" * 32}})
         self.assertEqual(by_id(S, other)["SLOT-INDEPENDENT-REVIEW"]["status"], "SATISFIED")
 
+    def test_sl05_a_bridge_port_never_claims_ready_without_its_artifact(self):
+        bare = self.scratch({"data/ports/LION_BEAT.json": {"status": "READY", "note": "adapter written"}})           # a claim, no artifact
+        self.assertEqual(by_id(S, bare)["SLOT-LION-BEAT-PLAYER-PORT"]["status"], "WAITING_ON_PRODUCT_WRITER")
+        half = self.scratch({"data/ports/LION_BEAT.json": {"artifactSha256": "ab" * 32}})                             # bytes without identity
+        self.assertEqual(by_id(S, half)["SLOT-LION-BEAT-PLAYER-PORT"]["status"], "WAITING_ON_PRODUCT_WRITER")
+        full = self.scratch({"data/ports/LION_BEAT.json": {"artifactSha256": "ab" * 32, "identity": {"commit": "c" * 40, "tree": "d" * 40}}})
+        self.assertEqual(by_id(S, full)["SLOT-LION-BEAT-PLAYER-PORT"]["status"], "SATISFIED")
+        empty = self.scratch({})
+        os.makedirs(os.path.join(empty, "data", "external"))                                                           # an adapter folder, no record
+        self.assertEqual(by_id(S, empty)["SLOT-EXTERNAL-CREDENTIALS"]["status"], "EXTERNAL_PENDING")
+
     def test_sl04_the_real_slots_say_only_what_the_evidence_shows(self):
         s = {x["id"]: x for x in S["slots"]}
         self.assertEqual(s["SLOT-WHITEBOXX-REPRODUCIBLE-GATE"]["status"], "WAITING_ON_PRODUCT_WRITER")
