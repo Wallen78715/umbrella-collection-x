@@ -44,6 +44,32 @@ def build_kernel(gates):
 MAX_WINDOW = 300.0            # a signed request lives at most five minutes (H2)
 SKEW = 30.0                   # tolerated clock difference for issuedAt (H2)
 MAX_CONNECTION_AGE = 24 * 3600.0   # a recorded connection older than this must be re-verified before use (H3)
+MAX_REQUEST_BYTES = 64 * 1024      # a signed request is refused above this size, before any signature work (H6)
+COMPACT_AT = 256 * 1024            # a replay log larger than this is compacted, live keys kept (H7)
+_NONCE_OK = set("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789._:-")
+
+
+def shape(request):
+    """H4: a malformed request is REFUSED with the field named -- never a crash deeper in the path."""
+    if not isinstance(request, dict):
+        return ["MALFORMED_REQUEST: the request is not an object"]
+    why = []
+    rq = request.get("requester")
+    if not isinstance(rq, dict) or not isinstance(rq.get("systemId"), str) or not 0 < len(rq["systemId"]) <= 64:
+        why.append("MALFORMED_REQUEST: requester.systemId")
+    cap = request.get("capability")
+    if not isinstance(cap, str) or not 0 < len(cap) <= 128:
+        why.append("MALFORMED_REQUEST: capability")
+    n = request.get("nonce")
+    if not isinstance(n, str) or not 0 < len(n) <= 128 or not set(n) <= _NONCE_OK:
+        why.append("MALFORMED_REQUEST: nonce")
+    if not isinstance(request.get("apiVersion", ""), str):
+        why.append("MALFORMED_REQUEST: apiVersion")
+    if "payload" in request and not isinstance(request["payload"], dict):
+        why.append("MALFORMED_REQUEST: payload")
+    if "founderDecisionId" in request and not isinstance(request["founderDecisionId"], str):
+        why.append("MALFORMED_REQUEST: founderDecisionId")
+    return why
 
 
 def _envelope(request, gate):
@@ -153,6 +179,17 @@ def declared_classes(request):
 
 def deliver_signed(gate, wrapper, registry, kernel, trust, replay_log=None, replay=None, grants=None, now=None):
     now = time.time() if now is None else now
+    try:                                                     # H6: size first -- no signature work for an oversized request
+        from umbrella.canonical import canonical as _c
+        if len(_c(wrapper.get("request"))) > MAX_REQUEST_BYTES:
+            return {"state": "REFUSED", "by": "TRANSPORT", "delivered": False,
+                    "reasons": ["REQUEST_TOO_LARGE: a signed request is at most %d bytes" % MAX_REQUEST_BYTES]}
+    except (AttributeError, TypeError, ValueError):
+        pass                                                 # not canonicalizable: authenticate() refuses it below
+    if isinstance(wrapper, dict) and isinstance(wrapper.get("request"), dict):
+        why = shape(wrapper["request"])                      # H4: before anything reads the fields
+        if why:
+            return {"state": "REFUSED", "by": "TRANSPORT", "reasons": why, "delivered": False}
     why = authenticate(wrapper, trust)
     if why:
         return {"state": "REFUSED", "by": "TRANSPORT", "reasons": why, "delivered": False}
@@ -172,7 +209,10 @@ def deliver_signed(gate, wrapper, registry, kernel, trust, replay_log=None, repl
         import fcntl                                         # so two threads or processes can never both pass (H2)
         with open(replay_log + ".lock", "a") as lk:
             fcntl.flock(lk, fcntl.LOCK_EX)
-            code = KE.DurableReplayGuard(replay_log).check_and_record(key, now)
+            g = KE.DurableReplayGuard(replay_log)
+            code = g.check_and_record(key, now)
+            if os.path.getsize(replay_log) > COMPACT_AT:     # H7: bounded -- expired keys go, live keys always stay
+                KE.compact(g, now)
     if code:
         return {"state": "REFUSED", "by": "TRANSPORT", "delivered": False, "reasons": ["REPLAY_ACROSS_RESTARTS: %s" % code]}
     return _deliver(gate, req, registry, kernel, replay, grants, now)

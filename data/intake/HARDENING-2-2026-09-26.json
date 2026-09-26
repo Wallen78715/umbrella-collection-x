@@ -1,0 +1,37 @@
+{
+ "record": "HARDENING ROUND 2 (Founder: 'Harden system again') -- every finding first demonstrated by attacking the candidate-3 transport with a REGISTERED key",
+ "refuted": {
+  "non-finite lifetimes (NaN, Infinity)": "NOT a weakness: canonical() refuses non-finite numbers, so such a request can neither be signed nor verified -- a hand-made NaN wrapper is refused BAD_SIGNATURE; nothing was built for it"
+ },
+ "findings": {
+  "H4": {
+   "attack": "nonce as a list, capability as a list, requester as a string, payload as a string, apiVersion as a number",
+   "was": "five CRASHES (TypeError, AttributeError, ValueError) deep in the path instead of refusals",
+   "now": "every field is shape-checked before anything reads it: MALFORMED_REQUEST: <field>; the nonce is also limited to 128 characters of [A-Za-z0-9._:-]",
+   "tests": "tests/test_hardening2.py hx01",
+   "plantedFault": "X01"
+  },
+  "H5": {
+   "attack": "dataClasses ['CHILD-DATA'] (a misspelling)",
+   "was": "DELIVERED -- while the correct CHILD_DATA was refused CHILD_DATA_NOT_PERMITTED: the gate silently ignored unknown classes",
+   "now": "the Edge Gate refuses any class outside its own vocabulary (UNKNOWN_DATA_CLASS) -- for contract evaluation as well as delivery; the vocabulary is locked to the privacy classes the gates declare",
+   "tests": "hx02",
+   "plantedFault": "X02"
+  },
+  "H6": {
+   "attack": "a 5 MB payload",
+   "was": "delivered through the whole path",
+   "now": "REQUEST_TOO_LARGE above 64 KiB, before any signature work",
+   "tests": "hx03",
+   "plantedFault": "X03"
+  },
+  "H7": {
+   "attack": "300 short-lived requests",
+   "was": "600 log lines kept for ever",
+   "now": "above a size threshold the log is compacted atomically under the same file lock with the kernel's own compact(): expired keys go, every live key stays, replay still refused after compaction and reload",
+   "tests": "hx04",
+   "plantedFault": "X04"
+  }
+ },
+ "candidate": "the resulting code becomes umbrella-canonical-integration-candidate-4; candidates 1-3 and their packages stay unchanged"
+}

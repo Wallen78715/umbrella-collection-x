@@ -347,6 +347,14 @@ MUTANTS = [
      "    if False:", "tests.test_hardening", "CONNECTED without evidence treated as a connection"),
     ("H06", "empire/transport.py", "    if replay_log is None:                                   # H2: no durable memory, no delivery (fail closed)",
      "    if False:", "tests.test_hardening", "signed requests accepted without a durable replay log"),
+    ("X01", "empire/transport.py", "        why = shape(wrapper[\"request\"])                      # H4: before anything reads the fields", "        why = []",
+     "tests.test_hardening2", "a malformed signed request crashes the transport instead of being refused"),
+    ("X02", "empire/edgegate.py", '    if unknown:\n        reasons.append("UNKNOWN_DATA_CLASS', '    if False:\n        reasons.append("UNKNOWN_DATA_CLASS',
+     "tests.test_hardening2", "a misspelled data class read as no such data (CHILD-DATA slips past the child-data rule)"),
+    ("X03", "empire/transport.py", "        if len(_c(wrapper.get(\"request\"))) > MAX_REQUEST_BYTES:", "        if False:",
+     "tests.test_hardening2", "an oversized request travels the whole path"),
+    ("X04", "empire/transport.py", "            if os.path.getsize(replay_log) > COMPACT_AT:     # H7: bounded -- expired keys go, live keys always stay", "            if False:",
+     "tests.test_hardening2", "the durable replay log grows without bound"),
 ]
 
 

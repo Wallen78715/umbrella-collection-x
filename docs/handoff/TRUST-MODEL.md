@@ -14,4 +14,8 @@
 | data classes (H1) | every request declares its data classes; absence is refused, never read as 'no child data' | tests/test_hardening.py hd01; H01 |
 | signed lifetime and replay across restarts (H2) | signed issuedAt/expiresAt; a durable, file-locked replay log; no log, no delivery; one clock per delivery | hd02, hd03, hd05; H02, H03, H06 |
 | connection freshness (H3) | a connection older than 24 h or without a verified time delivers nothing until re-verified | hd04; H04, H05 |
+| request shape (H4) | every signed-request field is type- and size-checked before anything reads it; malformed means refused, never a crash | tests/test_hardening2.py hx01; X01 |
+| data-class vocabulary (H5) | the Edge Gate refuses any class outside the privacy classes the gates declare (a misspelling is not 'no such data') | hx02; X02 |
+| request size (H6) | above 64 KiB refused before any signature work | hx03; X03 |
+| replay-log growth (H7) | compacted atomically under the file lock; live keys always kept | hx04; X04 |
 Out of scope and stated as such: a signer can still DECLARE data classes falsely (it is then accountable for a signed statement); only Linux was executed.

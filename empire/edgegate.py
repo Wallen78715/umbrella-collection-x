@@ -14,6 +14,9 @@ from .truth import rank
 
 VERSION = re.compile(r"^(\d+)\.(\d+)\.(\d+)$")
 CHILD = "CHILD_DATA"
+# H5: the only data classes a request may declare -- the privacy classes the gates themselves declare. An unknown or
+# misspelled class is REFUSED, never read as "no such data" ("CHILD-DATA" once slipped past the child-data rule).
+DATA_CLASSES = ("CHILD_DATA", "CONVERSATION", "FOUNDER_PRIVATE", "PROJECT_CONTENT", "SECURITY_EVIDENCE")
 
 
 def compatible(caller, platform):
@@ -118,6 +121,9 @@ def evaluate(gate, request, registry, decisions=None, replay=None, grants=None):
     except Exception:
         reasons.append("UNKNOWN_TRUTH_STATE")
     classes = set(request.get("dataClasses") or [])
+    unknown = sorted(str(c) for c in classes if c not in DATA_CLASSES)
+    if unknown:
+        reasons.append("UNKNOWN_DATA_CLASS: %s" % ", ".join(unknown))
     if CHILD in classes:
         grant = grants.get((rid, gate["systemId"], CHILD))
         if not gate["privacy"]["acceptsChildData"] or not (known and known.get("childFacing")) or not grant:
