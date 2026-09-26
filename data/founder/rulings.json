@@ -509,6 +509,19 @@
    "wording": "We are tracl two canonical empire writer it is adressed to uoy",
    "interpretation": "this conversation (the Track-2 builder) is the canonical Empire writer and the FINAL MASSIVE INTEGRATION directive is addressed to it; Track 2's own repository stays frozen at 48119bc and enters only as a package",
    "missingArtifact": "the canonical base here is track1-empire-01 @ cca466a (candidate-19, the only Empire line supplied); the newer Empire work the directive names (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns; the two-session incident records) is NOT in any supplied artefact and must be uploaded to be preserved"
+  },
+  {
+   "id": "FR-T1-041",
+   "section": "CANONICAL-BASE",
+   "scope": "writer",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "date": "2026-09-26",
+   "source": "Founder message in this conversation, 2026-09-26, after being told the newer Empire line is missing",
+   "wording": "Continue anyway",
+   "interpretation": "continue the FINAL MASSIVE INTEGRATION on candidate-19 (cca466a) without the newer Empire line; that work stays a MISSING artefact and is not claimed"
   }
  ]
 }
