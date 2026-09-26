@@ -133,6 +133,29 @@
     "git status: 5 code files + 67 staging files; HEAD 183da12 unchanged"
    ],
    "regression": "start-of-turn integrity check; the job registry; commit only through the guard after review"
+  },
+  {
+   "kind": "TRACK1_ERROR",
+   "systems": [
+    "TRACK1",
+    "CYBERKIDZ"
+   ],
+   "severity": "LOW",
+   "summary": "Track 1 invoked CyberKidz's final gate as 'sh backend/run_final_gate.sh all' from the repository root; the orchestrator re-invokes itself as sh \"$0\" <part> after cd'ing into backend/, so every part failed to open the script (exit 2, nothing ran, 0.5 s). Not a CyberKidz result: the command now follows its own usage exactly ('cd backend && sh run_final_gate.sh all') and the run is repeated; the failed record is replaced.",
+   "evidence": [
+    "data/intake/reproductions.json cyberkidz-e0803da (first attempt): lastLines 'cannot open backend/run_final_gate.sh'"
+   ]
+  },
+  {
+   "kind": "OBSERVATION",
+   "systems": [
+    "CYBERKIDZ"
+   ],
+   "severity": "MEDIUM",
+   "summary": "PRELIMINARY (cause not yet fully established): CyberKidz's own final gate, run from backend/ exactly as its usage says on a fresh restore of e0803da, ended RED (exit 1) after 972 s with its source unchanged. Its last lines show it could not create logs/s.out, logs/stg.out and data/ledger.ndjson: backend/logs/ and backend/data/ are git-ignored, so they do not exist in a fresh clone (they existed on the builder's machine). Whether that is the only cause is not yet established; the gate's own phase records and verdict are to be read before this becomes a finding for its builder.",
+   "evidence": [
+    "data/intake/reproductions.json cyberkidz-e0803da (second run): exitStatus 1, lastLines 'cannot create logs/s.out: Directory nonexistent'"
+   ]
   }
  ]
 }

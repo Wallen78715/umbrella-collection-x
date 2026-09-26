@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-26 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-26 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-26 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — MIND: cyberkidz-e0803da: NOT_GREEN (0 tests)"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -171,6 +171,11 @@
     "source": "incidents",
     "state": "OBSERVED",
     "text": "INTEGRITY_EVENT-4: at turn start an unrecorded command sequence (parent shell pid 289, started 01:20:28, not in the job registry) was found running intake under the writer lock, with UNCOMMITTED CODE CHANGES (empire/census.py, customs.py, intake.py modified; empire/rawgit.py and tests/test_rawgit.py new) and a 67-file intake staging directory. Its next step was to run the tests and commit every changed file by name, which would have committed unreviewed code (the class of INTEGRITY_EVENT-2). The sequence was killed by exact PID (parent first, then the intake process group, then an orphaned sleep) before any commit: HEAD stayed at 183da12. Evidently the work of a turn whose output never reached the Founder, as in INTEGRITY_EVENT-3. The code is reviewed and tested before anything is kept; the staging directory is discarded (derived data, regenerable). ADDENDUM (next turn): data/intake had been rewritten at 01:34:10 by a run after the 214f186 commit, and the run record did not name the code that produced it. Track 1 re-ran intake from committed code (214f186, 93 s): every file byte-identical apart from the run timestamp, so the results are exactly what the committed code produces and are kept. RUN.json now records the producing commit and any uncommitted code. (INC-019)"
+   },
+   {
+    "source": "incidents",
+    "state": "OBSERVED",
+    "text": "PRELIMINARY (cause not yet fully established): CyberKidz's own final gate, run from backend/ exactly as its usage says on a fresh restore of e0803da, ended RED (exit 1) after 972 s with its source unchanged. Its last lines show it could not create logs/s.out, logs/stg.out and data/ledger.ndjson: backend/logs/ and backend/data/ are git-ignored, so they do not exist in a fresh clone (they existed on the builder's machine). Whether that is the only cause is not yet established; the gate's own phase records and verdict are to be read before this becomes a finding for its builder. (INC-021)"
    }
   ],
   "WHAT IS STILL FAKE / SIMULATED?": [
@@ -354,7 +359,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "CyberKidz: newest cyberkidz-final-review-freeze-e0803da at e0803da — CONFIRMED identity, CARRIER_HASH_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
+    "text": "CyberKidz: newest cyberkidz-final-review-freeze-e0803da at e0803da — CONFIRMED identity, CARRIER_HASH_VERIFIED hash, battery NOT_GREEN. Not admitted to the Empire."
    },
    {
     "source": "intake",
@@ -401,9 +406,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "4ad766c48166847408ca10e3fd8fbaa2e14b7a2bed3abf8e039b81b77a1a01fd",
+  "evidenceDigest": "ef7f775e11ac8b4fb5aa712951255a494a48e1df08bc10af0c61c310dd549ee2",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-26T01:53:04Z",
+  "latestEvent": "2026-09-26T02:00:38Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

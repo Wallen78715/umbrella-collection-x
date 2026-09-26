@@ -69,7 +69,7 @@
   "source": "Track-1 intake",
   "system": "CYBERKIDZ",
   "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f",
-  "verificationState": "CONFIRMED identity, CARRIER_HASH_VERIFIED hash, battery NOT_RUN"
+  "verificationState": "CONFIRMED identity, CARRIER_HASH_VERIFIED hash, battery NOT_GREEN"
  },
  {
   "admittedCandidate": "healthkidz-master-beauty-final-candidate-v5.6.0",

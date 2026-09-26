@@ -100,13 +100,14 @@
     "current": "cyberkidz-e0803da"
    },
    "battery": {
-    "command": "sh backend/run_final_gate.sh all",
+    "command": "cd backend && sh run_final_gate.sh all",
     "parser": [
      "text-marker",
      "GATE: GREEN"
     ],
     "mayWrite": [],
-    "source": "backend/run_final_gate.sh's own usage ('sh run_final_gate.sh all': begin -> A -> B -> hard -> drills -> client -> verdict; refused on a dirty tree; manifest-driven, phase-counted, run-bound through scripts/gate_run.js, which re-derives every count from captured output and prints 'GATE: GREEN' only then); runtime evidence goes to the git-ignored .gate-runs/ ('never into tracked files')"
+    "source": "backend/run_final_gate.sh's own usage ('sh run_final_gate.sh all': begin -> A -> B -> hard -> drills -> client -> verdict; refused on a dirty tree; manifest-driven, phase-counted, run-bound through scripts/gate_run.js, which re-derives every count from captured output and prints 'GATE: GREEN' only then); runtime evidence goes to the git-ignored .gate-runs/ ('never into tracked files')",
+    "commandNote": "exactly the orchestrator's own usage, from backend/: it re-invokes itself as sh \"$0\" <part> after cd'ing into backend/, so it must be started there (Track 1's first attempt used 'sh backend/run_final_gate.sh all' and every re-invocation failed to open the script: a Track 1 invocation error, not a CyberKidz result)"
    }
   },
   {

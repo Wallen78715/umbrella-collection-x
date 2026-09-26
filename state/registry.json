@@ -103,9 +103,9 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "repositoryId": "cyberkidz",
-    "reproduced": "NOT_RUN",
+    "reproduced": "NOT_GREEN",
     "systemId": "CYBERKIDZ",
-    "testsRan": null,
+    "testsRan": 0,
     "tree": "5fcfff8384cd53beb718a868ddbd08340eea144f",
     "version": "cyberkidz-final-review-freeze-e0803da"
    }
