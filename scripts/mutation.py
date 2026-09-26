@@ -371,8 +371,8 @@ MUTANTS = [
      "tests.test_blackbox", "a self-consistent forged record accepted (the chain link unchecked)"),
     ("B04", "empire/blackbox.py", '    if anchor and (n < anchor["count"]', '    if False and (n < anchor["count"]',
      "tests.test_blackbox", "records cut off the end go unnoticed even against an anchor"),
-    ("SM1", "empire/transport.py", "        sm = safemode.state(base)\n        if sm:", "        sm = safemode.state(base)\n        if False:",
-     "tests.test_safe_shadow", "safe mode does not stop deliveries"),
+    ('SM1', 'empire/transport.py', '        if sm:\n            result = {"state": "REFUSED", "by": "TRANSPORT", "delivered": False, "reasons": ["SAFE_MODE: %s" % sm.get("reason")]}', '        if False:\n            result = {"state": "REFUSED", "by": "TRANSPORT", "delivered": False, "reasons": ["SAFE_MODE: %s" % sm.get("reason")]}',
+     'tests.test_safe_shadow', 'safe mode does not stop deliveries [anchor retargeted when the quarantine check was inserted]'),
     ("SM2", "empire/safemode.py", '    if not (d.get("status") == "CURRENT" and d.get("action") == "EXIT_SAFE_MODE"):', "    if False:",
      "tests.test_safe_shadow", "safe mode left without a Founder decision"),
     ("SM3", "empire/transport.py", '        if not blackbox.tail_ok(base + ".blackbox"):                    # what cannot be recorded is not delivered', "        if False:",
@@ -406,6 +406,11 @@ MUTANTS = [
      "tests.test_blast_radius", "the planted-fault owners of a changed file left out of the relevant tests"),
     ("BR3", "empire/blast_radius.py", "            stale += [e for e in CAMPAIGN_EVIDENCE if os.path.exists(os.path.join(root, e))]", "            pass",
      "tests.test_blast_radius", "a code change leaves the campaign evidence looking current"),
+    ("IM1", "empire/immune.py", "THRESHOLD = 5", "THRESHOLD = 10 ** 9", "tests.test_immune", "the immune system never notices a probing product"),
+    ("IM2", "empire/transport.py", '        if not sm and (who in held or "*" in held):', "        if False:", "tests.test_immune", "a quarantined sender is still served"),
+    ("IM3", "empire/immune.py", '    if not (d.get("status") == "CURRENT" and d.get("action") == "LIFT_QUARANTINE" and sender in (d.get("senders") or [])):', "    if False:",
+     "tests.test_immune", "a quarantine lifted without a Founder decision"),
+    ("IM4", "empire/transport.py", '        if not sm and (who in held or "*" in held):', "        if not sm and held:", "tests.test_immune", "containment shuts out everyone, not just the compromised sender"),
 ]
 
 

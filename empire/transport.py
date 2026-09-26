@@ -187,6 +187,11 @@ def deliver_signed(gate, wrapper, registry, kernel, trust, replay_log=None, repl
         if not blackbox.tail_ok(base + ".blackbox"):                    # what cannot be recorded is not delivered
             safemode.enter(base, "BLACK_BOX_UNREADABLE: the forensic record cannot be extended", "TRANSPORT", now)
         sm = safemode.state(base)
+        from . import immune
+        held = immune.quarantined(base)                                 # §013: a contained sender is held; everyone else is not
+        who = wrapper.get("signer") if isinstance(wrapper, dict) else None
+        if not sm and (who in held or "*" in held):
+            sm = {"reason": "SENDER_QUARANTINED: %s -- %s" % (who, held.get(who) or held.get("*"))}
         if sm:
             result = {"state": "REFUSED", "by": "TRANSPORT", "delivered": False, "reasons": ["SAFE_MODE: %s" % sm.get("reason")]}
             try:
@@ -282,6 +287,12 @@ def leave_safe_mode(replay_log, decision_id):
     """Only a CURRENT Founder decision from the COMMITTED register (action EXIT_SAFE_MODE) ends safe mode."""
     from . import safemode
     return safemode.leave(replay_log, decision_id, _register_decisions())
+
+
+def lift_quarantine(replay_log, sender, decision_id):
+    """Only a CURRENT Founder decision from the COMMITTED register (action LIFT_QUARANTINE, naming the sender) lifts it."""
+    from . import immune
+    return immune.lift(replay_log, sender, decision_id, _register_decisions())
 
 
 def verify_connection(gate, peer, capability, nonce):
