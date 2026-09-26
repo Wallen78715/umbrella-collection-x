@@ -211,16 +211,16 @@
   "nature": "ADVICE to the Founder, not an admission decision",
   "observed": [
    {
-    "battery": "REPRODUCED_AT_OTHER_COMMIT (1 tests)",
+    "battery": "PORTABLE_VERIFICATION_CARRIER (30 tests)",
     "candidate": "healthkidz-master-beauty-final-candidate-v5.6.0",
     "checksum": "RECORDED_HASH_VERIFIED",
     "identity": "CONFIRMED",
     "passport": "NOT_PROBED"
    }
   ],
-  "recommendation": "HOLD_REPRODUCED_AT_OTHER_COMMIT",
+  "recommendation": "HOLD_AWAITING_PASSPORT_PROBE",
   "system": "HEALTHKIDZ",
-  "why": "its own verification ran (see the reproduction record) but at another commit, a declared route; a run elsewhere never counts for this candidate (H23) without a Founder ruling"
+  "why": "no passport probe has run yet"
  },
  "HOLLYWOOD_ZERO": {
   "capabilityStates": {

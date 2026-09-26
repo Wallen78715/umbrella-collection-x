@@ -116,7 +116,7 @@
     }
    },
    "reproductions": {
-    "current": "healthkidz-recovery-983dca2"
+    "current": "healthkidz-carrier-proof-983dca2"
    },
    "battery": {
     "command": "sh healthkidz/recovery/verify.sh 983dca2",
@@ -173,7 +173,8 @@
     "source": "START-HERE.md step 4 'HK_ROOT=$PWD python3 healthkidz/master/master_gate.py <run-id> <phase>' for the 10 phases in docs/RELEASE-VERIFY.md (new run ids; run1-run3 are historical); 'three consecutive green runs on the same HEAD constitute a candidate'; mayWrite = the gate's own RESTORE list and the folder it cleans, plus this run's own evidence files",
     "workRoot": "/srv/track1-work",
     "workRootWhy": "HealthKidz's server refuses a production database under /tmp/ or /var/tmp/ (v51src/server.py line 41, fail closed); its clean-room stage places the database inside the checkout, so the checkout must live outside /tmp. /srv/track1-work is outside /tmp and outside every path HealthKidz declares prohibited."
-   }
+   },
+   "reproductionsNote": "FR-T1-039: the counting reproduction is the full declared proof through the verification carrier (recovery checks + 10 phases x 3 runs, byte identity every run); the partial RECOVERY VERIFY OK record (healthkidz-recovery-983dca2) is kept as evidence and never admits on its own"
   },
   {
    "systemId": "LION_BEAT",

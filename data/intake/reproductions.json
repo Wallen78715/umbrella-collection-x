@@ -24,6 +24,128 @@
   ],
   "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
  },
+ "healthkidz-carrier-proof-983dca2": {
+  "at": "2026-09-26T00:05:54Z",
+  "batteries": 10,
+  "bundleSha256": "b00caa35a478ee1043023fb2cf026af9635833ff37ccd907701f8d0cb481ed62",
+  "carrier": {
+   "byteIdentity": true,
+   "canonicalProductManifest": {
+    "healthkidz-captain-runtime.js": "472bf5b31a4e1d322f2449ae6bdca901eef09df2d1d7df4084ae920e673b4ba4",
+    "healthkidz-client.js": "ae5c57922fdd41440e30a2ea6d705d1cb855cd4bbac0e80840bfc9ff4cd77623",
+    "healthkidz-crew-candidate.jsx": "68f59874972a3605b7b46bebcab056af5c048abcdf03d17c7c3f3557c82c6391",
+    "v51src/server.py": "9cf82e71e777ba096dea56ff60d528a4423b6404ce533e6695d024e99b964542"
+   },
+   "frozenProductCommit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+   "frozenProductTree": "af75072b196179c38cfbf6c063870acc817e12f0",
+   "recoveryVerify": true,
+   "sourceStability": true,
+   "statement": "verification executed by the portable carrier against frozen-product-equivalent bytes; the portable tooling exists at the carrier commit, not at the frozen commit",
+   "verificationCarrierCommit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+   "verificationCarrierTree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a",
+   "verifierResult": "GREEN"
+  },
+  "command": "python3 /tmp/w/empire/empire/drivers/healthkidz_master.py",
+  "commandSource": "START-HERE.md step 4 'HK_ROOT=$PWD python3 healthkidz/master/master_gate.py <run-id> <phase>' for the 10 phases in docs/RELEASE-VERIFY.md (new run ids; run1-run3 are historical); 'three consecutive green runs on the same HEAD constitute a candidate'; mayWrite = the gate's own RESTORE list and the folder it cleans, plus this run's own evidence files",
+  "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+  "declaredWrites": [
+   "healthkidz/pack1b/evidence-batteries.json",
+   "healthkidz/pack1b/evidence-oracle-timing.json",
+   "healthkidz/SBOM.json",
+   "healthkidz/pack3/evidence-performance.json",
+   "healthkidz/pack3/evidence-sensor-lifecycle.json",
+   "healthkidz/pack3/evidence-cross-modality.json",
+   "healthkidz/pack4/evidence-hk4f2-order-independence.json",
+   "healthkidz/pack4/HK-4-F3-FAILURE-MATRIX.json",
+   "healthkidz/pack4/HK-4-F3-TRACE.log",
+   "healthkidz/master/HK-MASTER-JOURNEY.json",
+   "healthkidz/master/HK-MASTER-SECRET-SWEEP.json",
+   "healthkidz/CANONICAL.json",
+   "healthkidz/pack1b/evidence/",
+   "healthkidz/master/evidence/master-gate-track1-r*"
+  ],
+  "environment": {
+   "git": "git version 2.43.0",
+   "node": "v22.22.2",
+   "platform": "Linux-6.18.44-fc-v42-x86_64-with-glibc2.39",
+   "python": "3.12.3"
+  },
+  "exitStatus": 0,
+  "failed": false,
+  "gateDetail": {
+   "byteIdentityEveryRun": true,
+   "carrier": {
+    "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+    "manifestFiles": 4,
+    "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a"
+   },
+   "failed": [],
+   "recoveryVerify": true,
+   "runs": [
+    {
+     "byteIdentityAfter": true,
+     "byteIdentityBefore": true,
+     "carrierStable": true,
+     "failedPhases": [],
+     "headStable": true,
+     "overall": "PASS",
+     "phasesOk": 10,
+     "run": "track1-r1"
+    },
+    {
+     "byteIdentityAfter": true,
+     "byteIdentityBefore": true,
+     "carrierStable": true,
+     "failedPhases": [],
+     "headStable": true,
+     "overall": "PASS",
+     "phasesOk": 10,
+     "run": "track1-r2"
+    },
+    {
+     "byteIdentityAfter": true,
+     "byteIdentityBefore": true,
+     "carrierStable": true,
+     "failedPhases": [],
+     "headStable": true,
+     "overall": "PASS",
+     "phasesOk": 10,
+     "run": "track1-r3"
+    }
+   ],
+   "statement": "verification executed by the portable carrier against frozen-product-equivalent bytes; the tooling exists at the carrier commit, not at the frozen commit",
+   "unit": "master-gate phases across three runs"
+  },
+  "ok": true,
+  "ran": 30,
+  "ref": "healthkidz-transfer-seal-repair",
+  "result": "GREEN",
+  "route": {
+   "candidateCommit": "bfa1e74d53d9b028584ceac932b204413adef7b0",
+   "candidateTree": "af75072b196179c38cfbf6c063870acc817e12f0",
+   "commit": "983dca2af50a3bcaef0b6705942a11c708a93c90",
+   "manifestSource": "HealthKidz RECOVERY-MANIFEST.json frozen_product.files (Transfer Seal R1 package, hash-verified)",
+   "productManifest": {
+    "healthkidz-captain-runtime.js": "472bf5b31a4e1d322f2449ae6bdca901eef09df2d1d7df4084ae920e673b4ba4",
+    "healthkidz-client.js": "ae5c57922fdd41440e30a2ea6d705d1cb855cd4bbac0e80840bfc9ff4cd77623",
+    "healthkidz-crew-candidate.jsx": "68f59874972a3605b7b46bebcab056af5c048abcdf03d17c7c3f3557c82c6391",
+    "v51src/server.py": "9cf82e71e777ba096dea56ff60d528a4423b6404ce533e6695d024e99b964542"
+   },
+   "ref": "healthkidz-transfer-seal-repair",
+   "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a",
+   "why": "HealthKidz's own portable route (START-HERE.md steps 2-3): the frozen tag's gate is bound to /home/claude; the transfer head's product files are byte-identical to the frozen tag (checked by Track 1: all four recorded product-file hashes match at both commits)"
+  },
+  "seconds": 741.0,
+  "sourceUnchanged": true,
+  "system": "HEALTHKIDZ",
+  "tail": [],
+  "tree": "5b66e80edb55b8479b6362132b87f4f8b9be6d7a",
+  "verdict": "GATE_GREEN",
+  "workRoot": {
+   "path": "/srv/track1-work",
+   "why": "HealthKidz's server refuses a production database under /tmp/ or /var/tmp/ (v51src/server.py line 41, fail closed); its clean-room stage places the database inside the checkout, so the checkout must live outside /tmp. /srv/track1-work is outside /tmp and outside every path HealthKidz declares prohibited."
+  }
+ },
  "healthkidz-master-983dca2": {
   "at": "2026-09-25T23:50:48Z",
   "batteries": 10,

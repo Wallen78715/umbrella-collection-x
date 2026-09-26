@@ -158,9 +158,9 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "repositoryId": "healthkidz",
-    "reproduced": "REPRODUCED_AT_OTHER_COMMIT",
+    "reproduced": "PORTABLE_VERIFICATION_CARRIER",
     "systemId": "HEALTHKIDZ",
-    "testsRan": 1,
+    "testsRan": 30,
     "tree": "af75072b196179c38cfbf6c063870acc817e12f0",
     "version": "healthkidz-master-beauty-final-candidate-v5.6.0"
    }
@@ -189,7 +189,7 @@
    "PRODUCT": "NOT_ASSESSED",
    "SAFETY": "NOT_ASSESSED",
    "SECURITY": "NOT_ASSESSED",
-   "TECHNOLOGY": "NOT_ASSESSED"
+   "TECHNOLOGY": "BUILDER_TESTED"
   },
   "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {

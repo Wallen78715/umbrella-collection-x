@@ -89,7 +89,7 @@
   "source": "Track-1 intake",
   "system": "HEALTHKIDZ",
   "tree": "af75072b196179c38cfbf6c063870acc817e12f0",
-  "verificationState": "CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery REPRODUCED_AT_OTHER_COMMIT"
+  "verificationState": "CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery PORTABLE_VERIFICATION_CARRIER"
  },
  {
   "admittedCandidate": null,
