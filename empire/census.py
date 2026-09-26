@@ -104,13 +104,25 @@ def _walk(rec):
         yield from _walk(sub)
 
 
+BATTERY_ACCEPTED = ("GREEN", "PORTABLE_VERIFICATION_CARRIER")     # one list for admission, readiness and customs
+
+
+def _carrier_ok(repro, commit, tree):
+    """FR-T1-039: a run at the verification carrier counts only when every field is present and proves it."""
+    c = repro.get("carrier") or {}
+    return (c.get("frozenProductCommit") == commit and c.get("frozenProductTree") == tree
+            and c.get("verificationCarrierCommit") == repro.get("commit") and c.get("verificationCarrierTree") == repro.get("tree")
+            and bool(c.get("canonicalProductManifest")) and c.get("byteIdentity") is True and c.get("sourceStability") is True
+            and c.get("verifierResult") == "GREEN" and repro.get("result") == "GREEN" and c.get("recoveryVerify") is True)
+
+
 def _reproduced(repro, commit, tree):
     """H23: a reproduction counts for a candidate only when it ran at THAT candidate's commit and tree; a run at another
     commit (for example a product's transfer or recovery route) is recorded as such and never admits."""
     if not repro:
         return "NOT_RUN"
     if (repro.get("commit"), repro.get("tree")) != (commit, tree):
-        return "REPRODUCED_AT_OTHER_COMMIT"
+        return "PORTABLE_VERIFICATION_CARRIER" if _carrier_ok(repro, commit, tree) else "REPRODUCED_AT_OTHER_COMMIT"
     return repro.get("result", "NOT_RUN")
 
 
@@ -153,7 +165,7 @@ def build_registry(inp):
         readiness = {d: "NOT_ASSESSED" for d in READINESS_DIMENSIONS}
         readiness["FEDERATION"] = "NONE"
         readiness["INDEPENDENT_ASSURANCE"] = "NONE"
-        if any(c["reproduced"] == "GREEN" for c in cands):
+        if any(c["reproduced"] in BATTERY_ACCEPTED for c in cands):
             readiness["TECHNOLOGY"] = "BUILDER_TESTED"
         entry = {
             "systemId": sid, "name": s["name"], "role": s["role"], "roleSource": "directive §" + s["section"],
@@ -180,7 +192,7 @@ ANCHORED = ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIF
 
 def admissible(c):
     """Customs law: bytes anchored by a checksum (FR-T1-014/018), own battery green, passport probe VERIFIED (FR-T1-017)."""
-    return (c["hashAnchor"] in ANCHORED and c["reproduced"] == "GREEN"
+    return (c["hashAnchor"] in ANCHORED and c["reproduced"] in BATTERY_ACCEPTED
             and (c.get("lastProbe") or {}).get("state") == "VERIFIED")
 
 

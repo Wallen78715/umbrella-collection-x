@@ -52,7 +52,8 @@ def parse_json_verdict(output, ok_verdict):
             except ValueError:
                 continue
             ran = int(d.get("tests_pass") or 0) + int(d.get("tests_fail") or 0)
-            detail = {k: d[k] for k in ("failed", "census", "coverage", "mayBeCalledFull", "unit") if k in d}
+            detail = {k: d[k] for k in ("failed", "census", "coverage", "mayBeCalledFull", "unit", "runs", "recoveryVerify",
+                                         "byteIdentityEveryRun", "carrier", "statement") if k in d}
             return {"ran": ran, "ok": d.get("verdict") == ok_verdict and not d.get("tests_fail"),
                     "failed": bool(d.get("tests_fail")), "verdict": d.get("verdict"), "batteries": d.get("batteries"),
                     "gateDetail": detail}                     # the gate's own account of WHY, kept with the evidence
@@ -66,7 +67,8 @@ def parse_text_marker(output, marker):
             "lastLines": [ln[:200] for ln in output.strip().splitlines()[-4:]]}
 
 
-def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout=3600, may_write=(), parser=None):
+def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout=3600, may_write=(), parser=None,
+              extra_env=None):
     """parser: None (unittest summary) or ("json-verdict", "<the gate's own success verdict>")."""
     rec = {"ref": ref, "command": command, "result": "NOT_RUN", "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     if may_write:
@@ -84,7 +86,7 @@ def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout
         try:
             with SourceGuard(root, may_write=may_write) as g:
                 # bytecode caches are not source; keep them out rather than loosen the guard
-                env = child_env(os.path.join(workdir, "home-" + os.path.basename(root)))   # H15
+                env = child_env(os.path.join(workdir, "home-" + os.path.basename(root)), extra_env)   # H15
                 os.makedirs(env["HOME"], exist_ok=True)
                 p = run_limited(command, root, env, timeout, shell=True)                        # bounded (H18)
             rec["sourceUnchanged"] = True

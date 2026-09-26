@@ -56,6 +56,25 @@ class RegistryBranchTests(unittest.TestCase):
         inp["repro"]["lion-land-169a581"]["tree"] = "0" * 40                    # same commit, other tree
         self.assertEqual(C.build_registry(inp)["LION_LAND"]["candidates"][0]["reproduced"], "REPRODUCED_AT_OTHER_COMMIT")
 
+    def test_a_portable_verification_carrier_counts_only_when_every_field_proves_it(self):
+        # FR-T1-039: WHAT is verified (the frozen product) is separate from WHAT verifies it (the carrier)
+        from empire.census import _reproduced
+        frozen_c, frozen_t, car_c, car_t = "f" * 40, "e" * 40, "c" * 40, "d" * 40
+        good = {"commit": car_c, "tree": car_t, "result": "GREEN", "carrier": {
+            "frozenProductCommit": frozen_c, "frozenProductTree": frozen_t, "verificationCarrierCommit": car_c,
+            "verificationCarrierTree": car_t, "canonicalProductManifest": {"p.js": "1" * 64}, "byteIdentity": True,
+            "sourceStability": True, "verifierResult": "GREEN", "recoveryVerify": True}}
+        self.assertEqual(_reproduced(good, frozen_c, frozen_t), "PORTABLE_VERIFICATION_CARRIER")
+        self.assertEqual(_reproduced(dict(good, carrier=None), frozen_c, frozen_t), "REPRODUCED_AT_OTHER_COMMIT")
+        for field, bad in (("frozenProductCommit", "0" * 40), ("frozenProductTree", "0" * 40),
+                           ("verificationCarrierCommit", "0" * 40), ("verificationCarrierTree", "0" * 40),
+                           ("canonicalProductManifest", {}), ("byteIdentity", False), ("sourceStability", False),
+                           ("verifierResult", "NOT_GREEN"), ("recoveryVerify", False)):
+            r = dict(good, carrier=dict(good["carrier"], **{field: bad}))
+            self.assertEqual(_reproduced(r, frozen_c, frozen_t), "REPRODUCED_AT_OTHER_COMMIT", field)
+        self.assertEqual(_reproduced(dict(good, result="NOT_GREEN"), frozen_c, frozen_t), "REPRODUCED_AT_OTHER_COMMIT")
+        self.assertEqual(_reproduced(good, "9" * 40, frozen_t), "REPRODUCED_AT_OTHER_COMMIT")   # another candidate
+
     def test_technology_readiness_needs_a_green_battery(self):
         inp = fresh()
         for r in inp["repro"].values():

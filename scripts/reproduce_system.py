@@ -50,7 +50,10 @@ def main():
               encoding="utf-8") as f:
         pv = json.load(f)["provenance"]
     lock = hold_writer(ROOT, "reproduce_system")
-    wd = tempfile.mkdtemp(prefix="rs-")
+    work_root = spec.get("workRoot")                 # a product's own rule may refuse /tmp (HealthKidz production safety)
+    if work_root:
+        os.makedirs(work_root, exist_ok=True)
+    wd = tempfile.mkdtemp(prefix="rs-", dir=work_root)
     try:
         bundle = find_by_bytes(a.uploads, pv["bundleSha256"], wd)
         if not bundle:
@@ -59,10 +62,28 @@ def main():
         command = spec["command"].replace("{EMPIRE}", ROOT)       # a Track-1 driver, when the product has no single gate
         route = spec.get("route")          # a product's own declared verification route at another commit (recorded)
         at = route or pv
-        rec = reproduce(bundle, at["ref"], at["commit"], at["tree"], command, wd,
+        extra_env = dict(spec.get("env") or {})
+        if route and route.get("productManifest"):
+            extra_env.update(HK_FROZEN_MANIFEST=json.dumps({"files": route["productManifest"]}),
+                             HK_CARRIER_COMMIT=route["commit"], HK_CARRIER_TREE=route["tree"])
+        rec = reproduce(bundle, at["ref"], at["commit"], at["tree"], command, wd, extra_env=extra_env,
                         may_write=tuple(spec.get("mayWrite") or ()), parser=tuple(spec["parser"]) if spec.get("parser") else None)
         if route:
             rec["route"] = dict(route, candidateCommit=pv["commit"], candidateTree=pv["tree"])
+            gd = rec.get("gateDetail") or {}
+            runs = gd.get("runs") or []
+            if route.get("productManifest"):
+                rec["carrier"] = {                    # FR-T1-039: WHAT is verified, separate from WHAT verifies it
+                    "frozenProductCommit": pv["commit"], "frozenProductTree": pv["tree"],
+                    "verificationCarrierCommit": route["commit"], "verificationCarrierTree": route["tree"],
+                    "canonicalProductManifest": route["productManifest"],
+                    "byteIdentity": bool(gd.get("byteIdentityEveryRun")) and bool(runs),
+                    "verifierResult": rec.get("result"), "recoveryVerify": gd.get("recoveryVerify"),
+                    "sourceStability": bool(rec.get("sourceUnchanged")) and bool(runs) and all(r.get("carrierStable") for r in runs),
+                    "statement": "verification executed by the portable carrier against frozen-product-equivalent bytes; the "
+                                 "portable tooling exists at the carrier commit, not at the frozen commit"}
+        if work_root:
+            rec["workRoot"] = {"path": work_root, "why": spec.get("workRootWhy")}
         rec.update(bundleSha256=pv["bundleSha256"], commandSource=spec["source"], system=a.system,
                    environment={"python": platform.python_version(), "git": git("--version"), "platform": platform.platform(),
                                 "node": shutil.which("node") and os.popen("node --version").read().strip()})

@@ -259,6 +259,12 @@ MUTANTS = [
      '"secretsNeverRevealed": True,', "tests.test_lionland_live", "diagnostics revealing a secret's value pass"),
     ("M115", "empire/census.py", '    if (repro.get("commit"), repro.get("tree")) != (commit, tree):', "    if False:",
      "tests.test_census_units", "a reproduction at another commit is credited to the candidate (H23)"),
+    ("M116", "empire/census.py", '            and bool(c.get("canonicalProductManifest")) and c.get("byteIdentity") is True and c.get("sourceStability") is True',
+     '            and bool(c.get("canonicalProductManifest")) and c.get("sourceStability") is True', "tests.test_census_units",
+     "a verification carrier counts without proving the product bytes identical (FR-T1-039)"),
+    ("M117", "empire/drivers/healthkidz_master.py", '    identity_ok = all(r["byteIdentityBefore"] and r["byteIdentityAfter"] and r["carrierStable"] for r in runs)',
+     '    identity_ok = all(r["byteIdentityBefore"] for r in runs)', "tests.test_healthkidz_driver",
+     "a product substituted during a run, or a moved carrier, goes unnoticed (FR-T1-039)"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

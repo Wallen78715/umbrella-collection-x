@@ -300,6 +300,12 @@
   "what": "FR-T1-038 intake (CURRENT)"
  },
  {
+  "at": "2026-09-25",
+  "event": "FOUNDER_RULING",
+  "system": "HEALTHKIDZ,*",
+  "what": "FR-T1-039 admission (CURRENT)"
+ },
+ {
   "at": "2026-09-25T02:05:28+00:00",
   "event": "LINE_ADVANCED",
   "system": "UMBRELLA_TRACK2",
@@ -400,5 +406,11 @@
   "event": "BATTERY_REPRODUCED",
   "system": "MIND",
   "what": "healthkidz-recovery-983dca2: GREEN (1 tests)"
+ },
+ {
+  "at": "2026-09-25T23:50:48Z",
+  "event": "BATTERY_REPRODUCED",
+  "system": "MIND",
+  "what": "healthkidz-master-983dca2: NOT_GREEN (30 tests)"
  }
 ]

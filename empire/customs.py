@@ -8,7 +8,7 @@ The recommendation is mechanical; it is advice to the Founder, never an admissio
 """
 from collections import Counter
 
-from .census import admissible, ANCHORED
+from .census import admissible, ANCHORED, BATTERY_ACCEPTED
 
 RECOMMENDATIONS = ("ADMITTED_CONTRACT_ONLY", "HOLD_PENDING_CHECKSUM", "HOLD_PASSPORT_FAILED", "HOLD_AWAITING_PASSPORT_PROBE",
                    "HOLD_BATTERY_NOT_GREEN", "HOLD_AWAITING_BATTERY", "HOLD_REPRODUCED_AT_OTHER_COMMIT", "TRACK2_LANE",
@@ -71,7 +71,7 @@ def report(state, sid):
                         "commit, a declared route; a run elsewhere never counts for this candidate (H23) without a Founder ruling")
         elif c["reproduced"] == "NOT_RUN":
             rec, why = "HOLD_AWAITING_BATTERY", "own battery not yet reproduced by Track 1"      # not run is not failed
-        elif c["reproduced"] != "GREEN":
+        elif c["reproduced"] not in BATTERY_ACCEPTED:
             rec, why = "HOLD_BATTERY_NOT_GREEN", "own battery reproduced and not green (%s)" % c["reproduced"]
         else:
             rec, why = (("HOLD_PASSPORT_FAILED", "passport probe ran and was not VERIFIED: %s"
