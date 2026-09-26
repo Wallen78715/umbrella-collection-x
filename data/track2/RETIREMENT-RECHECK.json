@@ -1,0 +1,10 @@
+{
+ "record": "TRACK 2 RETIREMENT RE-CHECK (closure \u00a75)",
+ "status": "TRACK 2 ACTIVE DEVELOPMENT: RETIRED (unchanged)",
+ "checks": {
+  "history": "a fresh bundle of Track 2 has every ref at the same object as the copy preserved with candidate 1 (24 refs)",
+  "lock": "a commit attempt with Track 2's former session identity was REFUSED (writer RETIRED); HEAD stayed 48119bc",
+  "attribution": "all 50 vendored kernel files in candidate 2 are byte-identical to Track-2 candidate 2d32ad9 in the preserved history",
+  "preservation": "Track 2's history bundle is in UMBRELLA-CANONICAL-2-COMPLETE.zip; its packages are in the candidate-2 handoff"
+ }
+}
