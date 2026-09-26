@@ -378,6 +378,12 @@
   "what": "healthkidz-master-983dca2: NOT_GREEN (30 tests)"
  },
  {
+  "at": "2026-09-26",
+  "event": "FOUNDER_RULING",
+  "system": "*",
+  "what": "FR-T1-040 writer (CURRENT)"
+ },
+ {
   "at": "2026-09-26T00:05:54Z",
   "event": "BATTERY_REPRODUCED",
   "system": "MIND",
