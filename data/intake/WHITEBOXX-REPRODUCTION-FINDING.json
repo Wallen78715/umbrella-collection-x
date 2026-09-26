@@ -1,0 +1,12 @@
+{
+ "record": "WHITEBOXX REPRODUCTION FINDING (\u00a7009, \u00a7013) -- a product-side defect, reported, NOT repaired by Umbrella",
+ "system": "WHITEBOXX",
+ "candidate": "product-01 469293d8642844288186b33772b48ec6c1871119 tree ac3f1c1a",
+ "anchoredArtifact": "81fb7ffeadbc7f0f7a444e4e598ececb6303512b5b7a6dbd7e4018d3ad685286 (the handoff bundle; byte-identical copy available to this line)",
+ "gate": "WHITEBOXX's own documented verification through empire/drivers/whiteboxx_gate.py: 67 applicable batteries, 65 green, 2 red (test_ops_instruments.py, test_ops_manifest.py); coverage 1.0",
+ "cause": "checks IN-8, MF-7 and MF-8 run `sys.path.insert(0, '/tmp')` and `import dispose`: they depended on /tmp/dispose.py, a file OUTSIDE the repository on the WHITEBOXX builder's machine. The tree contains ops/dispose.py, which those checks do not import. WHITEBOXX's own 'HOW TO RECONSTRUCT' does not mention it.",
+ "reproducedHere": "2026-09-26, from the anchored bundle at the pinned commit: the same three checks raise ModuleNotFoundError: No module named 'dispose'",
+ "consequence": "WHITEBOXX's gate cannot be reproduced from its bundle alone; the Empire correctly does not admit it; its Edge Gate exports nothing",
+ "notDone": "Umbrella does NOT place a copy at /tmp to turn the gate green: that would manufacture the hidden machine state that is the defect",
+ "owner": "WAITING ON PRODUCT WRITER (WHITEBOXX's owner): import ops.dispose (or ship dispose on the documented path), then re-run the handoff's own reconstruction"
+}

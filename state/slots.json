@@ -1,0 +1,232 @@
+[
+ {
+  "artifact": "the Founder's PRODUCTION signing key (public half only)",
+  "blocks": [
+   "every act that needs the Founder's signature (cross-system writes, irreversible commands)"
+  ],
+  "evidence": {
+   "kind": "production-key",
+   "path": "data/founder/production-key.json"
+  },
+  "expectedType": "Ed25519 public key registry, state ACTIVE",
+  "id": "SLOT-PRODUCTION-FOUNDER-KEY",
+  "insertion": "the Founder runs the key ceremony and supplies data/founder/production-key.json (public key only)",
+  "provenance": "created by the Founder alone with founder-kit; Umbrella never generates or holds Founder keys",
+  "status": "FOUNDER_ACTION_PENDING",
+  "usableWithout": [
+   "everything read-only; contract checks; the cockpit; tests with a clearly labelled development key"
+  ],
+  "validation": "founder_keys.load(path, mode='production') returns CONFIGURED; a DEV_INTEGRATION key never counts",
+  "wording": "the Founder's PRODUCTION signing key (public half only): only the Founder can supply this"
+ },
+ {
+  "artifact": "an independent review result for the candidate",
+  "blocks": [
+   "any claim of INDEPENDENTLY_REVIEWED"
+  ],
+  "evidence": {
+   "kind": "independent-review",
+   "path": "data/review/independent-review.json"
+  },
+  "expectedType": "a report written with the review Package A template",
+  "id": "SLOT-INDEPENDENT-REVIEW",
+  "insertion": "the Founder sends Package A and records the returned report in data/review/independent-review.json",
+  "provenance": "a reviewer who is not the builder (no Claude session of this programme)",
+  "status": "EXTERNAL_PENDING",
+  "usableWithout": [
+   "everything else; the candidate stays BUILDER_VERIFIED_ONLY"
+  ],
+  "validation": "reviewer present, independentOfBuilder true, report hash recorded, reviewer not a builder identity",
+  "wording": "an independent review result for the candidate: waiting on someone outside the programme"
+ },
+ {
+  "artifact": "the bundle of the admitted MIND candidate (mind-d54de94-review-candidate, anchored 94c8ab6f...)",
+  "blocks": [
+   "a live MIND connection",
+   "Captain's ANCHORED artifact"
+  ],
+  "evidence": {
+   "kind": "connection",
+   "system": "MIND"
+  },
+  "expectedType": "git bundle, checksum-anchored",
+  "id": "SLOT-MIND-ADMITTED-ARTIFACT",
+  "insertion": "upload the bundle; run the Empire intake, then scripts/connect_live.py",
+  "provenance": "the MIND builder's delivered package",
+  "status": "MISSING",
+  "usableWithout": [
+   "MIND contract checks; the Captain connection through a labelled SUBSTITUTE bundle"
+  ],
+  "validation": "a live connection record at the admitted identity (data/connections/MIND.json)",
+  "wording": "the bundle of the admitted MIND candidate (mind-d54de94-review-candidate, anchored 94c8ab6f...): not supplied"
+ },
+ {
+  "artifact": "a WHITEBOXX build whose own gate reproduces from its bundle alone",
+  "blocks": [
+   "WHITEBOXX admission, its Edge Gate exports, any WHITEBOXX connection"
+  ],
+  "evidence": {
+   "key": "whiteboxx-pre-external-01",
+   "kind": "reproduction"
+  },
+  "expectedType": "WHITEBOXX release bundle",
+  "id": "SLOT-WHITEBOXX-REPRODUCIBLE-GATE",
+  "insertion": "the WHITEBOXX owner fixes the /tmp/dispose.py dependency (data/intake/WHITEBOXX-REPRODUCTION-FINDING.json) and delivers a new bundle",
+  "provenance": "the WHITEBOXX builder",
+  "status": "WAITING_ON_PRODUCT_WRITER",
+  "usableWithout": [
+   "everything that does not need WHITEBOXX's verdicts"
+  ],
+  "validation": "the Empire's WHITEBOXX driver reports a green reproduction",
+  "wording": "a WHITEBOXX build whose own gate reproduces from its bundle alone: waiting on the product's own writer"
+ },
+ {
+  "artifact": "a Commander Vault bundle",
+  "blocks": [
+   "Commander Vault in the registry and the portfolio"
+  ],
+  "evidence": {
+   "item": "2.8",
+   "kind": "missing-queue"
+  },
+  "expectedType": "full-repository archive with checksum",
+  "id": "SLOT-COMMANDER-VAULT",
+  "insertion": "run the Empire intake over the delivered archive (a copy arrived in the Captain Mind V1 package on 2026-09-26, checksums OK, not yet taken in)",
+  "provenance": "the Commander Vault builder",
+  "status": "MISSING",
+  "usableWithout": [
+   "everything else"
+  ],
+  "validation": "Empire intake stages up to REGISTERED",
+  "wording": "a Commander Vault bundle: not supplied"
+ },
+ {
+  "artifact": "Captain Mind as its own bundle (CM-05x)",
+  "blocks": [
+   "Captain Mind's newer lineage in the registry"
+  ],
+  "evidence": {
+   "item": "2.7",
+   "kind": "missing-queue"
+  },
+  "expectedType": "full-repository archive with checksum",
+  "id": "SLOT-CAPTAIN-MIND-OWN-BUNDLE",
+  "insertion": "run the Empire intake over the delivered archive (CM-05C/CM-05D arrived in the Captain Mind V1 package on 2026-09-26, checksums OK, not yet taken in)",
+  "provenance": "the Captain Mind builder",
+  "status": "MISSING",
+  "usableWithout": [
+   "the Captain connection at 3018537"
+  ],
+  "validation": "Empire intake stages up to REGISTERED",
+  "wording": "Captain Mind as its own bundle (CM-05x): not supplied"
+ },
+ {
+  "artifact": "Lion Beat's product-side player reference / port for the collectible bridge",
+  "blocks": [
+   "the Lion Beat <-> Lion Land collectible bridge"
+  ],
+  "evidence": {
+   "kind": "port",
+   "path": "data/ports/LION_BEAT.json"
+  },
+  "expectedType": "a port artefact inside a Lion Beat release",
+  "id": "SLOT-LION-BEAT-PLAYER-PORT",
+  "insertion": "the Lion Beat writer ships the port; Umbrella records it after intake",
+  "provenance": "the Lion Beat writer",
+  "status": "WAITING_ON_PRODUCT_WRITER",
+  "usableWithout": [
+   "the Empire-side conformance contract and receiving interface (SIMULATED)"
+  ],
+  "validation": "a port record data/ports/LION_BEAT.json with artifact identity",
+  "wording": "Lion Beat's product-side player reference / port for the collectible bridge: waiting on the product's own writer"
+ },
+ {
+  "artifact": "Lion Land's product-side receiving port for the collectible bridge",
+  "blocks": [
+   "the Lion Beat <-> Lion Land collectible bridge"
+  ],
+  "evidence": {
+   "kind": "port",
+   "path": "data/ports/LION_LAND.json"
+  },
+  "expectedType": "a port artefact inside a Lion Land release",
+  "id": "SLOT-LION-LAND-RECEIVING-PORT",
+  "insertion": "the Lion Land writer ships the port; Umbrella records it after intake",
+  "provenance": "the Lion Land writer",
+  "status": "WAITING_ON_PRODUCT_WRITER",
+  "usableWithout": [
+   "the Empire-side conformance contract (SIMULATED)"
+  ],
+  "validation": "a port record data/ports/LION_LAND.json with artifact identity",
+  "wording": "Lion Land's product-side receiving port for the collectible bridge: waiting on the product's own writer"
+ },
+ {
+  "artifact": "execution evidence on macOS and Windows",
+  "blocks": [
+   "any cross-platform claim"
+  ],
+  "evidence": {
+   "kind": "portability",
+   "systems": [
+    "macos",
+    "windows"
+   ]
+  },
+  "expectedType": "a battery run record per operating system",
+  "id": "SLOT-NON-LINUX-PROOF",
+  "insertion": "run scripts/battery.py --strict on that OS and record the result",
+  "provenance": "a machine running that operating system",
+  "status": "VERIFICATION_LIMITATION",
+  "usableWithout": [
+   "everything on Linux (verified)"
+  ],
+  "validation": "data/portability/<os>.json with ran > 0 and a green result",
+  "wording": "execution evidence on macOS and Windows: not verified -- no execution evidence"
+ },
+ {
+  "artifact": "credentials for external services and their adapters",
+  "blocks": [
+   "any live external service"
+  ],
+  "evidence": {
+   "kind": "external",
+   "path": "data/external"
+  },
+  "expectedType": "provider credentials held outside the repository",
+  "id": "SLOT-EXTERNAL-CREDENTIALS",
+  "insertion": "configure outside the repository; record only the adapter's existence and scope",
+  "provenance": "the Founder or service owner",
+  "status": "EXTERNAL_PENDING",
+  "usableWithout": [
+   "everything local; all offline answers"
+  ],
+  "validation": "a configured adapter record data/external/<service>.json; secrets never enter the repository",
+  "wording": "credentials for external services and their adapters: waiting on someone outside the programme"
+ },
+ {
+  "artifact": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns)",
+  "blocks": [
+   "preservation of that later Empire work"
+  ],
+  "evidence": {
+   "anchors": [
+    "03b5f35",
+    "221b3ba",
+    "02300d8",
+    "97701a1",
+    "c4cacbe"
+   ],
+   "kind": "canonical-line"
+  },
+  "expectedType": "a Track-1 git bundle",
+  "id": "SLOT-NEWER-EMPIRE-LINE",
+  "insertion": "upload the newer Empire bundle; reconcile it into this line",
+  "provenance": "the Empire builder in the Collection account",
+  "status": "MISSING",
+  "usableWithout": [
+   "this line, built on candidate-19 (FR-T1-040, FR-T1-041)"
+  ],
+  "validation": "the commits exist in a bundle taken in by this line",
+  "wording": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns): not supplied"
+ }
+]

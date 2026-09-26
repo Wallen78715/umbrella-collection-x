@@ -8,6 +8,7 @@ the drift check (scripts/build_state.py --check) relies on.
 """
 import hashlib
 import json
+import os
 
 from .census import load_inputs, build_registry, build_capabilities, truth_table
 from .cost import cost_states
@@ -81,6 +82,13 @@ def build_state(root=None):
     fq = feed_queue(inp, systems)
     evidence_digest = hashlib.sha256(json.dumps([inp["index"], inp["repro"], sorted(inp["facts"])], sort_keys=True)
                                      .encode()).hexdigest()
+    out = _assemble(inp, systems, caps, gates, graph, incidents, tl, fq, evidence_digest)
+    from .slots import derive as _slots                                  # §013: derived from evidence, never hand-set
+    out["slots"] = _slots(out, root or os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    return out
+
+
+def _assemble(inp, systems, caps, gates, graph, incidents, tl, fq, evidence_digest):
     return {
         "snapshot": {"kind": "OFFLINE_SNAPSHOT", "latestEvent": tl[-1]["at"] if tl else None,
                      "evidenceDigest": evidence_digest,

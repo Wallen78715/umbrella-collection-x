@@ -300,6 +300,12 @@ MUTANTS = [
      'rec.get("gateVerdict") == "ACCEPT_BY_CONTRACT"', "tests.test_connections", "a connection that was never answered counts as connected"),
     ("C03", "empire/census.py", '            s["externalBlockers"].append("CONNECTION_EVIDENCE_REJECTED', '            pass  # ("CONNECTION_EVIDENCE_REJECTED',
      "tests.test_connections", "rejected connection evidence dropped silently"),
+    ("S01", "empire/slots.py", "FK.load(os.path.join(root, ev[\"path\"]), mode=\"production\")", "FK.load(os.path.join(root, ev[\"path\"]), mode=\"integration\")",
+     "tests.test_slots", "a development key fills the production Founder-key slot"),
+    ("S02", "empire/slots.py", "                  and not any(b in str(r[\"reviewer\"]).lower() for b in BUILDERS))", "                  )",
+     "tests.test_slots", "the builder's own review counts as independent"),
+    ("S03", "empire/slots.py", "        return \"SATISFIED\" if r.get(\"result\") == \"GREEN\" else \"WAITING_ON_PRODUCT_WRITER\"", "        return \"SATISFIED\"",
+     "tests.test_slots", "a red product gate reported as a filled slot"),
 ]
 
 
