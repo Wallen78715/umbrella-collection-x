@@ -522,6 +522,19 @@
    "source": "Founder message in this conversation, 2026-09-26, after being told the newer Empire line is missing",
    "wording": "Continue anyway",
    "interpretation": "continue the FINAL MASSIVE INTEGRATION on candidate-19 (cca466a) without the newer Empire line; that work stays a MISSING artefact and is not claimed"
+  },
+  {
+   "id": "FR-T1-042",
+   "section": "COLLECTION-X",
+   "scope": "programme",
+   "systems": [
+    "*"
+   ],
+   "status": "CURRENT",
+   "date": "2026-09-26",
+   "source": "Founder directive 'UMBRELLA-X / COLLECTION TRACK -- MASSIVE NEXT-GENERATION EXPANSION, INVENTION & SYSTEM INTELLIGENCE PROGRAMME', 2026-09-26",
+   "wording": "The current canonical release is complete. Canonical candidate: umbrella-canonical-integration-candidate-3, commit e813fa7. Treat it as a frozen specimen. DO NOT reopen it. DO NOT move its tag. DO NOT rewrite its evidence. DO NOT quietly add features to it. We are beginning a NEW POST-CANDIDATE ENGINEERING LINE.",
+   "interpretation": "candidate 3 stays the frozen canonical release. The machine shows a later tag the directive does not mention: umbrella-canonical-integration-candidate-4 (bd82b92, hardening round 2 requested by the Founder: 'Harden system again'; campaign 156/156 bound; clean room and packages NOT built). Candidate 4 is treated as the FIRST CHECKPOINT of the new line, not as a release; the new line is the branch collection-x starting at bd82b92 so the demonstrated security fixes H4-H7 are kept; the line's final proof campaign (§032) covers and supersedes candidate 4's missing packaging."
   }
  ]
 }

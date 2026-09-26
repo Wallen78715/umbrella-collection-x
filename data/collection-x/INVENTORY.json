@@ -1,0 +1,209 @@
+{
+ "record": "COLLECTION-X INVENTORY (\u00a7001: map what exists before building) -- derived by reading the Empire's own modules and state at bd82b92",
+ "sections": [
+  {
+   "section": "001 Collection universe map",
+   "state": "PARTIAL",
+   "whereItLives": "state/registry.json, state/gates.json, state/capabilities.json, state/graph.json, state/slots.json",
+   "gap": "the facts exist, spread over many files; no per-product card with explicit UNKNOWN"
+  },
+  {
+   "section": "002 digital twin",
+   "state": "PARTIAL",
+   "whereItLives": "empire/query.py (where_used, depends_on, impact, whatif_disconnect, whatif_upgrade)",
+   "gap": "impact and what-if exist; 'which claims are undemonstrated / which integrations exercised' do not"
+  },
+  {
+   "section": "003 Founder command center",
+   "state": "PARTIAL",
+   "whereItLives": "empire/journeys.py, empire/status_model.py, empire/cockpit.py",
+   "gap": "decision/action/connected/missing/proven answers exist; 'what broke', 'biggest risk', 'what if I approve' do not"
+  },
+  {
+   "section": "004 radar",
+   "state": "PARTIAL",
+   "whereItLives": "empire/fabric.py detect_incidents (21 incidents, 12 kinds)",
+   "gap": "incident detection exists; gap classes (orphaned capability, dead interface, cycles, hidden coupling) do not"
+  },
+  {
+   "section": "005 capability market",
+   "state": "PARTIAL",
+   "whereItLives": "state/capabilities.json (IMPLEMENTED, BLOCKED_EXTERNAL, NOT_IMPLEMENTED, ARTIFACT_MISSING)",
+   "gap": "states exist; DECLARED/TESTED/PROVEN/AVAILABLE/STALE distinctions and discovery-is-not-permission do not"
+  },
+  {
+   "section": "006 product passport",
+   "state": "PARTIAL",
+   "whereItLives": "passport probes (empire/*_live.py), empire/package_spec.py EMPIRE-PACKAGE/1",
+   "gap": "probe passports and a package spec exist; one standard product passport does not"
+  },
+  {
+   "section": "007 universal bridge protocol",
+   "state": "PARTIAL",
+   "whereItLives": "empire/transport.py + the vendored kernel (envelope v2, signed wrappers, H1-H7)",
+   "gap": "a hardened transport exists; a general protocol document with refusal/UNKNOWN semantics does not"
+  },
+  {
+   "section": "008 zero-trust network",
+   "state": "PARTIAL",
+   "whereItLives": "tests/test_transport.py, test_attacks.py, test_hardening.py, test_hardening2.py, test_reveal_secret.py",
+   "gap": "impersonation, replay, forged decisions tested; compromised-product containment across products not"
+  },
+  {
+   "section": "009 black box",
+   "state": "ABSENT",
+   "whereItLives": "the kernel keeps an in-memory trace only",
+   "gap": "no append-only forensic record of cross-system deliveries"
+  },
+  {
+   "section": "010 time machine",
+   "state": "PARTIAL",
+   "whereItLives": "state/timeline.json (76 events); git history of every derived file",
+   "gap": "events exist; 'what did the Collection believe on date X' is not answerable"
+  },
+  {
+   "section": "011 evidence graph",
+   "state": "PARTIAL",
+   "whereItLives": "capability evidence lists, data/connections, probes, reproductions",
+   "gap": "evidence exists per record; no CLAIM->EVIDENCE path query and no UNVERIFIED verdict"
+  },
+  {
+   "section": "012 trust decay",
+   "state": "PARTIAL",
+   "whereItLives": "H3 connection age at delivery (empire/transport.py)",
+   "gap": "only connections age; no CURRENT/AGING/STALE/SUPERSEDED model for evidence in general"
+  },
+  {
+   "section": "013 immune system",
+   "state": "ABSENT",
+   "whereItLives": "-",
+   "gap": "no anomaly detection over cross-system traffic"
+  },
+  {
+   "section": "014 safe mode",
+   "state": "ABSENT",
+   "whereItLives": "-",
+   "gap": "no Collection-wide degraded mode"
+  },
+  {
+   "section": "015 recovery engine",
+   "state": "PARTIAL",
+   "whereItLives": "evidence/CLEANROOM-EVIDENCE.json, docs/handoff/RECOVERY.md",
+   "gap": "repository recovery proven; evidence loss, lost connector, compromised identity not simulated"
+  },
+  {
+   "section": "016 blast radius",
+   "state": "PARTIAL",
+   "whereItLives": "empire/query.py impact",
+   "gap": "dependency impact exists; tests/evidence/claims invalidated by a change do not"
+  },
+  {
+   "section": "017 shadow mode",
+   "state": "ABSENT",
+   "whereItLives": "-",
+   "gap": "no lifecycle state that observes without effect"
+  },
+  {
+   "section": "018 simulation lab",
+   "state": "PARTIAL",
+   "whereItLives": "empire/universe.py (X2_SIMULATED), query whatif, tests with reference peers",
+   "gap": "simulations exist per module; no integration simulator"
+  },
+  {
+   "section": "019 multi-system missions",
+   "state": "PARTIAL",
+   "whereItLives": "the vendored kernel's mission engine (not wired to the Edge Gates)",
+   "gap": "missions exist in the kernel only"
+  },
+  {
+   "section": "020 disagreement engine",
+   "state": "PARTIAL",
+   "whereItLives": "PROSE_MACHINE_DISAGREEMENT incidents; the kernel's orchestra (CONFLICT)",
+   "gap": "no Founder-facing side-by-side disagreement view"
+  },
+  {
+   "section": "021 three-brain architecture",
+   "state": "PARTIAL",
+   "whereItLives": "data/seed roles; empire/synthesis.py (MIND advisory contract)",
+   "gap": "roles declared; ownership overlap not analysed"
+  },
+  {
+   "section": "022 WHITEBOXX trust bridge",
+   "state": "ABSENT",
+   "whereItLives": "-",
+   "gap": "SPECIFICATION ONLY (WHITEBOXX not admitted)"
+  },
+  {
+   "section": "023 Captain Mind interface",
+   "state": "PARTIAL",
+   "whereItLives": "the Captain connection (read-only status), journeys captain_relay",
+   "gap": "status only; explanation surface and its attacks not built"
+  },
+  {
+   "section": "024 Commander Vault placeholder",
+   "state": "PARTIAL",
+   "whereItLives": "data/founder/open-questions.json Q-CV-ROLE, SLOT-COMMANDER-VAULT",
+   "gap": "the decision is open; role options not modelled"
+  },
+  {
+   "section": "025 system self-knowledge",
+   "state": "PARTIAL",
+   "whereItLives": "status model, slots, twins",
+   "gap": "not a general epistemic-state architecture"
+  },
+  {
+   "section": "026 anti-hallucination",
+   "state": "PARTIAL",
+   "whereItLives": "planted faults W01-W04, S01-S05, C01-C03, T02, M14 and others",
+   "gap": "no single transformation matrix (UNKNOWN->YES, DECLARED->PROVEN, ...)"
+  },
+  {
+   "section": "027 hostile campaign",
+   "state": "PARTIAL",
+   "whereItLives": "empire/campaigns.py (hostile, degrade, sovereignty) and the attack batteries",
+   "gap": "no campaign across the new architecture yet"
+  },
+  {
+   "section": "028 mutation programme",
+   "state": "PARTIAL",
+   "whereItLives": "scripts/mutation.py (156), scripts/reachability.py",
+   "gap": "kills and reachability exist; the PROPERTY/OWNER/EXPECTED/ACTUAL matrix does not"
+  },
+  {
+   "section": "029 invention lab",
+   "state": "ABSENT",
+   "whereItLives": "-",
+   "gap": "after the rest"
+  },
+  {
+   "section": "030 Founder experience",
+   "state": "PARTIAL",
+   "whereItLives": "cockpit/index.html (offline snapshot)",
+   "gap": "no product cards, relationship view or drill-down"
+  },
+  {
+   "section": "031 performance and scale",
+   "state": "ABSENT",
+   "whereItLives": "-",
+   "gap": "not measured for the Empire (the kernel's load test is Track 2's)"
+  },
+  {
+   "section": "032-034 proof, review, preservation",
+   "state": "PARTIAL",
+   "whereItLives": "the candidate-1..3 release process",
+   "gap": "reusable; runs at the end of this line"
+  },
+  {
+   "section": "035 external blockers",
+   "state": "EXISTS",
+   "whereItLives": "data/slots/SLOTS.json (12 slots)",
+   "gap": "kept external"
+  }
+ ],
+ "counts": {
+  "EXISTS": 1,
+  "PARTIAL": 25,
+  "ABSENT": 7
+ },
+ "principle": "build only what can be demonstrated; prefer binding what exists over parallel machinery; UNKNOWN is a legitimate state"
+}
