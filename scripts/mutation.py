@@ -394,6 +394,18 @@ MUTANTS = [
     ("K06", "empire/knowledge.py", '        elif f["truthState"] == "REPORTED":', '        elif False:', "tests.test_knowledge", "a REPORTED claim treated as verified here"),
     ("K07", "empire/knowledge.py", '        if ia not in (None, "NONE") and says_none:                          # §020: two records disagree -- show both, pick neither',
      "        if False:", "tests.test_knowledge", "disagreeing records resolved by picking the stronger"),
+    ("TM1", "empire/time_machine.py", '        return {"asOf": when, "state": "UNKNOWN", "why": "no preserved evidence that early (history starts %s)" % _history_start(root)}',
+     '        c = _git(root, "rev-list", "--max-parents=0", "HEAD").stdout.split()[0]', "tests.test_time_machine", "a date before the history answered with the earliest state"),
+    ("TM2", "empire/time_machine.py", '    r = _git(root, "show", "%s:state/%s" % (commit, name))', '    r = _git(root, "show", ":state/%s" % name)',
+     "tests.test_time_machine", "history answered from today's index instead of the preserved commit"),
+    ("TM3", "empire/time_machine.py", "        if g is not None and g.get(field) == value:", "        if g is not None:",
+     "tests.test_time_machine", "'became trusted' reports the first mention instead of the first trusted state"),
+    ("BR1", "empire/blast_radius.py", "        if not hit:\n            unknown.append(path)", "        if False:\n            unknown.append(path)",
+     "tests.test_blast_radius", "an unknown path silently treated as no effect"),
+    ("BR2", "empire/blast_radius.py", "            tests |= {m[4] for m in _mutants(root) if m[1] == path}", "            pass",
+     "tests.test_blast_radius", "the planted-fault owners of a changed file left out of the relevant tests"),
+    ("BR3", "empire/blast_radius.py", "            stale += [e for e in CAMPAIGN_EVIDENCE if os.path.exists(os.path.join(root, e))]", "            pass",
+     "tests.test_blast_radius", "a code change leaves the campaign evidence looking current"),
 ]
 
 
@@ -404,7 +416,7 @@ def run_tests(root, module):
 
 
 def copy_tree(dst):
-    for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit", "founder-kit", "vendor"):  # vendor: the kernel (§010)
+    for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit", "founder-kit", "vendor", "evidence"):  # vendor: the kernel; evidence: blast radius
         shutil.copytree(os.path.join(ROOT, name), os.path.join(dst, name),
                         ignore=shutil.ignore_patterns("__pycache__"))
 
