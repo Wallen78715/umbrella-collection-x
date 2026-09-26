@@ -294,6 +294,12 @@ MUTANTS = [
      "tests.test_transport", "a contract-only acceptance reported as a delivery"),
     ("T03", "empire/transport.py", '"capability": cap, "purpose": PURPOSE})', '"capability": cap, "purpose": "ANY"})',
      "tests.test_transport", "kernel grants diverge from the gates (gate and kernel answer the same question differently)"),
+    ("C01", "empire/census.py", 'and ident.get("commit") == adm["commit"] and ident.get("tree") == adm["tree"])', ')',
+     "tests.test_connections", "a connection proven at another identity counts as connected"),
+    ("C02", "empire/census.py", 'rec.get("gateVerdict") == "ACCEPT_BY_CONTRACT" and rec.get("kernelState") == "RESULT"',
+     'rec.get("gateVerdict") == "ACCEPT_BY_CONTRACT"', "tests.test_connections", "a connection that was never answered counts as connected"),
+    ("C03", "empire/census.py", '            s["externalBlockers"].append("CONNECTION_EVIDENCE_REJECTED', '            pass  # ("CONNECTION_EVIDENCE_REJECTED',
+     "tests.test_connections", "rejected connection evidence dropped silently"),
 ]
 
 

@@ -1,3 +1,5 @@
+import json
+import os
 import unittest
 
 from empire.state import build_state
@@ -90,9 +92,16 @@ class CensusTests(unittest.TestCase):
                 self.assertIn(v, READINESS_VALUES)
                 self.assertNotEqual(v, "READY")
 
-    def test_nothing_claims_a_connection(self):
-        for s in S["systems"].values():
-            self.assertNotIn(s["connectionState"], ("CONNECTED", "VERIFIED"))
+    def test_nothing_claims_a_connection_without_evidence_at_the_admitted_identity(self):
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        for sid, s in S["systems"].items():
+            self.assertIn(s["connectionState"], ("CONNECTED", "NOT_CONFIGURED"), sid)          # never "VERIFIED"
+            if s["connectionState"] == "CONNECTED":
+                with open(os.path.join(root, s["connection"]["evidence"])) as f:
+                    rec = json.load(f)
+                adm = next(c for c in s["candidates"] if c["identityKey"] == s["admitted"])
+                self.assertEqual((rec["identity"]["commit"], rec["identity"]["tree"]), (adm["commit"], adm["tree"]), sid)
+                self.assertEqual((rec["gateVerdict"], rec["kernelState"], rec["probeState"]), ("ACCEPT_BY_CONTRACT", "RESULT", "VERIFIED"))
 
     def test_federation_readiness_needs_a_verified_probe(self):
         import copy

@@ -156,10 +156,13 @@ class GraphTests(unittest.TestCase):
 
     def test_missing_systems_never_request(self):
         missing = {sid for sid, s in S["systems"].items() if not s["candidates"]}
+        owners = {c["capabilityId"]: c["owner"] for c in S["capabilities"]}
         for e in S["graph"]["edges"]:
             if e["type"] == "MAY_REQUEST":
                 self.assertNotIn(e["from"], missing)
-                self.assertFalse(e["deliverable"])
+                owner = owners.get(e["to"])
+                if e["deliverable"]:                                 # deliverable ONLY through a connected gate
+                    self.assertEqual(S["gates"][owner]["connectionState"], "CONNECTED", e)
 
     def test_every_cross_system_write_is_forbidden(self):
         writes = [e for e in S["graph"]["edges"] if e["type"] == "MAY_NOT_WRITE"]

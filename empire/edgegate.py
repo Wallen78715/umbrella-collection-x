@@ -52,6 +52,7 @@ def build_gate(system, capabilities):
                     "minimumContext": True},
         "provenanceRequired": True,
         "connectionState": system["connectionState"],
+        "connection": system.get("connection"),
         "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
         "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
         "passport": "VERIFIED_AT_PROBE %s" % cur["lastProbe"]["at"] if passport_ok else "NO_VERIFIED_PASSPORT_PROBE",

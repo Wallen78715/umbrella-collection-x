@@ -150,7 +150,7 @@
  },
  "identity": "bound outside the tree: the candidate tag message and the EMPIRE-PACKAGE/1 manifest beside the bundle",
  "knownLimitations": [
-  "No standing connection between any systems: every Edge Gate is contract-only; probes are dated moments.",
+  "Standing connections exist only for CAPTAIN_MIND: LOCAL, READ-ONLY, restored per call from the bundle; no external network -- SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present). Every other Edge Gate is contract-only; probes are dated moments.",
   "The Captain relay is a SIMULATED / FEDERATION HARNESS; the real Captain Mind has no relay surface.",
   "MIND portfolio synthesis: contract enforced, route BLOCKED_CAPABILITY_ABSENT (FR-T1-011).",
   "2 systems have no artifact: LION_EMPIRE_HQ, LION_PAWS.",

@@ -64,3 +64,17 @@ def deliver(gate, request, registry, kernel, decisions=None, replay=None, grants
     out = kernel.route(_envelope(request, gate))
     return {"state": out["state"], "by": out["responder"], "reasons": [out["refusalReason"]] if out.get("refusalReason") else [],
             "result": out.get("result"), "truthState": out.get("truthState"), "delivered": out["state"] == "RESULT", "response": out}
+
+
+def verify_connection(gate, peer, capability, nonce):
+    """The ONE request allowed to travel before a connection exists (§006): a Founder-initiated CONNECTION CHECK whose
+    only output is evidence. The gate must accept it by contract; the kernel must route it to the real adapter."""
+    from . import edgegate as _g
+    req = {"requester": {"systemId": "FOUNDER"}, "capability": capability, "nonce": nonce, "apiVersion": "1.0.0", "timeoutMs": 600000}
+    verdict = _g.evaluate(gate, req, {})
+    k = build_kernel([gate])
+    k.register(peer)
+    out = k.route(_envelope(req, gate)) if verdict["verdict"] == "ACCEPT_BY_CONTRACT" else None
+    return {"system": gate["systemId"], "capability": capability, "gateVerdict": verdict["verdict"], "gateReasons": verdict["reasons"],
+            "kernelState": out["state"] if out else "NOT_ROUTED", "servedBy": k.trace[-1].get("servedBy") if k.trace else None,
+            "kernelReason": out.get("refusalReason") if out else None}

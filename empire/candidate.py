@@ -33,8 +33,13 @@ PARTIAL_WHY = {"cross-product journeys": "journeys run on machine state and simu
 
 def known_limitations(state):
     lim = []
-    if all(g["connectionState"] != "CONNECTED" for g in state["gates"].values()):
+    conn = sorted(sid for sid, g in state["gates"].items() if g["connectionState"] == "CONNECTED")
+    if not conn:
         lim.append("No standing connection between any systems: every Edge Gate is contract-only; probes are dated moments.")
+    else:                                                    # a connection never silences the limitation; it names itself
+        lim.append("Standing connections exist only for %s: %s. Every other Edge Gate is contract-only; probes are dated moments."
+                   % (", ".join(conn), " | ".join("%s -- %s" % ((state["gates"][s].get("connection") or {}).get("scope", "scope unknown"),
+                                                             (state["gates"][s].get("connection") or {}).get("artifact", "artifact unknown")) for s in conn)))
     if any(r["id"] == "FR-T1-015" for r in state["rulings"]):
         lim.append("The Captain relay is a SIMULATED / FEDERATION HARNESS; the real Captain Mind has no relay surface.")
     syn = next((c for c in state["capabilities"] if c["capabilityId"] == "mind.portfolio_synthesis"), None)

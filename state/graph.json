@@ -846,7 +846,7 @@
    "type": "EXTERNAL_REQUIRED"
   },
   {
-   "deliverable": false,
+   "deliverable": true,
    "from": "MIND",
    "to": "captain_mind.status",
    "type": "MAY_REQUEST"
@@ -1106,7 +1106,7 @@
    "type": "MAY_REQUEST"
   },
   {
-   "deliverable": false,
+   "deliverable": true,
    "from": "HEALTHKIDZ",
    "to": "captain_mind.status",
    "type": "MAY_REQUEST"
@@ -1239,7 +1239,7 @@
    "type": "MAY_REQUEST"
   },
   {
-   "deliverable": false,
+   "deliverable": true,
    "from": "LION_LAND",
    "to": "captain_mind.status",
    "type": "MAY_REQUEST"
@@ -1327,7 +1327,7 @@
    "type": "MAY_REQUEST"
   },
   {
-   "deliverable": false,
+   "deliverable": true,
    "from": "HOLLYWOOD_ZERO",
    "to": "captain_mind.status",
    "type": "MAY_REQUEST"

@@ -44,7 +44,9 @@ def load_inputs(root=None):
         if n.endswith(".json"):
             r = rd("data", "intake", "artifacts", n)
             artifacts[record_key(r, n)] = r
-    return {"seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
+    cdir = os.path.join(base, "data", "connections")
+    connections = [rd("data", "connections", n) for n in sorted(os.listdir(cdir)) if n.endswith(".json")] if os.path.isdir(cdir) else []
+    return {"connections": connections, "seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
             "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
             "facts": facts, "artifacts": artifacts, "rulings": rd("data", "founder", "rulings.json"),
             "decisions": rd("data", "founder", "decisions.json"), "lab": rd("data", "lab", "lab.json"),
@@ -191,7 +193,28 @@ def build_registry(inp):
     _enrich_track2(inp, systems)
     _attach_probes(inp, systems)
     _admit(systems, inp["facts"].get("LINEAGE", {}).get("pairs", []))
+    _attach_connections(inp, systems)
     return systems
+
+
+def _attach_connections(inp, systems):
+    """§005/§006: CONNECTED only from committed evidence of an answered request that travelled gate -> kernel -> the
+    system's own adapter, restored at the ADMITTED identity (commit AND tree). Anything less stays NOT_CONFIGURED,
+    and rejected evidence is shown, never silently dropped."""
+    for rec in inp.get("connections", []):
+        s = systems.get(rec.get("system"))
+        if not s:
+            continue
+        adm = next((c for c in s["candidates"] if c["identityKey"] == s.get("admitted")), None)
+        ident = rec.get("identity") or {}
+        ok = (adm is not None and rec.get("gateVerdict") == "ACCEPT_BY_CONTRACT" and rec.get("kernelState") == "RESULT"
+              and rec.get("probeState") == "VERIFIED" and ident.get("commit") == adm["commit"] and ident.get("tree") == adm["tree"])
+        if ok:
+            s["connectionState"] = "CONNECTED"
+            s["connection"] = {k: rec[k] for k in ("scope", "artifact", "capability", "at")}
+            s["connection"]["evidence"] = "data/connections/%s.json" % rec["system"]
+        else:
+            s["externalBlockers"].append("CONNECTION_EVIDENCE_REJECTED: the record does not prove an answered request at the admitted identity")
 
 
 ANCHORED = ("SIDECAR_VERIFIED", "SIDECAR_AND_EXTERNAL_VERIFIED", "EXTERNAL_VERIFIED", "RECORDED_HASH_VERIFIED")

@@ -14,10 +14,15 @@ def lims(s):
 
 class LimitationCauseTests(unittest.TestCase):
     def test_no_connection_limit_follows_the_gates(self):
-        self.assertIn("No standing connection", lims(S))
-        s = copy.deepcopy(S)
-        s["gates"]["MIND"]["connectionState"] = "CONNECTED"
-        self.assertNotIn("No standing connection", lims(s))
+        none = copy.deepcopy(S)
+        for g in none["gates"].values():
+            g["connectionState"] = "NOT_CONFIGURED"
+        self.assertIn("No standing connection", lims(none))
+        conn = sorted(k for k, g in S["gates"].items() if g["connectionState"] == "CONNECTED")
+        if conn:                                            # a connection names itself, its scope and its artifact
+            self.assertNotIn("No standing connection", lims(S))
+            self.assertIn("Standing connections exist only for %s" % ", ".join(conn), lims(S))
+            self.assertIn("Every other Edge Gate is contract-only", lims(S))
 
     def test_relay_limit_follows_its_ruling(self):
         self.assertIn("relay is a SIMULATED", lims(S))

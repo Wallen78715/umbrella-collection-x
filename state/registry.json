@@ -38,7 +38,14 @@
    }
   ],
   "childFacing": true,
-  "connectionState": "NOT_CONFIGURED",
+  "connection": {
+   "artifact": "SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present)",
+   "at": "2026-09-26T12:39:34Z",
+   "capability": "captain_mind.status",
+   "evidence": "data/connections/CAPTAIN_MIND.json",
+   "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network"
+  },
+  "connectionState": "CONNECTED",
   "empireParticipant": true,
   "externalBlockers": [],
   "lineageOrder": [

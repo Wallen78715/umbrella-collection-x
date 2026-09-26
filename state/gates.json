@@ -1,7 +1,14 @@
 {
  "CAPTAIN_MIND": {
   "authorityCeiling": "COMMUNICATION_ONLY",
-  "connectionState": "NOT_CONFIGURED",
+  "connection": {
+   "artifact": "SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present)",
+   "at": "2026-09-26T12:39:34Z",
+   "capability": "captain_mind.status",
+   "evidence": "data/connections/CAPTAIN_MIND.json",
+   "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network"
+  },
+  "connectionState": "CONNECTED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {
@@ -34,6 +41,7 @@
  },
  "CYBERKIDZ": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -57,6 +65,7 @@
  },
  "HEALTHKIDZ": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -83,6 +92,7 @@
  },
  "HOLLYWOOD_ZERO": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -109,6 +119,7 @@
  },
  "LION_BEAT": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -132,6 +143,7 @@
  },
  "LION_EMPIRE_HQ": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -153,6 +165,7 @@
  },
  "LION_LAND": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -179,6 +192,7 @@
  },
  "LION_PAWS": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -200,6 +214,7 @@
  },
  "MIND": {
   "authorityCeiling": "ADVISORY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -304,6 +319,7 @@
  },
  "UMBRELLA_TRACK2": {
   "authorityCeiling": "OWN_STATE_ONLY",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
@@ -327,6 +343,7 @@
  },
  "WHITEBOXX": {
   "authorityCeiling": "VERIFY_ONLY (no business decisions: FR-T1-004)",
+  "connection": null,
   "connectionState": "NOT_CONFIGURED",
   "degraded": "UNAVAILABLE is reported as UNAVAILABLE; nothing is served from cache as if current",
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",

@@ -30,8 +30,9 @@ class Transport(unittest.TestCase):
         self.gates, self.reg = state("gates.json"), registry()
         self.gates = self.gates if isinstance(self.gates, list) else list(self.gates.values())
         self.k = T.build_kernel(self.gates)
-        self.open_gate = next(g for g in self.gates if g["exported"])
-        self.cap = sorted(self.open_gate["exported"])[0]
+        self.open_gate = next(g for g in self.gates if g["connectionState"] != "CONNECTED"
+                              and any(v["kind"] == "READ" for v in g["exported"].values()))
+        self.cap = sorted(c for c, v in self.open_gate["exported"].items() if v["kind"] == "READ")[0]   # a READ capability: writes need a Founder decision
         self.n = 0
 
     def req(self, **over):
@@ -76,7 +77,7 @@ class Transport(unittest.TestCase):
         k.register(peer)
         first = self.req()
         r = T.deliver(g, dict(first), self.reg, k)
-        self.assertEqual((r["state"], r["delivered"], r["result"]), ("RESULT", True, "simulated answer"))
+        self.assertEqual((r["state"], r["delivered"], r.get("result")), ("RESULT", True, "simulated answer"))   # a failure, never a KeyError
         self.assertIn("TEST PEER / SIMULATION", r["response"]["provenance"][0])
         self.assertEqual(k.trace[-1]["servedBy"], "%s@reference-peer-1.0" % g["systemId"])
         again = T.deliver(g, dict(first), self.reg, k)                                    # the same request again,

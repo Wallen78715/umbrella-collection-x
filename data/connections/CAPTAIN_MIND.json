@@ -1,0 +1,29 @@
+{
+ "artifact": "SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present)",
+ "at": "2026-09-26T12:39:34Z",
+ "capability": "captain_mind.status",
+ "gateReasons": [],
+ "gateVerdict": "ACCEPT_BY_CONTRACT",
+ "identity": {
+  "commit": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+  "ref": "3018537ed5e2cc9ae651870de77bd1a2ae88b798",
+  "tree": "5960465fa527f7f1c02279d3734e1982a070bd15"
+ },
+ "kernelReason": null,
+ "kernelState": "RESULT",
+ "laws": {
+  "auditChainVerifies": true,
+  "bodyNotConnected": true,
+  "deterministicBrainOnly": true,
+  "everyStateKnown": true,
+  "externalNetworkNotClaimed": true,
+  "hollywoodZeroNotConnected": true,
+  "ownerIsLionBrandStudios": true,
+  "vaultNotConnected": true,
+  "voiceNotConnected": true
+ },
+ "probeState": "VERIFIED",
+ "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network",
+ "servedBy": "CAPTAIN_MIND@captain-mind@3018537",
+ "system": "CAPTAIN_MIND"
+}
