@@ -60,6 +60,20 @@ def parse_json_verdict(output, ok_verdict):
     return {"ran": 0, "ok": False, "failed": False, "verdict": None}
 
 
+def parse_gate_summary(output, green_line):
+    """A gate that prints 'GATE GREEN|RED ...' then one PASS/FAIL line per battery and PROBLEM lines (Hollywood Zero).
+    Green only when the verdict line is the gate's own green line, no battery FAILed and no PROBLEM was printed."""
+    lines = [ln.strip() for ln in output.splitlines()]
+    verdict = next((ln.split()[1] for ln in lines if ln.startswith("GATE ") and len(ln.split()) > 1), None)
+    passed = sum(1 for ln in lines if ln.startswith("PASS "))
+    failed = sum(1 for ln in lines if ln.startswith("FAIL "))
+    problems = [ln[8:].strip() for ln in lines if ln.startswith("PROBLEM")]
+    ok = any(ln.startswith(green_line) for ln in lines) and failed == 0 and not problems and passed > 0
+    return {"ran": passed + failed, "ok": ok, "failed": bool(failed or problems), "verdict": verdict, "unit": "batteries",
+            "gateDetail": {"failed": [ln.split()[1] for ln in lines if ln.startswith("FAIL ") and len(ln.split()) > 1],
+                           "problems": problems[:10]}}
+
+
 def parse_text_marker(output, marker):
     """A verifier that prints one success line (HealthKidz: 'RECOVERY VERIFY OK ...'). The unit is verifier runs."""
     ok = any(ln.startswith(marker) for ln in output.splitlines())
@@ -98,7 +112,8 @@ def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout
             return rec
         out = p.stdout + "\n" + p.stderr
         parsed = (parse_json_verdict(out, parser[1]) if parser and parser[0] == "json-verdict" else
-                  parse_text_marker(out, parser[1]) if parser and parser[0] == "text-marker" else parse_unittest(out))
+                  parse_text_marker(out, parser[1]) if parser and parser[0] == "text-marker" else
+                  parse_gate_summary(out, parser[1]) if parser and parser[0] == "gate-summary" else parse_unittest(out))
         rec.update(exitStatus=p.returncode, seconds=round(time.time() - started, 1), **parsed)
         rec["tail"] = [ln for ln in out.strip().splitlines() if ln.startswith(("Ran ", "OK", "FAILED"))][-3:]
         rec["result"] = "GREEN" if (p.returncode == 0 and parsed["ran"] > 0 and parsed["ok"]) else "NOT_GREEN"

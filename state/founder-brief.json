@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-25 — MIND: healthkidz-master-983dca2: NOT_GREEN (30 tests)"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-26 — MIND: healthkidz-carrier-proof-983dca2: GREEN (30 tests)"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-26 — HEALTHKIDZ: HEALTHKIDZ at healthkidz-master-beauty-final-can: VERIFIED"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -130,7 +130,7 @@
    {
     "source": "incidents",
     "state": "OBSERVED",
-    "text": "4 Empire systems have no artifact in Track 1 (INC-007)"
+    "text": "3 Empire systems have no artifact in Track 1 (INC-007)"
    },
    {
     "source": "incidents",
@@ -212,11 +212,6 @@
     "source": "missing queue",
     "state": "OBSERVED",
     "text": "2.1 latest MIND: admitted mind-d54de94-review-candidate; newest mind-v31-closure-candidate-2 pending"
-   },
-   {
-    "source": "missing queue",
-    "state": "OBSERVED",
-    "text": "2.5 latest Hollywood Zero / Mega-X: not supplied"
    },
    {
     "source": "missing queue",
@@ -372,9 +367,9 @@
     "text": "Lion Land: newest lionland-superbuild-w7-v11.5.0-learning-provenance at 169a581 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN. Admitted to the Empire: lionland-superbuild-w7-v11.5.0-learning-provenance."
    },
    {
-    "source": "registry",
+    "source": "intake",
     "state": "OBSERVED",
-    "text": "Hollywood Zero: no artifact supplied yet."
+    "text": "Hollywood Zero: newest build/hz-frontier-001-s2 at f6cf264 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
    },
    {
     "source": "registry",
@@ -401,9 +396,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "e2eb68715660de5f9f6e3e2ca4c36650ad704d6fa43732ee758c4d72be1a384b",
+  "evidenceDigest": "45f9fe716fbadb78bf73ddb579cc6514ff94615d8c925fc33014090a370aa43c",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-26T00:28:08Z",
+  "latestEvent": "2026-09-26T00:36:53Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

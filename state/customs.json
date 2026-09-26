@@ -122,8 +122,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
-    "summary": "4 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "3 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -278,30 +278,31 @@
     "state": "REPORTED"
    }
   ],
-  "discrepancies": [
-   {
-    "answeredBy": null,
-    "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
-    "summary": "4 Empire systems have no artifact in Track 1"
-   }
-  ],
+  "discrepancies": [],
   "exportSurface": {
    "exported": [],
    "passport": "NO_VERIFIED_PASSPORT_PROBE",
-   "status": "EXPORTS_NOTHING (artifact missing)"
+   "status": "NOT_ADMITTED"
   },
   "identity": {
    "admitted": null,
-   "newest": null,
+   "newest": "build/hz-frontier-001-s2",
    "pendingSuccessor": null
   },
   "name": "Hollywood Zero",
   "nature": "ADVICE to the Founder, not an admission decision",
-  "observed": [],
-  "recommendation": "AWAITING_ARTIFACT",
+  "observed": [
+   {
+    "battery": "NOT_RUN",
+    "candidate": "build/hz-frontier-001-s2",
+    "checksum": "SIDECAR_VERIFIED",
+    "identity": "CONFIRMED",
+    "passport": "NOT_PROBED"
+   }
+  ],
+  "recommendation": "HOLD_AWAITING_BATTERY",
   "system": "HOLLYWOOD_ZERO",
-  "why": "no artifact supplied; the gate exports nothing"
+  "why": "own battery not yet reproduced by Track 1"
  },
  "LION_BEAT": {
   "capabilityStates": {
@@ -468,8 +469,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
-    "summary": "4 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "3 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {
@@ -621,8 +622,8 @@
    {
     "answeredBy": null,
     "incident": "INC-007",
-    "key": "MISSING_ARTIFACT:CYBERKIDZ,HOLLYWOOD_ZERO,LION_EMPIRE_HQ,LION_PAWS",
-    "summary": "4 Empire systems have no artifact in Track 1"
+    "key": "MISSING_ARTIFACT:CYBERKIDZ,LION_EMPIRE_HQ,LION_PAWS",
+    "summary": "3 Empire systems have no artifact in Track 1"
    }
   ],
   "exportSurface": {

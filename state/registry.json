@@ -237,14 +237,31 @@
  "HOLLYWOOD_ZERO": {
   "admitted": null,
   "admittedCandidate": null,
-  "candidates": [],
+  "candidates": [
+   {
+    "artifact": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
+    "artifactSha256": "dc7df6e07df4a78e7110cc3c840d692ba478ee35a704fc3ed9cd7c0d909d20fd",
+    "candidateId": "build/hz-frontier-001-s2",
+    "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
+    "hashAnchor": "SIDECAR_VERIFIED",
+    "identityKey": "afe9475b23033891e190e201",
+    "identityState": "CONFIRMED",
+    "label": "current",
+    "repositoryId": "hollywood-zero",
+    "reproduced": "NOT_RUN",
+    "systemId": "HOLLYWOOD_ZERO",
+    "testsRan": null,
+    "tree": "aa88f33f92ce47fcf1d43ba34b05458d53787e9c",
+    "version": "build/hz-frontier-001-s2"
+   }
+  ],
   "childFacing": false,
   "connectionState": "NOT_CONFIGURED",
   "empireParticipant": true,
-  "externalBlockers": [
-   "ARTIFACT_MISSING: no artifact for Hollywood Zero has been supplied to Track 1"
+  "externalBlockers": [],
+  "lineageOrder": [
+   "build/hz-frontier-001-s2"
   ],
-  "lineageOrder": [],
   "name": "Hollywood Zero",
   "pendingSuccessor": null,
   "privacyClass": "PROJECT_CONTENT",
@@ -264,7 +281,7 @@
    "SECURITY": "NOT_ASSESSED",
    "TECHNOLOGY": "NOT_ASSESSED"
   },
-  "recovery": "ARTIFACT_MISSING",
+  "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {
    "blockers": [
     "ARTIFACT_MISSING: no artefact for this project was supplied to this session"

@@ -70,13 +70,13 @@
   "title": "latest Lion Land"
  },
  {
-  "detail": "not supplied",
+  "detail": "candidate present, not admissible yet",
   "group": "2 Newest product packages",
   "id": "2.5",
   "satisfiedBy": {
    "system": "HOLLYWOOD_ZERO"
   },
-  "status": "MISSING",
+  "status": "PRESENT_NOT_ADMITTED",
   "title": "latest Hollywood Zero / Mega-X"
  },
  {

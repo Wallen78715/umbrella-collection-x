@@ -147,6 +147,25 @@
     "system": "LION_LAND",
     "why": "Lion Land canonical recovery package; baseline 169a581 per the registers; bundle hash in its own MANIFEST.sha256"
    }
+  },
+  "75ecb8acc9d2c0e2aa5e88d17b2076499fb0ddc6f6050f2bb9f2f4aa5f4b50e8": {
+   "anchors": {
+    "dc7df6e07df4a78e7110cc3c840d692ba478ee35a704fc3ed9cd7c0d909d20fd": "dc7df6e07df4a78e7110cc3c840d692ba478ee35a704fc3ed9cd7c0d909d20fd"
+   },
+   "anchorSource": "the preservation set's own hollywood-zero-frontier-001-FREEZE-66153f6.MANIFEST.txt records the FREEZE bundle's sha256 (FR-T1-038: its own recorded hash); the archive README names AUTHORITATIVE/HZ-PRESERVATION-SET-66153f6.zip as the one package to keep",
+   "expectations": [
+    {
+     "branch": "build/hz-frontier-001-s2",
+     "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
+     "tree": "aa88f33f92ce47fcf1d43ba34b05458d53787e9c",
+     "source": "FREEZE-DECLARATION.txt (verbatim annotated message of tag hz-frontier-001-complete): 'Gated product candidate: f6cf264... (tree aa88f33f92ce)'; the tag's own commit 66153f6 is a closure/evidence checkpoint whose parent is f6cf264 and which changes only frontier/ (checked: 0 files outside frontier/)"
+    }
+   ],
+   "classification": {
+    "class": "VERIFIED",
+    "system": "HOLLYWOOD_ZERO",
+    "why": "Hollywood Zero V1 frozen at HZ-FRONTIER-001; the gated product candidate named by its own freeze declaration"
+   }
   }
  }
 }

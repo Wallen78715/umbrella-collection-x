@@ -1,7 +1,14 @@
 {
  "artifact": "75ecb8acc9d2c0e2aa5e88d17b2076499fb0ddc6f6050f2bb9f2f4aa5f4b50e8.zip",
  "hashState": "VERIFIED_AGAINST_ANCHOR",
- "identityConfirmed": [],
+ "identityConfirmed": [
+  {
+   "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
+   "ref": "build/hz-frontier-001-s2",
+   "source": "FREEZE-DECLARATION.txt (verbatim annotated message of tag hz-frontier-001-complete): 'Gated product candidate: f6cf264... (tree aa88f33f92ce)'; the tag's own commit 66153f6 is a closure/evidence checkpoint whose parent is f6cf264 and which changes only frontier/ (checked: 0 files outside frontier/)",
+   "tree": "aa88f33f92ce47fcf1d43ba34b05458d53787e9c"
+  }
+ ],
  "inheritedAnchor": true,
  "inspection": {
   "documents": [
@@ -894,9 +901,7 @@
   "unsafeMembers": []
  },
  "memberOf": "wetransfer_lion-brand-studios-master-archive-2026-09-25-v2-zip_2026-09-25_2050_1.zip::LION-BRAND-STUDIOS-MASTER-ARCHIVE-2026-09-25-v2.zip",
- "notes": [
-  "no seed entry for these bytes: UNCLASSIFIED (unknown artifacts are never guessed)"
- ],
+ "notes": [],
  "problems": [
   "refs lost on restore: ['worktrees/hz-ctl/HEAD', 'worktrees/hz-s2/HEAD']",
   "refs lost on restore: ['worktrees/hz-ctl/HEAD', 'worktrees/hz-s2/HEAD']"

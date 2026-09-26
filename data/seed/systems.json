@@ -281,7 +281,32 @@
     "counterfactual story branches",
     "production systems",
     "story reasoning"
-   ]
+   ],
+   "facts": {
+    "current": "HOLLYWOOD_ZERO@f6cf264"
+   },
+   "candidateFacts": {
+    "HOLLYWOOD_ZERO@f6cf264": {
+     "ref": "build/hz-frontier-001-s2",
+     "bundleSha256": "dc7df6e07df4a78e7110cc3c840d692ba478ee35a704fc3ed9cd7c0d909d20fd"
+    }
+   },
+   "pendingSuccessorNote": "Mega-X (a18eec6 / hz-mega-x-final-01) is reported newer but NOT RECEIVED (00-INDEX.json; residual list item 6); the frozen V1 is the candidate present",
+   "reproductions": {
+    "current": "hollywood-zero-f6cf264"
+   },
+   "battery": {
+    "command": "python3 tools/run_gate.py f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f track1",
+    "parser": [
+     "gate-summary",
+     "GATE GREEN"
+    ],
+    "mayWrite": [],
+    "env": {
+     "HZ_GATE_WORK": "/tmp/hz-gate-track1"
+    },
+    "source": "tools/run_gate.py's own usage ('python3 tools/run_gate.py <ref> <tag>': every REQUIRED battery of tests/BATTERY-MANIFEST.json at <ref>, in a scratch clone, never touching the checkout; fail-closed; GREEN only when every required battery ran, exited 0 and printed N/N); the freeze declaration: 'GREEN 28/28 required batteries, tools/run_gate.py at f6cf264'; results to $HZ_GATE_WORK outside the repository"
+   }
   },
   {
    "systemId": "LION_EMPIRE_HQ",

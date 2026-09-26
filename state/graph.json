@@ -127,11 +127,6 @@
   },
   {
    "from": "mind.hz_exchange",
-   "to": "HOLLYWOOD_ZERO",
-   "type": "BLOCKED_BY"
-  },
-  {
-   "from": "mind.hz_exchange",
    "to": "EXTERNAL",
    "type": "EXTERNAL_REQUIRED"
   },
@@ -1252,7 +1247,7 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.anchor",
@@ -1261,7 +1256,7 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.ingest",
@@ -1270,7 +1265,7 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_ingestor",
@@ -1279,7 +1274,7 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.register_source",
@@ -1288,7 +1283,7 @@
   {
    "from": "HOLLYWOOD_ZERO",
    "reasons": [
-    "REQUESTER_ARTIFACT_MISSING",
+    "REQUESTER_NOT_ADMITTED",
     "WRITE_REQUIRES_FOUNDER_DECISION"
    ],
    "to": "mind.reveal_secret",
@@ -1490,7 +1485,7 @@
   {
    "id": "HOLLYWOOD_ZERO",
    "kind": "SYSTEM",
-   "state": "ARTIFACT_MISSING"
+   "state": "PRESENT"
   },
   {
    "id": "LION_EMPIRE_HQ",

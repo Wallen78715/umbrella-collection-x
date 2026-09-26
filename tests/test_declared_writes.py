@@ -84,6 +84,16 @@ class DeclaredWriteTests(unittest.TestCase):
                                  '"census": {"ok": false}}', "GATE_GREEN")
         self.assertEqual(why["gateDetail"], {"failed": ["test_x.py"], "census": {"ok": False}})
 
+    def test_gate_summary_verdicts(self):
+        from empire.reproduce import parse_gate_summary
+        ok = parse_gate_summary("GATE GREEN  sha=f6cf  a -> b\nPASS  test_a  3/3  1s\nPASS  test_b  2/2  1s\n", "GATE GREEN")
+        self.assertEqual((ok["ran"], ok["ok"], ok["verdict"]), (2, True, "GREEN"))
+        red = parse_gate_summary("GATE RED  sha=f\nPASS  test_a  3/3\nFAIL  test_b  -  crash\n", "GATE GREEN")
+        self.assertEqual((red["ran"], red["ok"], red["gateDetail"]["failed"]), (2, False, ["test_b"]))
+        prob = parse_gate_summary("GATE GREEN  sha=f\nPASS  test_a  3/3\nPROBLEM  required battery not executed: test_c\n", "GATE GREEN")
+        self.assertFalse(prob["ok"])                                  # a PROBLEM line is never green, whatever the verdict line
+        self.assertFalse(parse_gate_summary("GATE GREEN\n", "GATE GREEN")["ok"])       # nothing ran
+
     def test_text_marker_verdicts(self):
         from empire.reproduce import parse_text_marker
         ok = parse_text_marker("step 1\nRECOVERY VERIFY OK - all checks\n", "RECOVERY VERIFY OK")

@@ -360,12 +360,6 @@
   "what": "whiteboxx-pre-external-01: NOT_GREEN (67 tests)"
  },
  {
-  "at": "2026-09-25T23:17:59Z",
-  "event": "INTAKE_RUN",
-  "system": "*",
-  "what": "52 uploads, 5 checksum files, 11 duplicates collapsed by content"
- },
- {
   "at": "2026-09-25T23:22:15Z",
   "event": "BATTERY_REPRODUCED",
   "system": "MIND",
@@ -424,5 +418,11 @@
   "event": "PASSPORT_PROBE",
   "system": "HEALTHKIDZ",
   "what": "HEALTHKIDZ at healthkidz-master-beauty-final-can: VERIFIED"
+ },
+ {
+  "at": "2026-09-26T00:36:53Z",
+  "event": "INTAKE_RUN",
+  "system": "*",
+  "what": "52 uploads, 5 checksum files, 11 duplicates collapsed by content"
  }
 ]

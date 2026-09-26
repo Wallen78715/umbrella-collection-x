@@ -86,7 +86,9 @@
   "disconnect": "the product stays independently valid from its own bundle; Empire records only lose freshness",
   "exported": {},
   "identity": null,
-  "notAdmitted": [],
+  "notAdmitted": [
+   "afe9475b23033891e190e201"
+  ],
   "passport": "NO_VERIFIED_PASSPORT_PROBE",
   "pendingSuccessor": null,
   "privacy": {
@@ -96,7 +98,7 @@
   },
   "provenanceRequired": true,
   "schemaVersions": {},
-  "status": "EXPORTS_NOTHING (artifact missing)",
+  "status": "NOT_ADMITTED",
   "systemId": "HOLLYWOOD_ZERO",
   "truthCeiling": "OBSERVED"
  },

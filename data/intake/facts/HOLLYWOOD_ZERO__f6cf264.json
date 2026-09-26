@@ -1,0 +1,10 @@
+{
+ "found": "by the bundle's bytes (sha256), ref resolved inside git",
+ "provenance": {
+  "bundleSha256": "dc7df6e07df4a78e7110cc3c840d692ba478ee35a704fc3ed9cd7c0d909d20fd",
+  "commit": "f6cf26439c41dc0f2905bd2c9b2f566792fb7e0f",
+  "ref": "build/hz-frontier-001-s2",
+  "system": "HOLLYWOOD_ZERO",
+  "tree": "aa88f33f92ce47fcf1d43ba34b05458d53787e9c"
+ }
+}
