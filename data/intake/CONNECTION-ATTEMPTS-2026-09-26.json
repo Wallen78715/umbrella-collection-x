@@ -1,0 +1,35 @@
+{
+ "record": "LOCAL PRODUCT CONNECTION ATTEMPTS (closure task 1), 2026-09-26 -- mechanical, read-only, no signing authority fabricated",
+ "method": "the Empire's admitted candidate per system and its ANCHORED artifact hash, searched for byte-for-byte among 1513 distinct byte strings in this environment's uploads (nested zips and tars included); only an exact anchored artifact may be tested -- no substitutes",
+ "systems": {
+  "HEALTHKIDZ": {
+   "status": "ARTIFACT MISSING",
+   "admitted": "healthkidz-master-beauty-final-candidate bfa1e74 / af75072",
+   "anchor": "b00caa35a478ee10...",
+   "evidence": "the anchored bytes are not present in this environment"
+  },
+  "HOLLYWOOD_ZERO": {
+   "status": "CONNECTION POINT MISSING",
+   "admitted": "build/hz-frontier-001-s2 f6cf264 / aa88f33",
+   "artifact": "PRESENT, exact: hollywood-zero-frontier-001-FREEZE-66153f6.bundle sha256 dc7df6e07df4a78e... = the admitted anchor",
+   "gate": "exports NOTHING: all 8 Hollywood Zero capabilities are ARTIFACT_MISSING in the Empire census, and FR-T1-017 exports only implemented ones; a signed request was REFUSED by the Edge Gate: ['CAPABILITY_NOT_EXPORTED']",
+   "passportProbe": "the Empire's own read-only probe at the admitted pin: VERIFIED; laws {'identity': True, 'healthTellsTheTruth': True, 'neverWritesTheUniverse': True, 'isolatedFromTheUniverse': True, 'directorBounded': True, 'workerLimitsBounded': True, 'declaredCapabilities': True, 'noExternalProviderConnected': True, 'gpuHonestlyAbsent': True, 'killSwitchPresent': True}",
+   "boundary": "surroundings only: its Studio OS server on loopback with a scratch database, four read surfaces, then stopped; no request crossed a gate; no product operation executed; no federation"
+  },
+  "LION_BEAT": {
+   "status": "REFUSED + ARTIFACT MISSING",
+   "candidate": "lion-beat-candidate-18 f8fb9f9 (NOT admitted: its own passport probe ended CONTRACT_VIOLATION)",
+   "anchor": "653ed6350c5c391c... not present here"
+  },
+  "LION_LAND": {
+   "status": "ARTIFACT MISSING",
+   "admitted": "lionland-superbuild-w7-v11.5.0-learning 169a581 / ba3c09d",
+   "anchor": "19b0a8a7a5811954... not present here"
+  }
+ },
+ "unchanged": {
+  "CAPTAIN_MIND": "CONNECTED (local, read-only, substitute bundle) -- data/connections/CAPTAIN_MIND.json",
+  "MIND": "NOT CONNECTED (admitted artifact missing)",
+  "WHITEBOXX": "NOT ADMITTED (its own gate cannot be reproduced from its bundle)"
+ }
+}

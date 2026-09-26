@@ -332,6 +332,8 @@ MUTANTS = [
      '        return "SATISFIED" if r else "WAITING_ON_PRODUCT_WRITER"', "tests.test_slots", "a bridge port claims READY without its artifact identity"),
     ("S05", "empire/slots.py", '        return "SATISFIED" if os.path.isdir(d) and any(n.endswith(".json") for n in os.listdir(d)) else "EXTERNAL_PENDING"',
      '        return "SATISFIED" if os.path.isdir(d) else "EXTERNAL_PENDING"', "tests.test_slots", "an empty adapter folder counts as configured credentials"),
+    ("R01", "empire/transport.py", '            if spec["kind"] == "READ":', '            if spec["kind"] in ("READ", "WRITE"):',
+     "tests.test_reveal_secret", "the transport gains a write path: a Founder-decided write such as mind.reveal_secret becomes deliverable"),
 ]
 
 
