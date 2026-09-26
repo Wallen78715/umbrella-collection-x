@@ -269,6 +269,9 @@ MUTANTS = [
      '"neverActsOutward": bool(entries),', "tests.test_healthkidz_live", "a children's product claiming it can notify, report or block passes"),
     ("M119", "empire/healthkidz_live.py", '"authenticationFirst": bool(o.get("anon")) and all(c in (401, 403) for c in o["anon"].values()) and o.get("forged") == 401,',
      '"authenticationFirst": bool(o.get("anon")),', "tests.test_healthkidz_live", "registries answering without a session, or to a forged token, pass"),
+    ("M120", "empire/reproduce.py", '"checkout", "-q", "--detach", resolve_ref(root, ref), cwd=root)',
+     '"checkout", "-q", "--detach", ref, cwd=root)', "tests.test_declared_writes",
+     "a branch-named candidate cannot be reproduced from a fresh clone (the Hollywood Zero failure)"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
 ]

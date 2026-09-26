@@ -63,6 +63,16 @@ def open_zip_or_none(path):
         return None
 
 
+def resolve_ref(root, ref):
+    """The exact commit a ref names in a fresh clone: tried as given, then as the clone's remote-tracking branch.
+    Checking out the COMMIT (not the name) avoids git's branch-creation guesswork for branch-named candidates."""
+    for cand in (ref, "origin/" + ref, "refs/remotes/origin/" + ref):
+        p = subprocess.run(["git", "rev-parse", "--verify", "--quiet", cand + "^{commit}"], cwd=root, capture_output=True, text=True)
+        if p.returncode == 0 and p.stdout.strip():
+            return p.stdout.strip()
+    raise IntakeError("ref not found in the bundle: %s" % ref)
+
+
 def sha256_file(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:

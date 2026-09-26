@@ -13,7 +13,7 @@ import sys
 import tempfile
 import time
 
-from .intake import git, IntakeError
+from .intake import resolve_ref, git, IntakeError
 from .child_env import child_env
 from .child_run import run_limited
 from .lock import SourceGuard, SourceMoved
@@ -33,7 +33,7 @@ def run_pinned(system, bundle, pin, code, workdir=None, timeout=300, now=None):
     try:
         try:
             git("clone", "-q", bundle, tree_root)
-            git("-c", "advice.detachedHead=false", "checkout", "-q", "--detach", pin["ref"], cwd=tree_root)
+            git("-c", "advice.detachedHead=false", "checkout", "-q", "--detach", resolve_ref(tree_root, pin["ref"]), cwd=tree_root)
         except IntakeError as e:
             rec.update(state="UNAVAILABLE", why="bundle could not be restored at the pin: %s" % str(e)[:200])
             return rec, None

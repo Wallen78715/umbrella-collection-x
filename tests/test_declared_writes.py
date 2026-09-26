@@ -101,6 +101,18 @@ class DeclaredWriteTests(unittest.TestCase):
         self.assertFalse(parse_text_marker("  RECOVERY VERIFY OK (quoted, not a result)\nfailed", "RECOVERY VERIFY OK")["ok"])
         self.assertFalse(parse_text_marker("tree dirty before verification", "RECOVERY VERIFY OK")["ok"])
 
+    def test_a_branch_named_candidate_reproduces_from_a_fresh_clone(self):
+        sh(self.r, "git", "checkout", "-q", "-b", "build/feature-s2")               # a branch that is not the clone's default
+        with open(os.path.join(self.r, "extra.txt"), "w") as f:
+            f.write("on the branch")
+        sh(self.r, "git", "add", "-A"); sh(self.r, "git", "commit", "-q", "-m", "branch commit")
+        ids = {"commit": sh(self.r, "git", "rev-parse", "HEAD"), "tree": sh(self.r, "git", "rev-parse", "HEAD^{tree}")}
+        sh(self.r, "git", "checkout", "-q", "-")
+        b = make_bundle(self.r, os.path.join(self.d, "br.bundle"))
+        r = reproduce(b, "build/feature-s2", ids["commit"], ids["tree"], "%s gate.py" % sys.executable, self.d,
+                      may_write=("docs/GATE-EVIDENCE.json",), parser=("json-verdict", "GATE_GREEN"))
+        self.assertEqual((r["result"], r["commit"]), ("GREEN", ids["commit"]))
+
     def test_reproduction_with_a_declared_write_and_a_json_gate(self):
         ids = {"commit": sh(self.r, "git", "rev-parse", "HEAD"), "tree": sh(self.r, "git", "rev-parse", "HEAD^{tree}")}
         b = make_bundle(self.r, os.path.join(self.d, "r.bundle"))

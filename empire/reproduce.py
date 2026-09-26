@@ -10,7 +10,7 @@ import subprocess
 import tempfile
 import time
 
-from .intake import git
+from .intake import resolve_ref, git
 from .child_env import child_env
 from .child_run import run_limited
 from .lock import SourceGuard, SourceMoved
@@ -90,7 +90,7 @@ def reproduce(bundle, ref, expect_commit, expect_tree, command, workdir, timeout
     root = tempfile.mkdtemp(prefix="repro-", dir=workdir)
     try:
         git("clone", "-q", bundle, root)
-        git("-c", "advice.detachedHead=false", "checkout", "-q", "--detach", ref, cwd=root)
+        git("-c", "advice.detachedHead=false", "checkout", "-q", "--detach", resolve_ref(root, ref), cwd=root)
         commit, tree = git("rev-parse", "HEAD", cwd=root), git("rev-parse", "HEAD^{tree}", cwd=root)
         rec.update(commit=commit, tree=tree)
         if (commit, tree) != (expect_commit, expect_tree):
