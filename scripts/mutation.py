@@ -306,6 +306,8 @@ MUTANTS = [
      "tests.test_slots", "the builder's own review counts as independent"),
     ("S03", "empire/slots.py", "        return \"SATISFIED\" if r.get(\"result\") == \"GREEN\" else \"WAITING_ON_PRODUCT_WRITER\"", "        return \"SATISFIED\"",
      "tests.test_slots", "a red product gate reported as a filled slot"),
+    ("I01", "scripts/intake_uploads.py", "            if absent:\n                raise PartialUploadSet(", "            if False:\n                raise PartialUploadSet(",
+     "tests.test_intake_script", "an intake over a partial upload set silently drops indexed evidence"),
 ]
 
 

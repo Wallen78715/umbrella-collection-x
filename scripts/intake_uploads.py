@@ -268,6 +268,10 @@ def _code_provenance():
     return {"commit": head, "uncommittedCode": sorted(l[3:] for l in st.splitlines())}
 
 
+class PartialUploadSet(Exception):
+    pass
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--uploads", default="/mnt/user-data/uploads")
@@ -283,6 +287,7 @@ def main():
         seed = json.load(f)["artifacts"]          # keyed by sha256 of the uploaded bytes (FR-T1-020)
     workdir = tempfile.mkdtemp(prefix="track1-intake-")
     records, index = {}, {}
+    refused = False
     # ALL-OR-NOTHING (after the first Master Archive run crashed midway): the run writes into a staging copy of the
     # evidence directory, which replaces the real one only when the whole run has succeeded
     final_out, staged = OUT, OUT.rstrip("/") + ".staging-%d" % os.getpid()
@@ -292,6 +297,19 @@ def main():
     ok = False
     try:
         uploads, reassembly = prepare_uploads(a.uploads, workdir)
+        # FAIL CLOSED ON A PARTIAL UPLOAD SET (FINAL MASSIVE INTEGRATION §020/§023): a run REPLACES the index, the
+        # anchors and the lineage with what THIS set of uploads shows, so running over a directory that lacks artifacts
+        # already indexed would silently drop them -- and a recomputed lineage can change which candidate is admitted.
+        prev_index = os.path.join(staged, "INDEX.json")
+        if os.path.exists(prev_index):
+            with open(prev_index, encoding="utf-8") as f:
+                before = {v["sha256"] for v in json.load(f).values() if v.get("sha256")}
+            now = {sha256_file(path) for _n, path in uploads}
+            absent = sorted(before - now)
+            if absent:
+                raise PartialUploadSet("REFUSED: %d artifact(s) already in the evidence index are not in %s; a run over a partial "
+                                       "upload set would drop them from INDEX, ANCHORS and LINEAGE. Supply the complete set, or "
+                                       "rehearse into an empty --out directory. First missing: %s" % (len(absent), a.uploads, absent[0][:16]))
         # every standalone checksum file is read FIRST: its claims anchor bytes wherever they are found (by content)
         anchors_found = [read_anchor_file(p) for n, p in uploads if n.endswith(".sha256")]
         claims = {c["sha256"]: c["sha256"] for af in anchors_found for c in af["claims"]}
@@ -379,6 +397,9 @@ def main():
         for ref, r in repro.items():
             print("reproduce %s: %s ran=%s" % (ref, r["result"], r.get("ran")))
         ok = True
+    except PartialUploadSet as e:
+        sys.stderr.write(str(e) + "\n")
+        refused = True
     finally:
         OUT = final_out
         if ok:
@@ -391,6 +412,8 @@ def main():
             shutil.rmtree(staged, ignore_errors=True)          # a failed run leaves the evidence exactly as it was
         shutil.rmtree(workdir, ignore_errors=True)
         lock.release()
+    if refused:
+        sys.exit(5)                                    # a refusal is never an exit 0
 
 
 if __name__ == "__main__":

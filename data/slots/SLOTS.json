@@ -86,7 +86,7 @@
    "usableWithout": [
     "everything else"
    ],
-   "insertion": "run the Empire intake over the delivered archive (a copy arrived in the Captain Mind V1 package on 2026-09-26, checksums OK, not yet taken in)",
+   "insertion": "a Founder-stated role for Commander Vault (it is not a declared system), a seed entry saying whose evidence the bytes are, then the Empire intake over the COMPLETE upload set (a partial set is refused). Rehearsal 2026-09-26 on the copies that arrived in the Captain Mind V1 package: git reconstructed from both archives, HELD at CLASSIFIED (no classification supplied)",
    "evidence": {
     "kind": "missing-queue",
     "item": "2.8"
@@ -104,7 +104,7 @@
    "usableWithout": [
     "the Captain connection at 3018537"
    ],
-   "insertion": "run the Empire intake over the delivered archive (CM-05C/CM-05D arrived in the Captain Mind V1 package on 2026-09-26, checksums OK, not yet taken in)",
+   "insertion": "a seed entry assigning the CM-05C/CM-05D bytes to CAPTAIN_MIND, then the Empire intake over the COMPLETE upload set (a partial set is refused). Rehearsal 2026-09-26: git reconstructed from both archives, HELD at CLASSIFIED (no classification supplied)",
    "evidence": {
     "kind": "missing-queue",
     "item": "2.7"

@@ -34,6 +34,26 @@ class IntakeScriptTests(unittest.TestCase):
         with open(os.path.join(out, "INDEX.json")) as f:
             return json.load(f)
 
+    def test_a_partial_upload_set_is_refused_and_leaves_the_evidence_untouched(self):
+        first = self.run_intake()                                        # the complete set
+        out = os.path.join(self.d, "out")
+        with open(os.path.join(out, "INDEX.json")) as f:
+            before = f.read()
+        bundle = os.path.join(self.up, "umbrella-empire-track1 (1).bundle")
+        moved = os.path.join(self.d, "elsewhere.bundle")
+        os.replace(bundle, moved)
+        with open(os.path.join(self.up, "note.txt"), "w") as f:
+            f.write("an unrelated upload")
+        p = subprocess.run([sys.executable, "scripts/intake_uploads.py", "--uploads", self.up, "--out", out], cwd=ROOT,
+                           capture_output=True, text=True, timeout=240)
+        self.assertEqual(p.returncode, 5, p.stdout[-400:] + p.stderr[-800:])          # refused -- never an exit 0
+        self.assertIn("REFUSED", p.stderr)
+        with open(os.path.join(out, "INDEX.json")) as f:
+            self.assertEqual(f.read(), before)                                        # the evidence is untouched
+        os.replace(moved, bundle)                                                     # the complete set again
+        second = self.run_intake()
+        self.assertEqual(len(second), len(first) + 1)                                 # the new upload joins; nothing drops
+
     def test_estate_members_are_taken_in_individually_and_inherit_its_anchor(self):
         import zipfile
         o = os.path.join(self.d, "p")
