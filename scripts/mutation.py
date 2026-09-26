@@ -411,6 +411,13 @@ MUTANTS = [
     ("IM3", "empire/immune.py", '    if not (d.get("status") == "CURRENT" and d.get("action") == "LIFT_QUARANTINE" and sender in (d.get("senders") or [])):', "    if False:",
      "tests.test_immune", "a quarantine lifted without a Founder decision"),
     ("IM4", "empire/transport.py", '        if not sm and (who in held or "*" in held):', "        if not sm and held:", "tests.test_immune", "containment shuts out everyone, not just the compromised sender"),
+    ("CC1", "empire/command_center.py", "    ranked.sort(key=lambda r: (-r[0], r[2]))", "    ranked.sort(key=lambda r: (r[0], r[2]))", "tests.test_command_center", "the biggest risk picked against its own stated rule"),
+    ("CC2", "empire/command_center.py", '    return {"label": "SIMULATION -- nothing was connected, written or called", "system": system,', '    return {"label": "CONNECTED", "system": system,',
+     "tests.test_command_center", "a what-if presented as if it had happened"),
+    ("CC3", "empire/command_center.py", '            "wouldAcceptByContract": {c: w for c, w in would.items() if w["verdict"] == "ACCEPT_BY_CONTRACT"},', '            "wouldAcceptByContract": {c: w for c, w in would.items()},',
+     "tests.test_command_center", "a what-if reports refused writes as accepted"),
+    ("CC4", "empire/command_center.py", '    return {"state": "UNKNOWN", "why": "no evidence-derived answer exists for this question; the standing questions are in state/status-model.json"}',
+     "    return biggest_risk(state, now)", "tests.test_command_center", "an unknown question answered with a guess"),
 ]
 
 
