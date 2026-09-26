@@ -178,7 +178,18 @@ def declared_classes(request):
 
 
 def deliver_signed(gate, wrapper, registry, kernel, trust, replay_log=None, replay=None, grants=None, now=None):
+    """Every attempt -- delivered, refused or unavailable -- leaves one record in the black box that lives beside the
+    replay log (COLLECTION-X §009): wherever there is replay memory there is a black box."""
     now = time.time() if now is None else now
+    result = _decide(gate, wrapper, registry, kernel, trust, replay_log, replay, grants, now)
+    if replay_log is not None:
+        from . import blackbox
+        base = replay_log.path if hasattr(replay_log, "path") else replay_log
+        blackbox.record_delivery(base + ".blackbox", wrapper, result, now)
+    return result
+
+
+def _decide(gate, wrapper, registry, kernel, trust, replay_log, replay, grants, now):
     try:                                                     # H6: size first -- no signature work for an oversized request
         from umbrella.canonical import canonical as _c
         if len(_c(wrapper.get("request"))) > MAX_REQUEST_BYTES:

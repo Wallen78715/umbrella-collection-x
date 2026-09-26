@@ -363,6 +363,14 @@ MUTANTS = [
      '            "forbidden": _v(forbidden, "state/graph.json MAY_NOT_WRITE"),', "tests.test_collection_map", "an empty restriction list shown as no restrictions (absence as permission)"),
     ("U04", "empire/collection_map.py", '        if x.get("status") != "SATISFIED":\n            for sys_ in x.get("systems") or []:', '        if False:\n            for sys_ in x.get("systems") or []:',
      "tests.test_collection_map", "a product's open slots missing from its blockers"),
+    ("B01", "empire/transport.py", "    if replay_log is not None:\n        from . import blackbox", "    if replay_log is not None and result.get(\"delivered\"):\n        from . import blackbox",
+     "tests.test_blackbox", "refusals leave no trace in the black box"),
+    ("B02", "empire/blackbox.py", '                         "payloadSha256": psha, "state": result.get("state"),', '                         "payloadSha256": psha, "payload": payload, "state": result.get("state"),',
+     "tests.test_blackbox", "the black box stores payloads (secrets) in clear"),
+    ("B03", "empire/blackbox.py", '                if rec.get("prev") != prev:', "                if False:",
+     "tests.test_blackbox", "a self-consistent forged record accepted (the chain link unchecked)"),
+    ("B04", "empire/blackbox.py", '    if anchor and (n < anchor["count"]', '    if False and (n < anchor["count"]',
+     "tests.test_blackbox", "records cut off the end go unnoticed even against an anchor"),
 ]
 
 
