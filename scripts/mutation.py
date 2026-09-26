@@ -288,6 +288,12 @@ MUTANTS = [
      "tests.test_rawgit", "a repository rebuilt from raw files is anchored as if it had its own hash (FR-T1-038)"),
     ("M70", "empire/cockpit.py", '    for kind, v in sorted((state.get("assets") or {}).get("captain", {}).items()):',
      "    for kind, v in []:", "tests.test_state", "search box suggests a term the index cannot find (§066)"),
+    ("T01", "empire/transport.py", '    if verdict["verdict"] != "ACCEPT_BY_CONTRACT":', "    if False:",
+     "tests.test_transport", "a request the Edge Gate refused is routed anyway"),
+    ("T02", "empire/transport.py", '    if not verdict["deliverable"]:', "    if False:",
+     "tests.test_transport", "a contract-only acceptance reported as a delivery"),
+    ("T03", "empire/transport.py", '"capability": cap, "purpose": PURPOSE})', '"capability": cap, "purpose": "ANY"})',
+     "tests.test_transport", "kernel grants diverge from the gates (gate and kernel answer the same question differently)"),
 ]
 
 
@@ -298,7 +304,7 @@ def run_tests(root, module):
 
 
 def copy_tree(dst):
-    for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit", "founder-kit"):
+    for name in ("empire", "tests", "scripts", "data", "state", "docs", "cockpit", "founder-kit", "vendor"):  # vendor: the kernel (§010)
         shutil.copytree(os.path.join(ROOT, name), os.path.join(dst, name),
                         ignore=shutil.ignore_patterns("__pycache__"))
 
