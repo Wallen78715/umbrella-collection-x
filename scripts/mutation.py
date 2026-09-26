@@ -317,6 +317,18 @@ MUTANTS = [
      "the brief says every gate is contract-only while a gate is connected"),
     ("W04", "empire/status_model.py", '"No. Independent review is %s; only builder verification exists."', '"Yes. Independent review is %s."',
      "tests.test_twins", "independent review claimed while it is pending"),
+    ("A01", "empire/transport.py", '    return {"state": "REFUSED", "by": "TRANSPORT", "delivered": False,\n            "reasons": ["REQUESTER_UNAUTHENTICATED',
+     '    return _deliver(gate, request, registry, kernel, replay, grants)\n    return {"reasons": ["REQUESTER_UNAUTHENTICATED',
+     "tests.test_transport", "an unsigned request (only a claim about its sender) is delivered"),
+    ("A02", "empire/transport.py", '    if (wrapper["request"].get("requester") or {}).get("systemId") != signer:', "    if False:",
+     "tests.test_transport", "a registered key signs a request claiming to come from someone else"),
+    ("A03", "empire/transport.py", "    verdict = edgegate.evaluate(gate, request, registry, _register_decisions(), replay, grants)",
+     '    verdict = edgegate.evaluate(gate, request, registry, request.get("decisions") or {}, replay, grants)',
+     "tests.test_transport", "Founder decisions taken from the request instead of the committed register"),
+    ("A04", "empire/census.py", '        if rec.get("_file") and rec["_file"] != "%s.json" % rec.get("system"):   # evidence is bound to its own file',
+     "        if False:", "tests.test_attacks", "connection evidence filed under another system's name is accepted"),
+    ("A05", "empire/census.py", '                filed["externalBlockers"].append("CONNECTION_EVIDENCE_UNREADABLE: %s" % rec["_unreadable"])',
+     "                pass", "tests.test_attacks", "unreadable connection evidence disappears silently"),
 ]
 
 

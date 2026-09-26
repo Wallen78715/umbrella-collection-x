@@ -58,6 +58,9 @@ def _status(slot, st, root):
     if k == "external":
         d = os.path.join(root, ev["path"])
         return "SATISFIED" if os.path.isdir(d) and any(n.endswith(".json") for n in os.listdir(d)) else "EXTERNAL_PENDING"
+    if k == "keys":
+        d = os.path.join(root, ev["path"])
+        return "SATISFIED" if os.path.isdir(d) and any(n.endswith(".json") for n in os.listdir(d)) else "WAITING_ON_PRODUCT_WRITER"
     if k == "canonical-line":
         d = os.path.join(root, "data", "intake", "facts")
         text = ""

@@ -239,5 +239,26 @@
   "validation": "the commits exist in a bundle taken in by this line",
   "whoActs": "FOUNDER",
   "wording": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns): not supplied"
+ },
+ {
+  "artifact": "public signing keys for the systems that will send requests through the transport",
+  "blocks": [
+   "any request through the transport from a system (today only the builder's local connection check reaches Captain)"
+  ],
+  "evidence": {
+   "kind": "keys",
+   "path": "data/keys"
+  },
+  "expectedType": "Ed25519 public key per system, data/keys/<SYSTEM>.json {systemId, publicKey, state ACTIVE, source}",
+  "id": "SLOT-SYSTEM-SIGNING-KEYS",
+  "insertion": "each writer supplies a public key; it is recorded in data/keys/ after its provenance is checked",
+  "provenance": "each system's own writer (the Founder's key comes only through the production-key slot)",
+  "status": "WAITING_ON_PRODUCT_WRITER",
+  "usableWithout": [
+   "contract evaluation at every Edge Gate; the builder's local connection check"
+  ],
+  "validation": "the transport's authenticate(): the signer holds a registered key AND is the request's stated sender",
+  "whoActs": "PRODUCT_WRITER",
+  "wording": "public signing keys for the systems that will send requests through the transport: waiting on the product's own writer"
  }
 ]

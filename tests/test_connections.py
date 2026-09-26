@@ -46,8 +46,12 @@ class Connections(unittest.TestCase):
         g = next(x for x in gates if x["systemId"] == "CAPTAIN_MIND")
         self.assertEqual(g["connectionState"], "CONNECTED")
         k = T.build_kernel([g])                                                        # no peer registered in this run
-        r = T.deliver(g, {"requester": {"systemId": "FOUNDER"}, "capability": "captain_mind.status", "nonce": "cn03",
-                          "apiVersion": "1.0.0"}, {}, k)
+        from tests.test_transport import keys
+        d, ks = keys("FOUNDER")
+        self.addCleanup(__import__("shutil").rmtree, d, True)
+        w = T.sign_request({"requester": {"systemId": "FOUNDER"}, "capability": "captain_mind.status", "nonce": "cn03",
+                            "apiVersion": "1.0.0"}, "FOUNDER", ks["FOUNDER"][1])
+        r = T.deliver_signed(g, w, {}, k, {"FOUNDER": ks["FOUNDER"][0]})
         self.assertEqual((r["state"], r["delivered"]), ("UNAVAILABLE", False))
         self.assertIn("PEER_NOT_CONNECTED", " ".join(r["reasons"]))
 

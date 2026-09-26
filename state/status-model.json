@@ -115,7 +115,8 @@
     "artifact": "SUBSTITUTE f54f6cbc06aeccb3 (same commit+tree; anchored 94c8ab6f1a73fa0c not present)",
     "item": "CAPTAIN_MIND",
     "scope": "LOCAL, READ-ONLY, restored per call from the bundle; no external network",
-    "verifiedAt": "2026-09-26T12:39:34Z"
+    "verifiedAt": "2026-09-26T12:39:34Z",
+    "whoCanUseIt": "requesters with a registered signing key: NONE yet -- only the builder's local connection check reaches it"
    }
   ],
   "WHAT IS MISSING?": [
@@ -168,6 +169,11 @@
     "id": "SLOT-NEWER-EMPIRE-LINE",
     "item": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns)",
     "who": "FOUNDER"
+   },
+   {
+    "id": "SLOT-SYSTEM-SIGNING-KEYS",
+    "item": "public signing keys for the systems that will send requests through the transport",
+    "who": "PRODUCT_WRITER"
    }
   ],
   "WHAT ISN'T READY?": [
@@ -225,6 +231,11 @@
     "id": "SLOT-NEWER-EMPIRE-LINE",
     "item": "the newer Empire line (03b5f35, 221b3ba, 02300d8, 97701a1, c4cacbe; Slice 48; R-EMP-012; the 399/401/404 campaigns)",
     "state": "WAITING ON EXTERNAL ARTIFACT"
+   },
+   {
+    "id": "SLOT-SYSTEM-SIGNING-KEYS",
+    "item": "public signing keys for the systems that will send requests through the transport",
+    "state": "WAITING ON PRODUCT WRITER"
    },
    {
     "id": "CYBERKIDZ",
@@ -378,6 +389,7 @@
   "SLOT-NEWER-EMPIRE-LINE": "WAITING ON EXTERNAL ARTIFACT",
   "SLOT-NON-LINUX-PROOF": "UNPROVEN",
   "SLOT-PRODUCTION-FOUNDER-KEY": "WAITING ON FOUNDER ACTION",
+  "SLOT-SYSTEM-SIGNING-KEYS": "WAITING ON PRODUCT WRITER",
   "SLOT-WHITEBOXX-REPRODUCIBLE-GATE": "WAITING ON PRODUCT WRITER"
  },
  "systems": {

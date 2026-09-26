@@ -20,6 +20,11 @@ def _adapter_present(sid):
     return bool(mod) and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), mod + ".py"))
 
 
+def _requesters():
+    from .transport import trust_registry
+    return sorted(trust_registry())
+
+
 def systems(state):
     out = {}
     for sid, s in sorted(state["systems"].items()):
@@ -55,7 +60,10 @@ def questions(state):
                              [{"item": sid, "id": sid, "state": "NOT CONNECTED (%s)" % v["admission"]} for sid, v in sy.items()
                               if v["connection"] != "CONNECTED"],
         "WHAT IS CONNECTED?": [{"item": sid, "scope": v["connectionDetail"]["scope"], "artifact": v["connectionDetail"]["artifact"],
-                                "verifiedAt": v["connectionDetail"]["at"]} for sid, v in sy.items() if v["connection"] == "CONNECTED"],
+                                "verifiedAt": v["connectionDetail"]["at"],
+                                "whoCanUseIt": "requesters with a registered signing key: %s" % (", ".join(_requesters()) or
+                                               "NONE yet -- only the builder's local connection check reaches it")}
+                               for sid, v in sy.items() if v["connection"] == "CONNECTED"],
         "WHICH ADAPTERS EXIST BUT ARE NOT CONNECTED?": [{"item": sid, "why": v["admission"]} for sid, v in sy.items()
                                                        if v["adapter"] == "PRESENT" and v["connection"] != "CONNECTED"],
         "WHAT IS MISSING?": [{"item": s["artifact"], "id": s["id"], "who": s.get("whoActs")} for s in slots

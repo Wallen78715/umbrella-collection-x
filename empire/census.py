@@ -45,7 +45,13 @@ def load_inputs(root=None):
             r = rd("data", "intake", "artifacts", n)
             artifacts[record_key(r, n)] = r
     cdir = os.path.join(base, "data", "connections")
-    connections = [rd("data", "connections", n) for n in sorted(os.listdir(cdir)) if n.endswith(".json")] if os.path.isdir(cdir) else []
+    connections = []
+    for n in (sorted(os.listdir(cdir)) if os.path.isdir(cdir) else []):
+        if n.endswith(".json"):
+            try:
+                connections.append(dict(rd("data", "connections", n), _file=n))
+            except (ValueError, OSError) as e:                        # unreadable evidence is REJECTED visibly, never a crash
+                connections.append({"_file": n, "_unreadable": str(e)[:160]})
     oq = rd("data", "founder", "open-questions.json")["questions"] if os.path.exists(os.path.join(base, "data", "founder", "open-questions.json")) else []
     return {"openQuestions": oq, "connections": connections, "seed": rd("data", "seed", "systems.json"), "uploads": rd("data", "seed", "uploads.json"),
             "index": rd("data", "intake", "INDEX.json"), "repro": rd("data", "intake", "reproductions.json"),
@@ -203,6 +209,16 @@ def _attach_connections(inp, systems):
     system's own adapter, restored at the ADMITTED identity (commit AND tree). Anything less stays NOT_CONFIGURED,
     and rejected evidence is shown, never silently dropped."""
     for rec in inp.get("connections", []):
+        filed = systems.get(rec.get("_file", "")[:-5])
+        if rec.get("_unreadable"):
+            if filed:
+                filed["externalBlockers"].append("CONNECTION_EVIDENCE_UNREADABLE: %s" % rec["_unreadable"])
+            continue
+        if rec.get("_file") and rec["_file"] != "%s.json" % rec.get("system"):   # evidence is bound to its own file
+            for s_ in (filed, systems.get(rec.get("system"))):
+                if s_:
+                    s_["externalBlockers"].append("CONNECTION_EVIDENCE_MISFILED: %s claims %s" % (rec["_file"], rec.get("system")))
+            continue
         s = systems.get(rec.get("system"))
         if not s:
             continue

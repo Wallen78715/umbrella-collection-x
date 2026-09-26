@@ -219,6 +219,25 @@
     ]
    },
    "whoActs": "FOUNDER"
+  },
+  {
+   "id": "SLOT-SYSTEM-SIGNING-KEYS",
+   "artifact": "public signing keys for the systems that will send requests through the transport",
+   "expectedType": "Ed25519 public key per system, data/keys/<SYSTEM>.json {systemId, publicKey, state ACTIVE, source}",
+   "provenance": "each system's own writer (the Founder's key comes only through the production-key slot)",
+   "validation": "the transport's authenticate(): the signer holds a registered key AND is the request's stated sender",
+   "blocks": [
+    "any request through the transport from a system (today only the builder's local connection check reaches Captain)"
+   ],
+   "usableWithout": [
+    "contract evaluation at every Edge Gate; the builder's local connection check"
+   ],
+   "insertion": "each writer supplies a public key; it is recorded in data/keys/ after its provenance is checked",
+   "evidence": {
+    "kind": "keys",
+    "path": "data/keys"
+   },
+   "whoActs": "PRODUCT_WRITER"
   }
  ]
 }
