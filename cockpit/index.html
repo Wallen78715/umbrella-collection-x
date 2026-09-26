@@ -45,7 +45,7 @@ pre.mermaid{background:var(--card);border:1px solid var(--rule);border-radius:10
 footer{margin-top:56px;color:var(--muted);font-size:14px}
 @media (max-width:720px){.q{grid-template-columns:1fr;gap:8px}.q h2{position:static}}
 </style></head><body><div class="wrap">
-<div class="notice">Offline snapshot. Latest recorded event 2026-09-26. This page shows what Track 1 verified; it cannot tell you what is live right now. Evidence digest <code>45f9fe716fbadb78</code>.</div>
+<div class="notice">Offline snapshot. Latest recorded event 2026-09-26. This page shows what Track 1 verified; it cannot tell you what is live right now. Evidence digest <code>d5e200cf579a6e8a</code>.</div>
 <header><h1>Where the Empire stands</h1><p>11 systems on the roster, 8 with a verified artifact. No two systems are connected yet. Every line below says how it is known.</p></header>
 <section class="block" style="margin-top:28px" aria-labelledby="search-h"><h2 id="search-h">Search the portfolio</h2><p>Systems, capabilities, incidents, rulings, what is still needed and experiments, as recorded in this snapshot.</p><label for="q" style="display:block;margin-bottom:6px">Search</label><input id="q" type="search" autocomplete="off" placeholder="Try: Captain, CANON_REQUIRED, WHITEBOXX" style="width:100%%;max-width:560px;font:inherit;padding:10px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink)"><p id="count" aria-live="polite" style="color:var(--muted);margin:10px 0 0"></p><div class="q" style="border:0;padding-top:6px;grid-template-columns:1fr"><ul id="results"></ul></div></section>
 <section class="needs" aria-labelledby="needs"><h2 id="needs">Needs you</h2><p>Only decisions that need human authority. Track 1 keeps building on the safe choice shown until you answer.</p><div class="decisions">
@@ -59,14 +59,13 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <li><span class="chip">Observed</span><span>HealthKidz: newest healthkidz-master-beauty-final-candidate-v5.6.0 at bfa1e74 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery PORTABLE_VERIFICATION_CARRIER. Admitted to the Empire: healthkidz-master-beauty-final-candidate-v5.6.0.</span></li>
 <li><span class="chip">Observed</span><span>Lion Beat: newest lion-beat-candidate-18 at f8fb9f9 — CONFIRMED identity, RECORDED_HASH_VERIFIED hash, battery GREEN. Not admitted to the Empire.</span></li>
 <li><span class="chip">Observed</span><span>Lion Land: newest lionland-superbuild-w7-v11.5.0-learning-provenance at 169a581 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN. Admitted to the Empire: lionland-superbuild-w7-v11.5.0-learning-provenance.</span></li>
-<li><span class="chip">Observed</span><span>Hollywood Zero: newest build/hz-frontier-001-s2 at f6cf264 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire.</span></li>
+<li><span class="chip">Observed</span><span>Hollywood Zero: newest build/hz-frontier-001-s2 at f6cf264 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN. Not admitted to the Empire.</span></li>
 <li><span class="chip">Observed</span><span>Lion Empire / HQ: no artifact supplied yet.</span></li>
 <li><span class="chip">Observed</span><span>Lion Paws: no artifact supplied yet.</span></li>
 <li><span class="chip">Observed</span><span>UMBRELLA (original builder line): newest umbrella-universal-01 at cadab70 — CONFIRMED identity, SIDECAR_AND_EXTERNAL_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire.</span></li>
 </ul>
 </div></div>
 <div class="q"><h2>What changed?</h2><div><ul>
-<li><span class="chip">Observed</span><span>2026-09-26 — MIND: healthkidz-carrier-proof-983dca2: GREEN (30 tests)</span></li>
 <li><span class="chip">Observed</span><span>2026-09-26 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED</span></li>
 <li><span class="chip">Observed</span><span>2026-09-26 — MIND: MIND at mind-v31-closure-candidate-2: VERIFIED</span></li>
 <li><span class="chip">Observed</span><span>2026-09-26 — CAPTAIN_MIND: CAPTAIN_MIND at 3018537ed5e2cc9ae651870de77bd1a2ae: VERIFIED</span></li>
@@ -74,6 +73,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <li><span class="chip">Observed</span><span>2026-09-26 — LION_LAND: LION_LAND at lionland-superbuild-w7-v11.5.0-lea: VERIFIED</span></li>
 <li><span class="chip">Observed</span><span>2026-09-26 — HEALTHKIDZ: HEALTHKIDZ at healthkidz-master-beauty-final-can: VERIFIED</span></li>
 <li><span class="chip">Observed</span><span>2026-09-26 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content</span></li>
+<li><span class="chip">Observed</span><span>2026-09-26 — MIND: hollywood-zero-f6cf264: GREEN (28 tests)</span></li>
 </ul>
 </div></div>
 <div class="q"><h2>What works?</h2><div><ul>
@@ -162,7 +162,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <tr class=""><td><b>HealthKidz</b></td><td>Admitted contract only</td><td>admitted candidate healthkidz-master-beauty-final-candidate-v5.6.0 is checksum-anchored, battery proven through its PORTABLE VERIFICATION CARRIER against frozen-product-equivalent bytes (FR-T1-039; the portable tooling exists at the carrier commit, not at the frozen commit) and passport VERIFIED; exports by contract only</td><td>nothing</td></tr>
 <tr class=""><td><b>Lion Beat</b></td><td>Hold passport failed</td><td>passport probe ran and was not VERIFIED: laws not held [&#x27;statesInVocabulary&#x27;]</td><td>nothing</td></tr>
 <tr class=""><td><b>Lion Land</b></td><td>Admitted contract only</td><td>admitted candidate lionland-superbuild-w7-v11.5.0-learning-provenance is checksum-anchored, battery green and passport VERIFIED; exports by contract only</td><td>nothing</td></tr>
-<tr class=""><td><b>Hollywood Zero</b></td><td>Hold awaiting battery</td><td>own battery not yet reproduced by Track 1</td><td>nothing</td></tr>
+<tr class=""><td><b>Hollywood Zero</b></td><td>Hold awaiting passport probe</td><td>no passport probe has run yet</td><td>nothing</td></tr>
 <tr class="missing"><td><b>Lion Empire / HQ</b></td><td>Awaiting artifact</td><td>no artifact supplied; the gate exports nothing</td><td>nothing</td></tr>
 <tr class="missing"><td><b>Lion Paws</b></td><td>Awaiting artifact</td><td>no artifact supplied; the gate exports nothing</td><td>nothing</td></tr>
 <tr class=""><td><b>UMBRELLA (original builder line)</b></td><td>Track2 lane</td><td>Track-2 line (FR-T1-013): verified as a package, adopted only through convergence</td><td>nothing</td></tr>
@@ -175,7 +175,7 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <tr class=""><td><b>HealthKidz</b><br><span style="color:var(--muted)">SUPPORT healthy play (no medical inference)</span></td><td>healthkidz-master-beauty-final-candidate-v5.6.0</td><td><code>bfa1e74d53d9</code><br><code>af75072b1961</code></td><td>confirmed identity, recorded hash verified hash, battery portable verification carrier</td><td>UNKNOWN</td></tr>
 <tr class=""><td><b>Lion Beat</b><br><span style="color:var(--muted)">MOVE the body (embodied dance game)</span></td><td>lion-beat-candidate-18</td><td><code>f8fb9f9c361b</code><br><code>da2a1447ef7f</code></td><td>confirmed identity, recorded hash verified hash, battery green</td><td>UNKNOWN</td></tr>
 <tr class=""><td><b>Lion Land</b><br><span style="color:var(--muted)">BUILD the world (separate game)</span></td><td>lionland-superbuild-w7-v11.5.0-learning-provenance</td><td><code>169a581fb7e6</code><br><code>ba3c09d64e3a</code></td><td>confirmed identity, sidecar verified hash, battery green</td><td>UNKNOWN</td></tr>
-<tr class=""><td><b>Hollywood Zero</b><br><span style="color:var(--muted)">CREATE cinematic intelligence; owns canon</span></td><td>build/hz-frontier-001-s2</td><td><code>f6cf26439c41</code><br><code>aa88f33f92ce</code></td><td>confirmed identity, sidecar verified hash, battery not run</td><td>UNKNOWN</td></tr>
+<tr class=""><td><b>Hollywood Zero</b><br><span style="color:var(--muted)">CREATE cinematic intelligence; owns canon</span></td><td>build/hz-frontier-001-s2</td><td><code>f6cf26439c41</code><br><code>aa88f33f92ce</code></td><td>confirmed identity, sidecar verified hash, battery green</td><td>UNKNOWN</td></tr>
 <tr class="missing"><td><b>Lion Empire / HQ</b><br><span style="color:var(--muted)">GIVE the Founder command (operating cockpit)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
 <tr class="missing"><td><b>Lion Paws</b><br><span style="color:var(--muted)">Shared physical interface (future device)</span></td><td>artifact missing</td><td>—</td><td>artifact missing</td><td>UNKNOWN</td></tr>
 <tr class=""><td><b>UMBRELLA (original builder line)</b><br><span style="color:var(--muted)">Federation kernel (Track 2)</span></td><td>umbrella-universal-01</td><td><code>cadab704cfca</code><br><code>a9be317213eb</code></td><td>confirmed identity, sidecar and external verified hash, battery not run</td><td>Builder-tested only; not independently reviewed (RESTORE.txt)</td></tr>

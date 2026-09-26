@@ -293,16 +293,16 @@
   "nature": "ADVICE to the Founder, not an admission decision",
   "observed": [
    {
-    "battery": "NOT_RUN",
+    "battery": "GREEN (28 tests)",
     "candidate": "build/hz-frontier-001-s2",
     "checksum": "SIDECAR_VERIFIED",
     "identity": "CONFIRMED",
     "passport": "NOT_PROBED"
    }
   ],
-  "recommendation": "HOLD_AWAITING_BATTERY",
+  "recommendation": "HOLD_AWAITING_PASSPORT_PROBE",
   "system": "HOLLYWOOD_ZERO",
-  "why": "own battery not yet reproduced by Track 1"
+  "why": "no passport probe has run yet"
  },
  "LION_BEAT": {
   "capabilityStates": {

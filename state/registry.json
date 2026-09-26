@@ -248,9 +248,9 @@
     "identityState": "CONFIRMED",
     "label": "current",
     "repositoryId": "hollywood-zero",
-    "reproduced": "NOT_RUN",
+    "reproduced": "GREEN",
     "systemId": "HOLLYWOOD_ZERO",
-    "testsRan": null,
+    "testsRan": 28,
     "tree": "aa88f33f92ce47fcf1d43ba34b05458d53787e9c",
     "version": "build/hz-frontier-001-s2"
    }
@@ -279,7 +279,7 @@
    "PRODUCT": "NOT_ASSESSED",
    "SAFETY": "NOT_ASSESSED",
    "SECURITY": "NOT_ASSESSED",
-   "TECHNOLOGY": "NOT_ASSESSED"
+   "TECHNOLOGY": "BUILDER_TESTED"
   },
   "recovery": "RESTORABLE_FROM_BUNDLE",
   "reportedByTrack2": {

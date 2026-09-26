@@ -63,11 +63,6 @@
    {
     "source": "timeline",
     "state": "OBSERVED",
-    "text": "2026-09-26 — MIND: healthkidz-carrier-proof-983dca2: GREEN (30 tests)"
-   },
-   {
-    "source": "timeline",
-    "state": "OBSERVED",
     "text": "2026-09-26 — MIND: MIND at mind-d54de94-review-candidate: VERIFIED"
    },
    {
@@ -99,6 +94,11 @@
     "source": "timeline",
     "state": "OBSERVED",
     "text": "2026-09-26 — *: 52 uploads, 5 checksum files, 11 duplicates collapsed by content"
+   },
+   {
+    "source": "timeline",
+    "state": "OBSERVED",
+    "text": "2026-09-26 — MIND: hollywood-zero-f6cf264: GREEN (28 tests)"
    }
   ],
   "WHAT IS BLOCKED?": [
@@ -369,7 +369,7 @@
    {
     "source": "intake",
     "state": "OBSERVED",
-    "text": "Hollywood Zero: newest build/hz-frontier-001-s2 at f6cf264 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN. Not admitted to the Empire."
+    "text": "Hollywood Zero: newest build/hz-frontier-001-s2 at f6cf264 — CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN. Not admitted to the Empire."
    },
    {
     "source": "registry",
@@ -396,9 +396,9 @@
  },
  "question": "What changed across Lion Brand Studios?",
  "snapshot": {
-  "evidenceDigest": "45f9fe716fbadb78bf73ddb579cc6514ff94615d8c925fc33014090a370aa43c",
+  "evidenceDigest": "d5e200cf579a6e8a4bd30efdf73f6ab19d07a79e84071b44a3e76429087d33a4",
   "kind": "OFFLINE_SNAPSHOT",
-  "latestEvent": "2026-09-26T00:36:53Z",
+  "latestEvent": "2026-09-26T00:46:18Z",
   "notice": "A record of what Track 1 verified. It says nothing about what is live right now."
  }
 }

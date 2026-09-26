@@ -137,7 +137,7 @@
   "source": "Track-1 intake",
   "system": "HOLLYWOOD_ZERO",
   "tree": "aa88f33f92ce47fcf1d43ba34b05458d53787e9c",
-  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery NOT_RUN"
+  "verificationState": "CONFIRMED identity, SIDECAR_VERIFIED hash, battery GREEN"
  },
  {
   "admittedCandidate": null,
