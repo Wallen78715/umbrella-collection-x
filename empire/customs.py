@@ -68,7 +68,11 @@ def report(state, sid):
     else:
         c = newest or cands[0]
         if c["hashAnchor"] not in ANCHORED:                    # census's list: one source of truth for anchoring
-            rec, why = "HOLD_PENDING_CHECKSUM", "no checksum anchors the bytes"
+            rec, why = (("HOLD_PENDING_CHECKSUM", "a raw repository carried as files has no hash of its own; its carrier "
+                         "archive is verified by its own recorded hash, which does not authenticate the repository "
+                         "unless the Founder rules so (FR-T1-038 covers bundles)")
+                        if c["hashAnchor"] == "CARRIER_HASH_VERIFIED" else
+                        ("HOLD_PENDING_CHECKSUM", "no checksum anchors the bytes"))
         elif c["reproduced"] == "REPRODUCED_AT_OTHER_COMMIT":
             rec, why = ("HOLD_REPRODUCED_AT_OTHER_COMMIT", "its own verification ran (see the reproduction record) but at another "
                         "commit, a declared route; a run elsewhere never counts for this candidate (H23) without a Founder ruling")

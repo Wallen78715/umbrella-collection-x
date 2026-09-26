@@ -17,6 +17,7 @@ import lzma
 import tarfile
 import zipfile
 import zlib
+from . import rawgit
 
 STAGES = ("RECEIVED", "HASH_VERIFIED", "STRUCTURE_VERIFIED", "IDENTITY_VERIFIED", "CLASSIFIED", "REGISTERED",
           "ELIGIBLE_FOR_ONBOARDING")
@@ -219,7 +220,7 @@ def inspect_zip(path, workdir, depth=0):
                                                      info.file_size / info.compress_size > MAX_RATIO):
                 rec["structureError"] = "member %s exceeds size/ratio limits: refused" % info.filename
                 return rec
-            keep = is_package(info.filename) or is_checksum_name(info.filename)
+            keep = is_package(info.filename) or is_checksum_name(info.filename) or rawgit.wanted(info.filename)
             h, n = hashlib.sha256(), 0
             tmp = os.path.join(workdir, "m-%d-%d" % (depth, len(payload))) if keep else None
             try:
@@ -278,6 +279,7 @@ def inspect_zip(path, workdir, depth=0):
             rec["nested"][name] = inspect_any(path_, workdir, depth + 1)
             rec["nested"][name]["_path"] = path_
             rec["nested"][name]["sha256"] = digest
+    _carried_repositories(rec, payload, workdir)
     rec["documents"] = sorted((e for e in rec["entries"] if e["kind"] in ("DOCUMENT", "MEDIA", "OTHER")),
                               key=lambda e: e["name"])
     return rec
@@ -340,7 +342,7 @@ def inspect_tar(path, workdir, depth=0):
                 if unsafe_member(m.name):
                     rec["unsafeMembers"].append(m.name)
                     continue
-                keep = is_package(m.name) or is_checksum_name(m.name)
+                keep = is_package(m.name) or is_checksum_name(m.name) or rawgit.wanted(m.name)
                 h, n = hashlib.sha256(), 0
                 tmp = os.path.join(workdir, "t-%d-%d" % (depth, len(payload))) if keep else None
                 src = tf.extractfile(m)
@@ -391,9 +393,32 @@ def inspect_tar(path, workdir, depth=0):
             rec["nested"][name] = inspect_any(path_, workdir, depth + 1)
             rec["nested"][name]["_path"] = path_
             rec["nested"][name]["sha256"] = digest
+    _carried_repositories(rec, payload, workdir)
     rec["documents"] = sorted((e for e in rec["entries"] if e["kind"] in ("DOCUMENT", "MEDIA", "OTHER")),
                               key=lambda e: e["name"])
     return rec
+
+
+def _carried_repositories(rec, payload, workdir):
+    """Reconstruct every raw .git directory this archive carries (rawgit: content-addressed parts only, fresh config)
+    and inspect its DERIVED bundle like any bundle. It has no hash of its own; _hash_stage authenticates it, if at
+    all, only through this carrier."""
+    roots = {}
+    for name, (path_, _) in payload.items():
+        if path_ and rawgit.wanted(name):
+            root, rel = rawgit.split_git_path(name)
+            roots.setdefault(root, {})[rel] = path_
+    for root, parts in sorted(roots.items()):
+        bundle, facts = rawgit.reconstruct(root, parts, workdir)
+        key = root + "#reconstructed.bundle"
+        if not bundle:
+            rec.setdefault("carriedRepositoryFindings", []).append(facts)
+            continue
+        sub = inspect_bundle(bundle, workdir)
+        final = os.path.join(workdir, sub["sha256"] + ".bundle")
+        os.replace(bundle, final)
+        sub.update(_path=final, derived=dict(facts, carrierSha256=rec.get("sha256")))
+        rec["nested"][key] = sub
 
 
 def walk_payloads(rec, prefix=""):

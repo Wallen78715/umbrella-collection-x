@@ -83,6 +83,13 @@ def _bundle_hash_state(inp, bundle_sha):
     ranked = sorted(inp["artifacts"].items(), key=lambda kv: (kv[1].get("classification") or {}).get("class") == "DUPLICATE")
     for name, art in ranked:
         for loc, r in _walk(art.get("inspection", {})):
+            if r.get("sha256") == bundle_sha and r.get("kind") == "GIT_BUNDLE" and r.get("derived"):
+                # a raw repository carried as files has NO hash of its own: at most its carrier archive is verified
+                carrier = r["derived"].get("carrierSha256")
+                carrier_own = (any(s["ok"] for _, p in _walk(art["inspection"]) for s in p.get("sidecars", []) if s["claimed"] == carrier)
+                               or carrier in inp.get("anchorClaims", ()) or carrier in inp.get("seedAnchors", ()))
+                return {"artifact": name, "anchor": "CARRIER_HASH_VERIFIED" if carrier_own else "CONTAINER_ANCHORED",
+                        "carrier": carrier}
             if r.get("sha256") == bundle_sha and r.get("kind") == "GIT_BUNDLE":
                 anchored = any(s["ok"] for _, p in _walk(art["inspection"]) for s in p.get("sidecars", [])
                                if s["claimed"] == bundle_sha)
