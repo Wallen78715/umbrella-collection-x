@@ -38,7 +38,7 @@ def build(kit, tag, tested, out, name):
         shutil.copy(os.path.join(kit, "package-a", f), A)
     os.chmod(os.path.join(A, "reproduce.sh"), 0o755)
     with open(os.path.join(A, "SHA256SUMS"), "w") as f:
-        f.write("%s  umbrella-empire-canonical.bundle\n" % sha(os.path.join(A, "inputs", "umbrella-empire-canonical.bundle")))
+        f.write("%s  inputs/umbrella-empire-canonical.bundle\n" % sha(os.path.join(A, "inputs", "umbrella-empire-canonical.bundle")))   # verifiable from the package root
     ident = {"tag": tag, "tagObject": git("rev-parse", "refs/tags/" + tag).strip(), "commit": git("rev-parse", tag + "^{commit}").strip(),
              "tree": git("rev-parse", tag + "^{tree}").strip(), "testedCode": tested}
     with open(os.path.join(A, "CANDIDATE-IDENTITY.json"), "w") as f:

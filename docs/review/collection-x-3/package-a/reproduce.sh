@@ -7,7 +7,7 @@ set -e
 MODE=${1:-quick}; HERE=$(cd "$(dirname "$0")" && pwd); W=${2:-$HERE/work}
 TAG="umbrella-collection-x-candidate-3"
 echo "== 1. inputs match their published checksums"
-(cd "$HERE/inputs" && sha256sum -c ../SHA256SUMS)
+(cd "$HERE" && sha256sum -c SHA256SUMS)
 echo "== 2. the candidate from its bundle, checked against CANDIDATE-IDENTITY.json"
 rm -rf "$W"; mkdir -p "$W"
 git clone -q "$HERE/inputs/umbrella-empire-canonical.bundle" "$W/repo"
