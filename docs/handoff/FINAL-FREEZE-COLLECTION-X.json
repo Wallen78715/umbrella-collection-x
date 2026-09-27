@@ -1,0 +1,83 @@
+{
+ "record": "FINAL ENGINEERING FREEZE -- COLLECTION-X (Founder directive 'FINAL FREEZE, PRESERVATION & REVIEW-HANDOFF GATE', 2026-09-27)",
+ "frozenSpecimen": {
+  "commit": "67027f23c928abd8b10576081c31f22867270c18",
+  "tree": "c9cf526858f49cdfd52bde231a85fd11bda46ece",
+  "note": "this record's commit becomes the freeze commit; the tag umbrella-collection-x-final-freeze is placed on it"
+ },
+ "candidate": {
+  "tag": "umbrella-collection-x-candidate-3",
+  "tagObject": "4bf34eb1f5a6b447442d91315b51447c06395647",
+  "commit": "a53aa9fce2e1d0e132e6781f536894c3d60aaf1a",
+  "tree": "56e0151ee480506cf6dda345efcf99eb6d63a630",
+  "testedCode": "055b343"
+ },
+ "codeDifferingFromCandidate": [
+  "scripts/build_review_kit.py (root-checksum fix, post-candidate; not code under test; its output verified by reproducing Package A from a fresh unzip)"
+ ],
+ "finalRegression": {
+  "on": "67027f23c928abd8b10576081c31f22867270c18",
+  "tests": 510,
+  "result": "OK in 68 s, warnings promoted to errors, nothing skipped, specimen unchanged",
+  "derivedState": "MATCHES the evidence",
+  "plantedFaults": {
+   "registry": 218,
+   "matrix": 218,
+   "killed": 218,
+   "reached": 218,
+   "survivors": 0,
+   "anchorsIntact": true
+  }
+ },
+ "evidence": {
+  "evidence/COLLECTION-X-1-CAMPAIGN-EVIDENCE.json": "f2c1fdad7f73e48b6fd2990d3e0081264b3bbf1a81ac2a800b3a549242c2ceca",
+  "evidence/COLLECTION-X-1-CLEANROOM-EVIDENCE.json": "e0aafdcdac1e5f4e29062232ea35c509aefe0def11e48edccb884d78f8ccac83",
+  "evidence/COLLECTION-X-2-CAMPAIGN-NOTE.json": "2ed92d7a6eac96c5e655cf7efbdcb201f372b4b30b9244800081aa946f573b55",
+  "evidence/COLLECTION-X-3-CAMPAIGN-EVIDENCE.json": "f38c37ba7c0f7a96ec883bb614c756390e4a071ce0706a60408aebb5adabae20",
+  "evidence/COLLECTION-X-3-CLEANROOM-EVIDENCE.json": "8d7c762d1d5dff2a38bed9c0f2f0dea9cf16f8d23fa25a7d7a1678aa8a162174",
+  "evidence/SCALE-MODEL-2026-09-26.json": "1453ff5105ac0cdfc1ea68836ad436b2e2fdb3992e4956a5de5eff2932333934"
+ },
+ "packages": {
+  "UMBRELLA-COLLECTION-X-3-REVIEW-PACKAGE-A.zip": "12aa55252cef75f2b901a54c4dac8e978a3506de495fc8e419e4bbe85ef53155",
+  "UMBRELLA-COLLECTION-X-3-REVIEW-PACKAGE-B.zip": "fb0755e20609035fd3f6a595ee07c470c9cd866c6fdbbf1a59f593a158696688",
+  "UMBRELLA-COLLECTION-X-3-HANDOFF.zip": "d0bb14eb1769df8a31f93aba1b1aece2e2924e42abe49e06ff4dd10f17641714",
+  "UMBRELLA-COLLECTION-X-3-COMPLETE.zip": "76fd909b1326c0f38195d2eabe61a6c078cdef9700e948d30297f3244719db0f"
+ },
+ "reviewSeparation": {
+  "aFiles": 8,
+  "bFiles": 11,
+  "intersection": [],
+  "aBlind": "no builder material, suspicions or answer keys",
+  "bSealed": "SUSPECTED-WEAKNESSES.md (16) present; 9 evidence files"
+ },
+ "PRODUCTION_FOUNDER_KEY": "NOT_CONFIGURED",
+ "testKeysInRepository": 0,
+ "freshness": {
+  "CAPTAIN_MIND": {
+   "verifiedAt": "2026-09-26T12:39:34Z",
+   "verifiedUntil": "2026-09-27T12:39:34Z",
+   "afterThat": "STALE / REVERIFY REQUIRED (scripts/connect_live.py)"
+  }
+ },
+ "canonicalRelease": {
+  "tag": "umbrella-canonical-integration-candidate-3",
+  "commit": "e813fa7203b45bdc87c0c997b4e0ac16e2c91cbd",
+  "status": "unchanged"
+ },
+ "externalDependencies": [
+  "independent review of Package A",
+  "production Founder signing key",
+  "the approved MIND artefact",
+  "WHITEBOXX's reproducible gate",
+  "the newer Empire line",
+  "each system's signing keys",
+  "Lion Beat and Lion Land ports",
+  "Commander Vault's role (Q-CV-ROLE)",
+  "Hollywood Zero test permission",
+  "macOS/Windows proof",
+  "external credentials"
+ ],
+ "unknowns": "docs/ledgers/UNKNOWN-LEDGER.json",
+ "reviewStatus": "INDEPENDENT REVIEW PENDING; Package B SEALED",
+ "ceiling": "builder-verified only; a clean stop, not a proof of correctness"
+}
