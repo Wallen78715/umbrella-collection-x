@@ -1,0 +1,27 @@
+{
+ "record": "COLLECTION-X CANDIDATE 3 CLEAN ROOM AND TAMPER (\u00a7032)",
+ "identity": {
+  "commit": "a53aa9fce2e1d0e132e6781f536894c3d60aaf1a",
+  "tree": "56e0151ee480506cf6dda345efcf99eb6d63a630",
+  "tested": "055b343"
+ },
+ "cleanRoom": {
+  "bundle": "82440f7bd575604719d3ac2129d60835751344dcbc3500b0b7a1063f838741f1",
+  "identityMatched": true,
+  "writerBindingPresent": false,
+  "requesterKeysPresent": 0,
+  "derivedState": "MATCHES the evidence",
+  "battery": [
+   "run 1 OK 71 s",
+   "run 2 OK 74 s",
+   "run 3 OK 74 s"
+  ]
+ },
+ "tamper": {
+  "archive": "one bit flipped inside the pack: clone REFUSED",
+  "evidence": "one connection timestamp edited: DRIFT in every derived file that depends on it",
+  "sourceSizeBound": "the request size bound raised 1,024-fold: battery FAILED (the gap found on candidate 1 is closed)",
+  "sourceSkew": "the clock skew raised 100-fold: battery FAILED"
+ },
+ "ceiling": "builder-run; not independent"
+}
