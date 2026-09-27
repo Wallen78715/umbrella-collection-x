@@ -69,6 +69,17 @@ class Hardening2(unittest.TestCase):
         self.assertEqual(out["reasons"], ["REQUEST_TOO_LARGE: a signed request is at most %d bytes" % T.MAX_REQUEST_BYTES])
         self.assertTrue(self.send(self.signed(self.req(payload={"blob": "x" * 1000})))["delivered"])
 
+    def test_hx05_the_documented_bounds_are_pinned_absolutely(self):
+        """A tamper that WEAKENS a bound (not removes the check) must fail the battery: the bounds are contracts."""
+        from empire import immune
+        self.assertEqual(T.MAX_REQUEST_BYTES, 64 * 1024)
+        self.assertEqual(T.MAX_WINDOW, 300.0)
+        self.assertEqual(T.SKEW, 30.0)
+        self.assertEqual(T.MAX_CONNECTION_AGE, 24 * 3600.0)
+        self.assertEqual(immune.THRESHOLD, 5)
+        huge = {"request": self.req(payload={"blob": "x" * (64 * 1024 + 1)}), "signer": "FOUNDER", "signature": "00" * 64}
+        self.assertEqual(self.send(huge)["reasons"][0][:17], "REQUEST_TOO_LARGE")
+
     def test_hx04_the_replay_log_stays_bounded_and_keeps_every_live_key(self):
         now, orig = time.time(), T.COMPACT_AT
         T.COMPACT_AT = 4096

@@ -464,6 +464,8 @@ MUTANTS = [
      '               "recordsThatDisagree": []}', "tests.test_ledgers_protocol", "the UNKNOWN ledger omits the records that disagree"),
     ("LG2", "empire/ledgers.py", '    for p in sorted(glob.glob(os.path.join(root, "data", "integrity", "INTEGRITY_EVENT-*.json"))):', '    for p in []:',
      "tests.test_ledgers_protocol", "the incident ledger omits the integrity events"),
+    ("X05", "empire/transport.py", "MAX_REQUEST_BYTES = 64 * 1024      # a signed request is refused above this size, before any signature work (H6)",
+     "MAX_REQUEST_BYTES = 64 * 1024 * 1024", "tests.test_hardening2", "the request size bound WEAKENED a thousandfold (found by a source tamper the battery missed)"),
 ]
 
 

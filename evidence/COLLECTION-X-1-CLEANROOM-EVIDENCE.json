@@ -1,0 +1,24 @@
+{
+ "record": "COLLECTION-X CANDIDATE 1 CLEAN ROOM AND TAMPER (\u00a7032) -- superseded the same night by candidate 2 (see below)",
+ "identity": {
+  "commit": "b4f66f9a26d52e619c639e38c7ccd16be4be2122",
+  "tree": "0806c773acc2dd707ec4d695344a5d71f9aca11c"
+ },
+ "cleanRoom": {
+  "bundle": "59e86e32243f68decb4478743bdd1abe0f0fa8d56a5fdc1f0f52ed88e1b9aa1f",
+  "identityMatched": true,
+  "writerBindingPresent": false,
+  "requesterKeysPresent": 0,
+  "derivedState": "MATCHES the evidence",
+  "battery": [
+   "run 1 OK 67 s",
+   "run 2 OK 69 s",
+   "run 3 OK 70 s"
+  ]
+ },
+ "tamper": {
+  "archive": "one bit flipped inside the pack: clone REFUSED",
+  "evidence": "one connection timestamp edited: DRIFT in every derived file that depends on it",
+  "source": "the request size bound raised 1,024-fold: the battery said OK -- A WEAKNESS IN THE BATTERY (relative bound), fixed by pinning every documented bound absolutely (hx05, X05); this is why candidate 2 exists"
+ }
+}
