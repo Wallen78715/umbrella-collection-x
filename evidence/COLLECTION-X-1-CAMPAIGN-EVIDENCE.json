@@ -1,0 +1,2029 @@
+{
+ "ceiling": "builder-run; not independent",
+ "counts": {
+  "INVALID": 0,
+  "KILLED": 216,
+  "MISSED": 0,
+  "NOT_APPLICABLE": 0,
+  "REACHED": 216,
+  "TOTAL": 216
+ },
+ "identity": {
+  "commit": "39e6dc36179b54f5b4b4ce95f28bfe5c8493baea",
+  "tree": "0aed9b87f4ffbfa861cf7b19ee5fb683820ee3ec"
+ },
+ "matrix": {
+  "A01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_transport",
+   "property": "an unsigned request (only a claim about its sender) is delivered",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "A02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_transport",
+   "property": "a registered key signs a request claiming to come from someone else",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "A03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_transport",
+   "property": "Founder decisions taken from the request instead of the committed register",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "A04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_attacks",
+   "property": "connection evidence filed under another system's name is accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "A05": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_attacks",
+   "property": "unreadable connection evidence disappears silently",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "B01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_blackbox",
+   "property": "refusals leave no trace in the black box",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "B02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/blackbox.py",
+   "owner": "tests.test_blackbox",
+   "property": "the black box stores payloads (secrets) in clear",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "B03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/blackbox.py",
+   "owner": "tests.test_blackbox",
+   "property": "a self-consistent forged record accepted (the chain link unchecked)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "B04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/blackbox.py",
+   "owner": "tests.test_blackbox",
+   "property": "records cut off the end go unnoticed even against an anchor",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "BR1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/blast_radius.py",
+   "owner": "tests.test_blast_radius",
+   "property": "an unknown path silently treated as no effect",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "BR2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/blast_radius.py",
+   "owner": "tests.test_blast_radius",
+   "property": "the planted-fault owners of a changed file left out of the relevant tests",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "BR3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/blast_radius.py",
+   "owner": "tests.test_blast_radius",
+   "property": "a code change leaves the campaign evidence looking current",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "BS1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/brains.py",
+   "owner": "tests.test_brains_specs",
+   "property": "the vacant verification brain goes unnamed",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "BS2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/brains.py",
+   "owner": "tests.test_brains_specs",
+   "property": "a brain reported admitted regardless of the registry",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "C01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_connections",
+   "property": "a connection proven at another identity counts as connected",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "C02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_connections",
+   "property": "a connection that was never answered counts as connected",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "C03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_connections",
+   "property": "rejected connection evidence dropped silently (no blocker) [anchor made unique when the simulation rule was added]",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "CC1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/command_center.py",
+   "owner": "tests.test_command_center",
+   "property": "the biggest risk picked against its own stated rule",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "CC2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/command_center.py",
+   "owner": "tests.test_command_center",
+   "property": "a what-if presented as if it had happened",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "CC3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/command_center.py",
+   "owner": "tests.test_command_center",
+   "property": "a what-if reports refused writes as accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "CC4": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/command_center.py",
+   "owner": "tests.test_command_center",
+   "property": "an unknown question answered with a guess",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "CK1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/cockpit.py",
+   "owner": "tests.test_cockpit2",
+   "property": "the cockpit hides a card's unknowns (every card says UNKNOWN (0): none)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "CK2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/cockpit.py",
+   "owner": "tests.test_cockpit2",
+   "property": "the cockpit keeps stale prose regardless of the state",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "H01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening",
+   "property": "an undeclared data class read as 'no child data' (absence turned into confidence)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "H02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening",
+   "property": "an expired signed request accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "H03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening",
+   "property": "a signed request replayed after a restart",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "H04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening",
+   "property": "a stale recorded connection used without re-verification",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "H05": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening",
+   "property": "CONNECTED without evidence treated as a connection",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "H06": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening",
+   "property": "signed requests accepted without a durable replay log",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "I01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "scripts/intake_uploads.py",
+   "owner": "tests.test_intake_script",
+   "property": "an intake over a partial upload set silently drops indexed evidence",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "IM1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/immune.py",
+   "owner": "tests.test_immune",
+   "property": "the immune system never notices a probing product",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "IM2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_immune",
+   "property": "a quarantined sender is still served",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "IM3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/immune.py",
+   "owner": "tests.test_immune",
+   "property": "a quarantine lifted without a Founder decision",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "IM4": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_immune",
+   "property": "containment shuts out everyone, not just the compromised sender",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "K01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/knowledge.py",
+   "owner": "tests.test_knowledge",
+   "property": "UNKNOWN becomes YES: a claim with no evidence is believed",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "K02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/knowledge.py",
+   "owner": "tests.test_knowledge",
+   "property": "DECLARED becomes PROVEN",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "K03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/knowledge.py",
+   "owner": "tests.test_knowledge",
+   "property": "STALE becomes CURRENT",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "K04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/knowledge.py",
+   "owner": "tests.test_knowledge",
+   "property": "SIMULATED becomes REAL",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "K05": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/knowledge.py",
+   "owner": "tests.test_knowledge",
+   "property": "PARTIAL becomes COMPLETE",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "K06": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/knowledge.py",
+   "owner": "tests.test_knowledge",
+   "property": "a REPORTED claim treated as verified here",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "K07": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/knowledge.py",
+   "owner": "tests.test_knowledge",
+   "property": "disagreeing records resolved by picking the stronger",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "LG1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/ledgers.py",
+   "owner": "tests.test_ledgers_protocol",
+   "property": "the UNKNOWN ledger omits the records that disagree",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "LG2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/ledgers.py",
+   "owner": "tests.test_ledgers_protocol",
+   "property": "the incident ledger omits the integrity events",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/truth.py",
+   "owner": "tests.test_journeys",
+   "property": "relays may strengthen claims",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/truth.py",
+   "owner": "tests.test_journeys",
+   "property": "MIND may originate decisions",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "sidecar mismatch ignored",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "unanchored artifacts become eligible",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M05": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "path traversal accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M06": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "duplicate claims believed without hash",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M07": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "Track-2 material onboarded as a product",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M08": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "spoofed or stale identity accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M09": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "a decision for one capability authorises another",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M10": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "newer-minor callers accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M100": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_atomic",
+   "property": "a stray temporary file is read as a fact (H16)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M101": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/child_run.py",
+   "owner": "tests.test_child_run",
+   "property": "a product's whole output is read back into the builder (H18)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M102": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/child_run.py",
+   "owner": "tests.test_child_run",
+   "property": "product code runs without memory or file-size limits (H18)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M103": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/child_run.py",
+   "owner": "tests.test_child_run",
+   "property": "processes a product started outlive a normal run (H19)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M104": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/child_run.py",
+   "owner": "tests.test_child_run",
+   "property": "a timed-out product keeps running until it finishes (H19)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M105": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census_units",
+   "property": "a container-only external checksum makes a bundle admissible (FR-T1-038 violated)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M106": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/guards.py",
+   "owner": "tests.test_query",
+   "property": "a registered but unadmitted system originates evidence (H20: passport before trust)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M107": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/guards.py",
+   "owner": "tests.test_query",
+   "property": "a registered but unadmitted system can be presented READY (H21)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M108": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/customs.py",
+   "owner": "tests.test_customs",
+   "property": "customs keeps its own out-of-date list of anchor states",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M109": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/lock.py",
+   "owner": "tests.test_declared_writes",
+   "property": "declaring one writable file lets every OTHER write through",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M11": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "MIND can be asked for evidence",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M110": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/reproduce.py",
+   "owner": "tests.test_declared_writes",
+   "property": "a gate with failing tests counts as green",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M111": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/lionbeat_live.py",
+   "owner": "tests.test_lionbeat_live",
+   "property": "Lion Beat's undeclared capability states pass unnoticed",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M112": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/lionbeat_live.py",
+   "owner": "tests.test_lionbeat_live",
+   "property": "a children's game with its camera or biometrics enabled passes",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M113": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/lionland_live.py",
+   "owner": "tests.test_lionland_live",
+   "property": "a world claiming live bridges to other Lion products passes",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M114": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/lionland_live.py",
+   "owner": "tests.test_lionland_live",
+   "property": "diagnostics revealing a secret's value pass",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M115": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census_units",
+   "property": "a reproduction at another commit is credited to the candidate (H23)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M116": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census_units",
+   "property": "a verification carrier counts without proving the product bytes identical (FR-T1-039)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M117": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/drivers/healthkidz_master.py",
+   "owner": "tests.test_healthkidz_driver",
+   "property": "a product substituted during a run, or a moved carrier, goes unnoticed (FR-T1-039)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M118": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/healthkidz_live.py",
+   "owner": "tests.test_healthkidz_live",
+   "property": "a children's product claiming it can notify, report or block passes",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M119": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/healthkidz_live.py",
+   "owner": "tests.test_healthkidz_live",
+   "property": "registries answering without a session, or to a forged token, pass",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M12": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "child data to non-child-facing systems",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M120": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/reproduce.py",
+   "owner": "tests.test_declared_writes",
+   "property": "a branch-named candidate cannot be reproduced from a fresh clone (the Hollywood Zero failure)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M121": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/hollywoodzero_live.py",
+   "owner": "tests.test_hollywoodzero_live",
+   "property": "a studio that can write the Universe passes",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M122": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/hollywoodzero_live.py",
+   "owner": "tests.test_hollywoodzero_live",
+   "property": "a studio whose own isolation self-test fails passes",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M123": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/rawgit.py",
+   "owner": "tests.test_rawgit",
+   "property": "an archive's .git config and hooks are taken into the reconstruction (hostile input)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M124": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/rawgit.py",
+   "owner": "tests.test_rawgit",
+   "property": "a corrupt carried repository is trusted without fsck",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M125": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_rawgit",
+   "property": "a repository rebuilt from raw files is anchored as if it had its own hash (FR-T1-038)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M13": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "Track-2 line acts inside the Empire",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M14": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "contract acceptance reported as delivery",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M15": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census",
+   "property": "passing tests become launch readiness",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M16": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census",
+   "property": "MIND claimed as a general reasoner",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M17": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census",
+   "property": "observed identity promoted to confirmed",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M18": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/synthesis.py",
+   "owner": "tests.test_journeys",
+   "property": "brief fakes MIND synthesis",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M19": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/journeys.py",
+   "owner": "tests.test_journeys",
+   "property": "one broken record breaks the whole brief",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M20": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/journeys.py",
+   "owner": "tests.test_journeys",
+   "property": "Captain relays without provenance",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M21": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/universe.py",
+   "owner": "tests.test_universe",
+   "property": "forged progression claims accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M22": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/universe.py",
+   "owner": "tests.test_universe",
+   "property": "replayed claims accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M23": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/universe.py",
+   "owner": "tests.test_universe",
+   "property": "raw progress data crosses products",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M24": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/universe.py",
+   "owner": "tests.test_universe",
+   "property": "counterfeit Captain as My Lion",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M25": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/lock.py",
+   "owner": "tests.test_lock",
+   "property": "evidence credited against moving source [anchor retargeted 2026-09-26: stale since before candidate-19]",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M26": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/lock.py",
+   "owner": "tests.test_lock",
+   "property": "corrupt locks broken as stale",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M27": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/reproduce.py",
+   "owner": "tests.test_lock",
+   "property": "exit status 0 counted as green",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M28": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/fabric.py",
+   "owner": "tests.test_census",
+   "property": "unanchored artifacts raise no incident",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M29": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/guards.py",
+   "owner": "tests.test_query",
+   "property": "WHITEBOXX evidence widened beyond its scope",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M30": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/guards.py",
+   "owner": "tests.test_query",
+   "property": "evidence accepted from a system with no artifact",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M31": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/guards.py",
+   "owner": "tests.test_query",
+   "property": "superseded ruling revived",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M32": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/guards.py",
+   "owner": "tests.test_query",
+   "property": "missing asset shown ready [anchor retargeted 2026-09-26: stale since before candidate-19]",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M33": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/mind_live.py",
+   "owner": "tests.test_mind_live",
+   "property": "a MIND that accepts FACT demands is verified",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M34": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/probe_common.py",
+   "owner": "tests.test_mind_live",
+   "property": "broken self-laws still VERIFIED",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M35": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/probe_common.py",
+   "owner": "tests.test_mind_live",
+   "property": "probe runs an unpinned MIND",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M36": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/mind_live.py",
+   "owner": "tests.test_mind_live",
+   "property": "incompatible MIND API verified",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M37": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/query.py",
+   "owner": "tests.test_query",
+   "property": "what-if mutates the twin",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M38": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census",
+   "property": "federation readiness without a verified probe",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M39": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_state",
+   "property": "state derivation leaks file handles (FAIL-003)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M40": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/captain_live.py",
+   "owner": "tests.test_captain_live",
+   "property": "Captain may fabricate body sensing",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M41": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/captain_live.py",
+   "owner": "tests.test_captain_live",
+   "property": "hidden model brain passes",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M42": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_captain_live",
+   "property": "Captain internals exported through its gate",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M43": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "trust without a passport probe (FR-T1-017)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M44": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/fabric.py",
+   "owner": "tests.test_journeys",
+   "property": "answered questions keep nagging the Founder",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M45": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/journeys.py",
+   "owner": "tests.test_journeys",
+   "property": "harness relay passed off as Captain (FR-T1-015)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M46": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/synthesis.py",
+   "owner": "tests.test_synthesis",
+   "property": "uncited synthesis accepted (manufactured evidence)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M47": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/synthesis.py",
+   "owner": "tests.test_synthesis",
+   "property": "citations to sources never supplied accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M48": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/synthesis.py",
+   "owner": "tests.test_synthesis",
+   "property": "conflict resolved as fact",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M49": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/synthesis.py",
+   "owner": "tests.test_synthesis",
+   "property": "source truth silently altered",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M50": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/synthesis.py",
+   "owner": "tests.test_synthesis",
+   "property": "synthesis not labelled advisory",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M51": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/synthesis.py",
+   "owner": "tests.test_synthesis",
+   "property": "synthesis claims evidence strength",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M52": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_gates",
+   "property": "checksum-pending candidate admitted (FR-T1-014) [anchor retargeted 2026-09-26: stale since before candidate-19]",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M53": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_gates",
+   "property": "unadmitted system acts in the Empire",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M54": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "an estate that CONTAINS a package collapsed as its duplicate",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M55": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "a checksum keyed by NAME anchors bytes (FR-T1-020)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M56": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_census",
+   "property": "labels, not lineage, decide which candidate is newest",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M57": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/fabric.py",
+   "owner": "tests.test_state",
+   "property": "prose-only governance counted as a present file",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M58": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "archive-bomb member limit ignored",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M59": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/track2.py",
+   "owner": "tests.test_track2",
+   "property": "a real Track-2 failure excused as a missing dependency",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M60": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/track2.py",
+   "owner": "tests.test_track2",
+   "property": "setup-level records counted as tests (FR-T1-023)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M61": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "scripts/build_state.py",
+   "owner": "tests.test_lock",
+   "property": "state written without holding the writer lock (FAIL-006)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M62": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "scripts/battery.py",
+   "owner": "tests.test_lock",
+   "property": "battery credits evidence under a foreign writer lock",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M63": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/cost.py",
+   "owner": "tests.test_cost",
+   "property": "no evidence reported as no cost (\u00a7078)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M64": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/fabric.py",
+   "owner": "tests.test_state",
+   "property": "undated evidence given a date on the timeline (\u00a7067)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M65": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/harness.py",
+   "owner": "tests.test_harness",
+   "property": "a mutation run naming unknown mutants reports success",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M66": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/assets.py",
+   "owner": "tests.test_assets",
+   "property": "a file name makes an asset canon (\u00a7073)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M67": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/assets.py",
+   "owner": "tests.test_assets",
+   "property": "an invented or superseded decision approves an asset (\u00a7073/\u00a7074)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M68": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/assets.py",
+   "owner": "tests.test_assets",
+   "property": "a machine creates a right (\u00a7075)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M69": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/assets.py",
+   "owner": "tests.test_assets",
+   "property": "translation alters a canon name (\u00a7076)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M70": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/cockpit.py",
+   "owner": "tests.test_state",
+   "property": "search box suggests a term the index cannot find (\u00a7066)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M71": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/resume.py",
+   "owner": "tests.test_resume",
+   "property": "diverged Track-1 bundles resumed as if linear (fork missed)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M72": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/resume.py",
+   "owner": "tests.test_resume",
+   "property": "Track 1's own bundle left unclassified at intake",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M73": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_upload_kit",
+   "property": "a rebuilt upload accepted without matching its whole checksum",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M74": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_upload_kit",
+   "property": "a part that is not what the manifest says is accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M75": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "scripts/intake_uploads.py",
+   "owner": "tests.test_intake_script",
+   "property": "an estate archive is never opened; its packages are never taken in (R2)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M76": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "scripts/intake_uploads.py",
+   "owner": "tests.test_intake_script",
+   "property": "a member named in the estate's checksum list is not credited with its own hash (FR-T1-038)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M77": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "a container's checksum authenticates the bundles inside it (FR-T1-038 violated)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M78": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "scripts/intake_uploads.py",
+   "owner": "tests.test_intake_script",
+   "property": "a bare bundle upload crashes intake (R1)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M79": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "scripts/intake_uploads.py",
+   "owner": "tests.test_intake_script",
+   "property": "member evidence written into subfolders the census never reads (R3)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M80": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "a PowerShell checksum file is silently ignored",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M81": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_intake",
+   "property": "a UTF-16 (PowerShell 5) checksum file is silently ignored",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M82": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/package_spec.py",
+   "owner": "tests.test_package",
+   "property": "a package claiming no limitations is admitted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M83": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/package_spec.py",
+   "owner": "tests.test_package",
+   "property": "a builder certifies its own independent review (\u00a7106)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M84": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/package_spec.py",
+   "owner": "tests.test_package",
+   "property": "mutation survivors hidden in a package",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M85": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/candidate.py",
+   "owner": "tests.test_package",
+   "property": "an endgame item claimed without its evidence (\u00a7100)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M86": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_fuzz",
+   "property": "duplicate member names let one member hide another (H3)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M87": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/intake.py",
+   "owner": "tests.test_fuzz",
+   "property": "an archive with no bundle and no checksum passes as verified (H4)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M89": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/universe.py",
+   "owner": "tests.test_fuzz",
+   "property": "a malformed progression claim crashes the verifier (H8)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M90": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/capability_probe.py",
+   "owner": "tests.test_capability_probe",
+   "property": "a MIND that accepts unknown formats passes the capability probe",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M91": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/capability_probe.py",
+   "owner": "tests.test_capability_probe",
+   "property": "an operation that answers without a truth label counts as exercised",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M92": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_capability_probe",
+   "property": "a failed capability probe still adds 'exercised' evidence",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M93": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/capability_probe.py",
+   "owner": "tests.test_capability_probe",
+   "property": "Captain passes although a refusal (tamper, fact, promotion) did not hold",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M94": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/capability_probe.py",
+   "owner": "tests.test_capability_probe",
+   "property": "an unrelated crash counts as Captain refusing",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M95": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/capability_probe.py",
+   "owner": "tests.test_capability_probe",
+   "property": "an unrelated crash counts as MIND refusing a format",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M96": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/probe_common.py",
+   "owner": "tests.test_child_env",
+   "property": "probe children inherit the builder's environment (H15)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M97": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/reproduce.py",
+   "owner": "tests.test_child_env",
+   "property": "reproduced batteries inherit the builder's environment (H15) [anchor retargeted 2026-09-26: stale since before candidate-19]",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M98": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/track2.py",
+   "owner": "tests.test_child_env",
+   "property": "Track-2 code inherits the builder's environment (H15)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "M99": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/atomic.py",
+   "owner": "tests.test_atomic",
+   "property": "a failed write leaves a temporary file behind (H16)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "MI1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/missions.py",
+   "owner": "tests.test_missions",
+   "property": "a partially completed mission reported as completed",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "MI2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/missions.py",
+   "owner": "tests.test_missions",
+   "property": "a write step compiled as runnable",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "MI3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/missions.py",
+   "owner": "tests.test_missions",
+   "property": "disagreeing systems reported as a completed mission (consensus manufactured)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "MI4": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/missions.py",
+   "owner": "tests.test_missions",
+   "property": "a step runs although the step it depends on did not answer",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "MI5": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/missions.py",
+   "owner": "tests.test_missions",
+   "property": "steps that wait on each other are not refused before running",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "MK1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/market.py",
+   "owner": "tests.test_market_passport",
+   "property": "AVAILABLE reached without the owner being admitted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "MK2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/market.py",
+   "owner": "tests.test_market_passport",
+   "property": "builder testing promoted to PROVEN",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "PP1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/passport.py",
+   "owner": "tests.test_market_passport",
+   "property": "a passport claiming beyond the market is accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "PP2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/passport.py",
+   "owner": "tests.test_market_passport",
+   "property": "a passport claiming an unallowed audience is accepted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "PR1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/present.py",
+   "owner": "tests.test_present",
+   "property": "a sentence without its claim tag is presented",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "PR2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/present.py",
+   "owner": "tests.test_present",
+   "property": "a surface may say more than the knowledge layer knows (overclaim)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "PR3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/command_center.py",
+   "owner": "tests.test_present",
+   "property": "expiry computed with the wrong window (a connection given 30 days)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "R01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_reveal_secret",
+   "property": "the transport gains a write path: a Founder-decided write such as mind.reveal_secret becomes deliverable",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "RC1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/recovery_drills.py",
+   "owner": "tests.test_recovery_drills",
+   "property": "a corrupt archive reported as restoring the code",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "RC2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/recovery_drills.py",
+   "owner": "tests.test_recovery_drills",
+   "property": "the compromised-identity drill no longer compromises anything (a drill that cannot fail)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "RD1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/radar.py",
+   "owner": "tests.test_radar",
+   "property": "dependency cycles go unreported",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "RD2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/radar.py",
+   "owner": "tests.test_radar",
+   "property": "orphaned capabilities go unreported",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "RD3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/radar.py",
+   "owner": "tests.test_radar",
+   "property": "a request path to a blocked capability goes unreported",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "S01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/slots.py",
+   "owner": "tests.test_slots",
+   "property": "a development key fills the production Founder-key slot",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "S02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/slots.py",
+   "owner": "tests.test_slots",
+   "property": "the builder's own review counts as independent",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "S03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/slots.py",
+   "owner": "tests.test_slots",
+   "property": "a red product gate reported as a filled slot",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "S04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/slots.py",
+   "owner": "tests.test_slots",
+   "property": "a bridge port claims READY without its artifact identity",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "S05": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/slots.py",
+   "owner": "tests.test_slots",
+   "property": "an empty adapter folder counts as configured credentials",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SH1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_safe_shadow",
+   "property": "a shadow gate is not honoured as observe-only",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SH2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_safe_shadow",
+   "property": "shadow evidence derives a real connection",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SL1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/simlab.py",
+   "owner": "tests.test_simlab",
+   "property": "simulated results presented without the SIMULATION label",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SL2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/census.py",
+   "owner": "tests.test_simlab",
+   "property": "a simulated connection record derives a real CONNECTED state",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SL3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/simlab.py",
+   "owner": "tests.test_simlab",
+   "property": "the network-interruption scenario simulates nothing (reports success)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SM1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_safe_shadow",
+   "property": "safe mode does not stop deliveries [anchor retargeted when the quarantine check was inserted]",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SM2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/safemode.py",
+   "owner": "tests.test_safe_shadow",
+   "property": "safe mode left without a Founder decision",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "SM3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_safe_shadow",
+   "property": "a delivery made while the black box cannot record it",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "T01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_transport",
+   "property": "a request the Edge Gate refused is routed anyway",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "T02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_transport",
+   "property": "a contract-only acceptance reported as a delivery",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "T03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_transport",
+   "property": "kernel grants diverge from the gates (gate and kernel answer the same question differently)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "TM1": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/time_machine.py",
+   "owner": "tests.test_time_machine",
+   "property": "a date before the history answered with the earliest state",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "TM2": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/time_machine.py",
+   "owner": "tests.test_time_machine",
+   "property": "history answered from today's index instead of the preserved commit",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "TM3": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/time_machine.py",
+   "owner": "tests.test_time_machine",
+   "property": "'became trusted' reports the first mention instead of the first trusted state",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "U01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/collection_map.py",
+   "owner": "tests.test_collection_map",
+   "property": "an identity filled in when no candidate is admitted",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "U02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/collection_map.py",
+   "owner": "tests.test_collection_map",
+   "property": "a name that says FREEZE makes a product frozen",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "U03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/collection_map.py",
+   "owner": "tests.test_collection_map",
+   "property": "an empty restriction list shown as no restrictions (absence as permission)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "U04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/collection_map.py",
+   "owner": "tests.test_collection_map",
+   "property": "a product's open slots missing from its blockers",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "W01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/journeys.py",
+   "owner": "tests.test_twins",
+   "property": "a question a CURRENT ruling resolved keeps asking the Founder",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "W02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/status_model.py",
+   "owner": "tests.test_twins",
+   "property": "an adapter's existence reported as a connection",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "W03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/journeys.py",
+   "owner": "tests.test_twins",
+   "property": "the brief says every gate is contract-only while a gate is connected",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "W04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/status_model.py",
+   "owner": "tests.test_twins",
+   "property": "independent review claimed while it is pending",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "X01": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening2",
+   "property": "a malformed signed request crashes the transport instead of being refused",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "X02": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/edgegate.py",
+   "owner": "tests.test_hardening2",
+   "property": "a misspelled data class read as no such data (CHILD-DATA slips past the child-data rule)",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "X03": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening2",
+   "property": "an oversized request travels the whole path",
+   "reachability": "REACHED",
+   "result": "KILL"
+  },
+  "X04": {
+   "actualDetection": "KILLED",
+   "expectedDetection": "the owning test fails",
+   "file": "empire/transport.py",
+   "owner": "tests.test_hardening2",
+   "property": "the durable replay log grows without bound",
+   "reachability": "REACHED",
+   "result": "KILL"
+  }
+ },
+ "newInThisLine": [
+  "B01",
+  "B02",
+  "B03",
+  "B04",
+  "BR1",
+  "BR2",
+  "BR3",
+  "BS1",
+  "BS2",
+  "CC1",
+  "CC2",
+  "CC3",
+  "CC4",
+  "CK1",
+  "CK2",
+  "IM1",
+  "IM2",
+  "IM3",
+  "IM4",
+  "K01",
+  "K02",
+  "K03",
+  "K04",
+  "K05",
+  "K06",
+  "K07",
+  "LG1",
+  "LG2",
+  "MI1",
+  "MI2",
+  "MI3",
+  "MI4",
+  "MI5",
+  "MK1",
+  "MK2",
+  "PP1",
+  "PP2",
+  "PR1",
+  "PR2",
+  "PR3",
+  "RC1",
+  "RC2",
+  "RD1",
+  "RD2",
+  "RD3",
+  "SH1",
+  "SH2",
+  "SL1",
+  "SL2",
+  "SL3",
+  "SM1",
+  "SM2",
+  "SM3",
+  "TM1",
+  "TM2",
+  "TM3",
+  "U01",
+  "U02",
+  "U03",
+  "U04"
+ ],
+ "reachedBy": {
+  "LINE_TRACE": 215,
+  "SENTINEL: string-embedded code executed in a child process": 1
+ },
+ "record": "COLLECTION-X CANDIDATE 1 PLANTED-FAULT CAMPAIGN (\u00a7032) -- run and observed by this branch, unattended in the background, source stable",
+ "sourceStability": "STABLE"
+}
