@@ -466,6 +466,8 @@ MUTANTS = [
      "tests.test_ledgers_protocol", "the incident ledger omits the integrity events"),
     ("X05", "empire/transport.py", "MAX_REQUEST_BYTES = 64 * 1024      # a signed request is refused above this size, before any signature work (H6)",
      "MAX_REQUEST_BYTES = 64 * 1024 * 1024", "tests.test_hardening2", "the request size bound WEAKENED a thousandfold (found by a source tamper the battery missed)"),
+    ("CK3", "empire/cockpit.py", "    asof = max(t for t in times if t is not None)                        # freshness judged AS OF the latest recorded evidence: deterministic",
+     "    asof = _time.time()", "tests.test_cockpit2", "the cockpit judges freshness by the wall clock (a derived file that drifts every day)"),
 ]
 
 

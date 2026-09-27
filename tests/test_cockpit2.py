@@ -30,6 +30,13 @@ class Cockpit2(unittest.TestCase):
         s["gates"]["CAPTAIN_MIND"]["connectionState"] = "NOT_CONFIGURED"
         self.assertIn("No two systems are connected yet", cockpit.render(s))
 
+    def test_ck04_the_cockpit_is_clock_free(self):
+        import time
+        from unittest import mock
+        with mock.patch("time.time", lambda: time.time.__wrapped__() if hasattr(time.time, "__wrapped__") else 4102444800.0):   # year 2100
+            later = cockpit.render(S)
+        self.assertEqual(later, H)                                                  # the same snapshot renders the same page whatever the clock says
+
     def test_ck03_every_headline_passes_the_presentation_contract(self):
         block = H[H.index("Headlines, with their tags"):]
         lines = [html.unescape(re.sub("<[^>]+>", "", x)) for x in re.findall(r"<li>(.*?)</li>", block[:block.index("</section>")])]

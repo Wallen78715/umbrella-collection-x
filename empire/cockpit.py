@@ -136,7 +136,13 @@ SEARCH_JS = r"""
 def collection_section(state):
     """COLLECTION-X §030: product cards with their unknowns, the decision inbox, radar findings, the market ladder, what
     expires next, and headline sentences that carry their claim tags -- nothing simplified hides what is UNKNOWN."""
-    from . import command_center, present
+    from . import command_center, knowledge, present
+    stamps = [str(state["snapshot"]["latestEvent"])] + [(g.get("connection") or {}).get("at") for g in state["gates"].values()] \
+        + [(c.get("lastProbe") or {}).get("at") for s in state["systems"].values() for c in s["candidates"]]
+    times = [knowledge._t(x if len(x) > 10 else x[:10] + "T00:00:00Z") for x in stamps if x]
+    import time as _time
+    asof = max(t for t in times if t is not None)                        # freshness judged AS OF the latest recorded evidence: deterministic
+    latest = _time.strftime("%Y-%m-%dT%H:%M:%SZ", _time.gmtime(asof))
     m = state["collectionMap"]["products"]
     o = ['<section class="block"><h2>The Collection</h2><p>One card per product. Every field is a value with its source or UNKNOWN with its reason; '
          'the unknowns are listed on the card, never hidden.</p><div class="cards">']
@@ -156,10 +162,11 @@ def collection_section(state):
         counts[v["top"]] = counts.get(v["top"], 0) + 1
     o.append('<h3>Capability market</h3><p>%s. PROVEN needs independent verification: %d capabilities have it.</p>'
              % (e(", ".join("%s %d" % (k, n) for k, n in sorted(counts.items()))), sum(1 for v in mk.values() if v["top"] == "PROVEN")))
-    ex = command_center.expires_next(state)["next"][:5]
+    ex = command_center.expires_next(state, asof)["next"][:5]
     o.append('<h3>What expires next</h3><ul>%s</ul>' % "".join("<li>%s: %s</li>" % (e(x["claim"]), e(x["expiresAt"])) for x in ex))   # dates only: deterministic
     heads = [c["id"] for c in state["claims"] if c["kind"] in ("connection", "review") and (c["facts"].get("connectionState") == "CONNECTED" or c["id"] == "review:MIND")]
-    o.append('<h3>Headlines, with their tags</h3><ul>%s</ul></section>' % "".join("<li>%s</li>" % e(s["text"]) for s in present.compose(state, heads)["sentences"]))
+    o.append('<h3>Headlines, with their tags (freshness as of the snapshot, %s)</h3><ul>%s</ul></section>'
+             % (e(latest[:19]), "".join("<li>%s</li>" % e(s["text"]) for s in present.compose(state, heads, asof)["sentences"])))
     return "".join(o)
 
 

@@ -1,0 +1,12 @@
+{
+ "record": "COLLECTION-X CANDIDATE 2 CAMPAIGN on 5d2a8a9 -- NOT BOUND AS A CANDIDATE: superseded by candidate 3 the same night",
+ "counts": {
+  "TOTAL": 217,
+  "KILLED": 217,
+  "REACHED": 208,
+  "OWNER_NOT_GREEN": 9
+ },
+ "whatHappened": "the background runner was killed between turns and resumed; during reachability the owners test_lock and test_state were RED because cockpit/index.html had drifted -- the cockpit's headline freshness was computed with the wall clock and changed from 'current' to 'aging' overnight",
+ "repair": "freshness is now judged as of the latest recorded evidence (deterministic); a test renders the same page under a year-2100 clock; planted fault CK3 (freshness by wall clock); re-frozen as candidate 3",
+ "lesson": "a derived file may not depend on the clock: the DRIFT law would break by itself every day"
+}
