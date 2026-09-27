@@ -1,0 +1,39 @@
+{
+ "record": "COLLECTION-X CANDIDATE 3 PACKAGES -- identities recorded after building and verifying from fresh unzips",
+ "candidate": {
+  "tag": "umbrella-collection-x-candidate-3",
+  "tagObject": "4bf34eb",
+  "commit": "a53aa9f",
+  "tree": "56e0151",
+  "testedCode": "055b343"
+ },
+ "packageA": {
+  "file": "UMBRELLA-COLLECTION-X-3-REVIEW-PACKAGE-A.zip",
+  "sha256": "12aa55252cef75f2b901a54c4dac8e978a3506de495fc8e419e4bbe85ef53155",
+  "role": "the ONLY package to send to an independent reviewer",
+  "proofs": "fresh unzip in a minimal environment: checksums OK from the package root; no builder material; identity a53aa9f / 56e0151; battery GREEN x3 (222 s)",
+  "sent": false
+ },
+ "packageB": {
+  "file": "UMBRELLA-COLLECTION-X-3-REVIEW-PACKAGE-B.zip",
+  "sha256": "fb0755e20609035fd3f6a595ee07c470c9cd866c6fdbbf1a59f593a158696688",
+  "state": "SEALED until the reviewer's first report",
+  "suspectedWeaknesses": 16
+ },
+ "handoff": {
+  "file": "UMBRELLA-COLLECTION-X-3-HANDOFF.zip",
+  "sha256": "d0bb14eb1769df8a31f93aba1b1aece2e2924e42abe49e06ff4dd10f17641714",
+  "bytes": 15328778,
+  "files": 215,
+  "verified": "fresh unzip: every checksum; the bundle rebuilds the candidate identity"
+ },
+ "complete": {
+  "file": "UMBRELLA-COLLECTION-X-3-COMPLETE.zip",
+  "sha256": "76fd909b1326c0f38195d2eabe61a6c078cdef9700e948d30297f3244719db0f",
+  "bytes": 58835214,
+  "contains": "the handoff plus UMBRELLA-CANONICAL-3-COMPLETE.zip unchanged",
+  "verified": "fresh unzip: every checksum, and the handoff inside it"
+ },
+ "canonicalRelease": "umbrella-canonical-integration-candidate-3 (e813fa7) unchanged; canonical candidates 1, 2 and 4 unchanged; Track 2 retired",
+ "independentReview": "PENDING"
+}
